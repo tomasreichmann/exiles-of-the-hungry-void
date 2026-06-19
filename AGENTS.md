@@ -1,0 +1,53 @@
+# Agent Guide
+
+## Repo Purpose
+
+This repo is the Markdown-first development space for **Exiles of the Hungry Void**, a Mighty Decks tabletop RPG adventure. Keep the script, structure, design notes, and supporting reference material here while the adventure is still developing.
+
+Do not import this material into the Mighty Decks CLI or mutate `D:\projects\mighty-decks-ai-storyteller` unless the user explicitly asks for that work. Treat `D:\projects\mighty-decks-ai-storyteller\docs\21-cli-authoring-for-agents.md` as a compatibility reference for later migration into the CLI authoring workflow.
+
+## Authoring Workflow
+
+- Prefer Markdown for new script and planning artefacts in this repo.
+- Existing `reference/scripts/*.mdx` files are reference material; do not rewrite or convert them unless asked.
+- Do not create CLI import JSON, campaign/module payloads, generated Mighty Decks records, or new generated assets as part of normal script development unless the user explicitly requests it.
+- When writing adventure content, keep it human-storyteller-usable: clear scene framing, concise read-aloud text, explicit choices, visible stakes, and easy state tracking.
+- Maintain [docs/glossary.md](docs/glossary.md) as the canonical glossary for setting, faction, location, character, technology, and rules terms.
+- Use glossary terms consistently in spelling, casing, and meaning. When introducing a new named term for the first time, add it to the glossary in the same change.
+
+## Creative Guardrails
+
+The setting is a fictional grimdark far-future universe inspired by gothic military science fiction, but it must remain distinct from Warhammer 40K.
+
+- Avoid copyrighted or protected Warhammer 40K terms, faction names, proper nouns, iconic slogans, direct lore equivalents, and recognizable one-to-one substitutes.
+- Use and evolve original project terms such as `Solarian Empire`, `Hungry Void`, `Void Horror`, `Technocratic League`, and `Hemomancers`.
+- The target audience is adults. Mature themes are allowed, but they should be purposeful, dramatic, and tied to character choices rather than gratuitous.
+- Maintain the project's tone: desperate, strange, dangerous, and darkly adventurous, with room for loyalty, competence, and hard-won trust.
+- Before adding a setting term that resembles a known Warhammer 40K term, create a distinct original name and define it in the glossary.
+
+## Adventure Design Direction
+
+The core character arc is about exiled, highly specialized characters learning to operate as a crew under pressure.
+
+- Characters may have private agendas, old loyalties, rivalries, or shameful histories, but the intended play arc rewards putting the team first.
+- Encounters should give different specialists chances to shine, then reveal stronger outcomes when those specialties combine.
+- Character synergies should feel powerful, discovered through play, and necessary for survival.
+- The first part should work as a self-contained one-shot with a satisfying immediate resolution.
+- That one-shot should also leave clear hooks for continued campaign play.
+
+## Pacing and Structure
+
+The adventure should be fast-paced, episodic, and organized around star-system play.
+
+- Core loop: move around a star system, gather and manage resources, explore encounters, make consequential decisions, sometimes fight ship-to-ship, and sometimes go in on foot.
+- Most side encounters should be short, optional, and easy to introduce quickly.
+- Side encounters within a system should maintain medium tension without exhausting the climax.
+- Each system should include one required main encounter that must be resolved before progressing to the next system.
+- The main encounter should raise the stakes, create a climax, and then provide a moment of respite or reflection when resolved.
+- There should always be pressure that discourages delay, such as pursuit, dwindling supplies, unstable systems, rival crews, environmental collapse, political deadlines, or worsening Void phenomena.
+
+## Relationships and Ecosystem
+
+Maintain a rich ecosystem of NPCs, factions, obligations, rivalries, debts, favors, and fragile alliances.
+
+Use a ship-crew ensemble feel inspired by the relationship density of `Star Trek: The Next Generation` and `Voyager`: recurring personalities, social consequences, crew disagreements, changing trust, and difficult command decisions. Preserve the grimdark identity of this setting while allowing relationships to matter as much as threats and resources.

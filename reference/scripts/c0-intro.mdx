@@ -1,0 +1,179 @@
+---
+title: "Exiles of the Hungry Void"
+campaign: Exiles of the Hungry Void
+chapter: 0
+hook: "The Empire has exiled you to the edge of the Hungry Void, dumping you on a derelict corvette with a warning never to return to Empire space."
+prompt: "This is the introductory chapter of the campaign. The players are introduced to their characters and the ship they have been exiled on. They need to work together to get the ship operational and escape the Void Horror that appears as they are about to leave."
+---
+
+import { getOtherChapterEncounterLinks } from "..";
+import { actorMap, counterMap, assetMap, effectMap, stuntMap } from "../components";
+import { exilesStuntMap } from "./exiles-components";
+
+![](/mighty-decks/encounters/exiles_of_the_hungry_void/exiles_of_the_hungry_void_horizontal.png)
+
+# {title}
+
+*The Empire burns and the Void hungers for what is left.*
+
+*Once, the Solarian Empire ruled a thousand suns under the undying light of the Absolute Sovereign. Now, the Emperor’s voice has gone silent, his heirs wage proxy wars in the dark, and the Void itself hums with rebellion. The Solar Legion burns worlds in the name of order, the Technocratic League replaces faith with circuitry, and the Hemomancers twist flesh into new gods.  
+But amid the floating wrecks and dying stars, your crew dares to fly…*
+
+*A handful of outcasts, scavengers, and visionaries aboard a half-broken ship—fighting off raiders, patching ruptured hulls, rerouting power mid-battle, and diving into derelict stations that promise either death or unthinkable treasure. Against collapsing fleets and cosmic horrors, you’ll chart your own path through a dying galaxy.*
+
+*What are you waiting for? Seal the hull breach and go charge the lasers!*
+
+**Legend**
+-   _Descriptive text you can directly read to the players when they arrive at a location._
+-   🔎 Information not immediately apparent to the players, but it can be revealed by searching, examining, or interrogating.
+-   🎭 Prompt for the players to act.
+-   🏺 Loot, treasure, or reward that the players receive.
+-   💡 Tips for the Storyteller.
+-   📅 Events that may occur.
+
+## 💡 Summary for the Storyteller
+
+-   Setting: The edge of a falling galactic empire thousands of years in the future.
+-   Protagonists: Exiles of the Empire. A mixed bunch, each with their own unique powers.
+-   The core question: Can they survive the Void and build a mighty space-ship before the Void horror destroys them?
+
+### Key Features:
+    -   Running away from the Void horror and trying to improve their ship so that they can face it.
+    -   Managing the ship’s systems, ship to ship combat.
+    -   Fighting boarding parties and void monsters.
+    -   FTL meets Warhammer 40K
+    -   Events with meaningful decisions
+    -   Balancing survival and progression
+
+### Plot Summary
+
+_TODO_
+
+![""](/mighty-decks/encounters/exiles_of_the_hungry_void/crew.png)
+
+## Playable characters
+
+Players can pick any character and customize the details and history as long as they are exiles of the Empire. There is a reason why the Empire got rid of them but didn’t outright execute them.
+
+<Columns>
+![Machinist-Priestess Heretic](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/machinist_priestess.png)
+![Machinist-Priest Heretic](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/machinist_priest.png)
+</Columns>
+
+
+### Machinist-Priest Heretic
+
+_An exiled engineer-priest who teaches theories so outrageous, the Machinist league calls them heretics._
+
+-   Understands, communicates and interfaces with machines of any kind.
+-   Possesses servo-arms specialized for sacred engineering.
+-   Many augments replace inferior human flesh and provide special senses.
+
+<List>
+    <StuntCard {...exilesStuntMap.machine_speaker} />
+    <StuntCard {...exilesStuntMap.servo_arms} />
+    <StuntCard {...exilesStuntMap.specialized_augments} />
+</List>
+
+---
+
+<Columns>
+![Crimson Witch](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/crimson_witch.png)
+![Crimson Warlock](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/crimson_warlock.png)
+</Columns>
+
+
+### Crimson Witch/Warlock
+
+_A hemomancer, using their own blood to fuel their mystic arts for divination, alteration or combat._
+
+-   Detects living organic creatures. When at least a dog-sized one dies in the same zone, you can collect one unit of blood.
+-   Conjures and moves solid objects made of crystallized blood from own (+1 Injury) or collected blood.
+-   Performs rituals to influence creatures at a distance with +1 Effect.
+<List>
+    <StuntCard {...exilesStuntMap.blood_sense} />
+    <StuntCard {...exilesStuntMap.hemomancy} />
+    <StuntCard {...exilesStuntMap.ritualist} />
+</List>
+
+---
+
+<Columns>
+![Augmented Veteran - Female](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/augmented_veteran_female.png)
+![Augmented Veteran - Male](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/augmented_veteran_male.png)
+</Columns>
+
+### Augmented Veteran
+
+_Ex heavy infantry sergeant of the Solar Legion. Surgically extracted from a fused exo-shell but still armed with stolen imperial weaponry._
+
+-   Skilled with most common weapons and military equipment.
+-   Augmented body provides super-human strength and speed. +1 Effect on strength and speed actions.
+-   Pain inhibitor maintains consciousness under extreme strain. Can sustain +1 Injury before falling unconscious.
+
+<List>
+    <StuntCard {...exilesStuntMap.weapon_proficiency} />
+    <StuntCard {...exilesStuntMap.augmented_body} />
+    <StuntCard {...exilesStuntMap.pain_inhibitor} />
+</List>
+
+<Columns>
+![Noble Empath - Female](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/noble_empath_female.png)
+![Noble Empath - Male](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/noble_empath_male.png)
+</Columns>
+
+### Noble Empath
+
+_An impoverished noble and a skilled empath. They still cling to the luxuries they once had and their name that used to open many doors._
+
+-   Reads people's surface thoughts and project emotions onto them.
+-   Detects past emotions associated with items on touch.
+-   Many people still remember their name and station, for better or worse.
+
+<List>
+    <StuntCard {...exilesStuntMap.surface_thoughts} />
+    <StuntCard {...exilesStuntMap.empathic_touch} />
+    <StuntCard {...exilesStuntMap.noble_lineage} />
+</List>
+
+<Columns>
+![Void-seer - Female](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/void_seer_female.png)
+![Void-seer - Male](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/void_seer_male.png)
+</Columns>
+
+### Void-seer
+
+_A Void-seer that looked so long into the Void until it looked back. Now hunted, they are still drawn to the mysteries of the Void._
+
+-   Can safely chart routes through space for Spin drive travel.
+-   Folds space locally with sheer will on short distances moving though space or matter.
+-   Produces or mitigates gravity between two objects.
+
+<List>
+    <StuntCard {...exilesStuntMap.certified_navigator} />
+    <StuntCard {...exilesStuntMap.space_folding} />
+    <StuntCard {...exilesStuntMap.gravity_manipulation} />
+</List>
+
+<Columns>
+![Synthetic Medic - Female](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/robot_surgeon_female.png)
+![Synthetic Medic - Male](/mighty-decks/encounters/exiles_of_the_hungry_void/characters/robot_surgeon_male.png)
+</Columns>
+
+### Synthetic Medic
+
+_An illegal sentient AI trapped in a synthetic medic's body. Looking for a purpose in a universe that doesn't want it to exist._
+
+-   Contains huge records of history and knowledge across scientific fields.
+-   Can perform surgeries and treat most diseases.
+-   Doesn't breathe and can tolerate the vacuum of space without a space-suit.
+
+<List>
+    <StuntCard {...exilesStuntMap.knowledge_base} />
+    <StuntCard {...exilesStuntMap.expert_doctor} />
+    <StuntCard {...exilesStuntMap.vacuum_tolerance} />
+</List>
+
+## The Adventure Begins
+
+<LinkList className="flex-col" links={ getOtherChapterEncounterLinks(import.meta.url) } />

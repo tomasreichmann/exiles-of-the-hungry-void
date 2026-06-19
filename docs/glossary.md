@@ -1,0 +1,102 @@
+# Glossary
+
+This glossary is the canonical reference for named terms in **Exiles of the Hungry Void**. Use these spellings, casing, and meanings consistently. When a new named setting, faction, location, character type, technology, resource, or rules term appears for the first time, add it here in the same change.
+
+## Usage Guardrail
+
+- Prefer the canonical term listed here over variants found in older reference drafts.
+- Add new terms before or alongside their first use in script text.
+- Keep definitions short and useful for future authors.
+- Do not add direct Warhammer 40K terms, protected proper nouns, iconic slogans, or one-to-one lore substitutes.
+- If a term intentionally has an in-world nickname or local variant, list that variant under the canonical entry.
+
+## Setting Terms
+
+| Term                      | Definition                                                                                                                              | Notes                                                                        |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Exiles of the Hungry Void | The adventure and campaign title.                                                                                                       | Use for the overall project.                                                 |
+| Hungry Void               | A dangerous frontier region beyond the retreating Empire, filled with derelicts, lost colonies, strange phenomena, and ancient relics.  | Use instead of generic "the frontier" when referring to the campaign region. |
+| Void                      | The hostile cosmic unknown associated with spatial distortion, disappearances, entities, and psychic or physical corruption.            | Lowercase `void` only for ordinary empty space.                              |
+| Empire                    | Short form for the Solarian Empire when context is clear.                                                                               | Use `Solarian Empire` on first mention in a section.                         |
+| Solarian Empire           | The failing interstellar imperial power that exiled the player characters.                                                              | Original faction term; keep distinct from any external IP.                   |
+| Empire space              | Territory controlled or policed by the Solarian Empire.                                                                                 | Existing wording; keep lowercase `space`.                                    |
+| Absolute Sovereign        | The silent or absent ruler figure once central to Solarian Imperial legitimacy.                                                         | Avoid making this a one-to-one stand-in for any copyrighted figure.          |
+| Void phenomena            | Strange effects caused by the Hungry Void, such as frost, gravity anomalies, whispers, hull pressure, sensor ghosts, and space folding. | Useful pressure source for pacing.                                           |
+
+## Factions and Groups
+
+| Term                | Definition                                                                                                                                                                                  | Notes                                                                                                                   |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Solar Legion        | The Empire's military force, associated with heavy infantry, brutal order, and burning worlds in the name of stability.                                                                     | Use instead of non-original military order names.                                                                       |
+| Machinist Church    | A machine-venerating religious or quasi-religious faction that treats engineering as sacred practice.                                                                                       | Canonical casing. Normalize `Technocratic League`, older `Machinist church` usage, and `Machinist League` to this term. |
+| Technocratic League | Older draft-term that resolves to `Machinist Church`.                                                                                                                                       | Use only as a variant note when preserving legacy text.                                                                 |
+| Machinist League    | Older draft-term that resolves to `Machinist Church`.                                                                                                                                       | Use only as a variant note when preserving legacy text.                                                                 |
+| Machinists          | Members or agents of the Machinist Church.                                                                                                                                                  | Use for ships, priests, droids, and crews tied to the faction.                                                          |
+| Doomsayers          | Grim nihilistic hedonists who treat dead bodies as exploitable material and craft useful things from them, including lobotomised organic bodies controlled by machinery known as Lobotrons. | Add new body-crafting terms here before first use.                                                                      |
+| Hemomancers         | Blood-magic practitioners who twist flesh, blood, and ritual into power.                                                                                                                    | Group noun.                                                                                                             |
+| Hemomancers Coven   | A faction or gathering of Hemomancers referenced at the Graveyard Bazaar.                                                                                                                   | Canonical as written unless later renamed.                                                                              |
+| Void Seers          | A group or tradition of navigators and researchers who study or survive contact with the Void.                                                                                              | Use for the group.                                                                                                      |
+| Smugglers           | Independent criminals, traders, salvagers, and station crews outside formal Imperial control.                                                                                               | Generic group; define local crews as needed.                                                                            |
+| Void cultists       | Groups that revere, bargain with, or exploit Void entities and relics.                                                                                                                      | Use lowercase unless naming a specific cult.                                                                            |
+
+## Places and Vessels
+
+| Term                  | Definition                                                             | Notes                                         |
+| --------------------- | ---------------------------------------------------------------------- | --------------------------------------------- |
+| Graveyard Bazaar      | A marketplace and temporary safe harbor built from wrecked starships.  | Recurring social hub and respite location.    |
+| Rock Bottom           | A smuggler station attacked by Machinist forces in the existing draft. | Use title case.                               |
+| The Penitent's Sorrow | An Imperial prison transport found ruined in a debris field.           | Ship name; italicize in prose when practical. |
+| Cog's Righteous Fury  | A Machinist vessel involved in the siege of Rock Bottom.               | Ship name; italicize in prose when practical. |
+
+## Character Archetypes
+
+| Term                            | Definition                                                                                                  | Notes                                                                              |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Machinist-Priest Heretic        | A playable exiled engineer-priest with machine communication, servo-arms, and forbidden technical theories. | Existing archetype.                                                                |
+| Crimson Witch / Crimson Warlock | A playable Hemomancer archetype using blood sense, crystallized blood, and rituals.                         | Use slash form when referring to both presentation options.                        |
+| Augmented Veteran               | A playable ex-heavy-infantry survivor with military training, augmented strength, and pain suppression.     | Existing archetype.                                                                |
+| Noble Empath                    | A playable fallen noble with surface-thought reading, emotional projection, and lingering social status.    | Existing archetype.                                                                |
+| Void-seer                       | A playable character type who can chart Spin Drive routes, fold space locally, and manipulate gravity.      | Use hyphenated lowercase `seer` for the archetype; use `Void Seers` for the group. |
+| Synthetic Medic                 | A playable illegal sentient AI in a synthetic medical body.                                                 | Existing archetype.                                                                |
+| Imperial Officer                | A Solarian Empire officer or official.                                                                      | Generic role; name specific NPCs when they recur.                                  |
+| Imperial Guards                 | Solarian Empire guards or soldiers.                                                                         | Generic role.                                                                      |
+
+## Technology, Resources, and Threats
+
+| Term                           | Definition                                                             | Notes                                                                           |
+| ------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Spin Drive                     | The ship system used for faster-than-light jumps between star systems. | Canonical casing. Normalize older `Spin drive` usage when editing touched text. |
+| Spin battery                   | A costly emergency resource that can instantly charge the Spin Drive.  | Lowercase `battery` unless part of a card title.                                |
+| Void Horror                    | The main pursuing Void entity and existential threat.                  | Canonical term.                                                                 |
+| Shadow Horror                  | Older variant or possible in-world epithet for the Void Horror.        | Normalize to `Void Horror` unless intentionally used as a local nickname.       |
+| Void Entities                  | Other entities observed or encountered in the Hungry Void.             | Use when not referring to the main Void Horror.                                 |
+| Synth-blood injectors          | Healing resource found in the existing draft.                          | Keep hyphenated.                                                                |
+| Imperial standard issue brandy | Comfort resource tied to the Solarian Empire.                          | Generic enough to keep; avoid external IP phrasing.                             |
+| Incendiary grenade             | Burning throwable weapon resource.                                     | Generic item.                                                                   |
+| Instant sealants               | Insulating resource used to seal hull breaches.                        | Existing plural item name.                                                      |
+| Box of stims                   | Surge resource.                                                        | Existing item name.                                                             |
+| Lobotron assembly              | Ship location or machinery referenced by asset names.                  | Define further before using prominently in prose.                               |
+| Biskma                         | Ancient data-reading device referenced in the Rock Bottom scenario.    | Existing relic name.                                                            |
+
+## Mighty Decks Rules Terms
+
+| Term         | Definition                                                                            | Notes                                 |
+| ------------ | ------------------------------------------------------------------------------------- | ------------------------------------- |
+| Mighty Decks | The fast-paced narrative tabletop RPG system used by this adventure.                  | System name.                          |
+| Storyteller  | The human facilitator who frames scenes, presents choices, and resolves consequences. | Do not shorten.                       |
+| Outcome Deck | A player's personal deck used instead of dice to influence success and failure.       | Canonical casing.                     |
+| Outcome Card | A single card played from an Outcome Deck.                                            | Canonical casing for the card type.   |
+| Stunt Card   | A card representing a character talent, signature move, or background advantage.      | Canonical casing for card type.       |
+| Effect Card  | A card representing an ongoing narrative or mechanical consequence.                   | Canonical casing for card type.       |
+| Counter Card | A card tracking progress, danger, time pressure, or dynamic scene state.              | Canonical casing for card type.       |
+| Relations    | A tracked social standing value with factions or groups.                              | Use for faction relationship changes. |
+| Power Unit   | Abstract ship power allocation unit.                                                  | Use `PU` after first definition.      |
+| PU           | Short form for Power Unit.                                                            | Existing ship-system notation.        |
+| Injury       | Harm sustained by a character.                                                        | Mighty Decks effect term.             |
+| Distress     | Emotional, social, or mental pressure on a character.                                 | Mighty Decks effect term.             |
+| Boost        | Positive temporary effect.                                                            | Mighty Decks effect term.             |
+| Complication | Negative or mixed consequence.                                                        | Mighty Decks effect term.             |
+| Hindered     | Restrictive effect limiting action.                                                   | Mighty Decks effect term.             |
+| Stuck        | Immobilizing or trapping effect.                                                      | Mighty Decks effect term.             |
+| Burning      | Fire or heat-based ongoing effect.                                                    | Mighty Decks effect term.             |
+| Freezing     | Cold, suffocating, or Void-chill ongoing effect.                                      | Mighty Decks effect term.             |
