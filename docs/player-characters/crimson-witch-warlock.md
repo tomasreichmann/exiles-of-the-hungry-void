@@ -17,19 +17,27 @@ The Crimson Witch / Crimson Warlock likely crossed a moral, political, or doctri
 - Conjures and moves solid objects made of crystallized blood from their own blood or collected blood.
 - Performs rituals to influence creatures at a distance.
 
+## Resource
+
+- **Blood unit:** One useful reserve of blood gathered from a living or recently killed organic creature. Hemomancy can spend blood units instead of harming the Hemomancer.
+
 ## Stunt Cards
 
 - **Blood Sense:** You can detect living organic creatures. When at least a dog-sized one dies in the same zone, you can collect one unit of blood.
 - **Hemomancy:** You can conjure and move solid objects made of crystallized blood from your own blood for `+1 Injury`, or from collected blood.
 - **Ritualist:** You can perform rituals to influence creatures at a distance with `+1 Effect`.
 
+## Weakness
+
+Your hemomancy makes animals and unsophisticated organics hostile or fearful to you. If they can smell blood, they can always track you.
+
 ## Storyteller Use
 
-Practical guidance, not canon: give this character living threats to sense, costly blood-spending choices, ritual targets behind barriers, and unsettling opportunities to solve problems with a price.
+Give this character living threats to sense, costly blood-spending choices, ritual targets behind barriers, and unsettling opportunities to solve problems with a price.
 
 ## Party Role
 
-Practical guidance, not canon: the Crimson Witch / Crimson Warlock is the crew's occult sensor, battlefield shaper, and long-distance influence specialist.
+The Crimson Witch / Crimson Warlock is the crew's occult sensor, battlefield shaper, and long-distance influence specialist.
 
 ## Notes
 

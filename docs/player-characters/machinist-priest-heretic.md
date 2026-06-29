@@ -22,13 +22,17 @@ The Machinist-Priest Heretic likely knows, teaches, or practices forbidden engin
 - **Servo-Arms:** You always have the right tool at hand. Gain `+1 Effect` on repairs.
 - **Specialized Augments:** Once per encounter, you can enable a new sense such as X-ray vision and gain `+1 Effect` when using it.
 
+## Weakness
+
+Your many augments make humanoids uneasy. Take `-1 Effect` on actions to influence humanoids.
+
 ## Storyteller Use
 
-Practical guidance, not canon: give this character pressure around damaged ship systems, hostile machines, corrupted sensors, sealed doors, damaged tools, and machines that remember things organic witnesses cannot.
+Give this character pressure around damaged ship systems, hostile machines, corrupted sensors, sealed doors, damaged tools, and machines that remember things organic witnesses cannot.
 
 ## Party Role
 
-Practical guidance, not canon: the Machinist-Priest Heretic is the crew's technical interpreter, ship repair specialist, and machine negotiator.
+The Machinist-Priest Heretic is the crew's technical interpreter, ship repair specialist, and machine negotiator.
 
 ## Notes
 

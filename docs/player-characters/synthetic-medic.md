@@ -20,16 +20,20 @@ The Synthetic Medic likely exists in violation of Imperial law or doctrine. Thei
 ## Stunt Cards
 
 - **Knowledge Base:** You contain huge records of history and knowledge across scientific fields.
-- **Expert Doctor:** You can perform surgeries and treat most diseases.
+- **Expert Doctor:** You can perform surgeries and treat most diseases with `+1 Effect`.
 - **Vacuum Tolerance:** You do not breathe and can tolerate the vacuum of space without a space-suit.
+
+## Weakness
+
+You are magnetic, and electricity has `+1 Effect` against you.
 
 ## Storyteller Use
 
-Practical guidance, not canon: give this character strange diagnoses, impossible triage, ancient scientific records, vacuum emergencies, and choices about whether purpose is assigned or chosen.
+Give this character strange diagnoses, impossible triage, ancient scientific records, vacuum emergencies, and choices about whether purpose is assigned or chosen.
 
 ## Party Role
 
-Practical guidance, not canon: the Synthetic Medic is the crew's doctor, science archive, and vacuum-capable responder.
+The Synthetic Medic is the crew's doctor, science archive, and vacuum-capable responder.
 
 ## Notes
 

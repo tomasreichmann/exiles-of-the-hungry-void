@@ -22,13 +22,17 @@ The Void-seer likely saw, charted, or survived something the Empire wanted contr
 - **Space Folding:** You can fold space locally with sheer will over short distances, moving through space or matter.
 - **Gravity Manipulation:** You can influence gravity between two objects by pulling them together, pushing them apart, or disabling it entirely.
 
+## Weakness
+
+Interacting with the Void has taken its toll on your mind. Psychic powers have `+1 Effect` against you.
+
 ## Storyteller Use
 
-Practical guidance, not canon: give this character impossible routes, spatial anomalies, ship-jump consequences, gravity hazards, and mysteries that reward risking a closer look at the Void.
+Give this character impossible routes, spatial anomalies, ship-jump consequences, gravity hazards, and mysteries that reward risking a closer look at the Void.
 
 ## Party Role
 
-Practical guidance, not canon: the Void-seer is the crew's navigator, spatial problem-solver, and anomaly interpreter.
+The Void-seer is the crew's navigator, spatial problem-solver, and anomaly interpreter.
 
 ## Notes
 

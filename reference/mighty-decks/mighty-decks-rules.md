@@ -31,6 +31,8 @@ No character sheets required. No complex math. Just cards and story.
   - Stunt Cards
   - Effect Cards
   - Counter Cards
+  - Asset Cards
+  - Actor Cards
   - 2× d4, 2× d6, 2× d12
 
 All components are included in the box.
@@ -215,6 +217,12 @@ Effect value determines:
 
 The Storyteller interprets Effect value narratively.
 
+### Toughness
+
+Most enemies do not track Injury and Distress separately. Instead, they have a
+Toughness value showing how much harmful Effect they can sustain before they are
+taken out of the scene.
+
 ---
 
 ## 7. Catastrophe Rule
@@ -262,7 +270,7 @@ While Dying, you may only:
 
 4 Distress = Hopeless
 
-- Cannot act.
+- Can only run away or give up.
 
 ---
 

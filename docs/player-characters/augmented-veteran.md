@@ -18,17 +18,21 @@ The Augmented Veteran likely survived something the Empire wanted buried. Their 
 
 ## Stunt Cards
 
-- **Weapon Proficiency:** You are skilled with most common weapons and military equipment.
+- **Power Weapons and Exo-shell Proficiency:** You can wield power weapons and wear Exo-shell armor parts.
 - **Augmented Body:** Your augmented body provides super-human strength and speed. Gain `+1 Effect` on strength and speed actions.
 - **Pain Inhibitor:** Your pain inhibitor maintains your consciousness under extreme strain. You can sustain `+1 Injury` before falling unconscious.
 
+## Weakness
+
+You feel naked and ashamed without your Exo-shell. While not wearing a complete Exo-shell, you can sustain 1 less Distress before becoming Panicked or Hopeless.
+
 ## Storyteller Use
 
-Practical guidance, not canon: give this character dangerous ground to hold, military hardware to identify, wounded comrades to protect, and moments where endurance buys the crew time.
+Give this character dangerous ground to hold, military hardware to identify, wounded comrades to protect, and moments where endurance buys the crew time.
 
 ## Party Role
 
-Practical guidance, not canon: the Augmented Veteran is the crew's frontline combatant, tactical enforcer, and military equipment expert.
+The Augmented Veteran is the crew's frontline combatant, tactical enforcer, and military equipment expert.
 
 ## Notes
 

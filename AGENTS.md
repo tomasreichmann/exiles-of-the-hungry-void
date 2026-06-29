@@ -8,7 +8,7 @@ Do not import this material into the Mighty Decks CLI or mutate `D:\projects\mig
 
 ## Authoring Workflow
 
-- Prefer Markdown for new script and planning artefacts in this repo.
+- Prefer Markdown for new script and planning artifacts in this repo.
 - Existing `reference/scripts/*.mdx` files are reference material; do not rewrite or convert them unless asked.
 - Do not create CLI import JSON, campaign/module payloads, generated Mighty Decks records, or new generated assets as part of normal script development unless the user explicitly requests it.
 - When writing adventure content, keep it human-storyteller-usable: clear scene framing, concise read-aloud text, explicit choices, visible stakes, and easy state tracking.
@@ -32,6 +32,7 @@ The core character arc is about exiled, highly specialized characters learning t
 - Characters may have private agendas, old loyalties, rivalries, or shameful histories, but the intended play arc rewards putting the team first.
 - Encounters should give different specialists chances to shine, then reveal stronger outcomes when those specialties combine.
 - Character synergies should feel powerful, discovered through play, and necessary for survival.
+- Further down the line, certain characters can be at an disadvantage, helping them and protecting their weaknesses should be rewarded.
 - The first part should work as a self-contained one-shot with a satisfying immediate resolution.
 - That one-shot should also leave clear hooks for continued campaign play.
 

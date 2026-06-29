@@ -19,17 +19,21 @@ The Noble Empath likely became inconvenient to powerful people through their nam
 
 ## Stunt Cards
 
-- **Surface Thoughts:** You can read people's surface thoughts and project emotions onto them.
+- **Surface Thoughts:** You can read people's surface thoughts and project emotions onto them. You can also attack this way to cause Distress.
 - **Empathic Touch:** You can detect past emotions associated with items on touch.
 - **Noble Lineage:** Many people still remember your name and station, for better or worse.
 
+## Weakness
+
+You are old and frail. Take `-1 Effect` on strength or speed challenges.
+
 ## Storyteller Use
 
-Practical guidance, not canon: give this character tense negotiations, emotionally charged relics, witnesses with hidden motives, and social doors that open into dangerous obligations.
+Give this character tense negotiations, emotionally charged relics, witnesses with hidden motives, and social doors that open into dangerous obligations.
 
 ## Party Role
 
-Practical guidance, not canon: the Noble Empath is the crew's social reader, emotional investigator, and leverage specialist.
+The Noble Empath is the crew's social reader, emotional investigator, and leverage specialist.
 
 ## Notes
 

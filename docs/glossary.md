@@ -70,6 +70,10 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Void Horror                    | The main pursuing Void entity and existential threat.                  | Canonical term.                                                                 |
 | Shadow Horror                  | Older variant or possible in-world epithet for the Void Horror.        | Normalize to `Void Horror` unless intentionally used as a local nickname.       |
 | Void Entities                  | Other entities observed or encountered in the Hungry Void.             | Use when not referring to the main Void Horror.                                 |
+| Void creature                  | Generic term for any creature that lives in or comes from the Void.    | Use when not referring to the specific pursuing Void Horror.                    |
+| Blood unit                     | A Hemomancer resource representing one useful reserve of blood.        | Defined in the Crimson Witch / Crimson Warlock notes.                           |
+| Exo-shell                      | Powered armor with an internal power source that often connects directly to the wearer's body and enhances their abilities. | Usually built from multiple pieces.                                             |
+| Power weapon                   | An oversized weapon with an enhanced power source, such as an electrified blade, rocket hammer, or spinning saw-blade axe. | Use as a generic gear term.                                                     |
 | Synth-blood injectors          | Healing resource found in the existing draft.                          | Keep hyphenated.                                                                |
 | Imperial standard issue brandy | Comfort resource tied to the Solarian Empire.                          | Generic enough to keep; avoid external IP phrasing.                             |
 | Incendiary grenade             | Burning throwable weapon resource.                                     | Generic item.                                                                   |
