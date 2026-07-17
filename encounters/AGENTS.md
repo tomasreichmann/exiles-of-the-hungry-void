@@ -1,20 +1,82 @@
 # Encounter Authoring Guide
 
-- Start every encounter with YAML frontmatter containing a concise `title` and one-sentence `prompt`.
-- State the encounter size, expected runtime, immediate objective, and visible stakes near the top.
+- Start every encounter with YAML frontmatter in this required order:
+
+  ```yaml
+  ---
+  title: "<encounter title>"
+  prompt: "<one-sentence premise>"
+  size: S | M | L
+  duration: "<expected table time>"
+  objective: "<immediate player objective>"
+  pressure: "<visible reason the crew must act>"
+  structure: "<short description of encounter flow>"
+  imageUri: "<relative path to the opening image>"
+  ---
+  ```
+
+- Optional encounter-specific metadata such as `faction` follows the required frontmatter fields.
+- Use this initial body order: encounter title, bold `💡` prompt, `## 💡 Storyteller Overview`, `## Stunt Suggestions`, then `## Introduction`.
+- Treat `## Introduction` as the boundary where initial player-facing content begins. Put the opening image first beneath the heading, followed by brief read-aloud text, player-facing information, and a `🎭` prompt.
+- Set `imageUri` to the exact relative path used by the first image beneath `## Introduction`. Do not place the opening image directly below the encounter title.
 - Build around one situation, meaningful pressure, at least two viable approaches, a reward, and a consequence that changes the state of play.
 - Write for fast table use: short headings, bullets, fragments, and only brief read-aloud text. Avoid complete prose, lore dumps, and fixed plots.
 - Separate what players perceive from Storyteller-only truths and discoverable information. Telegraph danger before consequences land.
 - Make player decisions explicit, support unexpected solutions, and end once the central choice or dramatic change is resolved.
-- Suggest Stunt Cards, Assets, Effects, Counters, Relations changes, or other Mighty Decks components symbolically when useful; do not add UI code or CLI payloads.
-- Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter, and copy their title and requirement from the standard reference.
+- Insert Mighty Decks components with the canonical embeds below; do not add UI code or CLI payloads.
+- Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter. List only the Stunt embed and its opportunity; the rendered card supplies its title and requirement.
 - Do not list Stunt Cards from `../docs/player-characters/`; those are already assigned character abilities, not encounter rewards.
 - Request an Outcome Card only for genuine risk, after stating success, partial-success, and failure stakes. Do not require one for ordinary choices.
 - Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card. Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
-- Place one title-image placeholder directly below every encounter title. Use optional location, map, creature, or Actor placeholders when they materially help run or visualize the encounter.
+- Use optional location, map, creature, or Actor images when they materially help run or visualize the encounter.
 - Write each image-generation prompt as the Markdown image's complete alt text. Link to an underscore-named relative path under `../assets/scenes/`, `../assets/locations/`, `../assets/characters/`, or `../assets/maps/` as appropriate.
 - Treat missing image targets as intentional placeholders. Do not create or generate the image assets unless the user explicitly requests them.
 - Use canonical terms from `../docs/glossary.md`; add any new named setting term to the glossary in the same change.
+
+## Required Opening Structure
+
+```markdown
+# Encounter Name
+
+**💡** One-sentence prompt.
+
+## 💡 Storyteller Overview
+
+- Hidden truths, motives, escalation, and running guidance.
+
+## Stunt Suggestions
+
+- <GameCard type="StuntCard" slug="<stunt-key>" /> — Opportunity to fulfill it.
+
+## Introduction
+
+![Complete image-generation prompt](<same path as imageUri>)
+
+> _Opening read-aloud text._
+
+- Initial player-facing information.
+
+🎭 **Opening player prompt.**
+```
+
+Later encounter sections may still contain clearly marked Storyteller notes and discoverable information. End every encounter with `## ⚖️ Resolution`.
+
+## Canonical Component Embeds
+
+- Outcome cards: `<GameCard type="OutcomeCard" slug="<outcome-key>" />`.
+- Effect cards: `<GameCard type="EffectCard" slug="<effect-key>" />`.
+- Stunt cards: `<GameCard type="StuntCard" slug="<stunt-key>" />`.
+- Actor cards: `<GameCard type="ActorCard" slug="<actor-slug>" />`.
+- Counter cards: `<GameCard type="CounterCard" slug="<counter-slug>" title="<actual counter name>" />`; `title` is optional, the slug selects the icon, and the title supplies the counter's displayed name.
+- Supported CounterCard slugs are only: `agreement` | `construction` | `crafting` | `danger` | `defense` | `destruction` | `distance` | `drop` | `energy` | `escape` | `euphoria` | `incognito` | `investigation` | `morale` | `performance` | `persuasion` | `race` | `reputation` | `resources` | `stealth` | `study` | `time` | `tracking` | `wealth`.
+- Custom Assets: `<GameCard type="AssetCard" slug="<asset-slug>" />`.
+- Generic built-in Assets: `<GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />`; omit `modifierSlug` when no modifier is selected.
+- Encounters: `<EncounterCard slug="<encounter-slug>" />`.
+- Quests: `<QuestCard slug="<quest-slug>" />`.
+- Use exact catalog keys, including existing camel-case Stunt keys.
+- Embed explicit Counters, Actor appearances, awarded Assets, and applied Effects. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
+- Continue describing Counter totals, quantities, threats, rewards, one-use limits, and other encounter-specific behavior in adjacent prose.
+- Do not invent custom card slugs for ordinary descriptive objects that have not been established as game components.
 
 ## Mighty Decks Component References
 

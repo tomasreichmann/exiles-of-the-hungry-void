@@ -45,11 +45,12 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Term                  | Definition                                                             | Notes                                         |
 | --------------------- | ---------------------------------------------------------------------- | --------------------------------------------- |
 | Graveyard Bazaar      | A marketplace and temporary safe harbor built from wrecked starships.  | Recurring social hub and respite location.    |
+| Last Stop Exchange    | A mobile independent trade station built from a decommissioned customs checkpoint, with a concealed working Spin Drive. | Marl Vey moves it between systems to find customers or avoid trouble. |
 | Rock Bottom           | A smuggler station attacked by Machinist forces in the existing draft. | Use title case.                               |
 | The Penitent's Sorrow | An Imperial prison transport found ruined in a debris field.           | Ship name; italicize in prose when practical. |
 | Cog's Righteous Fury  | A Machinist vessel involved in the siege of Rock Bottom.               | Ship name; italicize in prose when practical. |
 
-## Character Archetypes
+## Characters and Archetypes
 
 | Term                            | Definition                                                                                                  | Notes                                                                              |
 | ------------------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
@@ -59,6 +60,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Noble Empath                    | A playable fallen noble with surface-thought reading, emotional projection, and lingering social status.    | Existing archetype.                                                                |
 | Void-seer                       | A playable character type who can chart Spin Drive routes, fold space locally, and manipulate gravity.      | Use hyphenated lowercase `seer` for the archetype; use `Void Seers` for the group. |
 | Synthetic Medic                 | A playable illegal sentient AI in a synthetic medical body.                                                 | Existing archetype.                                                                |
+| Marl Vey                        | An elderly smuggler and predatory trader who operates the mobile Last Stop Exchange.                        | Recurring contact who honors exact bargains but exploits exiles, refugees, and fugitives. |
 | Imperial Officer                | A Solarian Empire officer or official.                                                                      | Generic role; name specific NPCs when they recur.                                  |
 | Imperial Guards                 | Solarian Empire guards or soldiers.                                                                         | Generic role.                                                                      |
 
@@ -68,6 +70,8 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | ------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | Spin Drive                     | The ship system used for faster-than-light jumps between star systems. | Canonical casing. Normalize older `Spin drive` usage when editing touched text. |
 | Spin battery                   | A costly emergency resource that can instantly charge the Spin Drive.  | Lowercase `battery` unless part of a card title.                                |
+| Exile Brand                    | The visible punitive mark placed on a Solarian exile and bound to the bearer's DNA. | In the opening encounter, it conceals a Void Mark and relocates with it if removed. |
+| Void Mark                      | A hidden DNA-bound mark beneath an Exile Brand that compels travel toward a place deep in the Hungry Void and produces supernatural cold when resisted. | The executioner's role and the destination are Storyteller-only campaign mysteries. |
 | Void Horror                    | The main pursuing Void entity and existential threat.                  | Canonical term.                                                                 |
 | Shadow Horror                  | Older variant or possible in-world epithet for the Void Horror.        | Normalize to `Void Horror` unless intentionally used as a local nickname.       |
 | Void Entities                  | Other entities observed or encountered in the Hungry Void.             | Use when not referring to the main Void Horror.                                 |

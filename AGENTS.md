@@ -9,9 +9,10 @@ Do not import this material into the Mighty Decks CLI or mutate `D:\projects\mig
 ## Authoring Workflow
 
 - Prefer Markdown for new script and planning artifacts in this repo.
+- Encounter scripts must follow the required frontmatter, opening structure, player-facing `## Introduction` boundary, image placement, and canonical Mighty Decks component embeds defined in [encounters/AGENTS.md](encounters/AGENTS.md).
 - Existing `reference/scripts/*.mdx` files are reference material; do not rewrite or convert them unless asked.
 - Do not create CLI import JSON, campaign/module payloads, generated Mighty Decks records, or new generated assets as part of normal script development unless the user explicitly requests it.
-- When writing adventure content, keep it human-storyteller-usable: clear scene framing, concise read-aloud text, explicit choices, visible stakes, and easy state tracking.
+- When writing adventure content, keep it human-storyteller-usable: clear scene framing, concise read-aloud text, explicit choices, visible pressure, and easy state tracking.
 - Maintain [docs/glossary.md](docs/glossary.md) as the canonical glossary for setting, faction, location, character, technology, and rules terms.
 - Use glossary terms consistently in spelling, casing, and meaning. When introducing a new named term for the first time, add it to the glossary in the same change.
 
