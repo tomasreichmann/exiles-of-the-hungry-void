@@ -1,0 +1,109 @@
+---
+title: "Fuel for the Freezing"
+prompt: "Stranded without Fuel, the crew must buy survival from rescuers who know they have no leverage."
+size: S
+duration: "3–5 minutes"
+objective: "Secure 1–3 Fuel and resume travel."
+pressure: "The shuttle is motionless, the Void Marks are freezing, and every rescuer demands a ruinous price."
+structure: "Apply Freezing, select one rescuer, choose how much Fuel to buy, then pay or risk one leverage attempt."
+imageUri: "../assets/scenes/fuel_for_the_freezing.png"
+---
+
+# Fuel for the Freezing
+
+**💡** Stranded without Fuel, the crew must buy survival from rescuers who know they have no leverage.
+
+## 💡 Storyteller Overview
+
+<GameCard type="CounterCard" slug="energy" title="Fuel" />
+
+- Trigger this encounter when **Fuel** reaches `0/6`.
+
+<GameCard type="EffectCard" slug="freezing" />
+
+- Each marked character immediately gains 1 **Freezing**. Apply this once for the encounter; do not remove existing Effects.
+
+<GameCard type="EffectCard" slug="distress" />
+
+- If bargaining completes a round, a character with 2 or more **Freezing** gains 1 **Distress** at the end of that round as normal.
+- Choose the rescuer that best fits the current system and hurts the crew's available resources. The ship arrives before another delay-triggered **Freezing** applies.
+- The rescuer has 1–3 **Fuel** available, never exceeding the shuttle's remaining capacity. One **Fuel** is enough to reach one known destination.
+- Every price is **per Fuel**. The crew declares how much it wants before negotiating, then multiplies the chosen price by that amount.
+- Rescue is never free. If the crew cannot pay a preferred cost, convert the shortfall into a specific debt or dangerous favor so play continues.
+
+## Stunt Suggestions
+
+<GameCard type="StuntCard" slug="powerfulRhetoric" />
+
+- **Powerful Rhetoric** — Make the case that living future customers are worth more than frozen corpses.
+
+<GameCard type="StuntCard" slug="readEmotions" />
+
+- **Read Emotions** — Expose what the rescuer truly needs and identify the reduced price.
+
+<GameCard type="StuntCard" slug="flex" />
+
+- **Flex** — Intimidate the rescuer into softening the price without starting a fight.
+
+## Introduction
+
+![Cinematic digital painting, 3:2 wide exterior — a powerless battered shuttle drifting in deep space with frost spreading across its dark cockpit glass, four distant rescue silhouettes approaching from different vectors but only one resolving on the scanner, a blood-red ritual vessel, an overloaded refugee tender, a patched scavenger tug, and a lean pirate cutter suggested through ghostly sensor echoes, cold starlight, weak amber emergency lamps, desperate survival atmosphere, original grimdark far-future setting, no text, no logos.](../assets/scenes/fuel_for_the_freezing.png)
+
+> _The engines cough once and fall silent. Frost crawls from every Exile Brand as the shuttle begins its endless drift. Much later, a drive flare appears against the dark. Its captain answers your hail, listens to your situation, and names a price meant for people who cannot leave._
+
+<GameCard type="CounterCard" slug="energy" title="Fuel" />
+
+- **Fuel** is at `0/6`.
+
+<GameCard type="EffectCard" slug="freezing" />
+
+- The drift has already given every marked character 1 **Freezing**.
+- The approaching ship offers **1–3 Fuel**, up to the shuttle's capacity.
+- The crew may accept the full price, attempt to reduce it once, or propose another costly solution.
+
+🎭 **How much Fuel do you ask for, and what are you willing to sacrifice for it?**
+
+## The Price of Motion
+
+💡 Select one rescuer. Multiply every listed cost by the number of **Fuel** requested.
+
+<GameCard type="AssetCard" slug="base_valuables" />
+
+| Rescuer | Full price per **Fuel** | Reduced price per **Fuel** |
+| --- | --- | --- |
+| **Hemomancers** | 2 Blood units, or 2 **Distress** divided among organic characters as blood is taken directly. | 1 Blood unit, or 1 **Distress** to an organic character. |
+| **Refugee Fleet** | 2 **Materials**. Any shortfall becomes a binding **Materials** debt claimed from the crew's next gains. | 1 **Materials**, with any shortfall recorded as debt. |
+| **Smuggler scavengers** | Two useful, non-plot-critical items or Asset Cards. They will not take anything required to continue the adventure. | One useful, non-plot-critical item or Asset Card. |
+| **Pirates** | Two **hull claims**. Each claim reduces maximum **Shuttle Integrity** by 1 or takes one useful Asset, including **Valuables**. | One hull claim. |
+
+### Paying the Price
+
+- **Hemomancers:** Blood-taking **Distress** may be divided among willing organic characters. If Blood and safe donors cannot cover the cost, the remainder becomes a blood debt or dangerous favor; do not deny the **Fuel**.
+- **Refugee Fleet:** **Materials** debt must be paid from newly gained **Materials** before the crew may spend those **Materials** elsewhere.
+- **Smuggler scavengers:** If the crew runs out of eligible items, record one equipment debt for each missing item. The scavengers claim suitable future finds.
+- **Pirates:** Reducing maximum **Shuttle Integrity** also reduces current **Shuttle Integrity** to the new maximum if necessary. Maximum **Shuttle Integrity** cannot fall below 2; remaining hull claims must be paid with useful Assets or a dangerous favor.
+
+### One Attempt at Leverage
+
+Paying the full price needs no Outcome Card. If the crew haggles, deceives, threatens, or creates leverage, state the stakes and request one Outcome Card for the entire purchase:
+
+- **Success or Special Action:** pay the reduced price for every **Fuel** purchased.
+
+<GameCard type="EffectCard" slug="complication" />
+
+- **Partial Success:** pay the reduced price, but the negotiator gains 1 **Complication** representing tracking, blackmail, or an exposed weakness.
+
+<GameCard type="EffectCard" slug="distress" />
+
+- **Fumble:** pay the full price, and the negotiator gains 1 **Distress**.
+
+<GameCard type="EffectCard" slug="injury" />
+
+💡 Support unexpected solutions, but never erase the survival cost. Replace payment with equivalent **Injury**, shuttle damage, debt, or hostile faction leverage when that better fits the crew's approach.
+
+## ⚖️ Resolution
+
+- **Deal made:** add the purchased 1–3 **Fuel**, up to `6/6`; remove the paid resources and record all debts, reduced **Shuttle Integrity** maximums, **Complications**, or faction consequences.
+- **Every bargain refused:** the rescuer tows the shuttle to the nearest dangerous known destination, leaves it with 1 **Fuel**, and records the reduced-rate price for that **Fuel** as debt.
+- **Changed state:** the crew can move again, but survival has consumed something precious or placed its future in another faction's hands.
+- Existing **Freezing** and **Distress** remain until removed normally. Resuming travel prevents further delay-triggered **Freezing**.

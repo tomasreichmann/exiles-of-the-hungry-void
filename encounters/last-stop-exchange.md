@@ -23,16 +23,33 @@ imageUri: "../assets/scenes/last_stop_exchange_interior.png"
 - The Void Mark compels its bearer toward one specific place deep in the Hungry Void. It creates a subtle directional tug and punishes meaningful delay or travel away from that bearing with supernatural cold.
 - Both marks are bound to the bearer's DNA. Cutting, burning, replacing skin, or amputating the marked hand causes them to reappear somewhere else visible on the body.
 - The mark reacts to overall progress and prolonged delay, not movement between rooms. Do not use it to dictate a character's choices.
-- Telegraph the cold before applying consequences. Continued refusal across scenes first causes 1 <GameCard type="EffectCard" slug="distress" />, then 1 <GameCard type="EffectCard" slug="freezing" /> after another clear warning; repeat the Freezing consequence while the bearer remains deliberately stationary or travels away. Resuming meaningful progress stops the spread but does not automatically remove existing Effects.
+
+<GameCard type="EffectCard" slug="freezing" /> <GameCard type="EffectCard" slug="distress" />
+
+- Telegraph the cold before applying consequences. Meaningful delay or travel against the Mark's pull causes each marked character to gain 1 **Freezing** after a clear warning. At the end of each round, a character with 2 or more **Freezing** gains 1 **Distress**. At 4 **Distress**, the character is freezing to death, becomes helpless, and needs immediate help. Resuming meaningful progress stops additional delay-triggered **Freezing** but does not automatically remove existing Effects.
 - Keep the executioner's role and the destination secret. This encounter reveals only the compulsion, the cold, and the failure of removal.
 
 ## Stunt Suggestions
 
-- <GameCard type="StuntCard" slug="readEmotions" /> — Expose one of Marl's knowingly false claims.
-- <GameCard type="StuntCard" slug="tinkerer" /> — Turn one of Marl's novelty gadgets into something useful.
-- <GameCard type="StuntCard" slug="senseDanger" /> — Recognize that the cold is coming from the brands before it causes Distress.
-- <GameCard type="StuntCard" slug="linguist" /> — Uncover revealing fine print, decode old station labels, or identify meaningful annotations on the star chart.
-- <GameCard type="StuntCard" slug="safecracker" /> — Bypass Marl's locked counter shutters or secure storage if bargaining fails.
+<GameCard type="StuntCard" slug="readEmotions" />
+
+- **Read Emotions** — Expose one of Marl's knowingly false claims.
+
+<GameCard type="StuntCard" slug="tinkerer" />
+
+- **Tinkerer** — Turn one of Marl's novelty gadgets into something useful.
+
+<GameCard type="StuntCard" slug="senseDanger" />
+
+- **Sense Danger** — Recognize that the cold is coming from the brands before accumulated **Freezing** causes **Distress**.
+
+<GameCard type="StuntCard" slug="linguist" />
+
+- **Linguist** — Uncover revealing fine print, decode old station labels, or identify meaningful annotations on the star chart.
+
+<GameCard type="StuntCard" slug="safecracker" />
+
+- **Safecracker** — Bypass Marl's locked counter shutters or secure storage if bargaining fails.
 
 ## Introduction
 
@@ -50,7 +67,20 @@ imageUri: "../assets/scenes/last_stop_exchange_interior.png"
 
 - No weapons or defensive systems.
 - No Spin Drive for inter-system travel.
-- Enough fuel to explore the current system.
+
+<GameCard type="CounterCard" slug="energy" title="Fuel" />
+
+- **Fuel** — **3/6**. Spend **Fuel** to travel between significant locations.
+
+<GameCard type="CounterCard" slug="defense" title="Shuttle Integrity" />
+
+- **Shuttle Integrity** — **5/6**. Damage reduces Integrity; at 0, the shuttle cannot be saved and the crew must evacuate.
+
+<GameCard type="CounterCard" slug="resources" title="Materials" />
+
+- **Materials** — **1/6**. Useful parts and matter for shuttle repair and later crafting.
+- To repair the shuttle, spend an action and draw an Outcome Card. For each point of Outcome Effect, spend up to 1 **Materials** to restore 1 **Shuttle Integrity**, to a maximum of 6.
+- The shuttle carries no spacesuits. Only the Synthetic Medic can survive exposure to space without one; if the shuttle is lost, the crew must crash somewhere survivable or be rescued.
 - Food and recycled water for the crew for a couple of days.
 - Short-range sensors and local engines are operational.
 - The navigation archive is obsolete and deliberately purged.
@@ -89,25 +119,32 @@ imageUri: "../assets/scenes/last_stop_exchange_interior.png"
 
 🎭 **What do you tell Marl you need, and how do you decide whether anything on his shelves is worth its price?**
 
-## Counter — Marl's Patience
+## Counter — **Marl's Patience**
 
-🃏 Place a visible <GameCard type="CounterCard" slug="marls-patience" /> with a maximum of `2 × player count`.
+<GameCard type="CounterCard" slug="marls-patience" />
+
+🃏 Place a visible **Marl's Patience** with a maximum of `2 × player count`.
 
 - Advance it by 1 when the crew aggressively demands a discount without leverage, accuses Marl of cheating, handles stock after being told not to, threatens him, or repeats a rejected bargaining tactic.
 - Do not advance it for ordinary questions, careful inspection, purchasing an item, accepting a refusal, or a new good-faith offer.
 - Reduce it by 1, once, if the crew makes Marl laugh, reveals profitable information, or offers a favor he actually values.
 - At maximum, Marl says, “Shop's closed to people who confuse need with authority,” locks the counter shutters, and withdraws into the station's private module.
-- If the crew simply waits for him, the cold inside every Exile Brand deepens. Each exile gains 1 <GameCard type="EffectCard" slug="distress" />, and Marl does not return while they remain passive.
+
+<GameCard type="EffectCard" slug="distress" />
+
+- If the crew simply waits for him, the cold inside every Exile Brand deepens. Each exile gains 1 **Distress**, and Marl does not return while they remain passive.
 - The crew can still leave, take the bundled patron away, find leverage, copy or steal the chart, or force entry. Those actions may carry consequences, but the encounter never stalls.
 
 ## Marl's Essential Merchandise
 
 Marl encourages the crew to browse, then treats every question as proof that they desperately need the item. Plausible expertise or close inspection reveals an item's truth without an Outcome Card. Request one only when the method adds genuine risk, such as covert tampering or theft.
 
+<GameCard type="EffectCard" slug="freezing" />
+
 | #   | Offer                                         | Marl’s claim and asking posture                                                                                                                                                                                                                                                   | 🔎 Storyteller truth                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | --- | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | **Current-system star chart**                 | “Updated this morning. Without it, you’ll die somewhere too boring to name.” Marl displays the chart on a cracked navigation slate but keeps one thumb over the transfer control. It is his most expensive item—priced far beyond what penniless exiles should reasonably afford. | Genuine, current, and essential. It maps the safest known local routes, recent debris fields, unreliable refueling points, and three places worth investigating. Several handwritten corrections appear to have been added within the last few days. The information is accurate; the price is severely inflated because Marl knows the crew needs it more than he needs to sell it.                                                                                                                                            |
-| 2   | **Thermal casualty cocoon**                   | “Hospital grade. Warm a corpse back to complaining.” Marl slaps the vacuum-packed bundle and points to an intact medical seal, carefully avoiding the stitched repairs visible along its underside. He insists it has never been used.                                            | A genuine insulating medical cocoon, patched several times but still reliable. Faded writing inside records the names and temperatures of previous occupants; not all entries include a recovery time. As a one-use Asset, discard it to remove up to 2 <GameCard type="EffectCard" slug="freezing" /> from one character. Overpriced, especially given its condition.                                                                                                                                                          |
+| 2   | **Thermal casualty cocoon**                   | “Hospital grade. Warm a corpse back to complaining.” Marl slaps the vacuum-packed bundle and points to an intact medical seal, carefully avoiding the stitched repairs visible along its underside. He insists it has never been used.                                            | A genuine insulating medical cocoon, patched several times but still reliable. Faded writing inside records the names and temperatures of previous occupants; not all entries include a recovery time. As a one-use Asset, discard it to remove up to 2 **Freezing** from one character. Overpriced, especially given its condition.                                                                                                                                                          |
 | 3   | **Rapid hull sealant**                        | “The leak waits for nobody.” Marl places the cartridge within easy reach and names a surprisingly reasonable price, then waits for the crew to assume everything else must be equally fair.                                                                                       | Genuine one-use insulating repair compound suitable for sealing a breached suit, pipe, pressure door, or small hull rupture. The cartridge is close to expiration and has begun separating, but vigorous mixing will make it effective for one repair. The price is fair; Marl keeps it that way as proof that he is an honest merchant.                                                                                                                                                                                        |
 | 4   | **Compact repair roll**                       | “Everything a shipwright needs, assuming the shipwright deserves the name.” The stained canvas roll opens to reveal neatly arranged tools, each held beneath an elastic loop. Marl closes it quickly if anyone begins counting the empty loops.                                   | A useful general-purpose tool kit containing cutters, drivers, a current tester, soldering clamps, and several improvised adapters. Specialized sockets, diagnostic leads, and the original power calibrator are missing. It functions as useful Tools for ordinary mechanical work, but not for complex diagnostics unless the crew supplies the missing components. Overpriced as a complete specialist kit.                                                                                                                  |
 | 5   | **‘Three-day’ ration concentrate**            | “Three days of complete nutrition in one brick. Flavor sold separately.” Marl turns the sealed wrapper so its bold nutritional claims face outward and its microscopic serving instructions face the shelf. He offers a discount for buying an entire crate.                      | Safe, nutritionally complete, and almost impossible to enjoy. The advertised duration assumes one undersized laboratory subject remaining motionless in a controlled environment. One brick provides only one realistic crew-day of food for one active person. The crate contains mixed production batches, including several flavors that differ only in color. Overpriced.                                                                                                                                                   |
@@ -170,11 +207,19 @@ If the crew cannot or will not meet the chart's price, Marl nods toward the blan
 - Frost covers the stump and shoulder and spreads visibly with every breath.
 - He is terrified of being held still, but too weak to escape.
 
-🃏 Begin a hidden <GameCard type="CounterCard" slug="frost-claim" /> at `0/3`.
+<GameCard type="CounterCard" slug="frost-claim" />
+
+🃏 Begin a hidden **Frost Claim** at `0/3`.
 
 - Calming him, supporting his weight, or restraining him without cruelty makes questions possible.
-- If the crew frightens or injures him, advance <GameCard type="CounterCard" slug="frost-claim" /> once before he answers.
-- Each substantive answer advances <GameCard type="CounterCard" slug="frost-claim" /> by 1.
+
+<GameCard type="CounterCard" slug="frost-claim" />
+
+- If the crew frightens or injures him, advance **Frost Claim** once before he answers.
+
+<GameCard type="CounterCard" slug="frost-claim" />
+
+- Each substantive answer advances **Frost Claim** by 1.
 - Effective medical aid cannot reverse the terminal Void damage, but it grants one additional answer after `3/3` or makes one answer lucid and complete.
 - Telegraph the limit: his words slow, his breath crystallizes, and the frost reaches his neck as the Counter advances.
 - At `3/3`, after any bonus answer, he freezes to death. The crew determines whether his final moments are panicked, restrained, or comforted.
@@ -185,7 +230,10 @@ Effortless actions and automatic confirmations do not require an Outcome Card.
 
 - **Synthetic Medic:** Delay the exile's death long enough for one additional question. This is the existing medical bonus answer and cannot stack with another medical intervention.
 - **Augmented Veteran:** Effortlessly catch and restrain the exile, preventing the collision and resulting harm.
-- **Void-seer:** Confirm that the Void signature beneath the dying exile's brand matches the signature beneath the crew's brands. This observation does not advance <GameCard type="CounterCard" slug="frost-claim" />.
+
+<GameCard type="CounterCard" slug="frost-claim" />
+
+- **Void-seer:** Confirm that the Void signature beneath the dying exile's brand matches the signature beneath the crew's brands. This observation does not advance **Frost Claim**.
 
 ### What He Knows
 
@@ -206,13 +254,18 @@ Use his answers in any order that matches the questions.
 
 - Any superficial attempt reveals that the cold originates below the visible scar.
 - Serious removal is beyond the safe scope of this scene. Evidence from the dead exile makes the likely consequence clear before a character commits.
-- If a character proceeds despite the warning, the Exile Brand and hidden Void Mark reappear together on another visible part of their body. The attempt may cause <GameCard type="EffectCard" slug="injury" /> appropriate to the method but never removes the compulsion.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- If a character proceeds despite the warning, the Exile Brand and hidden Void Mark reappear together on another visible part of their body. The attempt may cause **Injury** appropriate to the method but never removes the compulsion.
 
 ## The Updated Chart
 
 Marl transfers the chart once the patron is off his station, even if the crew gives the body a respectful place aboard the shuttle. If the crew obtained the chart another way, use the same information.
 
-🏺 <GameCard type="AssetCard" slug="current-system-star-chart" /> — Reveals safe local routes, identifies major artificial signals, and allows the shuttle to travel between known points of interest without risking navigation through sensor noise.
+<GameCard type="AssetCard" slug="current-system-star-chart" />
+
+🏺 **Current System Star Chart** — Reveals safe local routes, identifies major artificial signals, and allows the shuttle to travel between known points of interest without risking navigation through sensor noise.
 
 The chart reveals three immediate destinations:
 

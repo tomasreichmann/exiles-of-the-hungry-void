@@ -48,6 +48,15 @@ The adventure should be fast-paced, episodic, and organized around star-system p
 - The main encounter should raise the stakes, create a climax, and then provide a moment of respite or reflection when resolved.
 - There should always be pressure that discourages delay, such as pursuit, dwindling supplies, unstable systems, rival crews, environmental collapse, political deadlines, or worsening Void phenomena.
 
+## Core Mechanics and Fail-Forward Design
+
+- Treat [docs/game-design.md](docs/game-design.md) as the canonical reference for character stress tracks, Void Mark pressure, first-sector shuttle resources, repairs, route choices, fallback encounters, and the first-segment endpoint.
+- Present multiple destinations with actionable information about their likely threats, costs, and rewards.
+- At every stage of the first sector, include at least one discoverable way to gain Fuel. It may demand risk, sacrifice, or another resource, but ordinary resource loss must not permanently block play.
+- Reaching 0 Fuel or 0 Shuttle Integrity triggers an expensive or dangerous fallback encounter that lets the adventure continue. Do not make either state an automatic campaign ending.
+- Keep resource maximums tied to vessel capacity. The starting shuttle holds at most 6 Fuel, 6 Shuttle Integrity, and 6 Materials.
+- The first segment should culminate in an opportunity to acquire a larger, upgradeable ship, providing both a one-shot resolution and a campaign hook.
+
 ## Relationships and Ecosystem
 
 Maintain a rich ecosystem of NPCs, factions, obligations, rivalries, debts, favors, and fragile alliances.

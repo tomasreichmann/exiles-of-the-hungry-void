@@ -1,0 +1,49 @@
+# Game Design
+
+This document is the canonical reference for the adventure's recurring game rules and progression structure. Encounter scripts should state the rules needed to run their scene, but they should not contradict this document.
+
+## Character Stress Tracks
+
+- A standard player character has an **Injury** track from 0 to 4 and a **Distress** track from 0 to 4.
+- Character-specific abilities may change these limits or the consequences of reaching them.
+- Each player character bears a **Void Mark**. When the crew meaningfully delays its compelled journey or travels against the Mark's pull after a clear warning, each marked character gains 1 **Freezing**.
+- At the end of each round, a character with 2 or more Freezing gains 1 Distress.
+- At 4 Distress, the character is freezing to death, becomes helpless, and needs immediate help.
+- Resuming meaningful progress prevents further delay-triggered Freezing but does not automatically remove existing Freezing or Distress.
+- Apply the Mark to consequential delay across scenes or travel decisions, not moment-to-moment discussion. Telegraph the cold before it escalates and do not use it to dictate a specific solution.
+
+## First-Sector Shuttle
+
+The decommissioned shuttle is the crew's lifeline during the first sector. Without it, they cannot travel between locations.
+
+| Resource | Starting value | Maximum | Capacity source |
+| --- | ---: | ---: | --- |
+| Fuel | 3 | 6 | Shuttle fuel tank |
+| Shuttle Integrity | 5 | 6 | Shuttle hull |
+| Materials | 1 | 6 | Shuttle cargo space |
+
+- **Fuel** is spent to travel between significant locations. Encounters state their Fuel costs.
+- **Shuttle Integrity** is numeric hull condition. Hazards and failed actions can reduce it.
+- At 0 Shuttle Integrity, the shuttle cannot be saved and the crew must evacuate. The shuttle carries no spacesuits; only the Synthetic Medic can survive exposed to space without one. The crew must crash somewhere survivable or receive outside rescue.
+- **Materials** are an abstract supply of parts and useful matter. They can repair the shuttle and support later crafting rules.
+- To repair the shuttle, a player spends an action and draws an Outcome Card. For each point of Outcome Effect, the player may spend 1 Materials to restore 1 Shuttle Integrity, up to its maximum. The repair cannot restore more Integrity than the Materials spent.
+
+## Route and Resource Decisions
+
+- At every stage, present multiple destinations whenever the crew chooses where to travel.
+- Give enough information to compare each route's likely threat, cost, and reward. Information can be incomplete, but the decision must be meaningful rather than blind.
+- Include risky exchanges between resources. For example, harvesting a gas giant's caustic atmosphere might yield Fuel while threatening Shuttle Integrity.
+- Every stage of the first sector must offer at least one discoverable way to gain Fuel. The opportunity can be dangerous or costly, but the crew must not be permanently blocked because ordinary play reduced Fuel to zero.
+- Keep delay pressure active so that resource gathering is a choice with consequences rather than unlimited recovery.
+
+## Fail-Forward Encounters
+
+These encounters are mandatory safety nets, not favorable strategies. Their price should make resource loss consequential while allowing the adventure to continue.
+
+- **Zero Fuel:** Trigger [Fuel for the Freezing](../encounters/fuel-for-the-freezing.md). An opportunistic faction offers 1–3 Fuel for bodily harm, resources, equipment, hull capacity, debt, or a dangerous favor at an extremely unfavorable per-unit rate.
+- **Lost Shuttle:** Trigger a helpless-in-space encounter when Shuttle Integrity reaches 0 and the crew cannot secure safety themselves. Survival and rescue must be expensive or dangerous, but the resolution provides access to a different shuttle so play can continue.
+- Develop the full lost-shuttle fallback encounter as the next game-design step.
+
+## First-Segment Endpoint
+
+The first segment should fit a roughly four-hour one-shot and resolve with an opportunity to acquire a larger ship. Gaining the ship is the immediate satisfying payoff and opens campaign play: the crew can invest resources, favors, and discoveries into upgrading their new shared home.

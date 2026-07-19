@@ -26,13 +26,33 @@ faction: Smugglers
 
 ## Stunt Suggestions
 
-- <GameCard type="StuntCard" slug="senseDanger" /> — Identify the creatures before wave one.
-- <GameCard type="StuntCard" slug="linguist" /> — Reconstruct the outbreak from the manifest or ship logs.
-- <GameCard type="StuntCard" slug="survivor" /> — Cross a solar-heated or decompressed zone unharmed.
-- <GameCard type="StuntCard" slug="smash" /> — Break a charging pack.
-- <GameCard type="StuntCard" slug="penetration" /> — Fire through a clustered wave.
-- <GameCard type="StuntCard" slug="animalFriend" /> — Calm the frightened healthy Mallowtail.
-- <GameCard type="StuntCard" slug="animalTrainer" /> — Lead the healthy Mallowtail through the escape route.
+<GameCard type="StuntCard" slug="senseDanger" />
+
+- **Sense Danger** — Identify the creatures before wave one.
+
+<GameCard type="StuntCard" slug="linguist" />
+
+- **Linguist** — Reconstruct the outbreak from the manifest or ship logs.
+
+<GameCard type="StuntCard" slug="survivor" />
+
+- **Survivor** — Cross a solar-heated or decompressed zone unharmed.
+
+<GameCard type="StuntCard" slug="smash" />
+
+- **Smash** — Break a charging pack.
+
+<GameCard type="StuntCard" slug="penetration" />
+
+- **Penetration** — Fire through a clustered wave.
+
+<GameCard type="StuntCard" slug="animalFriend" />
+
+- **Animal Friend** — Calm the frightened healthy Mallowtail.
+
+<GameCard type="StuntCard" slug="animalTrainer" />
+
+- **Animal Trainer** — Lead the healthy Mallowtail through the escape route.
 
 ## Introduction
 
@@ -59,7 +79,10 @@ faction: Smugglers
 1. **Docking Lock:** boarding point; first vague signs; both routes begin here.
 2. **Destroyed Engineering:** unstable shortcut to cargo spine; machinery salvage.
 3. **Crew Quarters and Mess:** hasty retreat, first bodies, wave-one trigger.
-4. **Medical and Stimulant Storage:** outbreak cause; sealed <GameCard type="AssetCard" slug="base_surge" />.
+
+<GameCard type="AssetCard" slug="base_surge" />
+
+4. **Medical and Stimulant Storage:** outbreak cause; sealed **Surge**.
 5. **Bridge and Data Vault:** cargo manifest, logs, heat telemetry.
 6. **Auxiliary Safe Room:** three trapped smugglers; failing independent seal.
 7. **Cargo Spine:** two-zone battle lane; vents, crates, emergency shutters.
@@ -72,19 +95,23 @@ faction: Smugglers
 - Crew Quarters ↔ Medical Storage, Bridge, and Auxiliary Safe Room.
 - Maintenance vents connect Medical Storage, Crew Quarters, Cargo Spine, and Hangar.
 
-## Solar Heat Counter
+## **Solar Heat** Counter
 
-🃏 Place <GameCard type="CounterCard" slug="time" title="Solar Heat" /> face up at `0/6` when the crew docks.
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+🃏 Place **Solar Heat** face up at `0/6` when the crew docks.
 
 - Advance after each completed stage.
 - Advance for a consequential delay or failed risky action when heat is an appropriate cost.
 - Never remove heat; clever cooling or route choices prevent an advance instead.
 
+<GameCard type="EffectCard" slug="burning" />
+
 | Heat  | Immediate change                                                             |
 | ----- | ---------------------------------------------------------------------------- |
 | `1/6` | Hull warms; emergency lighting flickers red.                                 |
 | `2/6` | Metal expands; doors and vents begin sticking.                               |
-| `3/6` | Environmental failures in exposed zones may inflict 1 <GameCard type="EffectCard" slug="burning" />. |
+| `3/6` | Environmental failures in exposed zones may inflict 1 **Burning**.            |
 | `4/6` | Safe-room seals and the healthy Mallowtail's pod begin failing.              |
 | `5/6` | Announce time for one final optional objective before escape.                |
 | `6/6` | Corvette breaks apart; unresolved salvage is lost; resolve immediate escape. |
@@ -109,7 +136,7 @@ faction: Smugglers
 - Uses vents and stacked cargo to approach from unexpected zones.
 - Cannot be restored during this encounter.
 
-### Alpha Mallowtail
+### **Alpha Mallowtail**
 
 ![Creature concept art prompt, isolated 1:1 character portrait — an Alpha Mallowtail matching the six-limbed cream-and-coral species but grown to the mass of a large hunting cat, massive musculature, stimulant-swollen dominant shoulders, scarred plush fur, huge glossy eyes fixed in predatory rage, thick prehensile tail, oversized forepaws and enlarged mouth with wide jaw and bared teeth, tragic distortion of a cute companion animal, dominant predatory stance, neutral dark studio background, full body, consistent original far-future creature design, no text.](../assets/characters/alpha_mallowtail.png)
 
@@ -129,10 +156,18 @@ faction: Smugglers
 🃏 **Risky boarding stakes** ([Outcome Card reference](../reference/mighty-decks/outcomes-en.csv)):
 
 - **Success:** secure docking and clean access.
-- **Partial Success:** dock safely; choose damaged gear, loud entry, or advance <GameCard type="CounterCard" slug="time" title="Solar Heat" />.
-- **Fumble:** forced entry succeeds; take 1 <GameCard type="EffectCard" slug="injury" /> or begin with a sealed route blocked.
 
-⚖️ **Stage complete:** crew aboard; advance <GameCard type="CounterCard" slug="time" title="Solar Heat" /> by 1.
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+- **Partial Success:** dock safely; choose damaged gear, loud entry, or advance **Solar Heat**.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- **Fumble:** forced entry succeeds; take 1 **Injury** or begin with a sealed route blocked.
+
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+⚖️ **Stage complete:** crew aboard; advance **Solar Heat** by 1.
 
 ## Stage 2 — Search the Quiet Ship
 
@@ -144,7 +179,10 @@ faction: Smugglers
 - Loose machinery; hot surfaces; partial decompression.
 - Narrow maintenance route opens the aft cargo-spine shutter.
 - 🔎 Small paired bite marks inside insulated cable housings.
-- 🏺 <GameCard type="AssetCard" slug="base_tools" /> — `+1 Effect` on one action using the salvaged equipment.
+
+<GameCard type="AssetCard" slug="base_tools" />
+
+- 🏺 **Tools** — `+1 Effect` on one action using the salvaged equipment.
 
 ### Approach to the Crew Quarters
 
@@ -155,7 +193,9 @@ faction: Smugglers
 
 💡 Let caution matter. Barricading vents, restoring sensors, or studying the signs can reveal an unseen animal threat and fulfill **Sense Danger** before wave one.
 
-⚖️ **Stage complete:** first route secured; advance <GameCard type="CounterCard" slug="time" title="Solar Heat" /> by 1.
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+⚖️ **Stage complete:** first route secured; advance **Solar Heat** by 1.
 
 ## Stage 3 — Reconstruct the Outbreak
 
@@ -174,18 +214,28 @@ faction: Smugglers
 - Animal-sized breach through the storage wall.
 - Empty combat-stimulant injectors, gnawed nutrient packs, nesting material.
 - Medical scan: stimulant exposure, neurological collapse, extreme aggression; no viable cure before breakup.
-- 🏺 <GameCard type="AssetCard" slug="base_surge" /> — One sealed Asset; consume to receive `2 Boost`.
+
+<GameCard type="AssetCard" slug="base_surge" />
+
+- 🏺 **Surge** — One sealed Asset; consume to receive `2 Boost`.
 
 ### 📅 Wave One — Vent Pack
 
 **Trigger:** inspect the bodies, open stimulant storage, or cross the mess.
 
-- **2–3 PCs:** one <GameCard type="ActorCard" slug="enraged-mallowtail-pack" />.
-- **4–5 PCs:** two <GameCard type="ActorCard" slug="enraged-mallowtail-pack" /> Actors.
+<GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+
+- **2–3 PCs:** one **Enraged Mallowtail Pack**.
+
+<GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+
+- **4–5 PCs:** two **Enraged Mallowtail Pack** Actors.
 - Enter through different vents; attack the loudest or most isolated target.
 - Retreat into vents when blocked; flushing or sealing the network can defeat the wave without killing it.
 
-⚖️ **Stage complete:** first wave resolved; advance <GameCard type="CounterCard" slug="time" title="Solar Heat" /> by 1.
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+⚖️ **Stage complete:** first wave resolved; advance **Solar Heat** by 1.
 
 ## Stage 4 — Save Lives or Secure Proof
 
@@ -198,16 +248,25 @@ faction: Smugglers
 - Cargo manifest: Mallowtail shipment, declared value, buyer codes, containment count.
 - Logs: births accelerated after escape; crew delayed lethal response; evacuation ordered too late.
 - Flight record proves the corvette and cargo belong to the Smugglers.
-- 🏺 <GameCard type="AssetCard" slug="base_document" /> — The manifest holds proof of ownership and the outbreak record.
+
+<GameCard type="AssetCard" slug="base_document" />
+
+- 🏺 **Document** — The manifest holds proof of ownership and the outbreak record.
 - ⚖️ Recovering it grants `+1 Smugglers Relations` after the encounter.
 
 ### 6. Auxiliary Safe Room
 
 - Three exhausted smugglers; one injured; emergency pod jammed outside the room.
-- At <GameCard type="CounterCard" slug="time" title="Solar Heat" /> `4/6`, their independent seal begins to fail.
+
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+- At **Solar Heat** `4/6`, their independent seal begins to fail.
 - They know the hangar override and can identify intact cargo.
 - Rescue options: escort them to the player ship, repair their pod, or secure a protected escape route.
-- 🏺 <GameCard type="AssetCard" slug="smuggler-rescue-debt" /> — Call on the survivors for one future introduction, warning, or minor illicit service.
+
+<GameCard type="AssetCard" slug="smuggler-rescue-debt" />
+
+- 🏺 **Smuggler Rescue Debt** — Call on the survivors for one future introduction, warning, or minor illicit service.
 - ⚖️ Saving them grants `+1 Smugglers Relations` after the encounter.
 
 ### 7. Cargo Spine
@@ -221,12 +280,19 @@ faction: Smugglers
 
 **Trigger:** move survivors or the manifest through the cargo spine.
 
-- **2–3 PCs:** one <GameCard type="ActorCard" slug="mallowtail-rusher" />.
-- **4–5 PCs:** one <GameCard type="ActorCard" slug="mallowtail-rusher" /> and one <GameCard type="ActorCard" slug="enraged-mallowtail-pack" />.
+<GameCard type="ActorCard" slug="mallowtail-rusher" />
+
+- **2–3 PCs:** one **Mallowtail Rusher**.
+
+<GameCard type="ActorCard" slug="mallowtail-rusher" /> <GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+
+- **4–5 PCs:** one **Mallowtail Rusher** and one **Enraged Mallowtail Pack**.
 - Rusher enters from an adjacent zone and charges the carrier of the manifest, an injured survivor, or the nearest moving target.
 - Pack uses vents to cut off retreat rather than gaining another modifier.
 
-⚖️ **Stage complete:** cargo spine crossed; advance <GameCard type="CounterCard" slug="time" title="Solar Heat" /> by 1.
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+⚖️ **Stage complete:** cargo spine crossed; advance **Solar Heat** by 1.
 
 ## Stage 5 — Hangar Alpha
 
@@ -240,62 +306,116 @@ faction: Smugglers
 
 - Cargo stacks: cover, elevated positions, and unstable loads.
 - Emergency vent controls: can isolate or expel a zone after clear warning.
-- Healthy pod: overheating at <GameCard type="CounterCard" slug="time" title="Solar Heat" /> `4/6`; manual release beside it.
-- <GameCard type="AssetCard" slug="base_valuables" />: sealed trade goods requiring time to secure.
+
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+- Healthy pod: overheating at **Solar Heat** `4/6`; manual release beside it.
+
+<GameCard type="AssetCard" slug="base_valuables" />
+
+- **Valuables**: sealed trade goods requiring time to secure.
 - Exit: external cargo lock suitable for pickup by the player ship.
 
 ### Alpha Tactics
 
-- Use one <GameCard type="ActorCard" slug="alpha-mallowtail" />: `Brute + Alpha`.
+<GameCard type="ActorCard" slug="alpha-mallowtail" />
+
+- Use one **Alpha Mallowtail**: `Brute + Alpha`.
 - Holds the center route between cargo spine and external lock.
 - Attacks whoever approaches the healthy pod or moves the largest cargo.
 - Uses a shrill call to direct surviving packs in fiction; this grants no extra Actor modifier.
-- On a mixed player outcome, knock over cargo, separate allies, threaten the pod, or advance <GameCard type="CounterCard" slug="time" title="Solar Heat" /> instead of adding unsupported card effects.
+
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+- On a mixed player outcome, knock over cargo, separate allies, threaten the pod, or advance **Solar Heat** instead of adding unsupported card effects.
 
 ### Final Objectives
 
 - **Healthy Mallowtail:** calm, release, and carry or command it to safety.
-- <GameCard type="AssetCard" slug="base_valuables" /> — Holds valuable trade goods.
-- **Survivors and manifest:** move them through the external cargo lock if not already evacuated.
-- At <GameCard type="CounterCard" slug="time" title="Solar Heat" /> `5/6`, allow only one unresolved optional objective before escape.
 
-⚖️ **Stage complete:** alpha defeated, trapped, evaded, or expelled; advance <GameCard type="CounterCard" slug="time" title="Solar Heat" /> by 1.
+<GameCard type="AssetCard" slug="base_valuables" />
+
+- **Valuables** — Holds valuable trade goods.
+- **Survivors and manifest:** move them through the external cargo lock if not already evacuated.
+
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+- At **Solar Heat** `5/6`, allow only one unresolved optional objective before escape.
+
+<GameCard type="CounterCard" slug="time" title="Solar Heat" />
+
+⚖️ **Stage complete:** alpha defeated, trapped, evaded, or expelled; advance **Solar Heat** by 1.
 
 ## Actor Card Definitions
 
 Use [standard Actor Cards](../reference/mighty-decks/actor-cards.csv). Each actor combines one base tactical role with at most one modifier.
 
-### <GameCard type="ActorCard" slug="enraged-mallowtail-pack" /> — `Minion + Fast`
+<GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+
+### **Enraged Mallowtail Pack** — `Minion + Fast`
 
 - **Toughness:** 2.
 - **Speed:** base Speed; `Fast` moves one extra zone per turn.
-- **Primary:** melee, 1 <GameCard type="EffectCard" slug="injury" />.
-- **Secondary:** ranged 1–2 zones, 1 <GameCard type="EffectCard" slug="injury" />; describe as a vent leap or pack pounce.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- **Primary:** melee, 1 **Injury**.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- **Secondary:** ranged 1–2 zones, 1 **Injury**; describe as a vent leap or pack pounce.
 - **Tactics:** use vents, mob isolated targets, withdraw from sealed or burning zones.
 
-### <GameCard type="ActorCard" slug="mallowtail-rusher" /> — `Skirmisher + Charging`
+<GameCard type="ActorCard" slug="mallowtail-rusher" />
+
+### **Mallowtail Rusher** — `Skirmisher + Charging`
 
 - **Toughness:** 2.
 - **Speed:** base Speed.
-- **Primary:** two melee attacks, 1 <GameCard type="EffectCard" slug="injury" /> each; when entering a zone, `Charging` adds 2 <GameCard type="EffectCard" slug="injury" /> to the primary attack.
-- **Secondary:** two ranged attacks at 1–2 zones, 1 <GameCard type="EffectCard" slug="injury" /> each; describe as rapid leaps through cover.
+
+<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="injury" />
+
+- **Primary:** two melee attacks, 1 **Injury** each; when entering a zone, `Charging` adds 2 **Injury** to the primary attack.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- **Secondary:** two ranged attacks at 1–2 zones, 1 **Injury** each; describe as rapid leaps through cover.
 - **Tactics:** enter at speed, strike a carrier or vulnerable survivor, keep moving between cargo zones.
 
-### <GameCard type="ActorCard" slug="alpha-mallowtail" /> — `Brute + Alpha`
+<GameCard type="ActorCard" slug="alpha-mallowtail" />
+
+### **Alpha Mallowtail** — `Brute + Alpha`
 
 - **Toughness:** 4; Brute 3 plus 1 from `Alpha`.
-- **Primary:** melee, 3 <GameCard type="EffectCard" slug="injury" />; Brute 2 plus 1 from `Alpha`.
-- **Secondary:** splash melee, 2 <GameCard type="EffectCard" slug="injury" />; Brute 1 plus 1 from `Alpha`.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- **Primary:** melee, 3 **Injury**; Brute 2 plus 1 from `Alpha`.
+
+<GameCard type="EffectCard" slug="injury" />
+
+- **Secondary:** splash melee, 2 **Injury**; Brute 1 plus 1 from `Alpha`.
 - **Tactics:** hold the hangar center, punish clustered characters, threaten objectives, retreat behind cargo when pressured.
 
 ## ⚖️ Resolution
 
-- **Survivors saved:** `+1 Smugglers Relations` and <GameCard type="AssetCard" slug="smuggler-rescue-debt" />.
-- **Manifest recovered:** `+1 Smugglers Relations` and <GameCard type="AssetCard" slug="base_document" />.
+<GameCard type="AssetCard" slug="smuggler-rescue-debt" />
+
+- **Survivors saved:** `+1 Smugglers Relations` and **Smuggler Rescue Debt**.
+
+<GameCard type="AssetCard" slug="base_document" />
+
+- **Manifest recovered:** `+1 Smugglers Relations` and **Document**.
 - **Both faction objectives:** maximum `+2 Smugglers Relations`.
 - **Healthy Mallowtail rescued:** gain **Mallowtail Companion**; it remains frightened but trainable.
-- **Hangar cargo secured:** gain <GameCard type="AssetCard" slug="base_valuables" />.
-- **Stimulants secured:** retain <GameCard type="AssetCard" slug="base_surge" /> if found.
+
+<GameCard type="AssetCard" slug="base_valuables" />
+
+- **Hangar cargo secured:** gain **Valuables**.
+
+<GameCard type="AssetCard" slug="base_surge" />
+
+- **Stimulants secured:** retain **Surge** if found.
 - **Ship lost:** unavoidable; show the corvette breaking apart and burning after the crew escapes.
 
 ### Immediate Escape at `6/6`
@@ -303,5 +423,8 @@ Use [standard Actor Cards](../reference/mighty-decks/actor-cards.csv). Each acto
 🃏 State stakes before requesting an Outcome Card:
 
 - **Success:** everyone aboard the player ship with carried objectives.
-- **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 <GameCard type="EffectCard" slug="burning" />, or 1 <GameCard type="EffectCard" slug="injury" /> to a survivor.
+
+<GameCard type="EffectCard" slug="burning" /> <GameCard type="EffectCard" slug="injury" />
+
+- **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 **Burning**, or 1 **Injury** to a survivor.
 - **Fumble:** escape in separated groups or through a hull breach; abandon all uncarried objectives and apply a serious personal or ship cost without negating completed rescues.

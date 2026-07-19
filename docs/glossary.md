@@ -38,6 +38,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Refugee Fleet       | A displaced civilian convoy operating as a fragile mutual-aid faction in the Hungry Void.                                                                                                  | Track the crew's Relations with the fleet when their choices affect its people or shared supplies.                      |
 | Void Seers          | A group or tradition of navigators and researchers who study or survive contact with the Void.                                                                                              | Use for the group.                                                                                                      |
 | Smugglers           | Independent criminals, traders, salvagers, and station crews outside formal Imperial control.                                                                                               | Generic group; define local crews as needed.                                                                            |
+| Pirates             | Predatory independent ship crews who seize cargo, strip vessels, impose protection debts, or sell aid at coercive prices.                                                                   | Generic group; define a named crew only when it recurs.                                                                 |
 | Void cultists       | Groups that revere, bargain with, or exploit Void entities and relics.                                                                                                                      | Use lowercase unless naming a specific cult.                                                                            |
 
 ## Places and Vessels
@@ -70,6 +71,9 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | ------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | Spin Drive                     | The ship system used for faster-than-light jumps between star systems. | Canonical casing. Normalize older `Spin drive` usage when editing touched text. |
 | Spin battery                   | A costly emergency resource that can instantly charge the Spin Drive.  | Lowercase `battery` unless part of a card title.                                |
+| Fuel                           | A tracked shuttle or ship resource spent to travel between significant locations. | The first-sector shuttle starts at 3/6 Fuel. |
+| Shuttle Integrity              | A numeric track representing the first-sector shuttle's hull condition. | The shuttle starts at 5/6; at 0, it is lost and the crew must evacuate. |
+| Materials                      | Abstract useful parts and matter spent to repair the shuttle or support crafting. | The first-sector shuttle starts at 1/6 Materials. |
 | Exile Brand                    | The visible punitive mark placed on a Solarian exile and bound to the bearer's DNA. | In the opening encounter, it conceals a Void Mark and relocates with it if removed. |
 | Void Mark                      | A hidden DNA-bound mark beneath an Exile Brand that compels travel toward a place deep in the Hungry Void and produces supernatural cold when resisted. | The executioner's role and the destination are Storyteller-only campaign mysteries. |
 | Void Horror                    | The main pursuing Void entity and existential threat.                  | Canonical term.                                                                 |
@@ -109,4 +113,4 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Hindered     | Restrictive effect limiting action.                                                   | Mighty Decks effect term.             |
 | Stuck        | Immobilizing or trapping effect.                                                      | Mighty Decks effect term.             |
 | Burning      | Fire or heat-based ongoing effect.                                                    | Mighty Decks effect term.             |
-| Freezing     | Cold, suffocating, or Void-chill ongoing effect.                                      | Mighty Decks effect term.             |
+| Freezing     | Cold, suffocating, or Void-chill ongoing effect.                                      | With the Void Mark, 2 or more Freezing causes 1 Distress at the end of each round. |

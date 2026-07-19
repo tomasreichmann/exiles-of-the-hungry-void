@@ -24,7 +24,11 @@
 - Separate what players perceive from Storyteller-only truths and discoverable information. Telegraph danger before consequences land.
 - Make player decisions explicit, support unexpected solutions, and end once the central choice or dramatic change is resolved.
 - Insert Mighty Decks components with the canonical embeds below; do not add UI code or CLI payloads.
-- Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter. List only the Stunt embed and its opportunity; the rendered card supplies its title and requirement.
+- Put every rendered `<GameCard ... />` component on a display-only line. A component must never share a line with prose, a heading, a list marker, a blockquote, or a table cell because it renders as a large card and breaks the surrounding sentence or structure.
+- Multiple `<GameCard ... />` components may share the same display-only line when they form a related card row. Do not put any other content on that line.
+- In prose, refer to a rendered component by its bold card name instead of repeating or injecting the component. Include quantities outside the bold name, for example: `Gain 2x **Freezing**`, `advance **Solar Heat** to 3/6`, or `face one **Mallowtail Rusher**`.
+- Place the display-only component line immediately above or below the prose block that references it.
+- Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter. Place the Stunt embeds on display-only lines, then list each opportunity in prose using its bold card name; the rendered card supplies its title and requirement.
 - Do not list Stunt Cards from `../docs/player-characters/`; those are already assigned character abilities, not encounter rewards.
 - Request an Outcome Card only for genuine risk, after stating success, partial-success, and failure stakes. Do not require one for ordinary choices.
 - Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card. Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
@@ -46,7 +50,9 @@
 
 ## Stunt Suggestions
 
-- <GameCard type="StuntCard" slug="<stunt-key>" /> — Opportunity to fulfill it.
+<GameCard type="StuntCard" slug="<stunt-key>" />
+
+- **Stunt Name:** Opportunity to fulfill it.
 
 ## Introduction
 
@@ -74,7 +80,7 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 - Encounters: `<EncounterCard slug="<encounter-slug>" />`.
 - Quests: `<QuestCard slug="<quest-slug>" />`.
 - Use exact catalog keys, including existing camel-case Stunt keys.
-- Embed explicit Counters, Actor appearances, awarded Assets, and applied Effects. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
+- Embed explicit Counters, Actor appearances, awarded Assets, and applied Effects on display-only lines. Refer to them in adjacent prose by bold card name. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
 - Continue describing Counter totals, quantities, threats, rewards, one-use limits, and other encounter-specific behavior in adjacent prose.
 - Do not invent custom card slugs for ordinary descriptive objects that have not been established as game components.
 

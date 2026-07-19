@@ -22,9 +22,17 @@ imageUri: "../assets/scenes/relief_for_sale.png"
 
 ## Stunt Suggestions
 
-- <GameCard type="StuntCard" slug="readEmotions" /> — Expose the trader's knowingly false salvage story.
-- <GameCard type="StuntCard" slug="senseDanger" /> — Detect the hidden tracker or approaching claimant ship before it arrives.
-- <GameCard type="StuntCard" slug="linguist" /> — Find the original ownership evidence in the relief manifest.
+<GameCard type="StuntCard" slug="readEmotions" />
+
+- **Read Emotions** — Expose the trader's knowingly false salvage story.
+
+<GameCard type="StuntCard" slug="senseDanger" />
+
+- **Sense Danger** — Detect the hidden tracker or approaching claimant ship before it arrives.
+
+<GameCard type="StuntCard" slug="linguist" />
+
+- **Linguist** — Find the original ownership evidence in the relief manifest.
 
 ## Introduction
 
@@ -63,4 +71,6 @@ imageUri: "../assets/scenes/relief_for_sale.png"
 - **Keep or sell the pallet, or protect the thief:** `-1 Refugee Fleet Relations`.
 - **Refuse before taking custody:** no Relations change; end the encounter unless the crew chooses to expose or pursue the thief.
 
-🏺 **Optional reward:** <GameCard type="AssetCard" slug="relief-ration-pallet" /> — sustain a group through one shortage or justify Special Action during a survival or rescue effort; discard when depleted. Keeping it still causes the Relations loss above.
+<GameCard type="AssetCard" slug="relief-ration-pallet" />
+
+🏺 **Optional reward:** **Relief Ration Pallet** — sustain a group through one shortage or justify Special Action during a survival or rescue effort; discard when depleted. Keeping it still causes the Relations loss above.
