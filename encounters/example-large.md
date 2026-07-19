@@ -12,7 +12,7 @@ faction: Smugglers
 
 # Fangs in the Sun
 
-**💡** Board a doomed Smuggler corvette, rescue its trapped crew, and salvage what remains before stimulant-rabid cargo and rising solar heat tear the ship apart.
+💡 Board a doomed Smuggler corvette, rescue its trapped crew, and salvage what remains before stimulant-rabid cargo and rising solar heat tear the ship apart.
 
 ## 💡 Storyteller Overview
 
@@ -111,7 +111,7 @@ faction: Smugglers
 | ----- | ---------------------------------------------------------------------------- |
 | `1/6` | Hull warms; emergency lighting flickers red.                                 |
 | `2/6` | Metal expands; doors and vents begin sticking.                               |
-| `3/6` | Environmental failures in exposed zones may inflict 1 **Burning**.            |
+| `3/6` | Environmental failures in exposed zones may inflict 1 **Burning**.           |
 | `4/6` | Safe-room seals and the healthy Mallowtail's pod begin failing.              |
 | `5/6` | Announce time for one final optional objective before escape.                |
 | `6/6` | Corvette breaks apart; unresolved salvage is lost; resolve immediate escape. |

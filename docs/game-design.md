@@ -24,7 +24,7 @@ The decommissioned shuttle is the crew's lifeline during the first sector. Witho
 
 - **Fuel** is spent to travel between significant locations. Encounters state their Fuel costs.
 - **Shuttle Integrity** is numeric hull condition. Hazards and failed actions can reduce it.
-- At 0 Shuttle Integrity, the shuttle cannot be saved and the crew must evacuate. The shuttle carries no spacesuits; only the Synthetic Medic can survive exposed to space without one. The crew must crash somewhere survivable or receive outside rescue.
+- At 0 Shuttle Integrity, the shuttle cannot be saved and the crew must evacuate. The shuttle carries no spacesuits, only a tiny rescue pod that automatically broadcasts a distress signal after ejection; only the Synthetic Medic can survive exposed to space without protection. The crew must crash somewhere survivable or receive outside rescue.
 - **Materials** are an abstract supply of parts and useful matter. They can repair the shuttle and support later crafting rules.
 - To repair the shuttle, a player spends an action and draws an Outcome Card. For each point of Outcome Effect, the player may spend 1 Materials to restore 1 Shuttle Integrity, up to its maximum. The repair cannot restore more Integrity than the Materials spent.
 
@@ -41,8 +41,7 @@ The decommissioned shuttle is the crew's lifeline during the first sector. Witho
 These encounters are mandatory safety nets, not favorable strategies. Their price should make resource loss consequential while allowing the adventure to continue.
 
 - **Zero Fuel:** Trigger [Fuel for the Freezing](../encounters/fuel-for-the-freezing.md). An opportunistic faction offers 1–3 Fuel for bodily harm, resources, equipment, hull capacity, debt, or a dangerous favor at an extremely unfavorable per-unit rate.
-- **Lost Shuttle:** Trigger a helpless-in-space encounter when Shuttle Integrity reaches 0 and the crew cannot secure safety themselves. Survival and rescue must be expensive or dangerous, but the resolution provides access to a different shuttle so play can continue.
-- Develop the full lost-shuttle fallback encounter as the next game-design step.
+- **Lost Shuttle:** Trigger [Lost Shuttle Rescue](../encounters/lost-shuttle-rescue.md) when Shuttle Integrity reaches 0 and the crew cannot secure safety themselves. Survival and rescue must be expensive or dangerous, but the resolution provides access to the repaired original shuttle or a replacement shuttle so play can continue.
 
 ## First-Segment Endpoint
 

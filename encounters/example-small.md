@@ -11,7 +11,7 @@ imageUri: "../assets/scenes/relief_for_sale.png"
 
 # Relief for Sale
 
-**💡** A trader offers the crew a cheap pallet of emergency food stolen from a refugee ship.
+💡 A trader offers the crew a cheap pallet of emergency food stolen from a refugee ship.
 
 ## 💡 Storyteller Overview
 

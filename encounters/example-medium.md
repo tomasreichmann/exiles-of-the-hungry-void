@@ -11,7 +11,7 @@ imageUri: "../assets/scenes/the_station_that_whispered_back.png"
 
 # The Station That Whispered Back
 
-**💡** Stabilize an abandoned refueling station, recover its fuel, and uncover why its owners turned on one another before the same influence reaches the crew.
+💡 Stabilize an abandoned refueling station, recover its fuel, and uncover why its owners turned on one another before the same influence reaches the crew.
 
 ## 💡 Storyteller Overview
 

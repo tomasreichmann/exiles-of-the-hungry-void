@@ -42,7 +42,7 @@
 ```markdown
 # Encounter Name
 
-**💡** One-sentence prompt.
+💡 One-sentence prompt.
 
 ## 💡 Storyteller Overview
 

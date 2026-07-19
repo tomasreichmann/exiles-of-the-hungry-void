@@ -80,7 +80,7 @@ imageUri: "../assets/scenes/last_stop_exchange_interior.png"
 
 - **Materials** — **1/6**. Useful parts and matter for shuttle repair and later crafting.
 - To repair the shuttle, spend an action and draw an Outcome Card. For each point of Outcome Effect, spend up to 1 **Materials** to restore 1 **Shuttle Integrity**, to a maximum of 6.
-- The shuttle carries no spacesuits. Only the Synthetic Medic can survive exposure to space without one; if the shuttle is lost, the crew must crash somewhere survivable or be rescued.
+- The shuttle carries no spacesuits, only a tiny rescue pod where the crew can cram shoulder-to-shoulder and be ejected helplessly into space if **Shuttle Integrity** fails. Only the Synthetic Medic can survive exposure to space without protection; if the shuttle is lost, the crew must crash somewhere survivable, trust the pod's weak beacon, or be rescued.
 - Food and recycled water for the crew for a couple of days.
 - Short-range sensors and local engines are operational.
 - The navigation archive is obsolete and deliberately purged.
