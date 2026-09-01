@@ -1,0 +1,333 @@
+---
+title: "Wayfarer Nine"
+prompt: "Board a tumbling service tender tangled in an outer navigation relay, steal its credentials and reserves, and get out before the ship's reclamation machinery decides you are part of the salvage."
+size: M
+duration: "25–35 minutes"
+objective: "Recover useful relay-access hardware and choose what else to salvage before the tender becomes too dangerous to stay aboard."
+pressure: "Wayfarer Nine is slowly breaking apart while an automated reclamation system wakes section by section and begins securing anything it considers loose property."
+structure: "Nonlinear salvage-heist across a damaged service tender with competing loot, an escalating reclamation counter, and several ways to escape or turn the machinery to the crew's advantage."
+imageUri: "../assets/scenes/wayfarer_nine.png"
+---
+
+# Wayfarer Nine
+
+💡 Board a tumbling service tender tangled in an outer navigation relay, steal its credentials and reserves, and get out before the ship's reclamation machinery decides you are part of the salvage.
+
+## 💡 Storyteller Overview
+
+- **Tender:** _Wayfarer Nine_, an old relay-service vessel drifting without crew near an outer navigation relay.
+- **Why it matters:** its service hardware can authenticate against the relay without using the crew's own identity.
+- **Primary prize:** an intact **Relay Access Module** in Service Control.
+- **Secondary prizes:** one usable fuel reserve, an industrial power cell, maintenance tools, and minor Materials.
+- **Threat:** the tender's damaged reclamation system still believes it is performing an automated salvage cycle. It secures loose cargo, seals compartments, and dispatches maintenance machinery to recover "misplaced equipment."
+- **No villain:** the machinery is dangerous because it is following obsolete orders, not because it hates intruders.
+- **Escalation:** the more systems the crew powers, bypasses, or strips, the more of the reclamation network wakes.
+- **Agency:** players can work quietly, race the system, spoof service credentials, disable machinery, use exterior EVA routes, deliberately sacrifice low-value salvage, or leave early.
+- **Foreshadowing:** the tender's service log contains one unexplained entry showing that the nearby relay briefly classified the vessel as `BIOBOUND SUPPORT / NO BEARER PRESENT`. Do not explain the term yet.
+
+## Stunt Suggestions
+
+<GameCard type="StuntCard" slug="safecracker" />
+
+- **Safecracker** — Defeat the locked Service Control cabinet or the fuel cradle after hard lockdown.
+
+<GameCard type="StuntCard" slug="tinkerer" />
+
+- **Tinkerer** — Repurpose maintenance machinery, cargo handling, or damaged ship systems for an unintended salvage or escape use.
+
+<GameCard type="StuntCard" slug="senseDanger" />
+
+- **Sense Danger** — Identify the reclamation machinery's pattern before it directly traps or attacks anyone.
+
+<GameCard type="StuntCard" slug="linguist" />
+
+- **Linguist** — Reconstruct the corrupted service log and identify the unexplained `BIOBOUND SUPPORT` classification.
+
+💡 In solo play, offer at least two of these opportunities. The player may gain at most one offered Stunt during this scene.
+
+## Introduction
+
+![Cinematic digital painting, 3:2 wide shot — an old battered relay-service tender tumbling slowly beside a tall spindle-shaped navigation relay, one bent antenna boom scraping across the tender's scarred hull, loose service panels and cable bundles drifting around it, a few amber maintenance lights flickering inside otherwise dark compartments, cold blue-black deep space, grounded industrial far-future design, realistic moderate detail density, no readable text, no logos.](../assets/scenes/wayfarer_nine.png)
+
+> _The navigation relay should be the easy part. The problem is the dead service tender rolling across its signal path: old hull, no life signs, several compartments still powered. A maintenance transponder on its flank is broadcasting valid relay-service credentials._
+
+- No living crew detected.
+- The tender is tumbling slowly but predictably.
+- One docking collar is damaged; an exterior service hatch is still usable.
+- Scans show powered equipment in **Service Control**, a pressurized **Fuel Reserve Bay**, and a heavy industrial battery in **Maintenance**.
+- The nearby relay continues broadcasting normally whenever the tender rolls clear of its beam.
+
+🎭 **Do you board for the credentials, go after the reserves, investigate the tender first, or leave it alone and approach the relay directly?**
+
+## **Reclamation Cycle**
+
+<GameCard type="CounterCard" slug="danger" title="Reclamation Cycle" />
+
+🃏 If the crew boards or remotely powers tender systems, place **Reclamation Cycle** face up at `0/4`.
+
+Advance it when:
+
+- a major system is powered, stripped, or bypassed,
+- a consequential delay occurs,
+- a risky failure gives the automation time or attention,
+- the crew carries exposed salvage through monitored compartments.
+
+Do not advance it for routine movement or quick inspection.
+
+| Cycle | Tender behavior |
+| --- | --- |
+| `0/4` | Ship appears dormant except for local emergency systems. |
+| `1/4` | Cargo clamps, service arms, and compartment sensors begin waking. |
+| `2/4` | The system starts reclaiming loose tools and sealing stripped compartments. |
+| `3/4` | Maintenance machinery actively intercepts carried salvage and unauthorized occupants. |
+| `4/4` | Emergency reclamation seal: cargo bay vents, external clamps retract, and all remaining unsecured loot becomes difficult to extract before the tender tears free of the relay structure. |
+
+💡 Telegraph every escalation. The first sign should be something small and mechanical: a tool floating away is suddenly caught by a wall clamp; a service arm quietly folds toward an open cabinet; a bulkhead closes behind salvaged equipment.
+
+## Tender Layout
+
+The tender has four meaningful areas. They can be approached in any order.
+
+1. **Docking Collar / Exterior Spine**
+2. **Service Control**
+3. **Maintenance Bay**
+4. **Fuel Reserve / Cargo Bay**
+
+### 1. Docking Collar / Exterior Spine
+
+- Damaged collar can accept a careful hard dock.
+- Exterior handholds lead to a maintenance hatch if the crew prefers EVA access.
+- Bent antenna boom intermittently strikes the tender during its tumble.
+- A failed docking attempt should not simply deny access; it should create a ship or equipment cost.
+
+🃏 **Example risky docking stakes:**
+
+- **Success:** secure connection, no additional attention.
+- **Partial Success:** dock safely; choose a strained clamp, noisy impact, or advance **Reclamation Cycle**.
+
+<GameCard type="EffectCard" slug="complication" />
+
+- **Fumble:** access remains possible, but the player ship takes a persistent docking or maneuvering **Complication**, or a character crossing externally takes 1 **Injury** from the moving structure.
+
+<GameCard type="EffectCard" slug="injury" />
+
+🔎 **Early warning:** a loose maintenance wrench drifting near the hull is suddenly snatched by an automated magnetic arm and locked into a rack.
+
+💡 Recognizing this as an active reclamation pattern before `2/4` can fulfill **Sense Danger**.
+
+## Service Control — The Primary Prize
+
+> _The control room is dark except for one service rack glowing on backup power. A palm-sized authorization module sits behind a transparent security panel while the relay outside flashes through the windows every few seconds._
+
+### Relay Access Module
+
+- Stores valid maintenance credentials for the nearby relay.
+- Can authenticate as a service device without exposing the crew's personal identity.
+- Cabinet is sealed by service authorization and a mechanical fallback lock.
+- The module itself is rugged and removable without damaging it once the cabinet is open.
+
+<GameCard type="AssetCard" slug="base_key" />
+
+🏺 **Key** — Treat the recovered Relay Access Module as a **Key** for relay-service systems until its credentials are revoked, quarantined, or replaced.
+
+Possible approaches:
+
+- spoof service authorization,
+- manually defeat the lock,
+- remove the entire rack,
+- cut power and open the mechanical fallback,
+- use an exterior service bus,
+- convince the tender it is performing scheduled maintenance.
+
+🃏 Request an Outcome Card only when the chosen bypass has meaningful risk.
+
+Useful stakes:
+
+- **Success:** recover the module cleanly.
+- **Partial Success:** recover it, but advance **Reclamation Cycle**, leave an access trace, or damage the cabinet/interface.
+- **Fumble:** the current bypass fails and the cabinet enters hard lockdown, or the reclamation system immediately dispatches machinery to retrieve the module once removed.
+
+💡 Defeating the lock after hard lockdown can fulfill **Safecracker**.
+
+### Service Log
+
+🔎 A partial maintenance log records:
+
+- repeated relay calibration work,
+- several automated tender runs with no crew aboard,
+- one unusual relay handshake: `BIOBOUND SUPPORT / NO BEARER PRESENT`,
+- no explanation of what a "bearer" is,
+- the log entry was generated by the relay, not by the tender.
+
+💡 Reconstructing the damaged entry can fulfill **Linguist**.
+
+## Maintenance Bay — Useful Machinery
+
+- One articulated maintenance machine remains powered.
+- Industrial hydraulic system, magnetic feet, heavy manipulator arm.
+- It is still physically capable despite corrupted task logic.
+- The machine treats detached tools, batteries, and service modules as property to return to assigned storage.
+
+### Industrial Power Cell
+
+<GameCard type="AssetCard" slug="base_surge" />
+
+🏺 **Surge** — A dense industrial power cell. Consume or trade it for a strong burst of power, or use it as valuable technical salvage.
+
+The power cell is mounted inside the maintenance machine.
+
+Possible approaches:
+
+- shut the machine down and remove it,
+- order the machine to eject its own power cell under a maintenance routine,
+- immobilize the arm and strip it,
+- use the machine to help with another salvage objective,
+- leave the machine intact and take lesser parts instead.
+
+💡 Repurposing the machine to help recover fuel, open a route, or move cargo can fulfill **Tinkerer**.
+
+### If the Machine Becomes Hostile
+
+Treat it as environmental machinery unless a tactical fight becomes useful.
+
+At `3/4`, it may:
+
+- pin a character against a bulkhead,
+- grab carried salvage,
+- block an exit,
+- drag equipment back toward storage.
+
+<GameCard type="EffectCard" slug="stuck" />
+
+- A successful grab can inflict 1 **Stuck**.
+- A crushing or high-speed strike can threaten 1 **Injury**.
+
+<GameCard type="EffectCard" slug="injury" />
+
+The player may evade, disable, trap, deceive, dismantle, or destroy it.
+
+## Fuel Reserve / Cargo Bay — The Greedy Choice
+
+The aft bay contains one intact emergency propellant cylinder in a crash cradle.
+
+- Worth **2 Fuel** if extracted intact.
+- Heavier and more awkward than it first appears.
+- Cradle release is partially mechanical and partially tied to reclamation control.
+- The bay has a damaged exterior cargo hatch that can be used for direct extraction.
+- At high **Reclamation Cycle**, cargo clamps begin locking down everything in the bay.
+
+### Fuel Extraction
+
+The player can:
+
+- release the cradle normally,
+- bypass or cut the restraint system,
+- use the maintenance machine as a lifting rig,
+- depressurize the bay and pull the cylinder through the exterior hatch,
+- detach the entire cradle,
+- abandon the fuel and leave with smaller salvage.
+
+🃏 Default stakes when the method is risky:
+
+- **Success:** recover the cylinder intact; gain **2 Fuel**.
+- **Partial Success:** recover it, but choose meaningful delay, damaged equipment, a leaking transfer connection, or immediate escalation.
+
+<GameCard type="EffectCard" slug="complication" />
+
+- **Fumble:** the current method fails and the cylinder becomes dangerous: cradle jam, slow leak, loose cylinder, collapsing route, or direct intervention by reclamation machinery.
+
+💡 A Fumble here should create a problem the player must actively solve. Do not make it merely "try again."
+
+### Minor Materials
+
+If the crew searches the remaining cargo racks or strips nonessential machinery:
+
+<GameCard type="AssetCard" slug="base_resources" />
+
+🏺 **Resources** — Gain a small cache of repair stock or spare parts if time and carrying capacity allow.
+
+💡 Keep this secondary. The major decision should be whether the player spends time and risk on the fuel after securing the relay module.
+
+## 📅 Reclamation Escalation
+
+### `1/4` — The Ship Notices
+
+> _A magnetic clamp snaps shut on a loose service tool. Then another. Somewhere deeper in the tender, an old motor begins to turn._
+
+- Sensors activate compartment by compartment.
+- Removed equipment is flagged as misplaced property.
+- No direct threat yet.
+
+### `2/4` — Property Recovery
+
+> _A service arm unfolds from the ceiling and reaches past you—not for you, but for the equipment in your hands._
+
+- Doors begin sealing behind stripped compartments.
+- Loose Assets left unattended may be reclaimed.
+- Clever players can deliberately feed the system decoy salvage or use its movement to open routes.
+
+### `3/4` — Unauthorized Occupant
+
+> _The calm maintenance chime changes pitch. The next arm does not reach for the tool. It reaches for your wrist._
+
+- The system now classifies living intruders as obstacles to safe reclamation.
+- Use turn-based play if several threats or moving objectives are active.
+- Machinery pressures rather than merely attacks: pin, separate, disarm, block exits, drag cargo away.
+
+### `4/4` — Emergency Seal
+
+> _The tender shudders against the relay structure. Cargo doors unlock to vacuum while internal clamps slam shut around anything still attached to the deck._
+
+The crew has time for one final meaningful objective before extraction becomes dangerous.
+
+Possible final goals:
+
+- escape with carried salvage,
+- secure the fuel,
+- recover a trapped Asset or ally,
+- release the player ship's docking clamp,
+- disable the reclamation network,
+- intentionally tear the tender free and use the separation to escape.
+
+🃏 **Harsh default stakes for staying:**
+
+- **Success:** complete the final objective and escape.
+- **Partial Success:** escape with the objective, but lose another uncarried reward or take a persistent ship/equipment consequence.
+- **Fumble:** escape under violent conditions; abandon all unsecured salvage and suffer meaningful Injury, equipment loss, or ship damage.
+
+<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
+
+💡 This is a good place for a Catastrophe to change the whole scene: the tender tears loose, a corridor depressurizes, the player ship is yanked sideways, or the fuel cylinder becomes a free-floating hazard. Let prior successes stand, but make the escape genuinely costly.
+
+## Optional Twist — Someone Else Wants the Tender
+
+Use only if the encounter needs another layer or the player has neutralized the reclamation system very efficiently.
+
+📅 **Trigger:** after the crew secures at least two major prizes with **Reclamation Cycle** still at `1/4` or lower.
+
+A distant salvage beacon appears on sensors: another independent ship is approaching the tender.
+
+- They have not yet claimed it.
+- They can be negotiated with, raced, deceived, or ignored.
+- They may prefer the fuel, the maintenance machine, or the relay module depending on what the player already took.
+- Do not force combat. The purpose is to create a new tradeoff, not invalidate careful play.
+
+💡 If an established recurring trader or scavenger fits the campaign, reuse them here instead of inventing a disposable rival.
+
+## ⚖️ Resolution
+
+- **Relay Access Module recovered:** gain **Key** representing valid relay-service credentials.
+- **Fuel cylinder recovered:** gain **2 Fuel**.
+- **Industrial Power Cell recovered:** gain **Surge** or equivalent valuable technical salvage.
+- **Minor parts recovered:** gain **Resources** if the crew spent time stripping them.
+- **Service log reconstructed:** retain the unexplained `BIOBOUND SUPPORT / NO BEARER PRESENT` clue.
+- **Reclamation system repurposed:** the crew may retain one temporary practical advantage for approaching the nearby relay, such as a clean service handshake, repaired docking clamp, or one-use maintenance assistance.
+
+### What This Encounter Changes
+
+- The crew can now approach the nearby relay with legitimate service hardware rather than only their own ship identity.
+- If they took multiple rewards, the tender is visibly more damaged and stripped when they leave.
+- If they triggered a hard reclamation response, the player ship or equipment may carry a persistent **Complication** into the relay encounter.
+- The meaning of `BIOBOUND SUPPORT` remains unresolved.
+
+💡 End once the crew escapes the tender or deliberately abandons further salvage. The nearby navigation relay should become the next meaningful decision, not an automatic continuation of the same scene.

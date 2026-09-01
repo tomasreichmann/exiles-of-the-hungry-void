@@ -1,0 +1,385 @@
+---
+title: "The Last Controller"
+prompt: "Explore the abandoned KH-17 habitat, rescue its final living resident, and choose what to recover before the station’s failing emergency grid goes dark."
+size: M
+duration: "30–40 minutes"
+objective: "Reach the weak life sign in Module C and decide what else is worth saving from KH-17."
+pressure: "Only three parts of the abandoned habitat still have power, and the emergency grid is failing fast enough that rescue, salvage, and investigation compete for time."
+structure: "Nonlinear rescue-and-salvage encounter with three competing objectives, a declining power Counter, an open-ended medical extraction, and an optional Imperial mystery reveal."
+imageUri: "../assets/scenes/kh_17_abandoned_habitat.png"
+---
+
+# The Last Controller
+
+💡 Explore the abandoned KH-17 habitat, rescue its final living resident, and choose what to recover before the station’s failing emergency grid goes dark.
+
+## 💡 Storyteller Overview
+
+- **Habitat:** KH-17, a small civilian orbital settlement whose population dwindled from 312 before a final evacuation roughly eighteen days ago.
+- **Last resident:** **Mara Venn**, a traffic-control specialist left behind in Module C because her bulky recovery pod could not fit the last evacuation shuttle.
+- **Condition:** Mara is alive, lucid in short bursts, severely weakened, and dependent on a jury-rigged recovery pod.
+- **Three powered islands:** Module C life support, a docked maintenance skiff, and the old traffic-control archive.
+- **Pressure:** the habitat’s emergency grid is failing. The crew can rescue Mara, salvage useful equipment, investigate the evacuation, or spend resources restoring power—but they should not be able to do everything for free.
+- **Important choice:** the maintenance skiff’s reserve can be kept as **1 Fuel** or burned through its generator to restore station power. It cannot do both.
+- **Evacuation truth:** KH-17 was not destroyed in a single disaster. Traffic dried up, ships disappeared, Imperial support stopped, and the remaining population eventually evacuated.
+- **Hidden transmission:** traffic control intercepted an Imperial Execution Authority message stating that bearers are converging deeper in the Void and that “the door requires living keys.”
+- **Deeper prize:** a damaged encrypted packet can be physically removed from the archive. It contains fragments concerning `KEY VIABILITY / THRESHOLD CONDITION`.
+- **Future NPC:** if rescued, Mara can become a recurring navigation, communications, and transponder specialist. Do not decide that she joins permanently; give the players and Mara room to establish that relationship later.
+- **No fixed solution:** the pod can be moved with station machinery, the maintenance skiff, exterior EVA transfer, partial disassembly, improvised rigging, or another plausible method.
+
+## Stunt Suggestions
+
+<GameCard type="StuntCard" slug="tinkerer" />
+
+- **Tinkerer** — Repurpose the maintenance skiff, cargo tram, recovery pod, or station machinery to solve the rescue.
+
+<GameCard type="StuntCard" slug="survivor" />
+
+- **Survivor** — Cross a depressurized or unstable exterior section without consequences.
+
+<GameCard type="StuntCard" slug="safecracker" />
+
+- **Safecracker** — Defeat the skiff locker, archive security cabinet, or a power-dead mechanical lock.
+
+<GameCard type="StuntCard" slug="linguist" />
+
+- **Linguist** — Recover a useful clue from the corrupted traffic-control archive or Imperial transmission.
+
+💡 In solo play, offer at least two of these opportunities. A player can gain at most one offered Stunt during this scene.
+
+## Introduction
+
+![Cinematic digital painting, 3:2 wide exterior — an abandoned civilian orbital habitat made from several aging cylindrical modules and connecting trusses, most windows dark, one module glowing weakly with emergency amber light, a small maintenance skiff still attached beneath the station, loose insulation and abandoned cargo drifting nearby, a rugged player spacecraft approaching cautiously, cold blue-black space with a dim distant star, realistic grounded far-future industrial design, moderate detail density, no readable text, no logos.](../assets/scenes/kh_17_abandoned_habitat.png)
+
+> _KH-17 is supposed to be empty. Most of it is._
+>
+> _Three weak power signatures remain: one habitat module, one maintenance skiff, and the traffic-control core. Your life scan catches something else—a single human heartbeat, slow and irregular, inside Module C._
+
+- No active distress transmission.
+- Official population register: `0`.
+- One weak living human is present.
+- Atmosphere survives in several connected modules; other sections are open to vacuum.
+- The docked maintenance skiff appears more intact than the habitat around it.
+
+🎭 **Do you go straight for the life sign, inspect the skiff, restore station power, or learn what happened here first?**
+
+## **Emergency Power**
+
+<GameCard type="CounterCard" slug="energy" title="Emergency Power" />
+
+🃏 Place **Emergency Power** face up at `3/4`.
+
+Reduce it by 1:
+
+- after each substantial powered objective,
+- after a consequential delay,
+- on a risky failure when strain on the grid is an appropriate consequence.
+
+Do not reduce it for routine movement, short conversation, or simple observation.
+
+The crew can raise it by restoring or sacrificing another power source when the fiction supports it.
+
+| Power | Habitat state |
+| --- | --- |
+| `3/4` | Module C, skiff berth, and traffic archive remain powered. |
+| `2/4` | Lights dim; doors and cargo rails respond slowly; nonessential heat shuts down. |
+| `1/4` | Module C pod switches partly to internal reserve; the archive warns of imminent shutdown. |
+| `0/4` | Habitat blackout. Attitude control fails, the station begins a slow tumble, and powered objectives become manual or EVA problems. The crew has time for one final risky objective before safe undocking becomes difficult. |
+
+💡 This Counter is a choice generator, not a punishment timer. If the crew invests effort or sacrifices useful salvage to restore power, reward it.
+
+## Three Immediate Objectives
+
+The crew can approach these in any order.
+
+1. **Module C:** rescue the living resident.
+2. **Maintenance Skiff:** recover equipment, Fuel, or use it to support the rescue.
+3. **Traffic Control:** learn why KH-17 was abandoned and what Imperial traffic passed through before the evacuation.
+
+Completing one may make another easier or harder.
+
+## Module C — The Last Resident
+
+![Cinematic digital painting, 3:2 interior — a dark abandoned orbital habitat module under weak amber emergency lights, a gaunt but conscious woman inside a bulky jury-rigged medical recovery pod with IV lines and thermal blankets, empty bunks and abandoned personal items around her, condensation on metal walls, portable power cables running across the floor, realistic grounded science-fiction digital painting, restrained detail density, tense but humane mood, no readable text, no logos.](../assets/locations/kh_17_module_c.png)
+
+> _Module C smells of stale air, antiseptic, and overheated wiring. A recovery pod has been wedged between two bunks and connected to the wall with cables that were never meant to reach this far._
+>
+> _The woman inside opens her eyes. “If you’re salvage, take whatever you want after you get this thing off the station.”_
+
+### Mara Venn
+
+- **Role:** former KH-17 traffic controller.
+- **Condition:** severely weakened; short conversations are possible, exertion is not.
+- **Voice:** controlled, practical, professionally precise even when exhausted.
+- **Immediate want:** get herself and the pod somewhere with stable life support.
+- **Useful knowledge:** station layout, traffic systems, transponders, docking protocol, and the evacuation.
+- **What she does not know:** she has no special knowledge of the player character’s powers, hidden abilities, Outcome cards, or private history unless told.
+
+### The Recovery Pod
+
+- Keeps Mara stable but is bulky and awkward.
+- Too large for the small passenger shuttle used in the evacuation.
+- Fits KH-17’s service corridors and cargo access, but several powered doors and one cargo rail lie between Module C and a compatible ship berth.
+- Disconnecting it carelessly threatens Mara’s condition.
+- Its internal reserve is limited.
+
+Possible rescue approaches:
+
+- restore the cargo tram and roll the pod to a service berth,
+- use the maintenance skiff as a tug or transfer platform,
+- reroute station power to keep doors and the pod alive,
+- partially disassemble the pod without interrupting life support,
+- move Mara into another medical setup,
+- cut an exterior access path and perform an EVA transfer,
+- improvise another method.
+
+### Risky Pod Transfer
+
+Only request an Outcome Card when the chosen method genuinely threatens Mara, the pod, or the crew.
+
+A useful default:
+
+- **Success:** Mara and the pod reach safety cleanly.
+- **Partial Success:** rescue succeeds; choose extra power drain, damaged equipment, a pod **Complication**, or physical harm to the rescuer.
+
+<GameCard type="EffectCard" slug="complication" /> <GameCard type="EffectCard" slug="injury" />
+
+- **Fumble:** the current method fails or becomes immediately dangerous. The pod may lose stabilization, a powered door may trap it, the cargo rail may jam, or a rescuer may take 1 **Injury**. Do not simply ask for the same action again.
+
+### At **Emergency Power** `1/4`
+
+> _The pod changes tone. Its wall feed dies, then comes back weaker. Mara looks toward the indicator rather than at you._
+>
+> _“That was the station supply. Next one is mine.”_
+
+- The pod is now relying partly on internal reserve.
+- Further delay should feel dangerous even if no card is played.
+
+### At `0/4` with Mara Still Aboard
+
+The pod survives on its own battery long enough for **one immediate rescue attempt**.
+
+- Do not kill Mara automatically.
+- State the danger clearly.
+- A failed final rescue may force the crew to abandon other objectives, damage equipment, or perform an emergency transfer under worse conditions.
+
+## Maintenance Skiff — Time or Treasure
+
+The skiff is an ugly, practical maintenance craft bolted to the habitat’s underside.
+
+- Pressure hull intact.
+- Short-range thrusters functional.
+- One emergency propellant reserve.
+- One maintenance EVA suit.
+- Compact tool roll and pressure tester.
+- Compatible docking-release actuator in the service spares.
+- Several lockers contain repair stock.
+
+### Emergency Propellant Reserve
+
+The skiff’s reserve creates a deliberate choice.
+
+- **Keep it:** gain **1 Fuel** when transferred to the player ship.
+- **Burn it through the skiff generator:** raise **Emergency Power** by 2, up to `4/4`.
+- Once used for one purpose, it is unavailable for the other.
+
+💡 Tell the players this tradeoff once they understand the skiff’s condition. Do not hide the mechanical choice behind technical jargon.
+
+### Maintenance EVA Suit
+
+<GameCard type="AssetCard" slug="base_light_armor" modifierSlug="base_insulating" />
+
+🏺 **Insulating Light Armor** — Recover a maintenance EVA suit suitable for vacuum work and hazardous cold.
+
+### Maintenance Tool Roll
+
+<GameCard type="AssetCard" slug="base_tools" />
+
+🏺 **Tools** — Recover a compact maintenance tool roll and pressure tester.
+
+### Emergency Hull Patch Kit
+
+<GameCard type="AssetCard" slug="base_resources" modifierSlug="base_insulating" />
+
+🏺 **Insulating Resources** — Recover pressure patches, sealant, and emergency hull-repair stock.
+
+### Repair Stock
+
+- If the crew spends time stripping lockers and service racks, gain **1 Material**.
+- The docking actuator can repair a compatible damaged docking or release system later, or be traded as useful technical salvage.
+- Do not require an Outcome Card for ordinary removal while the skiff remains powered and safe.
+
+### Using the Skiff for Rescue
+
+💡 Repurposing the skiff as a pod tug, external transfer platform, improvised generator, or cargo mover can fulfill **Tinkerer**.
+
+If the skiff is used outside while KH-17 begins tumbling, state clear collision or tether stakes before requesting a card.
+
+## Traffic Control — What Happened to KH-17?
+
+> _The traffic-control room is preserved better than the living quarters. Hundreds of dead route indicators cover one wall. A single console still holds the final eighteen days of local traffic._
+
+- KH-17 once supported **312 residents**.
+- Traffic gradually declined.
+- Several expected ships never arrived.
+- Imperial logistics and support traffic stopped.
+- The habitat evacuated roughly eighteen days ago.
+- The official register was closed at `0 residents` even though Mara remained behind.
+- Mara’s recovery pod was logged as **non-transferable medical equipment**, not as a missing passenger.
+
+🔎 None of this proves a single dramatic attack. The station died by abandonment.
+
+### The Imperial Transmission
+
+A protected traffic buffer contains an intercepted message from the Imperial Execution Authority.
+
+Recovering it may require decoding, archive reconstruction, or physical removal of the storage module.
+
+A successful reconstruction reveals:
+
+- `KHEPRI-NULL GATEWAY: OPERATIONAL`
+- `ATTRITION WITHIN ACCEPTABLE PARAMETERS`
+- `BEARERS CONTINUE CONVERGING`
+- `RECOVERY OF FAILED BEARERS: NOT REQUIRED`
+- `DESTINATION INTEGRITY: CONFIRMED`
+- `DO NOT INTERFERE WITH VECTOR CONDITIONING`
+- `ORIGIN: DEEP NETWORK NODE`
+- `AUTHORITY: EXECUTIONER PRIME`
+- `THE DOOR REQUIRES LIVING KEYS`
+
+💡 Do not explain these lines for the players. Let them interpret what “bearers,” “vector conditioning,” and “living keys” might mean.
+
+💡 Recovering this clue through text analysis can fulfill **Linguist**.
+
+### Deeper Archive — The Encrypted Packet
+
+A separate damaged packet was cached locally rather than transmitted onward.
+
+<GameCard type="AssetCard" slug="base_document" modifierSlug="base_hidden" />
+
+🏺 **Hidden Document** — Recover the encrypted Deep Network packet for later analysis.
+
+Visible metadata:
+
+- `KEY VIABILITY / THRESHOLD CONDITION`
+
+Only fragments survive without further work:
+
+- `...viable keys must arrive living...`
+
+💡 Do not require the packet to be decrypted here. Taking it preserves a future investigation thread.
+
+### Archive Risk
+
+Routine copying of public traffic logs is safe.
+
+Request an Outcome Card only if the crew:
+
+- breaks protected archive security,
+- forces access after power drops,
+- reconstructs badly corrupted data under time pressure,
+- removes the storage unit while systems are live.
+
+Useful stakes:
+
+- **Success:** recover the intended data cleanly.
+- **Partial Success:** recover it, but reduce **Emergency Power**, corrupt a secondary archive, or leave a trace in the station system.
+- **Fumble:** the desired packet survives, but another useful part of the archive is corrupted or the habitat drops to its next power threshold. A Fumble should close or damage something rather than merely invite a retry.
+
+💡 Defeating a dead mechanical archive lock after power loss can fulfill **Safecracker**.
+
+## 📅 Emergency Power Escalation
+
+### `2/4` — The Habitat Gets Colder
+
+> _The ventilation fans slow. Lights vanish module by module until only the service route ahead remains illuminated._
+
+- Cargo doors respond slowly.
+- Exterior frost forms around failed thermal loops.
+- Powered solutions remain available, but delays become obvious.
+
+### `1/4` — Choose What Stays Alive
+
+> _Traffic control, the skiff berth, and Module C all request emergency priority at once. The station no longer has enough power to satisfy all three._
+
+The crew can manually prioritize one powered area until the next drain:
+
+- **Module C:** protect Mara’s pod.
+- **Skiff berth:** keep the skiff and cargo equipment active.
+- **Traffic archive:** preserve protected data access.
+
+Other areas remain accessible but may require manual, EVA, or improvised solutions.
+
+🎭 **What do you keep powered?**
+
+### `0/4` — Blackout and Drift
+
+> _Everything stops at once. The lights die. A few seconds later, the stars outside begin to move as KH-17 loses attitude control._
+
+- Habitat doors become manual.
+- Archive access requires physical methods.
+- The skiff can still operate if already powered independently.
+- Module C relies on pod reserve if Mara remains aboard.
+- Docking geometry worsens as the habitat begins a slow tumble.
+
+The crew has time for **one final significant objective** before leaving becomes a serious challenge.
+
+🃏 If they remain, state stakes based on the objective:
+
+- **Success:** finish it and reach the ship safely.
+- **Partial Success:** finish it, but choose abandoned secondary salvage, damaged gear, or a persistent docking/ship **Complication**.
+- **Fumble:** escape becomes violent; lose unsecured salvage and suffer 1 **Injury**, damaged equipment, or ship damage.
+
+<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
+
+💡 A Catastrophe here should be severe: pod damage, separation during EVA, the skiff tearing loose, a damaged docking assembly, or the encrypted archive being partially destroyed. Preserve successes already achieved.
+
+## Mara After Rescue
+
+Once Mara is somewhere with stable power, the immediate rescue pressure ends for her.
+
+She can provide:
+
+- local station access codes,
+- traffic-control expertise,
+- an explanation of the evacuation,
+- help reading transponder and route records,
+- a grounded NPC perspective on what the crew has discovered.
+
+Do not immediately turn her into a fully capable adventuring companion. She needs recovery.
+
+A useful first conversation prompt:
+
+> _Mara watches KH-17 through the ship window._
+>
+> _“I spent eighteen days assuming the next ship would come back for me. Was coming here deliberate, or did you just get unlucky?”_
+
+🎭 **What do you tell her?**
+
+💡 This is a good moment to let the player establish motive or backstory without the Storyteller speaking for the protagonist.
+
+## ⚖️ Resolution
+
+- **Mara rescued:** Mara Venn survives and becomes a recurring contact or potential crew member; her future relationship is established through play.
+- **Recovery pod retained:** the crew may keep the bulky medical pod as useful ship medical equipment if they successfully transfer it.
+
+<GameCard type="AssetCard" slug="base_healing" modifierSlug="base_permanent" />
+
+- **Permanent Healing** — If the recovery pod is retained, it provides a persistent medical facility for appropriate downtime treatment.
+- **Skiff reserve kept:** gain **1 Fuel**.
+- **Skiff reserve spent on power:** gain no Fuel from it; restore the station grid as described.
+- **Repair stock recovered:** gain **1 Material**.
+- **EVA equipment recovered:** retain **Insulating Light Armor**.
+- **Maintenance equipment recovered:** retain **Tools** and **Insulating Resources**.
+- **Imperial transmission recovered:** learn that the bearer routes converge and that “the door requires living keys.”
+- **Encrypted packet recovered:** retain the **Hidden Document** for later analysis.
+- **Power reaches `0/4`:** KH-17 is left tumbling and fully dark unless the crew deliberately spends additional resources to stabilize it.
+
+### Continuing Threads
+
+- Mara knows traffic, transponders, navigation bureaucracy, and how local ships disappeared before KH-17 emptied.
+- The Imperial transmission introduces **Executioner Prime**, **Deep Network Node**, and **living keys** without explaining them.
+- The encrypted packet can later reveal more about Threshold viability.
+- If the crew left valuable salvage behind, KH-17 remains a possible return location—but future salvagers may reach it first.
+
+💡 End once Mara’s fate is settled and the crew decides whether to leave, spend resources stabilizing KH-17, or make one final salvage attempt.
