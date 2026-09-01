@@ -1,4 +1,4 @@
-# Exiles of the Hungry Void — Campaign Resume
+﻿# Exiles of the Hungry Void — Campaign Resume
 
 > Continuation handoff for resuming the Mighty Decks solo campaign in a fresh chat.
 >
@@ -452,13 +452,13 @@ Initial ship state was Fuel 3/6, Integrity 5/6, Materials 1/6.
 
 The Mark pulled toward a specific direction in the Hungry Void. Meaningful delay or deviation caused supernatural cold.
 
-## Last Stop Exchange — Marl Vey and Kellan
+## Last Stop Exchange — Carl Day and Kellan
 
-Scratt encountered **Marl Vey**, an elderly predatory trader operating Last Stop Exchange.
+Scratt encountered **Carl Day**, an elderly predatory trader operating Last Stop Exchange.
 
-Marl secretly possessed a Spin Drive.
+Carl secretly possessed a Spin Drive.
 
-Scratt's Blood Sense detected a bundled patron alive and unnaturally cold. Marl offered the local system chart if Scratt removed the patron from the station.
+Scratt's Blood Sense detected a bundled patron alive and unnaturally cold. Carl offered the local system chart if Scratt removed the patron from the station.
 
 The patron was **Kellan Ryse**, missing his right arm at the elbow, with an Exile Brand / Void freezing. Kellan explained:
 
@@ -468,9 +468,9 @@ The patron was **Kellan Ryse**, missing his right arm at the elbow, with an Exil
 
 Scratt took Kellan aboard and treated him humanely. Kellan died from terminal freezing. Scratt later respectfully handled his remains.
 
-Marl honored the deal and provided the current system star chart.
+Carl honored the deal and provided the current system star chart.
 
-**Recurring-character opportunity:** Marl is a traveling trader with a Spin Drive and can plausibly reappear farther along Scratt's route. He is ideal as a recurring morally dubious merchant/contact rather than a one-scene NPC.
+**Recurring-character opportunity:** Carl is a traveling trader with a Spin Drive and can plausibly reappear farther along Scratt's route. He is ideal as a recurring morally dubious merchant/contact rather than a one-scene NPC.
 
 ## Hearthlight wreck
 
@@ -517,7 +517,7 @@ Scratt attempted restricted access with the Relay Access Module; the credentials
 
 ## Grey Wake tow
 
-No local accessible Spin Drive was available except Marl's hidden one at Last Stop Exchange.
+No local accessible Spin Drive was available except Carl's hidden one at Last Stop Exchange.
 
 Scratt broadcast an offer and contracted independent tug **Grey Wake** for a single Spin tow, paying the Salvaged Valuables.
 
@@ -928,7 +928,7 @@ Give the phenomenon increasingly recognizable behavior and eventually a face, ag
 
 Current crew and primary recurring companion. See full section above.
 
-## Marl Vey
+## Carl Day
 
 Elderly predatory trader from Last Stop Exchange.
 
@@ -938,7 +938,7 @@ Elderly predatory trader from Last Stop Exchange.
 - Previously hired Scratt to remove Kellan from the station in return for a system chart.
 - Ideal recurring merchant who can “conveniently” appear farther along the route because he travels.
 
-Do not make him simply another friendly shopkeeper; preserve the sense that every deal benefits Marl somehow.
+Do not make him simply another friendly shopkeeper; preserve the sense that every deal benefits Carl somehow.
 
 ## Tamsin Korr
 
@@ -1008,7 +1008,7 @@ His history or sabotage work can still matter through old records, contacts, or 
 
 ## Last Stop Exchange
 
-Marl Vey's station. Known hidden Spin capability. Could move / recur.
+Carl Day's station. Known hidden Spin capability. Could move / recur.
 
 ## Patchwork Yard
 

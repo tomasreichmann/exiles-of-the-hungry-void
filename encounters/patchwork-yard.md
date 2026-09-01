@@ -1,4 +1,4 @@
----
+﻿---
 title: "Patchwork Yard"
 prompt: "Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming."
 size: M
@@ -18,13 +18,33 @@ imageUri: "../assets/scenes/patchwork_yard.png"
 - **Purpose:** Patchwork Yard is a recurring low-tension hub for repairs, upgrades, trade, gossip, crew scenes, and job offers.
 - **Tone:** improvised but competent. Nothing matches, everything works because someone personally made it work.
 - **Recurring NPC:** **Tamsin Korr**, yard broker and practical shipwright, should remain the main face of Patchwork unless the fiction demands otherwise.
-- **Core choice:** players should rarely be able to afford everything at once. Present **2–4 meaningful opportunities** that compete for Materials, salvage, favors, or time.
+- **Core choice:** the crew should rarely be able to afford everything at once. Present **2–4 meaningful opportunities** that compete for Materials, salvage, favors, or time.
 - **No shopping spreadsheet:** exact prices matter only when they create a real choice. Wave away trivial food, drink, small tools, and routine berth fees.
 - **Ship progression:** this is the natural place to offer branching upgrades—combat, trade, exploration/science, protection, rescue, stealth, or mobility.
 - **Crew progression:** equipment, personal spaces, roles, and customized gear can grow here too.
 - **Recurring jobs:** Patchwork should occasionally connect back to established NPCs, old salvage, or campaign threats rather than producing only unrelated errands.
 - **Downtime:** after a dangerous scene, explicitly offer the crew a chance to slow down, recover, repair, customize, eat, argue, celebrate, or talk.
 - **Exit condition:** once the crew has made one or two meaningful choices and has a clear next destination, end the hub scene. Do not exhaustively roleplay every purchase.
+
+## Stunt Suggestions
+
+<GameCard type="StuntCard" slug="tinkerer" />
+
+- **Tinkerer** — Help repurpose a major ship component into an unconventional but functional upgrade.
+
+<GameCard type="StuntCard" slug="weaponMaintenance" />
+
+- **Weapon Maintenance** — Restore a badly damaged weapon or ship armament to reliable working condition.
+
+<GameCard type="StuntCard" slug="academic" />
+
+- **Academic** — Teach a crew member or yard worker a technique that meaningfully helps complete a project.
+
+<GameCard type="StuntCard" slug="powerfulRhetoric" />
+
+- **Powerful Rhetoric** — Negotiate a difficult multi-part deal where both sides genuinely give something up.
+
+💡 In solo play, offer at least two if this visit is substantial enough to award a Stunt. Allow at most one earned Stunt during the scene.
 
 ## Introduction
 
@@ -70,7 +90,7 @@ A Patchwork visit usually works best in four beats:
 3. **What do you want to become?** — upgrades and customization.
 4. **What comes next?** — jobs, rumors, route leads, recurring contacts.
 
-The player can skip any beat.
+The crew can skip any beat.
 
 ## 1. What Broke? — Repairs
 
@@ -94,7 +114,7 @@ Request an Outcome Card only when:
 - the crew attempts to jury-rig beyond safe limits,
 - failure would create a new meaningful consequence.
 
-💡 Patchwork should validate previous damage by making repairs matter, not punish the player with constant maintenance rolls.
+💡 Patchwork should validate previous damage by making repairs matter, not punish the crew with constant maintenance rolls.
 
 ## 2. What Do You Have? — Salvage and Trade
 
@@ -199,7 +219,7 @@ If you want harder long-term ship choices, give the ship **3 Major Upgrade Slots
 
 ## 4. Customization and Buy-In
 
-Important upgrades should invite a player choice beyond numbers.
+Important upgrades should invite a crew choice beyond numbers.
 
 Examples:
 
@@ -251,7 +271,7 @@ Use the existing Asset bases where possible.
 
 ### Interesting Equipment Principle
 
-Offer equipment that changes what the player can attempt.
+Offer equipment that changes what the crew can attempt.
 
 Good examples:
 
@@ -262,7 +282,7 @@ Good examples:
 - emergency shield projector,
 - smart tether for EVA rescue.
 
-Avoid filling the market with six nearly identical guns unless the player specifically wants weapon shopping.
+Avoid filling the market with six nearly identical guns unless the crew specifically wants weapon shopping.
 
 ## Fuel and Materials
 
@@ -335,7 +355,7 @@ Each job should state:
 - **Likely reward:** relationship, favor, unique equipment, or story progress.
 - **Hazard:** depends on the recurring character.
 
-💡 Reuse known people whenever plausible: Marl, Joren/Bren, Quill, Grey Wake’s captain, or another established contact.
+💡 Reuse known people whenever plausible: Carl, Joren/Bren, Quill, Grey Wake’s captain, or another established contact.
 
 ## The Spin Drive Deal
 
@@ -384,7 +404,7 @@ The crew may instead:
 - find another shipyard,
 - hire Spin passage and delay owning a drive.
 
-💡 Telegraph that the favor is a bigger adventure. Let the player decide whether they want to commit now.
+💡 Telegraph that the favor is a bigger adventure. Let the crew decide whether they want to commit now.
 
 ## Low-Tension Crew Scene
 
@@ -406,7 +426,7 @@ Example:
 
 > _“You keep spending everything we earn on keeping the ship moving. What would you buy if survival stopped being the first item on the list?”_
 
-🎭 **How does the player character answer?**
+🎭 **How does the exile answer?**
 
 💡 Do not answer for the protagonist.
 
@@ -417,7 +437,7 @@ If Mara is aboard:
 - she gravitates toward navigation hardware, comms parts, and practical food,
 - she can spot bad transponder work,
 - she dislikes wasting scarce Materials on flashy equipment,
-- she should still defer the final ship direction to the player.
+- she should still defer the final ship direction to the crew.
 
 Do not make every line dry banter. Let her sometimes be curious, cautious, amused, or sincerely enthusiastic about something.
 
@@ -468,28 +488,6 @@ Consequences:
 
 💡 Keep this fiction-first; no reputation Counter is required unless the campaign wants one.
 
-## Stunt Opportunities
-
-Patchwork is usually Low Tension, so Stunt opportunities should require meaningful interaction rather than routine shopping.
-
-<GameCard type="StuntCard" slug="tinkerer" />
-
-- **Tinkerer** — Help repurpose a major ship component into an unconventional but functional upgrade.
-
-<GameCard type="StuntCard" slug="weaponMaintenance" />
-
-- **Weapon Maintenance** — Restore a badly damaged weapon or ship armament to reliable working condition.
-
-<GameCard type="StuntCard" slug="academic" />
-
-- **Academic** — Teach a crew member or yard worker a technique that meaningfully helps complete a project.
-
-<GameCard type="StuntCard" slug="powerfulRhetoric" />
-
-- **Powerful Rhetoric** — Negotiate a difficult multi-part deal where both sides genuinely give something up.
-
-💡 In solo play, offer at least two if this visit is substantial enough to award a Stunt. Allow at most one earned Stunt during the scene.
-
 ## Fumbles in a Hub Scene
 
 Not every Patchwork action needs a card.
@@ -521,7 +519,7 @@ A known vessel docks.
 
 Possible arrivals:
 
-- Marl’s station tender or courier,
+- Carl’s station tender or courier,
 - _Far Horizon_,
 - Grey Wake,
 - Quill’s contracted courier,
@@ -543,7 +541,7 @@ Example:
 - long-range sensor emitter,
 - turret targeting spine.
 
-The player must choose which project gets the part now.
+The crew must choose which project gets the part now.
 
 The other may return later at a higher price or after a job.
 
@@ -574,4 +572,4 @@ Once the major business is complete:
 
 🎭 **Where does the crew go, and do they slow down before leaving or press on immediately?**
 
-💡 End the scene here unless the player deliberately wants more Patchwork roleplay.
+💡 End the scene here unless the crew deliberately wants more Patchwork roleplay.

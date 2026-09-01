@@ -6,7 +6,7 @@ duration: "20–30 minutes"
 objective: "Recover useful supplies or answers from Hearthlight and leave safely."
 pressure: "The wreck still has valuable emergency reserves, but its automated evacuation protocol becomes more aggressive the longer a living person remains aboard."
 structure: "Open salvage-and-investigation encounter with a rising evacuation countdown, several competing objectives, and a non-hostile system that becomes physically dangerous while trying to save the crew."
-imageUri: "../assets/scenes/the_last_passenger.png"
+imageUri: "../assets/scenes/the-last-passenger.png"
 ---
 
 # The Last Passenger
@@ -21,7 +21,7 @@ imageUri: "../assets/scenes/the_last_passenger.png"
 - **Pressure:** every substantial investigation or salvage objective gives the rescue protocol more time to escalate unless the crew freezes, deceives, or disables it.
 - **Best salvage:** an intact emergency propulsion reserve worth **2 Fuel** sits in Engineering, but its cradle is behind the same safety network controlling evacuation.
 - **Mystery thread:** the final navigation buffer contains a brief impossible sensor event: _Hearthlight_ detected its own distress transmission approximately eleven seconds before it actually transmitted it. This is unexplained here; preserve it as foreshadowing.
-- **Agency:** players can leave immediately, salvage quickly, investigate the discrepancy, trick the rescue system, disable it, repurpose it, use exterior access, or invent another approach. Do not require them to follow the ship's intended evacuation route.
+- **Agency:** the crew can leave immediately, salvage quickly, investigate the discrepancy, trick the rescue system, disable it, repurpose it, use exterior access, or invent another approach. Do not require them to follow the ship's intended evacuation route.
 
 ## Stunt Suggestions
 
@@ -41,11 +41,11 @@ imageUri: "../assets/scenes/the_last_passenger.png"
 
 - **Linguist** — Reconstruct the corrupted navigation buffer and identify the impossible timestamp.
 
-💡 In solo play, offer at least two of these opportunities and remember that the player can gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities and remember that an exile can gain at most one offered Stunt during this scene.
 
 ## Introduction
 
-![Cinematic digital painting, 3:2 wide shot — a small battered civilian transport drifting powerless in the shadow of a cratered moon, one docking light blinking weakly along a scarred hull, a repeating emergency beacon implied by a pulsing antenna, several escape-pod sockets standing empty, cold blue starlight with dim amber emergency lamps, lonely salvage-rescue mood, weathered grounded far-future industrial design, no readable text, no logos.](../assets/scenes/the_last_passenger.png)
+![Cinematic digital painting, 3:2 wide shot — a small battered civilian transport drifting powerless in the shadow of a cratered moon, one docking light blinking weakly along a scarred hull, a repeating emergency beacon implied by a pulsing antenna, several escape-pod sockets standing empty, cold blue starlight with dim amber emergency lamps, lonely salvage-rescue mood, weathered grounded far-future industrial design, no readable text, no logos.](../assets/scenes/the-last-passenger.png)
 
 > _A civilian transport drifts in the moon's shadow, scarred but largely intact. Its distress beacon updates every few seconds. Your sensors find no living body aboard, yet the ship insists one occupant still requires evacuation._
 
@@ -81,7 +81,7 @@ imageUri: "../assets/scenes/the_last_passenger.png"
 ### Boarding Options
 
 - **Docking lock:** fastest access; the wreck is slowly tumbling but the collar still answers.
-- **EVA/exterior access:** slower but avoids committing the player ship to the damaged collar.
+- **EVA/exterior access:** slower but avoids committing the crew ship to the damaged collar.
 - **Remote inspection:** drones, sensors, cameras, or transmitted diagnostics can reveal basic layout and power state before anyone boards.
 
 🃏 Request an Outcome Card only if the chosen boarding method is genuinely risky.
@@ -93,7 +93,7 @@ imageUri: "../assets/scenes/the_last_passenger.png"
 
 <GameCard type="EffectCard" slug="complication" />
 
-- **Fumble:** access is still possible, but the wreck's motion damages the docking setup or throws the character hard enough for 1 **Injury**; alternatively attach a persistent **Complication** to the player ship if that better fits the approach.
+- **Fumble:** access is still possible, but the wreck's motion damages the docking setup or throws an exile hard enough for 1 **Injury**; alternatively attach a persistent **Complication** to the crew ship if that better fits the approach.
 
 <GameCard type="EffectCard" slug="injury" />
 
@@ -114,7 +114,7 @@ imageUri: "../assets/scenes/the_last_passenger.png"
 
 ## Stage 2 — Competing Objectives
 
-The player does not have time to do everything safely unless they neutralize the protocol. Present the following as simultaneous opportunities, not a required order.
+The crew does not have time to do everything safely unless they neutralize the protocol. Present the following as simultaneous opportunities, not a required order.
 
 ### Bridge — What Happened?
 
@@ -263,7 +263,7 @@ Possible results of a successful plan:
 - **Deceive it:** system believes the ship is empty; Counter returns to `0/4`.
 - **Reprogram it:** maintenance systems assist with one salvage objective before shutting down.
 - **Cut power:** protocol ends, but lighting, atmosphere, and powered release systems also fail.
-- **Follow it:** ride the emergency pod out and recover the player ship afterward if the fiction allows.
+- **Follow it:** ride the emergency pod out and recover the crew ship afterward if the fiction allows.
 
 A Fumble while attacking the protocol should create a serious escalation: advance directly to the next threshold, seal a useful route, vent a section, or damage a tool/interface being used.
 

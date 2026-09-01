@@ -21,8 +21,8 @@ imageUri: "../assets/scenes/damaged_relay.png"
 - **Pressure:** the relay has lost reliable attitude control. Structural failures and debris impacts become more likely the longer the crew remains.
 - **Choice:** the easiest way to recover the emergency fuel is to use the drone’s intact hydraulic pump—but removing it may make the drone harder to restore unless the crew repairs or replaces it.
 - **Open solutions:** salvage by hand, restore power, use EVA, use the drone, cut into lockers, stabilize the relay, or leave with only the safest rewards.
-- **Future hook:** debris outside includes one sealed security container whose internal systems are still active. Do not force the players to investigate it here; it can become a separate encounter.
-- **Customization:** if the drone is restored, explicitly invite the player to name it, paint it, define its voice/chimes, and decide what sort of work it is optimized for.
+- **Future hook:** debris outside includes one sealed security container whose internal systems are still active. Do not force the crew to investigate it here; it can become a separate encounter.
+- **Customization:** if the drone is restored, explicitly invite the crew to name it, paint it, define its voice/chimes, and decide what sort of work it is optimized for.
 - **No mandatory combat:** this is a technical/environmental encounter. Danger comes from machinery, vacuum, debris, and greedy choices.
 
 ## Stunt Suggestions
@@ -43,7 +43,7 @@ imageUri: "../assets/scenes/damaged_relay.png"
 
 - **Inventor** — Build a new attachment or workaround that gives the drone a capability it was never designed for.
 
-💡 In solo play, offer at least two of these opportunities. A player may gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
 
 ## Introduction
 
@@ -108,7 +108,7 @@ A sealed maintenance locker contains:
 
 <GameCard type="AssetCard" slug="base_resources" />
 
-🏺 **Resources** — Gain a small emergency repair cache if the player takes the patches and sealant.
+🏺 **Resources** — Gain a small emergency repair cache if the crew takes the patches and sealant.
 
 The lock is mechanical with dead electronic control.
 
@@ -192,7 +192,7 @@ Possible specializations:
 - **EVA:** magnetic exterior work and hull inspection,
 - **Scout:** cameras, sensors, remote inspection.
 
-💡 Do not make one specialization mandatory. The player can define another sensible role.
+💡 Do not make one specialization mandatory. The crew can define another sensible role.
 
 ### Repairing the Drone
 
@@ -204,7 +204,7 @@ Useful stakes:
 
 - **Success:** drone restored to reliable service.
 - **Partial Success:** restored, but choose one temporary limitation, reduced battery life, noisy movement, or need for a later proper casing repair.
-- **Fumble:** rebuild is incomplete and one important component becomes unavailable until replaced; the drone is not destroyed unless the player knowingly risks that.
+- **Fumble:** rebuild is incomplete and one important component becomes unavailable until replaced; the drone is not destroyed unless the crew knowingly risks that.
 
 💡 Restoring or meaningfully repurposing it can fulfill **Tinkerer**.
 
@@ -276,7 +276,7 @@ Possible fiction:
 
 ## Exterior Debris Field
 
-At **Relay Stability 2/4** or whenever the player goes outside:
+At **Relay Stability 2/4** or whenever an exile goes outside:
 
 > _The relay has started to rotate. Every few seconds the same field of debris sweeps past the hull at a slightly different angle._
 
@@ -302,7 +302,7 @@ The crew may:
 
 ### Risky Maneuvering
 
-If the player ship actively sweeps through debris while the drone collects salvage:
+If the crew ship actively sweeps through debris while the drone collects salvage:
 
 - **Success:** recover useful salvage safely.
 - **Partial Success:** choose **1 Material** worth of salvage with minor ship scraping, or less salvage with no ship damage.
@@ -318,7 +318,7 @@ Examples:
 - drone arm damaged
 - tether reel lost
 
-💡 This is a good moment to force an actual priority rather than randomly choosing the player’s valued Asset for them.
+💡 This is a good moment to force an actual priority rather than randomly choosing the crew’s valued Asset for them.
 
 ## The Security Container
 
@@ -334,7 +334,7 @@ A drone or magnetic retrieval system can bring it aboard.
 
 ### Important
 
-Do **not** require the players to open it in this encounter.
+Do **not** require the crew to open it in this encounter.
 
 If recovered intact:
 
@@ -403,11 +403,11 @@ Good package:
 
 - current action still resolves,
 - −2 **Relay Stability**,
-- player or exposed crew takes 1 **Injury**,
+- an exposed exile takes 1 **Injury**,
 - one route closes,
 - one piece of equipment or the ship takes a persistent **Complication**.
 
-If the drone has already been successfully repaired, avoid casually destroying it as Catastrophe bookkeeping. Threaten it in a way that gives the player a meaningful choice or possibility of rescue.
+If the drone has already been successfully repaired, avoid casually destroying it as Catastrophe bookkeeping. Threaten it in a way that gives the crew a meaningful choice or possibility of rescue.
 
 ## Optional Low-Tension Beat — First Boot
 
@@ -417,7 +417,7 @@ If the drone is repaired and the crew has a safe moment before departure:
 >
 > _It waits._
 
-The player may establish:
+The crew may establish:
 
 - name,
 - preferred designation,

@@ -22,7 +22,7 @@ imageUri: "../assets/scenes/on_vector.png"
 - **Immediate obstacle:** the public route continues beyond ordinary local travel range; the crew needs either a Spin Drive, a tow, or another way to cross.
 - **Hidden revelation:** the relay does not create the supernatural cold affecting branded exiles. It only tracks, updates, and conditions their routes.
 - **Pressure:** deeper access increases **Relay Security**, eventually quarantining service credentials, sealing the shielded archive, and transmitting an incident report.
-- **Agency:** players can stay in public systems, spoof credentials, physically enter the shielded subsystem, disconnect the relay from its network, bribe or recruit passing traffic, search for a local Spin-capable vessel, or leave with partial information.
+- **Agency:** the crew can stay in public systems, spoof credentials, physically enter the shielded subsystem, disconnect the relay from its network, bribe or recruit passing traffic, search for a local Spin-capable vessel, or leave with partial information.
 - **Recurring thread:** the hidden archive contains evidence that someone else physically interfered with this same network recently, causing a brief desynchronization.
 - **Do not force the mystery:** the crew can leave with only navigation data. The bearer-network discovery is optional but highly valuable.
 
@@ -44,7 +44,7 @@ imageUri: "../assets/scenes/on_vector.png"
 
 - **Sense Danger** — Recognize a quarantine, trap, or automated security response before it closes off access or escape.
 
-💡 In solo play, offer at least two of these. The player may gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these. An exile may gain at most one offered Stunt during this scene.
 
 ## Introduction
 
@@ -104,7 +104,7 @@ Do not advance it for routine public queries.
 
 The route beyond this system requires **Spin-capable transit**.
 
-If the player ship lacks a Spin Drive:
+If the crew ship lacks a Spin Drive:
 
 - the relay cannot solve that problem by itself,
 - passing ships may provide tow or transport,
@@ -213,9 +213,9 @@ Reveal only what the crew actually searches for.
 - routes converge deeper in the Hungry Void,
 - a living bearer may appear in the archive without their name ever being manually entered here.
 
-If a branded player character is present, the relay may contain an active entry corresponding to them.
+If a branded exile is present, the relay may contain an active entry corresponding to them.
 
-💡 Do not decide how the player feels about seeing it.
+💡 Do not decide how that exile feels about seeing it.
 
 ### 2. Thermal Response
 
@@ -268,7 +268,7 @@ This is the first evidence that the bearer network can be disrupted locally, eve
 
 - The archive can now only be accessed physically.
 - Docking clamps begin cycling toward automatic release.
-- If the player ship is attached, this can become a persistent ship **Complication** on a bad outcome.
+- If the crew ship is attached, this can become a persistent ship **Complication** on a bad outcome.
 
 <GameCard type="EffectCard" slug="complication" />
 

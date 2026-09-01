@@ -25,6 +25,7 @@ The setting is a fictional grimdark far-future universe inspired by gothic milit
 - The target audience is adults. Mature themes are allowed, but they should be purposeful, dramatic, and tied to character choices rather than gratuitous.
 - Maintain the project's tone: desperate, strange, dangerous, and darkly adventurous, with room for loyalty, competence, and hard-won trust.
 - Before adding a setting term that resembles a known Warhammer 40K term, create a distinct original name and define it in the glossary.
+- Keep NPC names easy to distinguish at the table. Before introducing a new named NPC, check `docs/glossary.md`; their first-name initial must not duplicate an existing named NPC’s initial. Rename the new NPC before drafting if it would collide.
 
 ## Adventure Design Direction
 

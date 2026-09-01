@@ -1,4 +1,4 @@
----
+﻿---
 title: "Sable Junction"
 prompt: "Get legitimate papers, decent food, useful work, and better information at one of the Hungry Void’s busiest independent stations—then decide how much trouble you are willing to invite back aboard."
 size: L
@@ -17,16 +17,28 @@ imageUri: "../assets/scenes/sable_junction.png"
 
 - **Role in campaign:** Sable Junction is a recurring independent hub. It should feel larger, more civilized, and more culturally alive than a salvage yard.
 - **Tone:** practical frontier station with enough stability for bureaucracy, restaurants, music, religion, commerce, and gossip.
-- **Safety:** this is primarily Low Tension. Do not invent a crisis merely because the players are in one place for a while.
-- **Player agency:** surface 3–5 obvious interests at a time, but let players wander, ask questions, pursue rumors, or ignore everything.
+- **Safety:** this is primarily Low Tension. Do not invent a crisis merely because the crew is in one place for a while.
+- **Crew agency:** surface 3–5 obvious interests at a time, but let the crew wander, ask questions, pursue rumors, or ignore everything.
 - **Registration:** independent station authority can issue legitimate local registry papers for a mixed exile/non-exile crew if the ship passes inspection and no active crime is attached to it.
-- **Jobs:** use broad economics. A **far** job should usually pay enough to justify 1 Fuel of travel. If the player explicitly evaluates jobs by cost, let poor offers be obviously poor.
+- **Jobs:** use broad economics. A **far** job should usually pay enough to justify 1 Fuel of travel. If the crew explicitly evaluates jobs by cost, let poor offers be obviously poor.
 - **Recurring NPC:** **Veyra Quill**, information broker. She should remain distinct from merchants, mechanics, and bureaucrats.
 - **Occult thread:** **The Red Thread** sells ritual curios, biological reagents, strange devotional objects, and occasionally blood-compatible medical stock. It is a lead, not an automatic Hemomancer reveal.
 - **Culture:** the shrine, music bar, food stalls, grocery market, clothing, and station habits should make Sable feel inhabited.
 - **Black-box recovery:** optional nearby job that can become a self-contained M-size sub-encounter without leaving station comm range for long.
 - **Crew-neutral writing:** do not assume Mara or any specific companion is present. Mention where a navigator, engineer, drone, or companion could help, but never rely on one named crew member.
 - **Exit:** end once the crew has handled the business they care about and chooses the next destination.
+
+## Stunt Suggestions
+
+<GameCard type="StuntCard" slug="historian" />
+
+- **Historian** — Identify the origin of one frontier rite and uncover a useful connection to an older migration or exile tradition.
+
+<GameCard type="StuntCard" slug="genusLoci" />
+
+- **Genus Loci** — Connect with a memorial object or shrine and glimpse a hidden truth about someone who passed through Sable.
+
+💡 In solo play, if Stunt opportunities are used here, offer both and allow at most one earned Stunt.
 
 ## Introduction
 
@@ -72,7 +84,7 @@ The clerk needs:
 - basic safety inspection,
 - no active station-local crime attached to the vessel.
 
-Do not make the player prove moral purity.
+Do not make the crew prove moral purity.
 
 ### Routine Registration
 
@@ -98,7 +110,7 @@ Request an Outcome Card only if:
 - ownership is genuinely disputed,
 - the crew hides important evidence,
 - the ship carries something that would fail inspection,
-- the player wants unusually fast approval.
+- the crew wants unusually fast approval.
 
 Useful stakes:
 
@@ -116,7 +128,7 @@ Useful stakes:
 
 The job concourse is a mix of official listings, handwritten offers, private contractor terminals, and people loudly pretending not to recruit smugglers.
 
-When players ask for work, offer **2–4 jobs**.
+When the crew asks for work, offer **2–4 jobs**.
 
 Each job should clearly state:
 
@@ -169,7 +181,7 @@ This is the strongest optional local job and has its own section below.
 - **Hazard:** everyone is armed but officially cooperative.
 - **Type:** negotiation / social puzzle.
 
-💡 If a **Far** job costs 1 Fuel and pays less than that plus meaningful profit, make that obvious. The player should be allowed to reject bad economics without penalty.
+💡 If a **Far** job costs 1 Fuel and pays less than that plus meaningful profit, make that obvious. The crew should be allowed to reject bad economics without penalty.
 
 ---
 
@@ -189,11 +201,11 @@ Opening offer:
 
 **2 Fuel + 1 Material**
 
-If the anomaly is clearly more dangerous than advertised, or the player negotiates from a strong position, Orris can go to:
+If the anomaly is clearly more dangerous than advertised, or the crew negotiates from a strong position, Orris can go to:
 
 **2 Fuel + 2 Materials**
 
-💡 Do not make the player spend 1 Fuel on a job whose best realistic reward is only 1 Fuel unless there is another compelling reward.
+💡 Do not make the crew spend 1 Fuel on a job whose best realistic reward is only 1 Fuel unless there is another compelling reward.
 
 ## Recovery Site
 
@@ -287,7 +299,7 @@ Orris can also provide a small local reputation benefit or future recovery lead.
 
 Quill’s office is deliberately quiet.
 
-![Realistic digital painting, 3:2 interior — compact information brokerage office inside an industrial space station, privacy glass, old physical data cartridges, restrained terminal lighting, cluttered desk, a composed older information broker seated behind it, realistic grounded far-future style, lower detail density, no readable text.](../assets/locations/quill_and_vector.png)
+![Realistic digital painting, 3:2 interior — compact information brokerage office inside an industrial space station, privacy glass, old physical data cartridges, restrained terminal lighting, cluttered desk, a composed older information broker seated behind it, realistic grounded far-future style, lower detail density, no readable text.](../assets/scenes/quill_and_vector.png)
 
 ## Veyra Quill
 
@@ -315,7 +327,7 @@ She values less:
 
 ### Vetting Quill
 
-Players may ask around before trusting her.
+The crew may ask around before trusting her.
 
 Local consensus:
 
@@ -345,7 +357,7 @@ This is a major trade, not a standard price list.
 
 ### Privacy Terms
 
-The player can negotiate:
+The crew can negotiate:
 
 - anonymous sourcing,
 - no vessel name,
@@ -400,7 +412,7 @@ It sells things that are:
 - superstitious,
 - or simply too strange for ordinary pharmacies.
 
-![Realistic digital painting, 3:2 interior — dim independent curio and ritual-supply shop aboard a frontier space station, shelves of sealed medical ampoules, preserved organic specimens, ritual cords, metal charms, old surgical glass, candles and practical lamps, grounded sci-fi occult atmosphere, lower detail density, no readable text.](../assets/locations/the_red_thread.png)
+![Realistic digital painting, 3:2 interior — dim independent curio and ritual-supply shop aboard a frontier space station, shelves of sealed medical ampoules, preserved organic specimens, ritual cords, metal charms, old surgical glass, candles and practical lamps, grounded sci-fi occult atmosphere, lower detail density, no readable text.](../assets/scenes/the_red_thread.png)
 
 ### Stock Examples
 
@@ -426,7 +438,7 @@ A useful baseline:
 
 This is intentionally poor value for someone who can source blood another way, but reasonable for sterile medical stock in the deep frontier.
 
-Do not assume the player buys it.
+Do not assume the crew buys it.
 
 ### Asking About Hemomancy
 
@@ -442,7 +454,7 @@ Avoid immediately introducing another full Hemomancer unless the campaign needs 
 
 ### Curio Reward
 
-If the player investigates carefully, they may find:
+If the crew investigates carefully, they may find:
 
 <GameCard type="AssetCard" slug="base_tools" modifierSlug="base_hidden" />
 
@@ -492,15 +504,7 @@ A discreet investigator may notice:
 
 These are **hints**, not proof of a local Hemomancer cell.
 
-<GameCard type="StuntCard" slug="historian" />
-
-- **Historian** opportunity — identify the origin of one frontier rite and uncover a useful connection to an older migration or exile tradition.
-
-<GameCard type="StuntCard" slug="genusLoci" />
-
-- **Genus Loci** opportunity — connect with a memorial object or shrine and glimpse a hidden truth about someone who passed through Sable.
-
-💡 In solo play, if Stunt opportunities are used here, offer at least two and allow at most one earned Stunt.
+💡 The available Stunt opportunities are listed above. Use them only when the crew fulfills the stated requirement through meaningful interaction.
 
 ---
 
@@ -508,7 +512,7 @@ These are **hints**, not proof of a local Hemomancer cell.
 
 Blue Static is loud enough to hear before the door opens.
 
-![Realistic digital painting, 3:2 interior — lively industrial space-station music bar with small stage, improvised electronic instruments, crowded tables of spacers, warm amber practical lights, cool blue stage glow, worn metal walls softened by fabric and posters with no readable text, realistic digital painting, lower detail density.](../assets/locations/blue_static.png)
+![Realistic digital painting, 3:2 interior — lively industrial space-station music bar with small stage, improvised electronic instruments, crowded tables of spacers, warm amber practical lights, cool blue stage glow, worn metal walls softened by fabric and posters with no readable text, realistic digital painting, lower detail density.](../assets/scenes/blue_static.png)
 
 The bar offers:
 
@@ -554,7 +558,7 @@ This is a strong place for:
 - asking how the character unwinds,
 - deciding whether to press on or stay one more drink / song.
 
-🎭 **What kind of night does the player character actually want here?**
+🎭 **What kind of night does an exile actually want here?**
 
 Do not decide whether they drink alcohol, dance, gamble, or socialize.
 
@@ -640,7 +644,7 @@ Use 1–2 rumors per visit.
 
 Examples:
 
-- Marl Vey’s station has somehow been seen much farther inward than it should be.
+- Carl Day’s station has somehow been seen much farther inward than it should be.
 - Grey Wake recently towed a ship whose timestamps made no sense.
 - Patchwork Yard is paying well for specialist Spin components.
 - Carillon Relay occasionally broadcasts despite being officially dead.
@@ -648,13 +652,13 @@ Examples:
 - an old exile route passes through the Pale Crossing.
 - a ship arrived with its cargo clocks eleven seconds ahead.
 
-💡 Mix true, distorted, and misleading rumors. Let players investigate before committing.
+💡 Mix true, distorted, and misleading rumors. Let the crew investigate before committing.
 
 ---
 
 # 10. Optional Crew / Personal Project Time
 
-A Sable visit can support one meaningful downtime action per player if they remain for several hours.
+A Sable visit can support one meaningful downtime action per exile if they remain for several hours.
 
 Options:
 
@@ -819,4 +823,4 @@ A substantial Sable visit may grant:
 - recurring relationship with Quill, Orris Dane, or other locals
 - improved ship stores / household customization
 
-💡 Sable should feel like a place worth returning to, not a checklist the player must clear in one visit.
+💡 Sable should feel like a place worth returning to, not a checklist the crew must clear in one visit.

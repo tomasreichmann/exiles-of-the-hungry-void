@@ -1,4 +1,4 @@
----
+﻿---
 title: "Spin Cycle"
 prompt: "Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home."
 size: M
@@ -6,7 +6,7 @@ duration: "25–40 minutes"
 objective: "Refresh the crew, customize the ship, and use the laundry wait for one meaningful personal or technical project."
 pressure: "There is no immediate danger; the only pressure is that the mobile laundromat finishes its service cycle and departs with the next convoy."
 structure: "Comedic low-tension downtime encounter with ship customization, second-hand fashion, minor utility work, recurring NPC cameos, personal project time, and optional character conversations."
-imageUri: "../assets/scenes/spin_cycle_laundromat.png"
+imageUri: "../assets/scenes/laundry_day.png"
 ---
 
 # Spin Cycle
@@ -20,16 +20,36 @@ imageUri: "../assets/scenes/spin_cycle_laundromat.png"
 - **Extras:** second-hand clothes, repainting supplies, wall coverings, compact furniture, storage solutions, soft furnishings, barber service, nail-care robot, and minor utility fittings.
 - **Tone:** funny, warm, practical, and slightly absurd. This is a place where people who routinely survive decompression argue seriously about throw pillows.
 - **No hidden crisis:** the encounter works best if nothing attacks. Let safety itself feel unusual.
-- **Downtime timer:** the laundry takes long enough for each player to complete **one meaningful downtime action** while waiting.
+- **Downtime timer:** the laundry takes long enough for each exile to complete **one meaningful downtime action** while waiting.
 - **Customization:** offer several cheap ship-interior changes with small narrow benefits or purely narrative value.
-- **Recurring cast:** reuse established NPCs who plausibly travel the same route. A good default is **Grey Wake’s captain** plus **Joren Vale and Bren** from _Far Horizon_.
+- **Recurring cast:** reuse only NPCs already established in this campaign. Grey Wake’s captain, Joren Vale, and Bren are useful options if the crew has met them; otherwise, use unnamed regulars rather than inventing a history.
 - **Relationship play:** give each recurring NPC one thing that changed since the last meeting.
-- **Character prompts:** ask specific questions that let the player define backstory, taste, habits, or future plans. Never answer for the protagonist.
-- **Exit:** once the laundry is done, one customization is chosen, and the player completes one downtime action or conversation, end the scene unless they want to linger.
+- **Character prompts:** ask specific questions that let the exiles define backstory, taste, habits, or future plans. Never answer for them.
+- **Exit:** once the laundry is done, one customization is chosen, and the crew completes one downtime action or conversation, end the scene unless they want to linger.
+
+## Stunt Suggestions
+
+<GameCard type="StuntCard" slug="tinkerer" />
+
+- **Tinkerer** — Build a useful ship fixture or modify a device for a new purpose using second-hand parts.
+
+<GameCard type="StuntCard" slug="academic" />
+
+- **Academic** — Teach a companion something useful while working together on a project.
+
+<GameCard type="StuntCard" slug="weaponMaintenance" />
+
+- **Weapon Maintenance** — Properly restore a damaged weapon or combat tool during downtime.
+
+<GameCard type="StuntCard" slug="historian" />
+
+- **Historian** — Recognize the origin or significance of an unusual piece of second-hand clothing, ship decoration, or salvaged furniture and uncover a useful story attached to it.
+
+💡 In solo play, offer at least two opportunities if this visit is substantial enough to award a Stunt. Allow at most one earned Stunt during the scene. Buying a jacket alone is not enough to earn Historian.
 
 ## Introduction
 
-![Realistic digital painting, 3:2 interior — a cheerful improvised laundromat built inside a traveling space barge, rows of industrial front-loading washers, drying racks for pressure suits, patched couches, second-hand clothing rails, paint cans, folding furniture, colorful fabric panels, a small barber chair, a compact manicure robot, several rough spacers waiting with laundry baskets, warm amber light and restrained blue utility lighting, lower detail density, clean lived-in far-future style, no readable text, no logos.](../assets/scenes/spin_cycle_laundromat.png)
+![Realistic digital painting, 3:2 interior — a cheerful improvised laundromat built inside a traveling space barge, rows of industrial front-loading washers, drying racks for pressure suits, patched couches, second-hand clothing rails, paint cans, folding furniture, colorful fabric panels, a small barber chair, a compact manicure robot, several rough spacers waiting with laundry baskets, warm amber light and restrained blue utility lighting, lower detail density, clean lived-in far-future style, no readable text, no logos.](../assets/scenes/laundry_day.png)
 
 > _The ship ahead is broadcasting three things on an open civilian channel: laundry, upholstery cleaning, and “absolutely no biological hazard surcharge unless it moves.”_
 >
@@ -82,7 +102,7 @@ Examples:
 - scarves, gloves, belts, hats,
 - one sequined vacuum-rated cape that nobody admits donating.
 
-💡 Do not choose clothes for the player character. Ask what catches their eye.
+💡 Do not choose clothes for an exile. Ask what catches their eye.
 
 ### Ship Utility Corner
 
@@ -159,7 +179,7 @@ It also offers several colors with names like:
 - Safety Orange,
 - Unlicensed Gold.
 
-💡 This is flavor unless a player deliberately turns it into something useful.
+💡 This is flavor unless an exile deliberately turns it into something useful.
 
 ## **Laundry Cycle**
 
@@ -177,20 +197,20 @@ Advance it by 1 after each substantial downtime activity or social beat.
 | `3/4` | Folding and final sterilization; finish one last small task. |
 | `4/4` | Laundry complete. Spin Cycle prepares to join the next convoy. |
 
-💡 Do not treat this as danger. It simply gives the scene shape and tells the player how much relaxed time remains.
+💡 Do not treat this as danger. It simply gives the scene shape and tells the crew how much relaxed time remains.
 
 ## Recurring Faces
 
 Use whichever established NPCs fit campaign continuity. Two is usually enough.
 
-### Grey Wake Captain
+### Grey Wake Captain — If Previously Met
 
-The tug crew is here because towing ships apparently creates astonishing quantities of filthy workwear.
+If Grey Wake has appeared before, its tug crew is here because towing ships apparently creates astonishing quantities of filthy workwear.
 
 What changed:
 
 - Grey Wake has completed several deeper runs since the last meeting.
-- The captain now recognizes the player ship immediately.
+- The captain recognizes the crew ship immediately.
 - They have heard more stories about navigation behaving strangely farther inward.
 
 Their laundry consists almost entirely of identical dark utility overalls.
@@ -201,12 +221,12 @@ Possible conversation:
 
 - deeper route rumors,
 - whether owning a Spin Drive feels different from hiring one,
-- what kind of ship the player is turning theirs into,
+- what kind of ship the crew is turning theirs into,
 - whether the crew plans to keep going deeper indefinitely.
 
-### Joren Vale and Bren
+### Joren Vale and Bren — If Previously Met
 
-_Far Horizon_ is docked at another clamp.
+If Joren and Bren have appeared before, _Far Horizon_ is docked at another clamp.
 
 Bren is mobile again, though still recovering.
 
@@ -296,7 +316,7 @@ No mechanical bonus is required.
 
 💡 This is valuable because later threats to the ship now threaten something personal.
 
-🎭 **What does the player add to their own bunk that they would actually miss if the ship were lost?**
+🎭 **What does each exile add to their bunk that they would actually miss if the ship were lost?**
 
 ### Option E — Paint and Insignia
 
@@ -308,14 +328,14 @@ Possible targets:
 - simple hull stripe,
 - crew emblem,
 - colored doors for important rooms,
-- R1’s casing,
+- a companion drone’s casing,
 - warning marks that are mostly jokes.
 
 No mechanical benefit by default.
 
 🎭 **What symbol, color, or motif becomes associated with the ship?**
 
-### Option F — R1’s Corner
+### Option F — Companion Drone’s Corner
 
 If a companion drone is aboard:
 
@@ -327,7 +347,7 @@ If a companion drone is aboard:
 
 No bonus is necessary, though it can justify easier routine maintenance.
 
-💡 Ask the player whether the drone is allowed to personalize it somehow.
+💡 Ask the crew whether the drone is allowed to personalize it somehow.
 
 ## Second-Hand Fashion
 
@@ -347,7 +367,7 @@ Examples:
 - jewelry or accessory,
 - something completely unsuitable but irresistible.
 
-A companion NPC should choose for themselves, not ask the player to dress them unless that relationship supports it.
+A companion NPC should choose for themselves, not ask the crew to dress them unless that relationship supports it.
 
 ### Mara — If Present
 
@@ -370,7 +390,7 @@ A better beat:
 >
 > _“I’m asking for an opinion. This is not authorization to become unbearable about it.”_
 
-🎭 **Which does the player prefer, if they care?**
+🎭 **Which does the crew prefer, if they care?**
 
 ## Barber and Nail Robot
 
@@ -378,7 +398,7 @@ The grooming station exists to create small character decisions.
 
 Ask, do not assume:
 
-🎭 **Does the player character want a haircut, shave, beard trim, nail cleanup, polish, or absolutely nothing involving the robot with six scissors?**
+🎭 **Does any exile want a haircut, shave, beard trim, nail cleanup, polish, or absolutely nothing involving the robot with six scissors?**
 
 Possible comedic moments:
 
@@ -392,7 +412,7 @@ No Outcome Card is needed unless someone deliberately requests something risky o
 
 ## One Meaningful Downtime Action
 
-While the machines run, each player can complete **one meaningful personal project**.
+While the machines run, each exile can complete **one meaningful personal project**.
 
 Possible categories:
 
@@ -413,7 +433,7 @@ Examples:
 - analyze the Encrypted Deep Network Packet,
 - repair equipment,
 - modify a weapon,
-- maintain R1,
+- maintain a companion drone,
 - organize navigation data.
 
 If the task is routine and the crew has what they need, it can simply advance.
@@ -423,7 +443,7 @@ For a substantial long-term project, a useful result is:
 <GameCard type="CounterCard" slug="construction" title="Personal Project" />
 
 - add **+1 progress** automatically for a focused downtime session,
-- or request an Outcome Card only if the player attempts an ambitious breakthrough.
+- or request an Outcome Card only if an exile attempts an ambitious breakthrough.
 
 ### Customize Equipment
 
@@ -446,9 +466,9 @@ This is a full downtime action if the conversation becomes meaningful.
 
 ## Character Conversation Prompts
 
-Use **one** prompt naturally rather than interrogating the player with a list.
+Use **one** prompt naturally rather than interrogating the crew with a list.
 
-### Mara
+### Mara — If Present
 
 Possible questions:
 
@@ -458,15 +478,15 @@ Possible questions:
 
 > _“Do you actually have a plan for after we figure this out?”_
 
-### Grey Wake Captain
+### Grey Wake Captain — If Present
 
 > _“First ship you owned? What was the first thing you changed once nobody else could tell you not to?”_
 
-### Bren
+### Bren — If Present
 
 > _“You fix things like you expect to keep them. You always like that, or is this ship getting special treatment?”_
 
-### Joren
+### Joren — If Present
 
 > _“We met while I was trying to rob you. That’s probably not even the strangest way you’ve met someone, is it?”_
 
@@ -488,29 +508,7 @@ Offer:
 
 No resource accounting is needed.
 
-🎭 **What does the player get while waiting?**
-
-## Stunt Opportunities
-
-This scene does not need to award a Stunt, but if it represents a substantial downtime visit, offer at least two in solo play.
-
-<GameCard type="StuntCard" slug="tinkerer" />
-
-- **Tinkerer** — Build a useful ship fixture or modify a device for a new purpose using second-hand parts.
-
-<GameCard type="StuntCard" slug="academic" />
-
-- **Academic** — Teach a companion something useful while working together on a project.
-
-<GameCard type="StuntCard" slug="weaponMaintenance" />
-
-- **Weapon Maintenance** — Properly restore a damaged weapon or combat tool during downtime.
-
-<GameCard type="StuntCard" slug="historian" />
-
-- **Historian** — Recognize the origin or significance of an unusual piece of second-hand clothing, ship decoration, or salvaged furniture and uncover a useful story attached to it.
-
-💡 Keep the requirements meaningful. Buying a jacket is not enough to earn Historian.
+🎭 **What does the crew get while waiting?**
 
 ## Optional Comedic Event — Laundry Mix-Up
 
@@ -535,7 +533,7 @@ The crew can:
 - discover something embarrassing but harmless,
 - trade it if the actual owner agrees.
 
-Do not turn this into theft unless the player chooses to.
+Do not turn this into theft unless the crew chooses to.
 
 ## Optional Comedic Event — The Barber’s Recommendation
 
@@ -562,7 +560,7 @@ Examples:
 - Grey Wake heard of a close safe stop ahead.
 - Bren recognizes a ship component the crew recovered.
 - Joren knows someone buying unusual salvage.
-- another crew mentions seeing Marl’s mobile station farther inward.
+- another crew mentions seeing Carl’s mobile station farther inward.
 
 The hook should not interrupt the downtime scene.
 
@@ -570,7 +568,7 @@ The hook should not interrupt the downtime scene.
 
 Most actions here should not require Outcome cards.
 
-If the player deliberately attempts risky modification or an ambitious project breakthrough, good Fumble consequences are comedic or practical:
+If the crew deliberately attempts risky modification or an ambitious project breakthrough, good Fumble consequences are comedic or practical:
 
 <GameCard type="EffectCard" slug="complication" />
 
@@ -581,7 +579,7 @@ If the player deliberately attempts risky modification or an ambitious project b
 - awkward conversation creates temporary tension,
 - barber cuts something much shorter than intended.
 
-Do not inflict serious Injury unless the player intentionally does something dangerous.
+Do not inflict serious Injury unless an exile intentionally does something dangerous.
 
 ## ⚖️ Resolution
 
@@ -591,7 +589,7 @@ Possible outcomes:
 
 - laundry and bedding are finally clean,
 - EVA gear and ordinary clothing are repaired,
-- player or crew gets a new look,
+- an exile or the crew gets a new look,
 - ship gains one personalized interior improvement,
 - R1 or another persistent Asset gets a customized space,
 - one personal project advances,
@@ -609,4 +607,4 @@ The Spin Cycle barge begins preparing for its convoy.
 
 🎭 **What is the one change aboard the ship that everyone notices first when they get back?**
 
-💡 End there. The next high-tension encounter should feel sharper because the players were allowed to live normally for a few hours.
+💡 End there. The next high-tension encounter should feel sharper because the exiles were allowed to live normally for a few hours.

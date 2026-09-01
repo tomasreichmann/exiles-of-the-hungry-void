@@ -1,4 +1,4 @@
-# Exiles of the Hungry Void — Adventure Flow
+﻿# Exiles of the Hungry Void — Adventure Flow
 
 ## Overview
 
@@ -111,7 +111,7 @@ DEEPER FRONTIER
   |       |
   |       +--> Dead Man's Cargo
   |
-  |-- Marl's Very Convenient Emergency
+  |-- Carl's Very Convenient Emergency
   |
   |-- Sable Junction
           |
@@ -140,7 +140,7 @@ FAIL-FORWARD ENCOUNTERS — INSERT WHEN TRIGGERED
 
 **Role:** campaign introduction and first navigation hub.
 
-The crew begins with an obsolete / purged navigation archive and only one nearby commercial signal. At Last Stop Exchange they meet **Marl Vey**, learn that the Exile Brand hides a deeper problem, and can acquire the current system chart.
+The crew begins with an obsolete / purged navigation archive and only one nearby commercial signal. At Last Stop Exchange they meet **Carl Day**, learn that the Exile Brand hides a deeper problem, and can acquire the current system chart.
 
 The chart should open the adventure rather than point to one mandatory next encounter.
 
@@ -232,7 +232,7 @@ It should help fund later decisions rather than be required.
 ### Connects to
 - **Wayfarer Nine**
 - **On Vector**
-- **Last Stop Exchange**, if the crew wants to return to Marl
+- **Last Stop Exchange**, if the crew wants to return to Carl
 
 ### Travel
 Normally **Close** from Last Stop Exchange.
@@ -300,7 +300,7 @@ Do not turn this into another mandatory 30-minute encounter unless desired.
 Allow a short transition such as:
 
 - purchasing passage / tow from an independent vessel,
-- contacting Marl through his beacon,
+- contacting Carl through his beacon,
 - paying with valuables,
 - owing a future favor,
 - bargaining with a passing ship.
@@ -530,8 +530,8 @@ Large independent station with legal registration, repairs, jobs, food, markets,
 
 **Risk:** low physical danger; information and valuable cargo may attract attention.
 
-### **Unusual distress / Marl's beacon — Far, 1 Fuel**
-Marl Vey's mobile station is broadcasting a very inconvenient emergency.
+### **Unusual distress / Carl's beacon — Far, 1 Fuel**
+Carl Day's mobile station is broadcasting a very inconvenient emergency.
 
 **Promises:** major ship upgrade and a recurring contact.
 
@@ -541,7 +541,7 @@ Players should immediately understand the difference:
 
 - **Relay:** salvage and utility.
 - **Sable:** information and civilization.
-- **Marl:** danger and a powerful upgrade.
+- **Carl:** danger and a powerful upgrade.
 
 ---
 
@@ -613,7 +613,7 @@ without making the entire chain mandatory.
 
 ---
 
-# 13. Marl's Very Convenient Emergency — Floating Optional Combat
+# 13. Carl's Very Convenient Emergency — Floating Optional Combat
 
 This encounter should **not** have one fixed position.
 
@@ -634,7 +634,7 @@ Normally **Far, 1 Fuel** if responding requires a meaningful diversion.
 Tell players this before they commit.
 
 ### What players know
-- Marl is under attack,
+- Carl is under attack,
 - the signal is genuine enough to identify his station,
 - responding means a detour,
 - he is offering something valuable for help.
@@ -649,7 +649,7 @@ A major ship-specialization upgrade:
 This is exactly the kind of reward that justifies spending Fuel on an optional detour.
 
 ### If ignored
-Do not destroy Marl automatically.
+Do not destroy Carl automatically.
 
 He can:
 - escape damaged,
@@ -784,7 +784,7 @@ For a Storyteller who wants a strong version of the adventure while still preser
 9. return to **Patchwork Yard** and install Spin Drive
 10. **Eleven Minutes: Khepri-Null**
 11. optional **Spin Cycle / Laundry Day**
-12. choose **The Damaged Relay**, **Sable Junction**, or **Marl's Very Convenient Emergency**
+12. choose **The Damaged Relay**, **Sable Junction**, or **Carl's Very Convenient Emergency**
 13. if Damaged Relay is chosen, optionally play **Dead Man's Cargo**
 14. eventually reach **Sable Junction**
 15. use Quill / jobs / local investigation to establish the next set of deeper routes
@@ -850,7 +850,7 @@ Examples:
 - **Spin Cycle:** recovery + customization.
 - **Damaged Relay:** utility drone + salvage.
 - **Dead Man's Cargo:** unique data + pursuit.
-- **Marl's Emergency:** combat + ship specialization.
+- **Carl's Emergency:** combat + ship specialization.
 - **Sable:** legitimacy + society + information.
 
 Fuel can appear alongside these rewards without becoming their identity.
@@ -886,7 +886,7 @@ Examples:
 - **The Damaged Relay's drone** creates new solutions in later salvage and EVA encounters.
 - **Dead Man's Cargo's Survey Data Core** becomes valuable at Sable.
 - **Sable registration** simplifies future independent docking.
-- **Marl's emergency reward** begins defining the crew's ship specialization.
+- **Carl's emergency reward** begins defining the crew's ship specialization.
 
 The reward for exploration is therefore not “you found another +1 Fuel.”
 

@@ -1,4 +1,4 @@
-Economy Assumptions
+﻿Economy Assumptions
 
 The first-sector shuttle begins with:
 
@@ -77,7 +77,7 @@ Unfavourable: An intentional emergency option, coercive bargain, or fail-forward
 - A lone exile asks for passage and offers useful expertise, but his void mark is freezing everyone onboard.
 - Refugee Fleet representatives ask the crew to break a deadlocked vote between feeding the weakest now and preserving seed stock for later.
 - Pirates demand [resources] for passage with vailed threats if they not pay.
-- Marl Vey offers supplies for delivering a locked case to a nearby contact who immediately claims the case was meant for someone else way further.
+- Carl Day offers supplies for delivering a locked case to a nearby contact who immediately claims the case was meant for someone else way further.
 - The crew picks up a charming hitchhiker, but A Solar Legion patrol offers [resources], if the crew surrenders them as a fugitive exile.
 - An exact duplicate of the crew’s shuttle drifts ahead with full tanks, repaired, and an audio beacon warning them not to dock. It is a trap of an unintelligent illusion creature.
 - Suddenly, every crew member is duplicated with one obvious difference both feeling like the real thing and both begin to die unless one of each copy dies.

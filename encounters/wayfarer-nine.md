@@ -22,7 +22,7 @@ imageUri: "../assets/scenes/wayfarer_nine.png"
 - **Threat:** the tender's damaged reclamation system still believes it is performing an automated salvage cycle. It secures loose cargo, seals compartments, and dispatches maintenance machinery to recover "misplaced equipment."
 - **No villain:** the machinery is dangerous because it is following obsolete orders, not because it hates intruders.
 - **Escalation:** the more systems the crew powers, bypasses, or strips, the more of the reclamation network wakes.
-- **Agency:** players can work quietly, race the system, spoof service credentials, disable machinery, use exterior EVA routes, deliberately sacrifice low-value salvage, or leave early.
+- **Agency:** the crew can work quietly, race the system, spoof service credentials, disable machinery, use exterior EVA routes, deliberately sacrifice low-value salvage, or leave early.
 - **Foreshadowing:** the tender's service log contains one unexplained entry showing that the nearby relay briefly classified the vessel as `BIOBOUND SUPPORT / NO BEARER PRESENT`. Do not explain the term yet.
 
 ## Stunt Suggestions
@@ -43,7 +43,7 @@ imageUri: "../assets/scenes/wayfarer_nine.png"
 
 - **Linguist** — Reconstruct the corrupted service log and identify the unexplained `BIOBOUND SUPPORT` classification.
 
-💡 In solo play, offer at least two of these opportunities. The player may gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
 
 ## Introduction
 
@@ -107,7 +107,7 @@ The tender has four meaningful areas. They can be approached in any order.
 
 <GameCard type="EffectCard" slug="complication" />
 
-- **Fumble:** access remains possible, but the player ship takes a persistent docking or maneuvering **Complication**, or a character crossing externally takes 1 **Injury** from the moving structure.
+- **Fumble:** access remains possible, but the crew ship takes a persistent docking or maneuvering **Complication**, or an exile crossing externally takes 1 **Injury** from the moving structure.
 
 <GameCard type="EffectCard" slug="injury" />
 
@@ -204,7 +204,7 @@ At `3/4`, it may:
 
 <GameCard type="EffectCard" slug="injury" />
 
-The player may evade, disable, trap, deceive, dismantle, or destroy it.
+The crew may evade, disable, trap, deceive, dismantle, or destroy it.
 
 ## Fuel Reserve / Cargo Bay — The Greedy Choice
 
@@ -218,7 +218,7 @@ The aft bay contains one intact emergency propellant cylinder in a crash cradle.
 
 ### Fuel Extraction
 
-The player can:
+The crew can:
 
 - release the cradle normally,
 - bypass or cut the restraint system,
@@ -236,7 +236,7 @@ The player can:
 
 - **Fumble:** the current method fails and the cylinder becomes dangerous: cradle jam, slow leak, loose cylinder, collapsing route, or direct intervention by reclamation machinery.
 
-💡 A Fumble here should create a problem the player must actively solve. Do not make it merely "try again."
+💡 A Fumble here should create a problem the crew must actively solve. Do not make it merely "try again."
 
 ### Minor Materials
 
@@ -246,7 +246,7 @@ If the crew searches the remaining cargo racks or strips nonessential machinery:
 
 🏺 **Resources** — Gain a small cache of repair stock or spare parts if time and carrying capacity allow.
 
-💡 Keep this secondary. The major decision should be whether the player spends time and risk on the fuel after securing the relay module.
+💡 Keep this secondary. The major decision should be whether the crew spends time and risk on the fuel after securing the relay module.
 
 ## 📅 Reclamation Escalation
 
@@ -264,7 +264,7 @@ If the crew searches the remaining cargo racks or strips nonessential machinery:
 
 - Doors begin sealing behind stripped compartments.
 - Loose Assets left unattended may be reclaimed.
-- Clever players can deliberately feed the system decoy salvage or use its movement to open routes.
+- Clever crews can deliberately feed the system decoy salvage or use its movement to open routes.
 
 ### `3/4` — Unauthorized Occupant
 
@@ -285,7 +285,7 @@ Possible final goals:
 - escape with carried salvage,
 - secure the fuel,
 - recover a trapped Asset or ally,
-- release the player ship's docking clamp,
+- release the crew ship’s docking clamp,
 - disable the reclamation network,
 - intentionally tear the tender free and use the separation to escape.
 
@@ -297,11 +297,11 @@ Possible final goals:
 
 <GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
-💡 This is a good place for a Catastrophe to change the whole scene: the tender tears loose, a corridor depressurizes, the player ship is yanked sideways, or the fuel cylinder becomes a free-floating hazard. Let prior successes stand, but make the escape genuinely costly.
+💡 This is a good place for a Catastrophe to change the whole scene: the tender tears loose, a corridor depressurizes, the crew ship is yanked sideways, or the fuel cylinder becomes a free-floating hazard. Let prior successes stand, but make the escape genuinely costly.
 
 ## Optional Twist — Someone Else Wants the Tender
 
-Use only if the encounter needs another layer or the player has neutralized the reclamation system very efficiently.
+Use only if the encounter needs another layer or the crew has neutralized the reclamation system very efficiently.
 
 📅 **Trigger:** after the crew secures at least two major prizes with **Reclamation Cycle** still at `1/4` or lower.
 
@@ -309,7 +309,7 @@ A distant salvage beacon appears on sensors: another independent ship is approac
 
 - They have not yet claimed it.
 - They can be negotiated with, raced, deceived, or ignored.
-- They may prefer the fuel, the maintenance machine, or the relay module depending on what the player already took.
+- They may prefer the fuel, the maintenance machine, or the relay module depending on what the crew already took.
 - Do not force combat. The purpose is to create a new tradeoff, not invalidate careful play.
 
 💡 If an established recurring trader or scavenger fits the campaign, reuse them here instead of inventing a disposable rival.
@@ -327,7 +327,7 @@ A distant salvage beacon appears on sensors: another independent ship is approac
 
 - The crew can now approach the nearby relay with legitimate service hardware rather than only their own ship identity.
 - If they took multiple rewards, the tender is visibly more damaged and stripped when they leave.
-- If they triggered a hard reclamation response, the player ship or equipment may carry a persistent **Complication** into the relay encounter.
+- If they triggered a hard reclamation response, the crew ship or equipment may carry a persistent **Complication** into the relay encounter.
 - The meaning of `BIOBOUND SUPPORT` remains unresolved.
 
 💡 End once the crew escapes the tender or deliberately abandons further salvage. The nearby navigation relay should become the next meaningful decision, not an automatic continuation of the same scene.

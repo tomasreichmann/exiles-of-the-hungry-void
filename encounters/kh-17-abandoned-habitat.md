@@ -24,7 +24,7 @@ imageUri: "../assets/scenes/kh_17_abandoned_habitat.png"
 - **Evacuation truth:** KH-17 was not destroyed in a single disaster. Traffic dried up, ships disappeared, Imperial support stopped, and the remaining population eventually evacuated.
 - **Hidden transmission:** traffic control intercepted an Imperial Execution Authority message stating that bearers are converging deeper in the Void and that “the door requires living keys.”
 - **Deeper prize:** a damaged encrypted packet can be physically removed from the archive. It contains fragments concerning `KEY VIABILITY / THRESHOLD CONDITION`.
-- **Future NPC:** if rescued, Mara can become a recurring navigation, communications, and transponder specialist. Do not decide that she joins permanently; give the players and Mara room to establish that relationship later.
+- **Future NPC:** if rescued, Mara can become a recurring navigation, communications, and transponder specialist. Do not decide that she joins permanently; give the crew and Mara room to establish that relationship later.
 - **No fixed solution:** the pod can be moved with station machinery, the maintenance skiff, exterior EVA transfer, partial disassembly, improvised rigging, or another plausible method.
 
 ## Stunt Suggestions
@@ -45,11 +45,11 @@ imageUri: "../assets/scenes/kh_17_abandoned_habitat.png"
 
 - **Linguist** — Recover a useful clue from the corrupted traffic-control archive or Imperial transmission.
 
-💡 In solo play, offer at least two of these opportunities. A player can gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities. An exile can gain at most one offered Stunt during this scene.
 
 ## Introduction
 
-![Cinematic digital painting, 3:2 wide exterior — an abandoned civilian orbital habitat made from several aging cylindrical modules and connecting trusses, most windows dark, one module glowing weakly with emergency amber light, a small maintenance skiff still attached beneath the station, loose insulation and abandoned cargo drifting nearby, a rugged player spacecraft approaching cautiously, cold blue-black space with a dim distant star, realistic grounded far-future industrial design, moderate detail density, no readable text, no logos.](../assets/scenes/kh_17_abandoned_habitat.png)
+![Cinematic digital painting, 3:2 wide exterior — an abandoned civilian orbital habitat made from several aging cylindrical modules and connecting trusses, most windows dark, one module glowing weakly with emergency amber light, a small maintenance skiff still attached beneath the station, loose insulation and abandoned cargo drifting nearby, a rugged crew spacecraft approaching cautiously, cold blue-black space with a dim distant star, realistic grounded far-future industrial design, moderate detail density, no readable text, no logos.](../assets/scenes/kh_17_abandoned_habitat.png)
 
 > _KH-17 is supposed to be empty. Most of it is._
 >
@@ -100,7 +100,7 @@ Completing one may make another easier or harder.
 
 ## Module C — The Last Resident
 
-![Cinematic digital painting, 3:2 interior — a dark abandoned orbital habitat module under weak amber emergency lights, a gaunt but conscious woman inside a bulky jury-rigged medical recovery pod with IV lines and thermal blankets, empty bunks and abandoned personal items around her, condensation on metal walls, portable power cables running across the floor, realistic grounded science-fiction digital painting, restrained detail density, tense but humane mood, no readable text, no logos.](../assets/locations/kh_17_module_c.png)
+![Cinematic digital painting, 3:2 interior — a dark abandoned orbital habitat module under weak amber emergency lights, a gaunt but conscious woman inside a bulky jury-rigged medical recovery pod with IV lines and thermal blankets, empty bunks and abandoned personal items around her, condensation on metal walls, portable power cables running across the floor, realistic grounded science-fiction digital painting, restrained detail density, tense but humane mood, no readable text, no logos.](../assets/scenes/kh_17_module_c.png)
 
 > _Module C smells of stale air, antiseptic, and overheated wiring. A recovery pod has been wedged between two bunks and connected to the wall with cables that were never meant to reach this far._
 >
@@ -113,7 +113,7 @@ Completing one may make another easier or harder.
 - **Voice:** controlled, practical, professionally precise even when exhausted.
 - **Immediate want:** get herself and the pod somewhere with stable life support.
 - **Useful knowledge:** station layout, traffic systems, transponders, docking protocol, and the evacuation.
-- **What she does not know:** she has no special knowledge of the player character’s powers, hidden abilities, Outcome cards, or private history unless told.
+- **What she does not know:** she has no special knowledge of an exile’s powers, hidden abilities, Outcome Cards, or private history unless told.
 
 ### The Recovery Pod
 
@@ -179,11 +179,11 @@ The skiff is an ugly, practical maintenance craft bolted to the habitat’s unde
 
 The skiff’s reserve creates a deliberate choice.
 
-- **Keep it:** gain **1 Fuel** when transferred to the player ship.
+- **Keep it:** gain **1 Fuel** when transferred to the crew ship.
 - **Burn it through the skiff generator:** raise **Emergency Power** by 2, up to `4/4`.
 - Once used for one purpose, it is unavailable for the other.
 
-💡 Tell the players this tradeoff once they understand the skiff’s condition. Do not hide the mechanical choice behind technical jargon.
+💡 Tell the crew this tradeoff once they understand the skiff’s condition. Do not hide the mechanical choice behind technical jargon.
 
 ### Maintenance EVA Suit
 
@@ -247,7 +247,7 @@ A successful reconstruction reveals:
 - `AUTHORITY: EXECUTIONER PRIME`
 - `THE DOOR REQUIRES LIVING KEYS`
 
-💡 Do not explain these lines for the players. Let them interpret what “bearers,” “vector conditioning,” and “living keys” might mean.
+💡 Do not explain these lines for the crew. Let them interpret what “bearers,” “vector conditioning,” and “living keys” might mean.
 
 💡 Recovering this clue through text analysis can fulfill **Linguist**.
 
@@ -356,7 +356,7 @@ A useful first conversation prompt:
 
 🎭 **What do you tell her?**
 
-💡 This is a good moment to let the player establish motive or backstory without the Storyteller speaking for the protagonist.
+💡 This is a good moment to let an exile establish motive or backstory without the Storyteller speaking for them.
 
 ## ⚖️ Resolution
 

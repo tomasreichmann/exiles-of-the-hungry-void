@@ -1,4 +1,4 @@
-# Glossary
+﻿# Glossary
 
 This glossary is the canonical reference for named terms in **Exiles of the Hungry Void**. Use these spellings, casing, and meanings consistently. When a new named setting, faction, location, character type, technology, resource, or rules term appears for the first time, add it here in the same change.
 
@@ -7,6 +7,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 - Prefer the canonical term listed here over variants found in older reference drafts.
 - Add new terms before or alongside their first use in script text.
 - Keep definitions short and useful for future authors.
+- Keep named NPCs easy to distinguish at the table: a new NPC’s first-name initial must not duplicate an existing named NPC’s initial. Check this glossary before drafting the name.
 - Do not add direct Warhammer 40K terms, protected proper nouns, iconic slogans, or one-to-one lore substitutes.
 - If a term intentionally has an in-world nickname or local variant, list that variant under the canonical entry.
 
@@ -18,7 +19,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Hungry Void               | A dangerous frontier region beyond the retreating Empire, filled with derelicts, lost colonies, strange phenomena, and ancient relics.  | Use instead of generic "the frontier" when referring to the campaign region. |
 | Void                      | The hostile cosmic unknown associated with spatial distortion, disappearances, entities, and psychic or physical corruption.            | Lowercase `void` only for ordinary empty space.                              |
 | Empire                    | Short form for the Solarian Empire when context is clear.                                                                               | Use `Solarian Empire` on first mention in a section.                         |
-| Solarian Empire           | The failing interstellar imperial power that exiled the player characters.                                                              | Original faction term; keep distinct from any external IP.                   |
+| Solarian Empire           | The failing interstellar imperial power that exiled the protagonists.                                                                   | Original faction term; keep distinct from any external IP.                   |
 | Empire space              | Territory controlled or policed by the Solarian Empire.                                                                                 | Existing wording; keep lowercase `space`.                                    |
 | Absolute Sovereign        | The silent or absent ruler figure once central to Solarian Imperial legitimacy.                                                         | Avoid making this a one-to-one stand-in for any copyrighted figure.          |
 | Void phenomena            | Strange effects caused by the Hungry Void, such as frost, gravity anomalies, whispers, hull pressure, sensor ghosts, and space folding. | Useful pressure source for pacing.                                           |
@@ -46,10 +47,18 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Term                  | Definition                                                             | Notes                                         |
 | --------------------- | ---------------------------------------------------------------------- | --------------------------------------------- |
 | Graveyard Bazaar      | A marketplace and temporary safe harbor built from wrecked starships.  | Recurring social hub and respite location.    |
-| Last Stop Exchange    | A mobile independent trade station built from a decommissioned customs checkpoint, with a concealed working Spin Drive. | Marl Vey moves it between systems to find customers or avoid trouble. |
+| Last Stop Exchange    | A mobile independent trade station built from a decommissioned customs checkpoint, with a concealed working Spin Drive. | Carl Day moves it between systems to find customers or avoid trouble. |
 | Rock Bottom           | A smuggler station attacked by Machinist forces in the existing draft. | Use title case.                               |
 | The Penitent's Sorrow | An Imperial prison transport found ruined in a debris field.           | Ship name; italicize in prose when practical. |
 | Cog's Righteous Fury  | A Machinist vessel involved in the siege of Rock Bottom.               | Ship name; italicize in prose when practical. |
+| KH-17                 | An abandoned civilian orbital habitat whose remaining resident was left in a recovery pod. | A rescue, salvage, and Threshold-evidence location. |
+| Khepri-Null Relay     | A degraded deep navigation relay that exposes bearer-network behavior during a rare desynchronization. | Hyphenate `Khepri-Null`; use `Relay` in the full name. |
+| Patchwork Yard        | An independent orbital shipyard, salvage market, and repair hub.       | Tamsin Korr’s base of operations. |
+| Sable Junction        | An independent station that supports trade, jobs, research, and downtime. | Recurring social hub deeper in the Hungry Void. |
+| Spin Cycle            | A traveling laundromat and domestic-utility barge.                     | Low-Tension respite location; italicize as a vessel name when practical. |
+| Hearthlight           | A damaged civilian transport whose rescue system mistakes living boarders for its last passenger. | Ship name; source of an eleven-second anomaly clue. |
+| Peregrine Service 4   | A lost navigation-service cutter containing a Spin Phase Synchronizer and a black-ceramic temporal apparatus. | Ship name; use the numeral `4`. |
+| Wayfarer Nine         | A damaged service tender caught in a relay, with an automated reclamation system. | Ship name; source of relay-access hardware. |
 
 ## Characters and Archetypes
 
@@ -61,9 +70,13 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Noble Empath                    | A playable fallen noble with surface-thought reading, emotional projection, and lingering social status.    | Existing archetype.                                                                |
 | Void-seer                       | A playable character type who can chart Spin Drive routes, fold space locally, and manipulate gravity.      | Use hyphenated lowercase `seer` for the archetype; use `Void Seers` for the group. |
 | Synthetic Medic                 | A playable illegal sentient AI in a synthetic medical body.                                                 | Existing archetype.                                                                |
-| Marl Vey                        | An elderly smuggler and predatory trader who operates the mobile Last Stop Exchange.                        | Recurring contact who honors exact bargains but exploits exiles, refugees, and fugitives. |
+| Carl Day                        | An elderly smuggler and predatory trader who operates the mobile Last Stop Exchange.                        | Recurring contact who honors exact bargains but exploits exiles, refugees, and fugitives. |
 | Imperial Officer                | A Solarian Empire officer or official.                                                                      | Generic role; name specific NPCs when they recur.                                  |
 | Imperial Guards                 | Solarian Empire guards or soldiers.                                                                         | Generic role.                                                                      |
+| Mara Venn                       | A former KH-17 traffic-control specialist found in a failing recovery pod.                                  | May become a contact or crew member only if rescued and that relationship is chosen in play. |
+| Tamsin Korr                     | A practical shipwright, salvage evaluator, and job broker at Patchwork Yard.                                | Keep her voice concrete and value-focused; distinct from Carl Day and Veyra Quill. |
+| Veyra Quill                     | An information broker at Sable Junction.                                                                     | Offers costly, partial, and actionable information.                               |
+| Orris Dane                      | A recovery contractor at Sable Junction.                                                                     | Source of economically legible retrieval jobs.                                    |
 
 ## Technology, Resources, and Threats
 
@@ -91,6 +104,12 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Box of stims                   | Surge resource.                                                        | Existing item name.                                                             |
 | Lobotron assembly              | Ship location or machinery referenced by asset names.                  | Define further before using prominently in prose.                               |
 | Biskma                         | Ancient data-reading device referenced in the Rock Bottom scenario.    | Existing relic name.                                                            |
+| Bearer network                 | A hidden system layered over relay navigation that tracks marked exiles, conditions routes, and records thermal response. | It does not itself create the Void Mark’s cold. |
+| Bearer Filter Project          | A long-term engineering project enabled by comparing clean and synchronized Khepri-Null relay data. | It can mask or delay bearer traffic, not grant guaranteed immunity. |
+| Meridian Wake                  | A survey mission that investigated spatial and temporal irregularities. | Its data repeatedly records an approximately eleven-second phase offset. |
+| Threshold                      | A classified and incompletely understood research subject connected to viability conditions, living keys, and black-ceramic technology. | Preserve the mystery; do not define it as a single known object prematurely. |
+| Executioner Prime              | An Imperial execution-authority designation recovered in a KH-17 transmission. | May be related to the executioner who applies Exile Brands; do not confirm this without later evidence. |
+| Spin Phase Synchronizer        | A specialist component needed for a major compatible Spin Drive installation or upgrade. | The intact unit is recovered from _Peregrine Service 4_. |
 
 ## Mighty Decks Rules Terms
 
@@ -98,7 +117,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | ------------ | ------------------------------------------------------------------------------------- | ------------------------------------- |
 | Mighty Decks | The fast-paced narrative tabletop RPG system used by this adventure.                  | System name.                          |
 | Storyteller  | The human facilitator who frames scenes, presents choices, and resolves consequences. | Do not shorten.                       |
-| Outcome Deck | A player's personal deck used instead of dice to influence success and failure.       | Canonical casing.                     |
+| Outcome Deck | An exile’s personal deck used instead of dice to influence success and failure.       | Canonical casing.                     |
 | Outcome Card | A single card played from an Outcome Deck.                                            | Canonical casing for the card type.   |
 | Stunt Card   | A card representing a character talent, signature move, or background advantage.      | Canonical casing for card type.       |
 | Effect Card  | A card representing an ongoing narrative or mechanical consequence.                   | Canonical casing for card type.       |

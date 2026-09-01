@@ -36,6 +36,7 @@
 - Write each image-generation prompt as the Markdown image's complete alt text. Link to an underscore-named relative path under `../assets/scenes/`, `../assets/locations/`, `../assets/characters/`, or `../assets/maps/` as appropriate.
 - Treat missing image targets as intentional placeholders. Do not create or generate the image assets unless the user explicitly requests them.
 - Use canonical terms from `../docs/glossary.md`; add any new named setting term to the glossary in the same change.
+- Before naming a new NPC, check `../docs/glossary.md`. A new NPC’s first-name initial must be distinct from every existing named NPC so Storytellers can tell characters apart at a glance.
 
 ## Required Opening Structure
 

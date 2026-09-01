@@ -6,7 +6,7 @@ duration: "35–45 minutes"
 objective: "Disarm the container’s security response, recover its Survey Data Core, and decide how much additional technical salvage to risk before the recovery drones reach the ship."
 pressure: "Tampering with the container silently wakes a three-stage security beacon. Once activated, an automated recovery fleet begins converging on the crew’s position."
 structure: "Multi-stage technical heist with discovery, electronic countermeasures, physical lock defeat, a real incoming drone threat, and an investigation payoff that introduces the Meridian Wake temporal-anomaly data."
-imageUri: "../assets/scenes/dead_mans_cargo.png"
+imageUri: "../assets/scenes/dead-manscargo.png"
 ---
 
 # Dead Man’s Cargo
@@ -26,11 +26,11 @@ imageUri: "../assets/scenes/dead_mans_cargo.png"
   3. disable the physical transmitter / authentication core,
   4. defeat the container locks,
   5. extract and isolate the Survey Data Core.
-- **Pressure:** once the recovery fleet is inbound, players can continue opening the container, work on the beacon, prepare defenses, move the ship, or abandon the prize.
+- **Pressure:** once the recovery fleet is inbound, the crew can continue opening the container, work on the beacon, prepare defenses, move the ship, or abandon the prize.
 - **Combat:** if the fleet arrives, the encounter becomes a short high-tension defense / escape. Recovery drones should be dangerous through numbers and objectives, not high Toughness.
 - **Open solutions:** hack, isolate, cut, shield, jam, physically remove the transmitter, vent the container, put it in an airlock, throw it away, use a drone, spoof authorized recovery, or flee.
 - **Reward:** the Survey Data Core opens the **Meridian Wake** investigation thread and gives valuable navigation / anomaly data.
-- **Recurring threat:** the first arrival of recovery drones should be visible and physical. Let the players watch them enter sensor range and begin coordinated approach patterns.
+- **Recurring threat:** the first arrival of recovery drones should be visible and physical. Let the crew watch them enter sensor range and begin coordinated approach patterns.
 
 ## Stunt Suggestions
 
@@ -40,7 +40,7 @@ imageUri: "../assets/scenes/dead_mans_cargo.png"
 
 <GameCard type="StuntCard" slug="tinkerer" />
 
-- **Tinkerer** — Repurpose ship systems, R1, shielding, or the airlock to isolate the beacon or open the container.
+- **Tinkerer** — Repurpose ship systems, a maintenance drone if one is aboard, shielding, or the airlock to isolate the beacon or open the container.
 
 <GameCard type="StuntCard" slug="senseDanger" />
 
@@ -50,15 +50,15 @@ imageUri: "../assets/scenes/dead_mans_cargo.png"
 
 - **Linguist** — Decode Meridian Wake metadata or reconstruct the first useful Survey Data Core records.
 
-💡 In solo play, offer at least two of these opportunities. A player may gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
 
 ## Introduction
 
-![Realistic digital painting, 3:2 interior — a reinforced black-and-gray security container strapped inside a small starship cargo bay, heavy actuator locks, sealed service hatch, faint internal status lights, a compact utility drone nearby with tools extended, a crew workbench and cables around it, restrained amber and blue industrial lighting, clean grounded far-future style, lower detail density, no readable text, no logos.](../assets/scenes/dead_mans_cargo.png)
+![Realistic digital painting, 3:2 interior — a reinforced black-and-gray security container strapped inside a small starship cargo bay, heavy actuator locks, sealed service hatch, faint internal status lights, a compact utility drone nearby with tools extended, a crew workbench and cables around it, restrained amber and blue industrial lighting, clean grounded far-future style, lower detail density, no readable text, no logos.](../assets/scenes/dead-manscargo.png)
 
 > _The container looked dead when you pulled it from the debris field._
 >
-> _Then Mara powers a passive diagnostic probe._
+> _Then a passive diagnostic probe powers up._
 >
 > _Something inside answers._
 
@@ -123,7 +123,7 @@ Advance **Security Beacon** when:
 - the crew powers internal systems without isolating them,
 - someone opens a protected layer without suppressing the response.
 
-💡 This gives the players time to realize what is happening before the drones arrive.
+💡 This gives the crew time to realize what is happening before the drones arrive.
 
 ## Stage 1 — Find the Trap
 
@@ -149,7 +149,7 @@ If the crew recognizes this before **Security Beacon 2/4**, they can prepare iso
 - isolate cargo-bay antennas,
 - wrap it in conductive shielding,
 - disconnect external ship comms,
-- use R1 as a physically isolated interface,
+- use a maintenance drone or other physically isolated interface,
 - cut the transmitter feed before opening anything,
 - prepare to eject the container.
 
@@ -183,7 +183,7 @@ Possible approaches:
 
 At `2/4`, the container begins transmitting.
 
-> _Mara’s display shows a signal so narrow it barely appears on the ship’s own comm board._
+> _A display shows a signal so narrow it barely appears on the ship’s own comm board._
 >
 > _It is pointed away from you._
 
@@ -218,7 +218,7 @@ It must be:
 
 This is the step that makes the beacon problem **multi-part** rather than one hacking roll.
 
-💡 Players can open the container before solving this, but the security response keeps escalating.
+💡 The crew can open the container before solving this, but the security response keeps escalating.
 
 ## Stage 3 — Physical Service Hatch
 
@@ -233,7 +233,7 @@ The service hatch exposes:
 Possible approaches:
 
 - use a Utility Cutter,
-- let R1 manipulate the actuators,
+- let a maintenance drone manipulate the actuators,
 - trace cables,
 - force the release mechanically,
 - remove the hatch entirely.
@@ -248,7 +248,7 @@ Possible approaches:
 
 💡 Defeating the locks can fulfill **Safecracker**.
 
-### Using R1
+### Using a Maintenance Drone
 
 A maintenance drone can:
 
@@ -258,7 +258,7 @@ A maintenance drone can:
 - operate in the airlock while the crew stays behind cover,
 - carry isolated electronics away from the container.
 
-💡 Repurposing R1 or ship systems in a clever way can fulfill **Tinkerer**.
+💡 Repurposing a maintenance drone or ship systems in a clever way can fulfill **Tinkerer**.
 
 ## Stage 4 — The Recovery Fleet Is Real
 
@@ -268,7 +268,7 @@ Once **Recovery Fleet** reaches `1/6`:
 >
 > _Then six._
 >
-> _Then Mara stops counting individual contacts and labels them as a formation._
+> _Then the sensor display stops counting individual contacts and labels them as a formation._
 
 They are not hypothetical.
 
@@ -397,7 +397,7 @@ Another:
 
 > _The contacts resolve into small autonomous craft. No crew compartments. No open comm channel._
 
-Mara or ship sensors can identify:
+The crew’s sensors can identify:
 
 - coordinated navigation,
 - recovery clamps,
@@ -419,14 +419,14 @@ The lead drone enters tactical range.
 
 Use turn-based play if the crew is still working on the container.
 
-Possible player priorities:
+Possible crew priorities:
 
 - finish extracting the core,
 - defend the ship,
 - eject the empty container as a decoy,
 - spoof authorized recovery,
 - jump / burn away,
-- send R1 outside,
+- send a maintenance drone outside,
 - attack the Controller.
 
 ### `5/6` — Hull Contact
@@ -490,13 +490,13 @@ Good Fumble consequences:
 
 Good physical consequences once drones arrive:
 
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="effectCard" slug="distress" /> <GameCard type="EffectCard" slug="complication" />
+<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="distress" /> <GameCard type="EffectCard" slug="complication" />
 
 - 1 **Injury** during violent maneuvering or boarding,
 - 1 **Distress** when the swarm surrounds the ship,
 - damaged ship system,
 - lost external Asset,
-- R1 or another companion machine becomes separated or damaged.
+- a maintenance drone or another companion machine becomes separated or damaged.
 
 ### Catastrophe
 
@@ -505,7 +505,7 @@ A Catastrophe should combine several layers:
 - current objective still resolves,
 - **Recovery Fleet +2**,
 - one ship system gains a persistent **Complication**,
-- player or exposed crew takes 1 **Injury**,
+- an exposed exile takes 1 **Injury**,
 - one optional reward is lost,
 - the fleet learns the ship’s real identity.
 

@@ -6,7 +6,7 @@ duration: "30–40 minutes"
 objective: "Recover two comparable navigation snapshots, isolate what belongs to the bearer network, and leave with enough data to begin building a protective filter."
 pressure: "The relay’s hidden network is only desynchronized briefly; every deep query risks accelerating its return, and once synchronization restores the station begins actively identifying and constraining the crew."
 structure: "Timed investigation-and-escape encounter with two data-capture phases, a visible synchronization Counter, optional sabotage, and a final Spin departure under pressure."
-imageUri: "../assets/scenes/khepri_null_eleven_minutes.png"
+imageUri: "../assets/scenes/khepri_null.png"
 ---
 
 # Eleven Minutes
@@ -45,11 +45,11 @@ imageUri: "../assets/scenes/khepri_null_eleven_minutes.png"
 
 - **Inventor** — Prototype a one-scene device that isolates, masks, or records the bearer layer in a way existing tools cannot.
 
-💡 In solo play, offer at least two of these opportunities and allow the player to gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities and allow an exile to gain at most one offered Stunt during this scene.
 
 ## Introduction
 
-![Cinematic digital painting, 3:2 wide exterior — Khepri-Null Relay, a tall spindle-shaped navigation station with broken antenna spars and intermittent blue-white maintenance lights, hanging over a sparse debris field under a dim orange star, a small spacecraft holding position nearby while faint sensor distortions ripple around the relay, grounded realistic far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/khepri_null_eleven_minutes.png)
+![Cinematic digital painting, 3:2 wide exterior — Khepri-Null Relay, a tall spindle-shaped navigation station with broken antenna spars and intermittent blue-white maintenance lights, hanging over a sparse debris field under a dim orange star, a small spacecraft holding position nearby while faint sensor distortions ripple around the relay, grounded realistic far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/khepri_null.png)
 
 > _Khepri-Null looks exactly as unhealthy as the last time you saw it._
 >
@@ -179,7 +179,7 @@ A branded character may appear as an active record.
 
 ### The Comparison
 
-The player can now compare the two snapshots.
+The crew can now compare the two snapshots.
 
 Possible conclusions:
 
@@ -230,7 +230,7 @@ At **Bearer Synchronization 3/4**, the station may identify a branded character.
 >
 > _VECTOR: VALIDATING._
 
-If the player is not branded, use a nearby bearer record or equivalent campaign-relevant identification instead.
+If no exile is branded, use a nearby bearer record or equivalent campaign-relevant identification instead.
 
 ### At `4/4`
 
@@ -374,6 +374,6 @@ A useful NPC prompt:
 
 > _“If we can separate the route from the thing controlling it, that means the road isn’t the prison.”_
 
-🎭 **Does the player want to make the filter a priority, or keep moving before the network adapts?**
+🎭 **Does the crew want to make the filter a priority, or keep moving before the network adapts?**
 
 💡 End once the crew has left Khepri-Null and chosen what the new technical discovery means for their next leg.

@@ -1,30 +1,30 @@
----
-title: "Marl’s Very Convenient Emergency"
-prompt: "Defend Marl Vey’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval."
+﻿---
+title: "Carl’s Very Convenient Emergency"
+prompt: "Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval."
 size: M
 duration: "30–40 minutes"
 objective: "Keep the station from being overrun, protect what matters most, and stop the constructs from transmitting their quarry data."
-pressure: "The station is already breached, civilians are trapped, the player ship is docked in the attack path, and a tougher tracker is moving toward the navigation core."
-structure: "Fast three-front station defense with easy-to-defeat enemies, one escalating overrun Counter, open tactical solutions, and a post-fight reveal about why Marl’s station jumped here."
-imageUri: "../assets/scenes/marls_very_convenient_emergency.png"
+pressure: "The station is already breached, civilians are trapped, the crew’s ship is docked in the attack path, and a tougher tracker is moving toward the navigation core."
+structure: "Fast three-front station defense with easy-to-defeat enemies, one escalating overrun Counter, open tactical solutions, and a post-fight reveal about why Carl’s station jumped here."
+imageUri: "../assets/scenes/carls_very_convenient_emergency.png"
 faction: Independent Traders
 ---
 
-# Marl’s Very Convenient Emergency
+# Carl’s Very Convenient Emergency
 
-💡 Defend Marl Vey’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval.
+💡 Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval.
 
 ## 💡 Storyteller Overview
 
-- **Recurring NPC:** Marl Vey has somehow moved his entire trading station deeper into the Hungry Void and almost directly onto the crew’s route.
+- **Recurring NPC:** Carl Day has somehow moved his entire trading station deeper into the Hungry Void and almost directly onto the crew’s route.
 - **Attackers:** small black-ceramic **Execution Hounds** and one larger **Execution Stalker**. They are autonomous Imperial-derived constructs: non-sentient, purpose-built, and safe to treat as disposable enemies.
 - **Real purpose:** the Hounds are trackers first. They search for bearer signatures, navigation data, and biological confirmation. They attack anyone who obstructs them.
 - **Easy combat:** Hounds have Toughness 1; the Stalker has Toughness 2. The challenge comes from simultaneous objectives, movement, and pressure rather than durable enemies.
-- **Three fronts:** civilians trapped around Marl’s market, the docked player ship, and the navigation core.
+- **Three fronts:** civilians trapped around Carl’s market, the docked crew ship, and the navigation core.
 - **Escalation:** **Station Overrun** advances each round while the attack remains active and on major failures.
 - **Mystery:** the constructs are built from the same family of smooth black ceramic seen around Threshold-related technology.
-- **Twist:** Marl recently installed a salvaged Spin-routing device. It carried a dormant bearer-network trace and caused his station to jump without permission.
-- **Reward:** Marl owes the crew one major ship upgrade. Offer combat, trade, or exploration directions so the crew decides what kind of ship they are building.
+- **Twist:** Carl recently installed a salvaged Spin-routing device. It carried a dormant bearer-network trace and caused his station to jump without permission.
+- **Reward:** Carl owes the crew one major ship upgrade. Offer combat, trade, or exploration directions so the crew decides what kind of ship they are building.
 - **Open solutions:** direct combat, doors, traps, decompression, maintenance routes, hacked station systems, baiting the trackers with false signatures, splitting the crew, or any plausible plan can work.
 
 ## Stunt Suggestions
@@ -45,13 +45,13 @@ faction: Independent Traders
 
 - **Penetration** — Destroy one Hound and carry excess ranged Injury into another target in the same firing lane.
 
-💡 In solo play, offer at least two of these opportunities and allow the player to gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities and allow an exile to gain at most one offered Stunt during this scene.
 
 ## Introduction
 
-![Cinematic digital painting, 3:2 wide interior shot — a battered independent trading station corridor under emergency amber lighting, market shutters half-closed, scattered crates and overturned stalls, several small sleek black quadruped tracking robots moving through smoke while civilians shelter behind improvised barricades, a heavier elongated black-ceramic tracker visible farther down the corridor heading toward a secure control section, grounded realistic far-future industrial style, moderate detail density, no readable text, no logos.](../assets/scenes/marls_very_convenient_emergency.png)
+![Cinematic digital painting, 3:2 wide interior shot — a battered independent trading station corridor under emergency amber lighting, market shutters half-closed, scattered crates and overturned stalls, several small sleek black quadruped tracking robots moving through smoke while civilians shelter behind improvised barricades, a heavier elongated black-ceramic tracker visible farther down the corridor heading toward a secure control section, grounded realistic far-future industrial style, moderate detail density, no readable text, no logos.](../assets/scenes/carls_very_convenient_emergency.png)
 
-> _Marl’s station should be several systems behind you. Instead it hangs directly ahead, Spin coils still radiating heat._
+> _Carl’s station should be several systems behind you. Instead it hangs directly ahead, Spin coils still radiating heat._
 >
 > _His face appears on comms. “Before you say anything: yes, I moved. We can discuss that after you remove the black things dismantling my station.”_
 
@@ -71,8 +71,8 @@ Use four broad Zones:
 
 A maintenance passage connects **Docking Deck ↔ Control Spine**.
 
-- **Docking Deck:** player ship, cargo lifts, fuel lines, two Hounds approaching.
-- **Market Ring:** Marl’s shop, trapped civilians, cover, shutters, improvised barricades.
+- **Docking Deck:** crew ship, cargo lifts, fuel lines, two Hounds approaching.
+- **Market Ring:** Carl’s shop, trapped civilians, cover, shutters, improvised barricades.
 - **Control Spine:** doors, life support, station machinery, access to maintenance systems.
 - **Navigation Core:** station route archive, Spin controller, and the incoming Stalker.
 
@@ -97,7 +97,7 @@ Do not advance it for quick tactical movement or routine actions.
 | `3/4` | The Stalker reaches the Navigation Core and begins extracting route data. |
 | `4/4` | The Stalker transmits a bearer-location burst. Surviving constructs immediately switch to withdrawal and data preservation. |
 
-💡 The Counter creates pressure but does not predetermine the player’s route. If a threatened front has already been secured, use the next unresolved front or a fitting escalation instead.
+💡 The Counter creates pressure but does not predetermine the crew’s route. If a threatened front has already been secured, use the next unresolved front or a fitting escalation instead.
 
 ## 📅 First Contact
 
@@ -134,20 +134,20 @@ Do not flood the table. Reinforce only when the fight becomes too static or an O
 
 ## Front A — Market Ring
 
-> _Marl’s shutters are down to waist height. Behind them, several customers crouch among overturned cases while two black machines nose through the market, pausing every few meters to scan._
+> _Carl’s shutters are down to waist height. Behind them, several customers crouch among overturned cases while two black machines nose through the market, pausing every few meters to scan._
 
-- Marl and several civilians are trapped but not yet injured.
+- Carl and several civilians are trapped but not yet injured.
 - Hounds are scanning people and station records, not massacring everyone.
 - Market stalls provide cover and improvised hazards.
 - Emergency shutters can isolate sections.
 - Pressurized beverage tanks, cargo racks, magnetic displays, and fire suppression can all become weapons.
 
-### Marl Vey
+### Carl Day
 
 - **Voice:** sharp, opportunistic, defensive when embarrassed.
 - **Want:** survive, preserve his station, and avoid explaining the illegal routing hardware until forced.
 - **Offer during crisis:** station access, door control, local sensor feeds, and increasingly extravagant promises.
-- **Complication:** Marl keeps suggesting ways to save expensive merchandise before less profitable infrastructure.
+- **Complication:** Carl keeps suggesting ways to save expensive merchandise before less profitable infrastructure.
 
 > _“The people are behind my counter. The merchandise is also behind my counter. I am prioritizing them in that order, more or less.”_
 
@@ -157,12 +157,12 @@ Do not flood the table. Reinforce only when the fight becomes too static or an O
 
 - Hounds force the civilians into a smaller safe area.
 - One civilian gains a **Tracked** Complication.
-- Marl loses access to one useful station subsystem while protecting them.
+- Carl loses access to one useful station subsystem while protecting them.
 - Do not kill civilians automatically.
 
 ## Front B — Docking Deck
 
-> _A warning flashes from the dock. Two machine contacts have left the market entirely and are moving toward the player ship’s umbilicals._
+> _A warning flashes from the dock. Two machine contacts have left the market entirely and are moving toward the crew ship’s umbilicals._
 
 - Hounds are not trying to destroy the ship wholesale.
 - They are scanning the transponder, life-support interface, and recent route history.
@@ -173,7 +173,7 @@ Do not flood the table. Reinforce only when the fight becomes too static or an O
 
 <GameCard type="EffectCard" slug="complication" />
 
-- The player ship gains a persistent **Complication** such as **Damaged Docking Umbilical**, **Scored Sensor Housing**, or **Compromised Transponder Port**.
+- The crew ship gains a persistent **Complication** such as **Damaged Docking Umbilical**, **Scored Sensor Housing**, or **Compromised Transponder Port**.
 - Choose a consequence that will matter in a later scene until repaired.
 - A Hound may also place a **Tracked** Complication on the ship itself.
 
@@ -217,7 +217,7 @@ It does **not** need to kill the protagonist to win.
 
 ### At `3/4`
 
-> _The navigation core doors cycle open. The larger machine plugs a thin ceramic probe directly into the station archive. Route files begin disappearing from Marl’s console._
+> _The navigation core doors cycle open. The larger machine plugs a thin ceramic probe directly into the station archive. Route files begin disappearing from Carl’s console._
 
 🎭 **Do you rush it, cut the core loose from the network, feed it false data, trap it inside, or let it take something in exchange for another objective?**
 
@@ -227,14 +227,14 @@ Use turn-based play once the crew and constructs directly contest the same Zones
 
 On construct turns, prefer movement and objective pressure over repetitive attacks:
 
-- Hound runs past the player toward a civilian.
-- Hound marks the player ship instead of biting.
+- Hound runs past an exile toward a civilian.
+- Hound marks the crew ship instead of biting.
 - Stalker closes a door behind itself.
 - A construct climbs into a maintenance shaft.
 - Hound drags a data terminal toward an uplink.
 - Stalker sacrifices a Hound to cover its retreat.
 
-The player should get to feel powerful when attacking them.
+The exiles should get to feel powerful when attacking them.
 
 ### Attack Expectations
 
@@ -260,7 +260,7 @@ Good Fumble consequences:
 - **Station Overrun** advances.
 - A Hound reaches another front.
 - A civilian becomes **Tracked**.
-- The player ship takes damage.
+- The crew ship takes damage.
 - The Stalker steals or erases one useful route file.
 
 ### Catastrophe
@@ -308,15 +308,15 @@ Its surviving directives include:
 
 ### The Routing Device
 
-Once the fight is over—or if the player investigates during it—Marl’s station move can be explained.
+Once the fight is over—or if the crew investigates during it—Carl’s station move can be explained.
 
-- Marl bought an obsolete Spin-routing unit cheaply from a distressed scavenger.
+- Carl bought an obsolete Spin-routing unit cheaply from a distressed scavenger.
 - He installed it to improve his station’s jump range.
 - During activation it selected a route on its own and jumped the entire station deeper into the Hungry Void.
 - The unit contains old bearer-network routing residue.
 - The constructs appear to have followed that trace.
 
-Marl insists he did not knowingly buy Imperial execution hardware.
+Carl insists he did not knowingly buy Imperial execution hardware.
 
 Whether that is true is not mechanically predetermined.
 
@@ -343,17 +343,17 @@ The crew can still interrupt the transmission with a meaningful action.
 
 💡 This is a strong campaign consequence, not an instant punishment. Use it to justify a future recurring hunter, changed relay behavior, or a later ambush.
 
-## After the Fight — Marl’s Debt
+## After the Fight — Carl’s Debt
 
-When immediate danger ends, Marl finally has to address the fact that the crew just saved his station.
+When immediate danger ends, Carl finally has to address the fact that the crew just saved his station.
 
-> _Marl surveys the holes, scorched shutters, and ruined machines._
+> _Carl surveys the holes, scorched shutters, and ruined machines._
 >
 > _“I had prepared a generous verbal expression of gratitude. You appear to be expecting property.”_
 
 He can offer **one major ship upgrade** from station stock and salvage.
 
-The player chooses the direction.
+The crew chooses the direction.
 
 ### Raider Path — Light Coil Turret
 
@@ -381,23 +381,23 @@ The player chooses the direction.
 
 ## ⚖️ Resolution
 
-- **Market secured:** civilians survive and Marl’s local reputation improves.
-- **Dock secured:** player ship avoids persistent damage.
+- **Market secured:** civilians survive and Carl’s local reputation improves.
+- **Dock secured:** crew ship avoids persistent damage.
 - **Navigation Core secured:** no useful route data leave the station.
 - **Stalker destroyed or captured:** recover the construct **Document** and its command directives.
 - **Transmission completed:** establish that the hidden network now has a fresh trace; use this in a later encounter rather than immediately spawning more enemies.
-- **Marl survives:** he becomes an explicitly recurring mobile trader contact.
-- **Station survives:** Marl’s station can plausibly appear again deeper along the route because the salvaged routing device is still capable of unexpected jumps.
+- **Carl survives:** he becomes an explicitly recurring mobile trader contact.
+- **Station survives:** Carl’s station can plausibly appear again deeper along the route because the salvaged routing device is still capable of unexpected jumps.
 - **Upgrade reward:** choose exactly one major ship-development path unless the crew negotiates or pays for additional work.
 
 ### Continuing Hook
 
-The routing device contains one route fragment that Marl cannot interpret.
+The routing device contains one route fragment that Carl cannot interpret.
 
 It points farther inward, near the crew’s existing vector, and includes a short machine note:
 
 `CONFIRMATION NODE AVAILABLE`
 
-Marl is willing to sell the route fragment.
+Carl is willing to sell the route fragment.
 
 After everything that just happened, he may even be willing to call it a discount.

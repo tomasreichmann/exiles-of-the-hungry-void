@@ -6,7 +6,7 @@ duration: "40–55 minutes"
 objective: "Recover the intact Spin Phase Synchronizer and escape with as much additional salvage as the crew is willing to risk."
 pressure: "A strange temporal device is active in the aft section, the cutter’s internal systems are unstable, and an unseen contact outside appears to mirror the crew’s movement more closely the longer they remain."
 structure: "Multi-stage salvage-and-escape mini-arc with open navigation through the cutter, a primary retrieval objective, optional fuel and research rewards, a recurring temporal threat, and one high-tension destruction/escape sequence."
-imageUri: "../assets/scenes/peregrine_service_4.png"
+imageUri: "../assets/scenes/peregrine_service.png"
 ---
 
 # Peregrine Service 4
@@ -23,9 +23,9 @@ imageUri: "../assets/scenes/peregrine_service_4.png"
 - **Recurring threat:** the same broad temporal/spatial phenomenon previously hinted by impossible sensor echoes.
 - **Aft anomaly:** the cutter contains a black-ceramic temporal field device that does not belong to the original ship.
 - **Pressure:** the longer the crew remains, the more strongly **Mirror Contact** tracks their motion and the more unstable the aft field becomes.
-- **Open solutions:** players can grab the synchronizer and leave, investigate the missing crew, salvage fuel, study the anomaly, destroy or isolate the strange device, or use the cutter’s systems against it.
+- **Open solutions:** the crew can grab the synchronizer and leave, investigate the missing crew, salvage fuel, study the anomaly, destroy or isolate the strange device, or use the cutter’s systems against it.
 - **Do not force the anomaly:** the primary objective can be completed without understanding or destroying the device.
-- **High tension:** the danger should escalate from eerie observation to visible physical consequences. Let the player witness damage happen, not merely discover wreckage afterward.
+- **High tension:** the danger should escalate from eerie observation to visible physical consequences. Let the crew witness damage happen, not merely discover wreckage afterward.
 
 ## Stunt Suggestions
 
@@ -45,11 +45,11 @@ imageUri: "../assets/scenes/peregrine_service_4.png"
 
 - **Volatile Mastery** — Destroy the anomalous device through a controlled overload or explosive chain reaction without harming yourself.
 
-💡 In solo play, offer at least two of these opportunities and allow the player to gain at most one offered Stunt during this scene.
+💡 In solo play, offer at least two of these opportunities and allow an exile to gain at most one offered Stunt during this scene.
 
 ## Introduction
 
-![Cinematic digital painting, 3:2 wide exterior — a battered compact navigation-service cutter drifting near a dim relay structure in black space, one side scorched and patched, running lights intermittent, a small maintenance beacon still blinking, debris hanging unnaturally still around the aft section while distant stars subtly distort behind it, realistic grounded far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/peregrine_service_4.png)
+![Cinematic digital painting, 3:2 wide exterior — a battered compact navigation-service cutter drifting near a dim relay structure in black space, one side scorched and patched, running lights intermittent, a small maintenance beacon still blinking, debris hanging unnaturally still around the aft section while distant stars subtly distort behind it, realistic grounded far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/peregrine_service.png)
 
 > _Peregrine Service 4 is still transmitting its maintenance beacon._
 >
@@ -100,7 +100,7 @@ Use five broad Zones:
 
 A maintenance crawlway connects **Navigation Service ↔ Engineering**.
 
-The player may move through the ship in any order.
+The crew may move through the ship in any order.
 
 ## Service Lock — The Missing Crew
 
@@ -124,7 +124,7 @@ The corridor wall visible behind the speaker develops a deep crease **while the 
 
 The footage ends.
 
-💡 This is the foreshadowing payoff: the player witnesses the damage occurring instead of only finding its aftermath.
+💡 This is the foreshadowing payoff: the crew witnesses the damage occurring instead of only finding its aftermath.
 
 🔎 A careful inspection shows the crease is physically real on the cutter.
 
@@ -181,7 +181,7 @@ At **Mirror Contact 2/4** or when the crew crosses the central spine after a maj
 
 <GameCard type="EffectCard" slug="distress" />
 
-A player witnessing an especially impossible manifestation may risk **1 Distress** only if the fiction supports genuine shock. Do not force Distress merely because the phenomenon is strange.
+An exile witnessing an especially impossible manifestation may risk **1 Distress** only if the fiction supports genuine shock. Do not force Distress merely because the phenomenon is strange.
 
 ## Engineering / Fuel — Optional Greed
 
@@ -198,7 +198,7 @@ Possible approaches:
 
 - transfer through the service coupling,
 - remove the tank,
-- pump it directly into the player ship,
+- pump it directly into the crew ship,
 - use maintenance equipment,
 - leave it for the return trip.
 
@@ -212,7 +212,7 @@ Possible approaches:
 
 ## Aft Field Chamber — The Wrong Machine
 
-![Cinematic digital painting, 3:2 interior — a dark industrial starship chamber built around a foreign black-ceramic apparatus fused into the deck, smooth obsidian plates surrounding a warped circular field frame, loose bolts and cables suspended at odd angles, nearby bulkheads visibly buckled as if space itself compressed them, dim cyan maintenance light and restrained amber emergency lamps, realistic grounded sci-fi digital painting, lower detail density, no readable text.](../assets/locations/peregrine_aft_field.png)
+![Cinematic digital painting, 3:2 interior — a dark industrial starship chamber built around a foreign black-ceramic apparatus fused into the deck, smooth obsidian plates surrounding a warped circular field frame, loose bolts and cables suspended at odd angles, nearby bulkheads visibly buckled as if space itself compressed them, dim cyan maintenance light and restrained amber emergency lamps, realistic grounded sci-fi digital painting, lower detail density, no readable text.](../assets/scenes/peregrine_aft_field.png)
 
 The device does not match the cutter.
 
@@ -232,7 +232,7 @@ Routine careful scanning can reveal:
 - when the cutter changes orientation, the contact updates after the same repeating interval,
 - the phenomenon is not behaving like ordinary sensor noise.
 
-💡 If the campaign already established an eleven-second anomaly elsewhere, let the player recognize the recurrence.
+💡 If the campaign already established an eleven-second anomaly elsewhere, let the crew recognize the recurrence.
 
 ### What the Device Is Doing
 
@@ -251,7 +251,7 @@ Do not fully resolve this here.
 
 ## Approaches to the Device
 
-The players may:
+The crew may:
 
 - shut down its power feed,
 - isolate it from the cutter,
@@ -306,17 +306,17 @@ On a strong success, let the destruction feel decisive.
 > _The contact vanishes from one side of the cutter and appears on the other, thirty percent closer. No acceleration. No transit._
 
 - No immediate harm.
-- Give the player a chance to respond or investigate.
+- Give the crew a chance to respond or investigate.
 
 ### `2/4` — Future Position
 
-> _Sensors mark the player ship half a kilometer portside._
+> _Sensors mark the crew ship half a kilometer portside._
 >
 > _The ship is not there._
 >
 > _Seconds later, a normal correction burn carries it through exactly that point._
 
-💡 A player who recognizes the pattern before the next escalation can fulfill **Sense Danger**.
+💡 An exile who recognizes the pattern before the next escalation can fulfill **Sense Danger**.
 
 ### `3/4` — Physical Overlap
 
@@ -371,17 +371,17 @@ On failures during the escape:
 - 1 **Stuck** beneath warped debris,
 - damaged carried Asset,
 - lost optional salvage,
-- player ship receives a persistent **Complication** from violent separation.
+- crew ship receives a persistent **Complication** from violent separation.
 
 A Catastrophe should be severe:
 
 - 1 **Injury**,
 - one carried secondary reward lost or damaged,
-- the player ship takes meaningful damage,
+- the crew ship takes meaningful damage,
 - the cutter’s aft section folds or vanishes,
 - the anomaly leaves behind a persistent sensor trace.
 
-Do not automatically destroy the primary Synchronizer if it was already successfully recovered unless the player knowingly gambles it.
+Do not automatically destroy the primary Synchronizer if it was already successfully recovered unless the crew knowingly gambles it.
 
 ## Optional Scientific Reward
 
@@ -413,7 +413,7 @@ A detachable black-ceramic plate can be removed if the crew deliberately spends 
 
 🏺 **Hidden Resources** — Treat the plate as rare anomalous salvage.
 
-💡 The player should be free to leave it. Do not imply that every mysterious object must be collected.
+💡 The crew should be free to leave it. Do not imply that every mysterious object must be collected.
 
 ## Fumbles and Catastrophes
 
@@ -425,14 +425,14 @@ Good Fumble consequences:
 - +1 **Mirror Contact**,
 - optional Fuel becomes unstable,
 - route back becomes blocked,
-- the anomaly damages the player ship externally.
+- the anomaly damages the crew ship externally.
 
 Good Catastrophe package:
 
-- the player succeeds at the current objective,
+- the crew succeeds at the current objective,
 - **Mirror Contact** jumps to `4/4`,
 - one Zone becomes structurally unsafe,
-- player takes 1 **Injury**,
+- an exile takes 1 **Injury**,
 - a valued tool or ship system gains a persistent **Complication**.
 
 This encounter should hurt more than an ordinary salvage job if the crew pushes too far.
@@ -459,6 +459,6 @@ A companion can ask one concrete question:
 
 > _“That thing was learning where we were going to be. Do you think it was following us—or following the ship?”_
 
-🎭 **What does the player think, and do they want to investigate the anomaly further or treat the Synchronizer as enough of a win?**
+🎭 **What does the crew think, and do they want to investigate the anomaly further or treat the Synchronizer as enough of a win?**
 
 💡 End once the primary reward is secure and the crew chooses whether this phenomenon becomes an active research priority.
