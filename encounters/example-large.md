@@ -199,7 +199,7 @@ faction: Smugglers
 
 ## Stage 3 — Reconstruct the Outbreak
 
-![Cinematic digital painting, 3:2 interior — abandoned Smuggler corvette crew deck and mess under pulsing red emergency lights, overturned tables and open lockers from a hasty evacuation, low maintenance vents bent outward, several partially obscured bodies behind improvised barricades with non-graphic feeding damage, tufts of soft cream-and-coral fur and torn ration packets leading toward medical storage, starward bulkhead beginning to glow with heat, tense investigative horror, no active creature visible, no text.](../assets/locations/fangs_in_the_sun_crew_deck.png)
+![Cinematic digital painting, 3:2 interior — abandoned Smuggler corvette crew deck and mess under pulsing red emergency lights, overturned tables and open lockers from a hasty evacuation, low maintenance vents bent outward, several partially obscured bodies behind improvised barricades with non-graphic feeding damage, tufts of soft cream-and-coral fur and torn ration packets leading toward medical storage, starward bulkhead beginning to glow with heat, tense investigative horror, no active creature visible, no text.](../assets/scenes/fangs_in_the_sun_crew_deck.png)
 
 > _The mess barricade failed from below. Behind it lie crew who never reached the pods, their weapons still set to low power. Something small fed here. Something numerous._
 
@@ -296,7 +296,7 @@ faction: Smugglers
 
 ## Stage 5 — Hangar Alpha
 
-![Cinematic digital painting, 3:2 interior action scene — broad corvette hangar under fierce gold-white light leaking through a heat-warped hull, stacked cargo crates and rows of broken animal pods forming tactical cover, a huge Alpha Mallowtail crouched between the exit and a single intact glowing containment pod holding a healthy small Mallowtail, scattered stimulant packaging and valuables, grated cargo spine behind the heroes, metal surfaces glowing red at the edges, desperate final confrontation, original grimdark far-future setting, no text, no logos.](../assets/locations/fangs_in_the_sun_hangar.png)
+![Cinematic digital painting, 3:2 interior action scene — broad corvette hangar under fierce gold-white light leaking through a heat-warped hull, stacked cargo crates and rows of broken animal pods forming tactical cover, a huge Alpha Mallowtail crouched between the exit and a single intact glowing containment pod holding a healthy small Mallowtail, scattered stimulant packaging and valuables, grated cargo spine behind the heroes, metal surfaces glowing red at the edges, desperate final confrontation, original grimdark far-future setting, no text, no logos.](../assets/scenes/fangs_in_the_sun_hangar.png)
 
 > _The hangar doors strain in the heat. Between you and the remaining cargo stands a Mallowtail grown to hunting-beast size, plush fur scarred over swollen muscle. Behind it, one untouched pod holds a small creature watching through the glass._
 

@@ -105,7 +105,7 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 ## Stage 2 — Operations and Quarters
 
-![Cinematic digital painting, 3:2 interior — abandoned refueling-station operations corridor under broken strips of emergency light, barricaded office door with dried blood on both sides, open crew quarters and a dark maintenance crawlspace behind disordered bunks, contradictory handwritten notes and damaged terminals suggesting paranoia without showing an attacker, cold steel shadows with dim red illumination, claustrophobic tragic mood, no living characters, no text.](../assets/locations/whispering_station_operations.png)
+![Cinematic digital painting, 3:2 interior — abandoned refueling-station operations corridor under broken strips of emergency light, barricaded office door with dried blood on both sides, open crew quarters and a dark maintenance crawlspace behind disordered bunks, contradictory handwritten notes and damaged terminals suggesting paranoia without showing an attacker, cold steel shadows with dim red illumination, claustrophobic tragic mood, no living characters, no text.](../assets/scenes/whispering_station_operations.png)
 
 > _Emergency lights return in strips. The operations office is barricaded from the corridor. Beyond it, the crew quarters stand open, and a maintenance crawlspace disappears behind the bunks. Dried blood marks both sides of the office door._
 
@@ -156,7 +156,7 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 ## Stage 3 — Pump Control and Tank Bay
 
-![Cinematic digital painting, 3:2 interior — vast abandoned fuel-pump control bay awakening under harsh amber machinery lights, heavy transfer pipes trembling above grated walkways, frost and condensation retreating from warm metal, distorted crew reflections appearing in dark control screens as if issuing conflicting orders, deep shadows and subtle impossible geometry, escalating industrial danger, original grimdark far-future setting, no readable text.](../assets/locations/whispering_station_pump_control.png)
+![Cinematic digital painting, 3:2 interior — vast abandoned fuel-pump control bay awakening under harsh amber machinery lights, heavy transfer pipes trembling above grated walkways, frost and condensation retreating from warm metal, distorted crew reflections appearing in dark control screens as if issuing conflicting orders, deep shadows and subtle impossible geometry, escalating industrial danger, original grimdark far-future setting, no readable text.](../assets/scenes/whispering_station_pump_control.png)
 
 > _The transfer pumps wake beneath the deck. In your comms, familiar voices begin giving conflicting instructions: disconnect the hose, open the tanks, leave someone behind. The fuel is ready to move. The station is no longer safe to trust._
 

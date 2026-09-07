@@ -6,7 +6,7 @@ duration: "35–45 minutes"
 objective: "Disarm the container’s security response, recover its Survey Data Core, and decide how much additional technical salvage to risk before the recovery drones reach the ship."
 pressure: "Tampering with the container silently wakes a three-stage security beacon. Once activated, an automated recovery fleet begins converging on the crew’s position."
 structure: "Multi-stage technical heist with discovery, electronic countermeasures, physical lock defeat, a real incoming drone threat, and an investigation payoff that introduces the Meridian Wake temporal-anomaly data."
-imageUri: "../assets/scenes/dead-manscargo.png"
+imageUri: "../assets/scenes/dead_mans_cargo.png"
 ---
 
 # Dead Man’s Cargo
@@ -54,7 +54,7 @@ imageUri: "../assets/scenes/dead-manscargo.png"
 
 ## Introduction
 
-![Realistic digital painting, 3:2 interior — a reinforced black-and-gray security container strapped inside a small starship cargo bay, heavy actuator locks, sealed service hatch, faint internal status lights, a compact utility drone nearby with tools extended, a crew workbench and cables around it, restrained amber and blue industrial lighting, clean grounded far-future style, lower detail density, no readable text, no logos.](../assets/scenes/dead-manscargo.png)
+![Realistic digital painting, 3:2 interior — a reinforced black-and-gray security container strapped inside a small starship cargo bay, heavy actuator locks, sealed service hatch, faint internal status lights, a compact utility drone nearby with tools extended, a crew workbench and cables around it, restrained amber and blue industrial lighting, clean grounded far-future style, lower detail density, no readable text, no logos.](../assets/scenes/dead_mans_cargo.png)
 
 > _The container looked dead when you pulled it from the debris field._
 >

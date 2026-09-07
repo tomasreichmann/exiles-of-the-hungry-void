@@ -6,7 +6,7 @@ duration: "20–30 minutes"
 objective: "Recover useful supplies or answers from Hearthlight and leave safely."
 pressure: "The wreck still has valuable emergency reserves, but its automated evacuation protocol becomes more aggressive the longer a living person remains aboard."
 structure: "Open salvage-and-investigation encounter with a rising evacuation countdown, several competing objectives, and a non-hostile system that becomes physically dangerous while trying to save the crew."
-imageUri: "../assets/scenes/the-last-passenger.png"
+imageUri: "../assets/scenes/the_last_passenger.png"
 ---
 
 # The Last Passenger
@@ -45,7 +45,7 @@ imageUri: "../assets/scenes/the-last-passenger.png"
 
 ## Introduction
 
-![Cinematic digital painting, 3:2 wide shot — a small battered civilian transport drifting powerless in the shadow of a cratered moon, one docking light blinking weakly along a scarred hull, a repeating emergency beacon implied by a pulsing antenna, several escape-pod sockets standing empty, cold blue starlight with dim amber emergency lamps, lonely salvage-rescue mood, weathered grounded far-future industrial design, no readable text, no logos.](../assets/scenes/the-last-passenger.png)
+![Cinematic digital painting, 3:2 wide shot — a small battered civilian transport drifting powerless in the shadow of a cratered moon, one docking light blinking weakly along a scarred hull, a repeating emergency beacon implied by a pulsing antenna, several escape-pod sockets standing empty, cold blue starlight with dim amber emergency lamps, lonely salvage-rescue mood, weathered grounded far-future industrial design, no readable text, no logos.](../assets/scenes/the_last_passenger.png)
 
 > _A civilian transport drifts in the moon's shadow, scarred but largely intact. Its distress beacon updates every few seconds. Your sensors find no living body aboard, yet the ship insists one occupant still requires evacuation._
 

@@ -132,7 +132,7 @@ Possible approaches:
 
 Behind a jammed service hatch lies the source of the noise.
 
-![Realistic digital painting, 1:1 — compact battered utility maintenance drone inside a dim industrial service bay, boxy torso on articulated magnetic legs, one manipulator arm, hydraulic lines exposed, scratched paint, practical civilian-industrial design, clearly damaged but repairable, solid neutral presentation, no readable text.](../assets/characters/damaged_utility_drone.png)
+![Realistic digital painting, 1:1 — compact battered utility maintenance drone inside a dim industrial service bay, boxy torso on articulated magnetic legs, one manipulator arm, hydraulic lines exposed, scratched paint, practical civilian-industrial design, clearly damaged but repairable, solid neutral presentation, no readable text.](../assets/assets/utility_drone.png)
 
 The drone is:
 
