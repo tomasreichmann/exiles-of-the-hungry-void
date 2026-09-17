@@ -7,6 +7,7 @@ objective: "Recover the intact Spin Phase Synchronizer and escape with as much a
 pressure: "A strange temporal device is active in the aft section, the cutter’s internal systems are unstable, and an unseen contact outside appears to mirror the crew’s movement more closely the longer they remain."
 structure: "Multi-stage salvage-and-escape mini-arc with open navigation through the cutter, a primary retrieval objective, optional fuel and research rewards, a recurring temporal threat, and one high-tension destruction/escape sequence."
 imageUri: "../assets/scenes/peregrine_service.png"
+stages: ["2 — Khepri-Null"]
 ---
 
 # Peregrine Service 4
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/peregrine_service.png"
 💡 Board a silent navigation-service cutter, recover the missing Spin Phase Synchronizer, and survive the impossible machine in its aft section before something outside learns your movement.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 2 — Khepri-Null. Spin Drive salvage job in Stage 2; return to Patchwork to claim the upgrade.
 
 - **Job source:** Tamsin Korr at Patchwork Yard.
 - **Missing cutter:** _Peregrine Service 4_, an old navigation-service vessel sent out with a salvage crew that never returned.
@@ -448,7 +451,7 @@ This encounter should hurt more than an ordinary salvage job if the crew pushes 
 - **Transmission / sensor trace survives:** a future anomaly encounter may begin with the crew being recognized more quickly.
 - **Primary job completed:** Tamsin can honor the previously negotiated Spin Drive installation or equivalent major reward.
 
-## Low-Tension Fallout
+### Low-Tension Fallout
 
 After the crew returns to safety, explicitly offer:
 
@@ -462,3 +465,13 @@ A companion can ask one concrete question:
 🎭 **What does the crew think, and do they want to investigate the anomaly further or treat the Synchronizer as enough of a win?**
 
 💡 End once the primary reward is secure and the crew chooses whether this phenomenon becomes an active research priority.
+
+### Where the Crew Can Go Next
+
+- [Patchwork Yard](./patchwork-yard.md) — Return trip included in the job route, 0 additional Fuel. Deliver the Synchronizer, settle the agreed payment, and install/calibrate the Spin Drive. If the component was lost, negotiate an expensive replacement or another way to complete the deal.
+- [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Optional local stop after returning to the region, if still unresolved; rescue and reserves compete with failing emergency power.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — After installation, test the crew’s independent Spin capability at Khepri-Null. The temporal dataset helps interpretation but is not required.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

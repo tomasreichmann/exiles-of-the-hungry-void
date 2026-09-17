@@ -1,0 +1,16 @@
+{
+  "version": "0.1.3",
+  "packageUrl": "https://github.com/tomasreichmann/mighty-decks-components/releases/download/v0.1.3/runtime.tgz",
+  "archives": [
+    {
+      "name": "mighty-decks-components-0.1.3-png-en-core.tar.gz",
+      "url": "https://github.com/tomasreichmann/mighty-decks-components/releases/download/v0.1.3/mighty-decks-components-0.1.3-png-en-core.tar.gz",
+      "sha256": "5bc57a189aacefb7ef69d709a6818b2f583d70282df55ea93d5195c716662df0"
+    },
+    {
+      "name": "mighty-decks-components-0.1.3-png-en-medieval.tar.gz",
+      "url": "https://github.com/tomasreichmann/mighty-decks-components/releases/download/v0.1.3/mighty-decks-components-0.1.3-png-en-medieval.tar.gz",
+      "sha256": "f099815c5650819755f101de73978bc8e5b3931b702ff8c9c47b1820809451a7"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@exiles/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "components:copy": "mighty-decks-components copy-static --out public",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test test/**/*.test.ts",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@mdxeditor/editor": "^3.52.4",
+    "@mighty-decks/components": "https://github.com/tomasreichmann/mighty-decks-components/releases/download/v0.1.3/runtime.tgz",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/react": "^18.3.14",
+    "@types/react-dom": "^18.3.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "4.21.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

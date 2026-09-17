@@ -16,6 +16,8 @@
   ```
 
 - Optional encounter-specific metadata such as `faction` follows the required frontmatter fields.
+- Add `stages` after the required fields: a YAML list using `"1 — The First System"`, `"2 — Khepri-Null"`, and/or `"3 — The Deeper Frontier"`, matching [the adventure flow](./exiles-adventure-flow.md). List every applicable stage for floating or fallback scenes; use `["Examples"]` for unassigned example scripts. Stage numbers refer to adventure regions, not the internal phases of an encounter.
+- Begin the Storyteller Overview with an **Adventure stage** bullet giving placement, role, and any conditions. End the Resolution with a `### Where the Crew Can Go Next` subsection: explicit relative Markdown links such as `[On Vector](./on-vector.md)` to reachable encounters, prerequisites, likely opportunities/risks, and travel costs where established. Mark unauthored destinations as hooks rather than linking to nonexistent files. Keep fallback routes available and retain Resolution as the final level-two section.
 - Use this initial body order: encounter title, bold `💡` prompt, `## 💡 Storyteller Overview`, `## Stunt Suggestions`, then `## Introduction`.
 - Treat `## Introduction` as the boundary where initial player-facing content begins. Put the opening image first beneath the heading, followed by brief read-aloud text, player-facing information, and a `🎭` prompt.
 - Set `imageUri` to the exact relative path used by the first image beneath `## Introduction`. Do not place the opening image directly below the encounter title.
@@ -87,11 +89,8 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 
 ## Mighty Decks Component References
 
-- [Standard Stunt Cards](../reference/mighty-decks/stunts-en.csv) — select gainable Stunts by scene-fulfillable requirement.
-- [Outcome Cards](../reference/mighty-decks/outcomes-en.csv) — verify Outcome names and effects when writing risky-action stakes.
-- [Effect Cards](../reference/mighty-decks/effects-en.csv) — verify persistent consequences such as Injury, Distress, or Complication.
-- [Asset Cards](../reference/mighty-decks/asset-cards.csv) — reference standard equipment and Asset wording; describe encounter-specific Assets inline.
-- [Actor Cards](../reference/mighty-decks/actor-cards.csv) — combine one standard tactical role with at most one modifier when an encounter includes active opposition.
+- [Mighty Decks component integration](../docs/mighty-decks-components.md) — package authority, preparation, and upgrades.
+- Use the package catalog for standard Stunts, Outcomes, Effects, Assets, and Actors. Describe encounter-specific Assets inline.
 
 No need to include references to these files in scripts.
 

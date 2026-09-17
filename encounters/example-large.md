@@ -8,6 +8,7 @@ pressure: "The engines are destroyed, the escape pods have been ejected, intact 
 structure: "Countdown salvage expedition with nonlinear exploration across five escalating stages."
 imageUri: "../assets/scenes/fangs_in_the_sun.png"
 faction: Smugglers
+stages: ["Examples"]
 ---
 
 # Fangs in the Sun
@@ -15,6 +16,8 @@ faction: Smugglers
 💡 Board a doomed Smuggler corvette, rescue its trapped crew, and salvage what remains before stimulant-rabid cargo and rising solar heat tear the ship apart.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** Examples. Unassigned example; insert only when its situation fits the current route.
 
 - **Ship:** abandoned Smuggler corvette; no engine restart or ship recovery is possible.
 - **Trajectory:** the corvette will break apart and burn long before reaching the stellar surface.
@@ -428,3 +431,14 @@ Use [standard Actor Cards](../reference/mighty-decks/actor-cards.csv). Each acto
 
 - **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 **Burning**, or 1 **Injury** to a survivor.
 - **Fumble:** escape in separated groups or through a hull breach; abandon all uncarried objectives and apply a serious personal or ship cost without negating completed rescues.
+
+### Where the Crew Can Go Next
+
+- This example has no fixed adventure stage. Resume the stage in which it was inserted; its resolution does not satisfy a regional gate.
+- **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) for trade, [Wayfarer Nine](./wayfarer-nine.md) for Fuel and relay credentials, or [On Vector](./on-vector.md) to obtain the onward route.
+- **Stage 2:** [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) for rescue and reserves, [Patchwork Yard](./patchwork-yard.md) for repairs and Fuel, or [Eleven Minutes](./eleven-minutes-khepri-null.md) once Spin-ready.
+- **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) for risky Fuel salvage or [Sable Junction](./sable-junction.md) for supplies, work, and onward routes.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

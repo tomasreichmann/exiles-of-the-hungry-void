@@ -7,6 +7,7 @@ objective: "Recover a viable route deeper into the Void and learn what the relay
 pressure: "The relay accepts service access at first, but every deeper query wakes quarantines, security routines, and a hidden bearer-tracking subsystem."
 structure: "Investigation-heist with open access choices, escalating relay security, a hidden physical archive, and a final logistical problem when the route demands a Spin-capable ship."
 imageUri: "../assets/scenes/on_vector.png"
+stages: ["1 — The First System"]
 ---
 
 # On Vector
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/on_vector.png"
 💡 Use an isolated outer navigation relay to chart the next leg into the Hungry Void before its hidden security layer notices that one of the travelers it tracks is standing inside.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 1 — The First System. Required Stage 1 exit; public route data opens Khepri-Null.
 
 - **Relay:** an old outer navigation station still connected to degraded Imperial infrastructure.
 - **Public function:** route updates, hazard warnings, traffic history, service diagnostics.
@@ -345,3 +348,14 @@ The crew should leave knowing some combination of:
 - that continuing deeper now requires a deliberate logistical choice.
 
 💡 End when the crew leaves the relay or commits to the next transport solution. Do not automatically run the tow, hardware hunt, or next relay as part of the same encounter.
+
+### Where the Crew Can Go Next
+
+- **Enter Stage 2:** secure Spin passage or a tow toward Khepri-Null. State the negotiated payment or favor before departure; lack of a personal Spin Drive must not block progress.
+- [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel after arrival in the Khepri-Null region. Failing habitat systems threaten a possible survivor, Fuel reserves, and civilian records.
+- [Patchwork Yard](./patchwork-yard.md) — Close, 0 Fuel after arrival. Repair, buy Fuel, and negotiate an independent Spin Drive; useful hardware competes for salvage and favors. Visit this and KH-17 in either order.
+- [Wayfarer Nine](./wayfarer-nine.md) — Close if the tender is still accessible beside the relay. Recover Fuel or technical components before committing to passage; it remains optional.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

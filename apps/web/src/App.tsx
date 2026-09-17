@@ -1,0 +1,503 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import { EncounterEditor } from "./EncounterEditor.js";
+import { EditorErrorFallback } from "./EditorErrorFallback.js";
+import {
+  type CardRecord,
+  type DocumentSummary,
+  listDocuments,
+  loadCards,
+  loadDocument,
+  saveDocument,
+} from "./api.js";
+import { replaceBody, splitDocument } from "./document.js";
+
+type Mode = "run" | "edit" | "source";
+const matches = (document: DocumentSummary, query: string): boolean =>
+  `${document.title} ${document.size ?? ""} ${document.duration ?? ""} ${document.stages?.join(" ") ?? ""}`
+    .toLocaleLowerCase()
+    .includes(query.toLocaleLowerCase());
+const headingsFromSource = (source: string): string[] =>
+  splitDocument(source)
+    .body.split(/\r?\n/)
+    .map((line) =>
+      /^#{1,3}\s+(.+)$/.exec(line)?.[1]?.replace(/\*|`/g, "").trim(),
+    )
+    .filter((heading): heading is string => Boolean(heading));
+
+export const App = (): JSX.Element => {
+  const [documents, setDocuments] = useState<DocumentSummary[]>([]);
+  const [cards, setCards] = useState<CardRecord[]>([]);
+  const [cardContentVersion, setCardContentVersion] = useState("");
+  const [cardDiagnostics, setCardDiagnostics] = useState<string[]>([]);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [source, setSource] = useState("");
+  const [version, setVersion] = useState("");
+  const [savedSource, setSavedSource] = useState("");
+  const [mode, setMode] = useState<Mode>("run");
+  const [query, setQuery] = useState("");
+  const [insertCardKey, setInsertCardKey] = useState("");
+  const [status, setStatus] = useState("Loading documents...");
+  const [hasDiskConflict, setHasDiskConflict] = useState(false);
+  const [pendingDocumentId, setPendingDocumentId] = useState<string | null>(
+    null,
+  );
+  const loadRequest = useRef(0);
+  const latestSource = useRef(source);
+  const [stageFilter, setStageFilter] = useState("");
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sortBy, setSortBy] = useState<"stage" | "title">("stage");
+  const selected =
+    documents.find((document) => document.id === selectedId) ?? null;
+  const dirty = source !== savedSource;
+  useEffect(() => {
+    latestSource.current = source;
+  }, [source]);
+  const loadDocumentById = async (id: string): Promise<void> => {
+    const request = ++loadRequest.current;
+    setStatus("Loading...");
+    try {
+      const document = await loadDocument(id);
+      if (request !== loadRequest.current) return;
+      setSelectedId(id);
+      setSource(document.source);
+      setSavedSource(document.source);
+      setVersion(document.version);
+      setHasDiskConflict(false);
+      window.history.replaceState(
+        null,
+        "",
+        `?document=${encodeURIComponent(id)}`,
+      );
+      setStatus("");
+    } catch {
+      if (request === loadRequest.current)
+        setStatus("Could not load this document.");
+    }
+  };
+  const selectDocument = async (id: string): Promise<void> => {
+    if (dirty && selectedId && id !== selectedId) {
+      setPendingDocumentId(id);
+      return;
+    }
+    await loadDocumentById(id);
+  };
+  useEffect(() => {
+    void Promise.all([listDocuments(), loadCards()])
+      .then(([nextDocuments, catalog]) => {
+        setDocuments(nextDocuments);
+        setCards(catalog.cards);
+        setCardContentVersion(catalog.contentVersion);
+        setCardDiagnostics(catalog.diagnostics);
+        const requested = new URLSearchParams(window.location.search).get(
+          "document",
+        );
+        const initial =
+          nextDocuments.find((document) => document.id === requested) ??
+          nextDocuments[0];
+        if (initial) void selectDocument(initial.id);
+        else setStatus("No Markdown documents found in encounters.");
+      })
+      .catch(() => setStatus("The local editor API is unavailable."));
+  }, []);
+  const save = async (): Promise<boolean> => {
+    if (!selectedId || !dirty) return false;
+    const draft = source;
+    const draftVersion = version;
+    setStatus("Saving...");
+    try {
+      const saved = await saveDocument(selectedId, draft, draftVersion);
+      setSavedSource(saved.source);
+      setVersion(saved.version);
+      setSource((current) => (current === draft ? saved.source : current));
+      setDocuments((all) =>
+        all.map((item) =>
+          item.id === saved.summary.id ? saved.summary : item,
+        ),
+      );
+      setHasDiskConflict(false);
+      const remainsDirty = latestSource.current !== draft;
+      setStatus(
+        remainsDirty
+          ? "Saved an earlier draft; newer changes remain unsaved."
+          : "Saved",
+      );
+      return !remainsDirty;
+    } catch (error) {
+      const message = error instanceof Error ? error.message : "Save failed.";
+      setHasDiskConflict(message === "This document changed on disk.");
+      setStatus(message);
+      return false;
+    }
+  };
+  useEffect(() => {
+    const handler = (event: KeyboardEvent): void => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "s") {
+        event.preventDefault();
+        void save();
+      }
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  });
+  useEffect(() => {
+    const warnBeforeUnload = (event: BeforeUnloadEvent): void => {
+      if (!dirty) return;
+      event.preventDefault();
+      event.returnValue = "";
+    };
+    window.addEventListener("beforeunload", warnBeforeUnload);
+    return () => window.removeEventListener("beforeunload", warnBeforeUnload);
+  }, [dirty]);
+  useEffect(() => {
+    const recheckDisk = (): void => {
+      if (!selectedId) return;
+      void loadDocument(selectedId)
+        .then((disk) => {
+          if (disk.version === version) return;
+          if (dirty) {
+            setStatus("This file changed on disk while your draft is open.");
+            setHasDiskConflict(true);
+          } else void loadDocumentById(selectedId);
+        })
+        .catch(() => undefined);
+    };
+    window.addEventListener("focus", recheckDisk);
+    return () => window.removeEventListener("focus", recheckDisk);
+  }, [selectedId, version, dirty]);
+  useEffect(() => {
+    const followLocalLink = (event: MouseEvent): void => {
+      const anchor = (
+        event.target as Element | null
+      )?.closest<HTMLAnchorElement>(".encounter-content a");
+      const href = anchor?.getAttribute("href");
+      if (!href || /^(?:[a-z]+:|#|\/)/i.test(href)) return;
+      const match = /(?:^|\/)([a-z0-9][a-z0-9-]*)\.md(?:#.*)?$/i.exec(href);
+      const destination =
+        match &&
+        documents.find((document) => document.id === match[1]?.toLowerCase());
+      if (!destination) return;
+      event.preventDefault();
+      void selectDocument(destination.id);
+    };
+    document.addEventListener("click", followLocalLink);
+    return () => document.removeEventListener("click", followLocalLink);
+  }, [documents, dirty, selectedId, source, version]);
+  const stageOptions = useMemo(
+    () =>
+      [...new Set(documents.flatMap((document) => document.stages ?? []))].sort(
+        (a, b) => a.localeCompare(b, undefined, { numeric: true }),
+      ),
+    [documents],
+  );
+  const visibleDocuments = useMemo(
+    () =>
+      documents
+        .filter(
+          (document) =>
+            matches(document, query) &&
+            (document.kind === "reference" ||
+              !stageFilter ||
+              (stageFilter === "__unassigned"
+                ? !document.stages?.length
+                : document.stages?.includes(stageFilter))),
+        )
+        .sort((a, b) => {
+          if (sortBy === "stage") {
+            const firstStage = (
+              document: DocumentSummary,
+            ): string | undefined =>
+              [...(document.stages ?? [])].sort((a, b) =>
+                a.localeCompare(b, undefined, { numeric: true }),
+              )[0];
+            const left = firstStage(a);
+            const right = firstStage(b);
+            const stageOrder =
+              left && right
+                ? left.localeCompare(right, undefined, { numeric: true })
+                : left
+                  ? -1
+                  : right
+                    ? 1
+                    : 0;
+            if (stageOrder) return stageOrder;
+          }
+          return a.title.localeCompare(b.title);
+        }),
+    [documents, query, stageFilter, sortBy],
+  );
+  const body = splitDocument(source).body;
+  const headings = useMemo(() => headingsFromSource(source), [source]);
+  const jumpToHeading = (heading: string): void => {
+    if (!heading) return;
+    Array.from(
+      document.querySelectorAll<HTMLElement>(
+        ".encounter-content h1, .encounter-content h2, .encounter-content h3",
+      ),
+    )
+      .find((candidate) => candidate.textContent?.trim() === heading)
+      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+  const insertCard = (): void => {
+    const card = cards.find((entry) => entry.id === insertCardKey);
+    if (!card) return;
+    setSource(
+      (current) =>
+        `${current.replace(/\s*$/, "")}\n\n<GameCard type="${card.type}" slug="${card.slug}" />\n`,
+    );
+    setStatus("Card added to the draft. Save when ready.");
+  };
+  const discardNavigation = (): void => {
+    const destination = pendingDocumentId;
+    setPendingDocumentId(null);
+    if (destination) void loadDocumentById(destination);
+  };
+  const saveNavigation = async (): Promise<void> => {
+    const destination = pendingDocumentId;
+    if (!destination || !(await save())) return;
+    setPendingDocumentId(null);
+    await loadDocumentById(destination);
+  };
+  const copyDraft = async (): Promise<void> => {
+    try {
+      await navigator.clipboard.writeText(source);
+      setStatus("Draft copied to the clipboard.");
+    } catch {
+      setStatus("Could not copy the draft. Select it in Source mode instead.");
+    }
+  };
+  return (
+    <>
+      <button
+        className="sidebar-toggle"
+        aria-controls="adventure-sidebar"
+        aria-expanded={sidebarOpen}
+        onClick={() => setSidebarOpen((open) => !open)}
+      >
+        {sidebarOpen ? "Hide encounters" : "Show encounters"}
+      </button>
+      <main className="app-shell">
+        <aside
+          id="adventure-sidebar"
+          className={`sidebar ${sidebarOpen ? "" : "collapsed"}`}
+        >
+          <p className="eyebrow">Local storyteller desk</p>
+          <h1>Exiles of the Hungry Void</h1>
+          <label className="search">
+            <span>Find an encounter</span>
+            <input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Search encounters"
+            />
+          </label>
+          <div className="stage-controls">
+            <label>
+              Filter by stage
+              <select
+                value={stageFilter}
+                onChange={(event) => setStageFilter(event.target.value)}
+              >
+                <option value="">All stages</option>
+                {stageOptions.map((stage) => (
+                  <option key={stage} value={stage}>
+                    {stage}
+                  </option>
+                ))}
+                {documents.some(
+                  (document) =>
+                    document.kind === "encounter" && !document.stages?.length,
+                ) ? (
+                  <option value="__unassigned">Unassigned</option>
+                ) : null}
+              </select>
+            </label>
+            <label>
+              Sort encounters
+              <select
+                value={sortBy}
+                onChange={(event) =>
+                  setSortBy(event.target.value as "stage" | "title")
+                }
+              >
+                <option value="stage">Stage, then title</option>
+                <option value="title">Title</option>
+              </select>
+            </label>
+          </div>
+          {!visibleDocuments.some(
+            (document) => document.kind === "encounter",
+          ) ? (
+            <p className="sidebar-empty" role="status">
+              No encounters match these filters.
+            </p>
+          ) : null}
+          <nav aria-label="Adventure documents">
+            {(["encounter", "reference"] as const).map((kind) => {
+              const group = visibleDocuments.filter(
+                (document) => document.kind === kind,
+              );
+              return group.length ? (
+                <section key={kind}>
+                  <h2>{kind === "encounter" ? "Encounters" : "Reference"}</h2>
+                  {group.map((document) => (
+                    <button
+                      key={document.id}
+                      className={
+                        document.id === selectedId
+                          ? "document-link selected"
+                          : "document-link"
+                      }
+                      onClick={() => void selectDocument(document.id)}
+                    >
+                      <strong>{document.title}</strong>
+                      <small>
+                        {document.kind === "encounter" ? (
+                          <>
+                            <span className="document-stages">
+                              {document.stages?.length
+                                ? document.stages.join(" · ")
+                                : "Unassigned"}
+                            </span>
+                          </>
+                        ) : null}
+                        {document.size ? `${document.size} / ` : ""}
+                        {document.duration}
+                      </small>
+                    </button>
+                  ))}
+                </section>
+              ) : null;
+            })}
+          </nav>
+        </aside>
+        <section className="workspace">
+          <header className="workspace-header">
+            <div>
+              <p className="eyebrow">
+                {selected?.kind === "reference" ? "Reference" : "Encounter"}
+              </p>
+              <h2>{selected?.title ?? "Adventure files"}</h2>
+              {selected?.diagnostics.length ? (
+                <p className="warning">Metadata needs source repair.</p>
+              ) : null}
+              {cardDiagnostics.length ? <p className="warning">{cardDiagnostics.join(" ")}</p> : null}
+              {cardContentVersion ? <p className="eyebrow">Mighty Decks {cardContentVersion}</p> : null}
+            </div>
+            <div className="controls">
+              <select
+                aria-label="Jump to heading"
+                defaultValue=""
+                onChange={(event) => jumpToHeading(event.target.value)}
+              >
+                <option value="">Jump to...</option>
+                {headings.map((heading, index) => (
+                  <option key={`${heading}-${index}`} value={heading}>
+                    {heading}
+                  </option>
+                ))}
+              </select>
+              {mode === "edit" ? (
+                <>
+                  <select
+                    aria-label="Insert card"
+                    value={insertCardKey}
+                    onChange={(event) => setInsertCardKey(event.target.value)}
+                  >
+                    <option value="">Insert a card...</option>
+                    {cards.map((card) => (
+                      <option
+                        key={card.id}
+                        value={card.id}
+                      >
+                        {card.type.replace("Card", "")} / {card.title} · {card.family}
+                      </option>
+                    ))}
+                  </select>
+                  <button onClick={insertCard} disabled={!insertCardKey}>
+                    Add card
+                  </button>
+                </>
+              ) : null}
+              <div role="group" aria-label="Document mode">
+                {(["run", "edit", "source"] as const).map((candidate) => (
+                  <button
+                    key={candidate}
+                    className={mode === candidate ? "active" : ""}
+                    onClick={() => setMode(candidate)}
+                  >
+                    {candidate[0].toUpperCase() + candidate.slice(1)}
+                  </button>
+                ))}
+              </div>
+              <button
+                className="save"
+                disabled={!dirty || !selectedId}
+                onClick={() => void save()}
+              >
+                Save
+              </button>
+            </div>
+          </header>
+          <p className={status === "Saved" ? "status saved" : "status"}>
+            {status || (dirty ? "Unsaved changes" : "")}
+            {hasDiskConflict && selectedId ? (
+              <>
+                <button className="reload" onClick={() => void copyDraft()}>
+                  Copy draft
+                </button>
+                <button
+                  className="reload"
+                  onClick={() => void loadDocumentById(selectedId)}
+                >
+                  Reload disk copy
+                </button>
+              </>
+            ) : null}
+          </p>
+          {selected ? (
+            <div className="document-frame">
+              {mode === "source" ? (
+                <textarea
+                  aria-label="Markdown source"
+                  value={source}
+                  onChange={(event) => setSource(event.target.value)}
+                  spellCheck={false}
+                />
+              ) : (
+                <EditorErrorFallback source={source}>
+                  <EncounterEditor
+                    key={`${selectedId}:${mode}`}
+                    markdown={body}
+                    cards={cards}
+                    editable={mode === "edit"}
+                    onChange={(nextBody) =>
+                      setSource(replaceBody(source, nextBody))
+                    }
+                  />
+                </EditorErrorFallback>
+              )}
+            </div>
+          ) : (
+            <div className="empty">{status}</div>
+          )}
+        </section>
+      </main>
+      {pendingDocumentId ? (
+        <div
+          className="navigation-dialog"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Unsaved changes"
+        >
+          <h3>Save changes before opening another document?</h3>
+          <p>Your current draft has not been saved.</p>
+          <div>
+            <button onClick={() => void saveNavigation()}>Save changes</button>
+            <button onClick={discardNavigation}>Discard changes</button>
+            <button onClick={() => setPendingDocumentId(null)}>Cancel</button>
+          </div>
+        </div>
+      ) : null}
+    </>
+  );
+};

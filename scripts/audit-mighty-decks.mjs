@@ -1,0 +1,173 @@
+import { readFile, readdir } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
+import { dirname, join, relative, sep } from "node:path";
+import { parse } from "csv-parse/sync";
+import { cardCatalog, contentVersion } from "@mighty-decks/components";
+
+const repositoryRoot = dirname(dirname(fileURLToPath(import.meta.url)));
+const legacyFiles = [
+  "outcomes-en.csv",
+  "effects-en.csv",
+  "stunts-en.csv",
+  "actor-cards.csv",
+  "asset-cards.csv",
+];
+
+const familyByType = {
+  OutcomeCard: ["outcome"],
+  EffectCard: ["effect"],
+  StuntCard: ["stunt"],
+  ActorCard: ["actor-base", "actor-role", "actor-special"],
+  AssetCard: ["asset-base", "asset-modifier"],
+  CounterCard: ["counter"],
+};
+
+const ignoredDirectories = new Set(["node_modules", ".git", "dist", "test-results", "playwright-report"]);
+
+export const findGameCardReferences = (source, path) => {
+  const references = [];
+  const tag = /<GameCard\b([^>]*)\/?\s*>/g;
+  for (const match of source.matchAll(tag)) {
+    const attributes = Object.fromEntries(
+      [...match[1].matchAll(/([A-Za-z][\w-]*)\s*=\s*(["'])(.*?)\2/g)].map((attribute) => [
+        attribute[1],
+        attribute[3],
+      ]),
+    );
+    if (attributes.type && attributes.slug) {
+      references.push({
+        path,
+        type: attributes.type,
+        slug: attributes.slug,
+        modifierSlug: attributes.modifierSlug,
+      });
+    }
+  }
+  return references;
+};
+
+const filesRecursively = async (directory) => {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const files = await Promise.all(
+    entries.map(async (entry) => {
+      const path = join(directory, entry.name);
+      if (entry.isDirectory()) return ignoredDirectories.has(entry.name) ? [] : filesRecursively(path);
+      return entry.isFile() ? [path] : [];
+    }),
+  );
+  return files.flat();
+};
+
+const catalogByFamilyAndSlug = new Map(
+  cardCatalog.map((card) => [`${card.family}:${card.slug}`, card]),
+);
+
+const catalogMatches = (type, slug) =>
+  (familyByType[type] ?? []).filter((family) => catalogByFamilyAndSlug.has(`${family}:${slug}`));
+
+const readLegacyRows = async () => {
+  const directory = join(repositoryRoot, "reference", "mighty-decks");
+  const datasets = await Promise.all(
+    legacyFiles.map(async (file) => {
+      const rows = parse(await readFile(join(directory, file), "utf8"), {
+        bom: true,
+        columns: true,
+        skip_empty_lines: true,
+        trim: true,
+      });
+      return { file, rows };
+    }),
+  );
+  return datasets;
+};
+
+const legacyFamily = (file, row) => {
+  if (file === "actor-cards.csv") {
+    return row.card_type === "tactical_role"
+      ? "actor-role"
+      : row.card_type === "tactical_special"
+        ? "actor-special"
+        : "actor-base";
+  }
+  if (file === "asset-cards.csv") return row.is_modifier === "true" ? "asset-modifier" : "asset-base";
+  return file.replace(/s-en\.csv$/, "").replace(/-en\.csv$/, "").replace(/s$/, "");
+};
+
+const audit = async () => {
+  const files = await filesRecursively(repositoryRoot);
+  const authoringFiles = files.filter(
+    (file) =>
+      /\.(md|mdx)$/i.test(file) &&
+      (file.startsWith(join(repositoryRoot, "encounters")) ||
+        file.startsWith(join(repositoryRoot, "reference", "scripts"))),
+  );
+  const references = (
+    await Promise.all(
+      authoringFiles.map(async (file) =>
+        findGameCardReferences(await readFile(file, "utf8"), relative(repositoryRoot, file).split(sep).join("/")),
+      ),
+    )
+  ).flat();
+  const legacyDatasets = await readLegacyRows();
+  const missingReferences = [];
+  const ambiguousReferences = [];
+  const invalidModifiers = [];
+  for (const reference of references) {
+    const matches = catalogMatches(reference.type, reference.slug);
+    if (matches.length === 0) missingReferences.push(reference);
+    if (matches.length > 1) ambiguousReferences.push({ ...reference, families: matches });
+    if (
+      reference.modifierSlug &&
+      !catalogByFamilyAndSlug.has(`asset-modifier:${reference.modifierSlug}`)
+    ) {
+      invalidModifiers.push(reference);
+    }
+  }
+  const legacyCoverage = legacyDatasets.map(({ file, rows }) => {
+    const unmatched = rows
+      .filter((row) => row.slug)
+      .filter((row) => !catalogByFamilyAndSlug.has(`${legacyFamily(file, row)}:${row.slug}`))
+      .map((row) => row.slug);
+    const additionalFields = [...new Set(rows.flatMap((row) => Object.keys(row)))].filter(
+      (field) => !["slug", "title", "name", "deck", "image_uri", "effect", "description", "is_modifier", "card_type"].includes(field),
+    );
+    return { file, rows: rows.length, unmatched, additionalFields };
+  });
+  const families = Object.fromEntries(
+    [...new Set(cardCatalog.map((card) => card.family))].map((family) => [
+      family,
+      cardCatalog.filter((card) => card.family === family).length,
+    ]),
+  );
+  const missingKeys = [...new Set(missingReferences.map((reference) => `${reference.type}:${reference.slug}`))];
+  return {
+    package: { version: "0.1.3", contentVersion, cards: cardCatalog.length, families },
+    references: {
+      total: references.length,
+      missing: missingReferences,
+      missingKeys,
+      ambiguous: ambiguousReferences,
+      invalidModifiers,
+    },
+    legacyCoverage,
+    localArtwork: {
+      packageGenerated: files.filter((file) => file.startsWith(join(repositoryRoot, "apps", "web", "public", "mighty-decks"))).length,
+      adventureCandidates: files
+        .filter((file) => /\.(png|jpe?g|webp|svg)$/i.test(file))
+        .filter(
+          (file) =>
+            file.startsWith(join(repositoryRoot, "assets", "assets")) ||
+            file.startsWith(join(repositoryRoot, "assets", "stunts")),
+        )
+        .map((file) => relative(repositoryRoot, file).split(sep).join("/")),
+    },
+  };
+};
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const result = await audit();
+  console.log(JSON.stringify(result, null, 2));
+  if (process.argv.includes("--strict") && result.references.missing.length > 0) process.exitCode = 1;
+}
+
+export { audit };

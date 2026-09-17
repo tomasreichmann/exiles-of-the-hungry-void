@@ -7,6 +7,7 @@ objective: "Refresh the crew, customize the ship, and use the laundry wait for o
 pressure: "There is no immediate danger; the only pressure is that the mobile laundromat finishes its service cycle and departs with the next convoy."
 structure: "Comedic low-tension downtime encounter with ship customization, second-hand fashion, minor utility work, recurring NPC cameos, personal project time, and optional character conversations."
 imageUri: "../assets/scenes/laundry_day.png"
+stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
 # Spin Cycle
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/laundry_day.png"
 💡 Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Optional downtime after Eleven Minutes or a later high-tension scene; resume the current route afterward.
 
 - **Location:** _Spin Cycle_, a traveling laundry-and-utility barge that follows independent shipping routes through the Hungry Void.
 - **Core service:** cheap bulk laundry, bedding sterilization, pressure-suit cleaning, stain removal, fabric repair, and general shipboard domestic cleanup.
@@ -608,3 +611,14 @@ The Spin Cycle barge begins preparing for its convoy.
 🎭 **What is the one change aboard the ship that everyone notices first when they get back?**
 
 💡 End there. The next high-tension encounter should feel sharper because the exiles were allowed to live normally for a few hours.
+
+### Where the Crew Can Go Next
+
+- [The Damaged Relay](./the-damaged-relay.md) — Close, 0 Fuel when following the usual post-Khepri route. Seek Fuel and maintenance salvage under structural-collapse pressure.
+- [Sable Junction](./sable-junction.md) — Far, 1 Fuel on the usual frontier approach. Trade, resupply, register the ship, or seek work and information.
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Respond only if his emergency beacon is active; a Far diversion costs 1 Fuel and offers a dangerous ship-upgrade opportunity.
+- If inserted elsewhere, return to the destination chosen before the laundry stop. This passing contact does not itself advance a stage or charge another travel cost.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

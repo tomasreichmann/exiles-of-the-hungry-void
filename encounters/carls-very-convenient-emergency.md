@@ -8,6 +8,7 @@ pressure: "The station is already breached, civilians are trapped, the crew’s 
 structure: "Fast three-front station defense with easy-to-defeat enemies, one escalating overrun Counter, open tactical solutions, and a post-fight reveal about why Carl’s station jumped here."
 imageUri: "../assets/scenes/carls_very_convenient_emergency.png"
 faction: Independent Traders
+stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
 # Carl’s Very Convenient Emergency
@@ -15,6 +16,8 @@ faction: Independent Traders
 💡 Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Floating encounter after the first system, usually in Stage 3; preferably after acquiring a Spin Drive.
 
 - **Recurring NPC:** Carl Day has somehow moved his entire trading station deeper into the Hungry Void and almost directly onto the crew’s route.
 - **Attackers:** small black-ceramic **Execution Hounds** and one larger **Execution Stalker**. They are autonomous Imperial-derived constructs: non-sentient, purpose-built, and safe to treat as disposable enemies.
@@ -401,3 +404,14 @@ It points farther inward, near the crew’s existing vector, and includes a shor
 Carl is willing to sell the route fragment.
 
 After everything that just happened, he may even be willing to call it a discount.
+
+### Where the Crew Can Go Next
+
+- [Sable Junction](./sable-junction.md) — Far, 1 Fuel on the frontier approach. Repair, register the ship, sell evidence, and ask about Carl’s route fragment.
+- [The Damaged Relay](./the-damaged-relay.md) — Optional Fuel and utility salvage if the frontier relay is still accessible; its structure is failing.
+- [Spin Cycle](./spin-cycle-laundry-day.md) — Close passing contact, 0 Fuel if available; recover and personalize the upgraded ship.
+- If used during Stage 2, resume [Patchwork Yard](./patchwork-yard.md) for unfinished Spin Drive work or [Eleven Minutes](./eleven-minutes-khepri-null.md) once ready. Saving Carl does not automatically resolve the regional relay encounter.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

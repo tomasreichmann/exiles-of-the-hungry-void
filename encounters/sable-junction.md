@@ -7,6 +7,7 @@ objective: "Use Sable Junction as a recurring hub for registration, trade, jobs,
 pressure: "Sable itself is relatively safe; pressure comes from limited time, competing opportunities, scarce Materials, job economics, and the fact that valuable information attracts attention."
 structure: "Modular low-tension hub with one optional high-tension black-box recovery job, several social locations, a registration sequence, job board, information broker, occult shop, shrine, music bar, and grocery market."
 imageUri: "../assets/scenes/sable_junction.png"
+stages: ["3 — The Deeper Frontier"]
 ---
 
 # Sable Junction
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/sable_junction.png"
 💡 Get legitimate papers, decent food, useful work, and better information at one of the Hungry Void’s busiest independent stations—then decide how much trouble you are willing to invite back aboard.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 3 — The Deeper Frontier. Recurring Stage 3 hub and current chapter exit through Quill’s deeper routes.
 
 - **Role in campaign:** Sable Junction is a recurring independent hub. It should feel larger, more civilized, and more culturally alive than a salvage yard.
 - **Tone:** practical frontier station with enough stability for bureaucracy, restaurants, music, religion, commerce, and gossip.
@@ -824,3 +827,16 @@ A substantial Sable visit may grant:
 - improved ship stores / household customization
 
 💡 Sable should feel like a place worth returning to, not a checklist the crew must clear in one visit.
+
+### Where the Crew Can Go Next
+
+- **Finish Stage 3:** choose a deeper destination from **14. Ending the Visit** above: Ashfall Depot for support, Carillon Relay for a riskier mystery lead, or Pale Crossing for the inward route. These are campaign hooks; separate encounter files have not yet been authored. State travel cost, support, and known danger before commitment.
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — An active beacon can open the next leg with combat and a ship-specialization reward. A Far diversion costs 1 Fuel.
+- [The Damaged Relay](./the-damaged-relay.md) — Revisit the salvage lead only if it remains unresolved and accessible; potential Fuel and a utility drone compete with collapse risk.
+- [Dead Man’s Cargo](./dead-mans-cargo.md) — No travel cost if the recovered container is still aboard and unopened. Docking does not make its security beacon safe; choose where to risk opening it.
+- [Spin Cycle](./spin-cycle-laundry-day.md) — Close passing contact, 0 Fuel if the barge’s route intersects departure. Take a final downtime beat before committing to the next chapter.
+- For more Fuel before departure, use Sable’s local **Black Box Recovery** job or buy supplies here; local travel is Close, 0 Fuel.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

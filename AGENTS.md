@@ -1,5 +1,9 @@
 # Agent Guide
 
+## Local editor
+
+The local editor is documented in [docs/local-editor.md](docs/local-editor.md). Keep its browser write tests on temporary workspaces and preserve the Markdown-first authoring rules below.
+
 ## Repo Purpose
 
 This repo is the Markdown-first development space for **Exiles of the Hungry Void**, a Mighty Decks tabletop RPG adventure. Keep the script, structure, design notes, and supporting reference material here while the adventure is still developing.
