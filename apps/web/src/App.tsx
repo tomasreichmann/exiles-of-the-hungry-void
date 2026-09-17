@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { EncounterEditor } from "./EncounterEditor.js";
 import { EditorErrorFallback } from "./EditorErrorFallback.js";
 import { DocumentOutline } from "./DocumentOutline.js";
@@ -40,8 +40,10 @@ export const App = (): JSX.Element => {
   const [stageFilter, setStageFilter] = useState("");
   const [sortBy, setSortBy] = useState<"stage" | "title">("stage");
   const [activeHeadingId, setActiveHeadingId] = useState("");
-  const [renderedHeadings, setRenderedHeadings] = useState<HTMLElement[]>([]);
   const toolbar = useRef<HTMLElement>(null);
+  const headingObserver = useRef<IntersectionObserver>();
+  const headingRecords = useRef<OutlineHeading[]>([]);
+  const renderedHeadings = useRef<HTMLElement[]>([]);
   const selected =
     documents.find((document) => document.id === selectedId) ?? null;
   const dirty = source !== savedSource;
@@ -223,6 +225,44 @@ export const App = (): JSX.Element => {
   );
   const body = splitDocument(source).body;
   const headings = useMemo(() => headingsFromMarkdown(source), [source]);
+  headingRecords.current = headings;
+  const updateActiveHeading = useCallback((): void => {
+    const observed = renderedHeadings.current;
+    if (!observed.length) return;
+    const atBottom =
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 1;
+    const current = atBottom
+      ? observed.at(-1)
+      : observed
+          .filter((element) => element.getBoundingClientRect().top <= 1)
+          .at(-1) ?? observed[0];
+    if (current) setActiveHeadingId(current.id);
+  }, []);
+  useEffect(() => {
+    window.addEventListener("scroll", updateActiveHeading, { passive: true });
+    window.addEventListener("resize", updateActiveHeading);
+    return () => {
+      window.removeEventListener("scroll", updateActiveHeading);
+      window.removeEventListener("resize", updateActiveHeading);
+    };
+  }, [updateActiveHeading]);
+  const captureRenderedHeadings = useCallback((next: HTMLElement[]): void => {
+    next.forEach((element, index) => {
+      const heading = headingRecords.current[index];
+      if (heading && element.id !== heading.id) element.id = heading.id;
+    });
+    const observed = next.filter((_, index) => headingRecords.current[index]);
+    if (!observed.length) return;
+    renderedHeadings.current = observed;
+    headingObserver.current?.disconnect();
+    headingObserver.current = new IntersectionObserver(updateActiveHeading, {
+      rootMargin: "calc(-1 * var(--sticky-stack-height)) 0px -65% 0px",
+      threshold: 0,
+    });
+    observed.forEach((element) => headingObserver.current?.observe(element));
+    updateActiveHeading();
+  }, [updateActiveHeading]);
   useEffect(() => {
     const element = toolbar.current;
     if (!element) return;
@@ -231,27 +271,14 @@ export const App = (): JSX.Element => {
     observer.observe(element); update();
     return () => observer.disconnect();
   }, []);
-  useEffect(() => {
-    renderedHeadings.forEach((element, index) => {
-      const heading = headings[index];
-      if (heading) element.id = heading.id;
-    });
-    const observed = renderedHeadings.filter((_, index) => headings[index]);
-    if (!observed.length) return;
-    const observer = new IntersectionObserver((entries) => {
-      const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-      if (visible) setActiveHeadingId(visible.target.id);
-    }, { rootMargin: "calc(-1 * var(--sticky-stack-height)) 0px -65% 0px", threshold: 0 });
-    observed.forEach((element) => observer.observe(element));
-    return () => observer.disconnect();
-  }, [headings, renderedHeadings]);
+  useEffect(() => () => headingObserver.current?.disconnect(), []);
   const navigateToHeading = (heading: OutlineHeading): void => {
     if (mode === "source") {
       const textarea = document.querySelector<HTMLTextAreaElement>("textarea[aria-label='Markdown source']");
       if (textarea) { textarea.focus(); textarea.setSelectionRange(heading.offset, heading.offset + heading.label.length); textarea.scrollTop = Math.max(0, textarea.value.slice(0, heading.offset).split(/\r?\n/).length * 22 - textarea.clientHeight / 3); }
       return;
     }
-    const target = renderedHeadings.find((element) => element.id === heading.id);
+    const target = document.getElementById(heading.id);
     target?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     window.history.replaceState(null, "", `${window.location.search}#${encodeURIComponent(heading.id)}`);
     setActiveHeadingId(heading.id);
@@ -473,7 +500,7 @@ export const App = (): JSX.Element => {
                     onChange={(nextBody) =>
                       setSource(replaceBody(source, nextBody))
                     }
-                    onHeadingsRendered={setRenderedHeadings}
+                    onHeadingsRendered={captureRenderedHeadings}
                   />
                 </EditorErrorFallback>
               )}

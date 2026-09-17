@@ -2,15 +2,29 @@ import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const requiredFiles = [
+export const requiredFiles = [
   "LICENSE",
   "NOTICE",
   "LICENSES/CC-BY-4.0.md",
   "docs/en/README.md",
+  "docs/en/guide-differences.md",
+  "docs/en/guide-provenance.md",
+  "docs/en/localization-roadmap.md",
   "docs/en/mighty-decks-rulebook.md",
   "docs/en/mighty-decks-fast-session-storyteller-system-prompt.md",
   "assets/fonts/mighty-decks-kalam-400.ttf",
+  "assets/fonts/mighty-decks-kalam-700.ttf",
   "assets/fonts/mighty-decks-shantell-400.ttf",
+  "assets/fonts/mighty-decks-shantell-700.ttf",
+  "assets/fonts/OFL-Kalam.txt",
+  "assets/fonts/OFL-ShantellSans.txt",
+  "generated/csv/actor-base.csv",
+  "generated/csv/actor-role.csv",
+  "generated/csv/actor-special.csv",
+  "generated/csv/asset-base.csv",
+  "generated/csv/asset-modifier.csv",
+  "generated/csv/counter.csv",
+  "generated/csv/effect.csv",
   "generated/csv/outcome.csv",
   "generated/csv/stunt.csv",
 ];

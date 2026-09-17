@@ -12,7 +12,7 @@ test("browses an encounter and renders embedded cards", async ({ page }) => {
   const packageCard = page.locator(".game-card .package-card-images img").first();
   await expect(packageCard).toBeVisible();
   await expect(packageCard).toHaveAttribute("src", /\/mighty-decks\/generated\/png\/en\//);
-  await expect(page.getByLabel("Jump to heading")).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "On this page" })).toBeVisible();
 
   await page.getByRole("button", { name: "Edit" }).click();
   const editor = page.getByRole("textbox", { name: "editable markdown" });

@@ -3,20 +3,7 @@ import { mkdtemp, mkdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import test from "node:test";
-import { verifyComponents } from "./verify-mighty-decks.mjs";
-
-const requiredFiles = [
-  "LICENSE",
-  "NOTICE",
-  "LICENSES/CC-BY-4.0.md",
-  "docs/en/README.md",
-  "docs/en/mighty-decks-rulebook.md",
-  "docs/en/mighty-decks-fast-session-storyteller-system-prompt.md",
-  "assets/fonts/mighty-decks-kalam-400.ttf",
-  "assets/fonts/mighty-decks-shantell-400.ttf",
-  "generated/csv/outcome.csv",
-  "generated/csv/stunt.csv",
-];
+import { requiredFiles, verifyComponents } from "./verify-mighty-decks.mjs";
 
 const createFixture = async (t) => {
   const root = await mkdtemp(join(tmpdir(), "exiles-components-verify-"));
@@ -49,4 +36,10 @@ test("reports a missing catalog PNG and required resource", async (t) => {
       return true;
     },
   );
+});
+
+test("requires every shipped CSV", async (t) => {
+  const root = await createFixture(t);
+  await rm(join(root, "generated", "csv", "actor-base.csv"));
+  await assert.rejects(verifyComponents({ root }), /generated\/csv\/actor-base\.csv/);
 });
