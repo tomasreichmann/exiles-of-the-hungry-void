@@ -257,8 +257,7 @@ export const App = (): JSX.Element => {
     renderedHeadings.current = observed;
     headingObserver.current?.disconnect();
     headingObserver.current = new IntersectionObserver(updateActiveHeading, {
-      rootMargin: "calc(-1 * var(--sticky-stack-height)) 0px -65% 0px",
-      threshold: 0,
+      rootMargin: "0px 0px -65% 0px",
     });
     observed.forEach((element) => headingObserver.current?.observe(element));
     updateActiveHeading();

@@ -1,5 +1,15 @@
 import { expect, test } from "@playwright/test";
 
+test("loads the outline without a browser exception", async ({ page }) => {
+  const errors: Error[] = [];
+  page.on("pageerror", (error) => errors.push(error));
+
+  await page.goto("/");
+  await expect(page.getByRole("navigation", { name: "On this page" })).toBeVisible();
+
+  expect(errors).toEqual([]);
+});
+
 test("keeps controls visible and navigates unique outline destinations", async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto("/");
