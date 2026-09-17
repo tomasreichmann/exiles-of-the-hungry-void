@@ -32,24 +32,23 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="linguist" />
+<GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="inventor" />
 
 - **Linguist** — Decode the difference between ordinary navigation data and the hidden bearer-routing layer.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose relay hardware or ship systems into a temporary packet sniffer, jammer, or isolation bridge.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Recognize the exact moment the network is beginning to resynchronize before the relay announces it.
 
-<GameCard type="StuntCard" slug="inventor" />
+
 
 - **Inventor** — Prototype a one-scene device that isolates, masks, or records the bearer layer in a way existing tools cannot.
 
 💡 In solo play, offer at least two of these opportunities and allow an exile to gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide exterior — Khepri-Null Relay, a tall spindle-shaped navigation station with broken antenna spars and intermittent blue-white maintenance lights, hanging over a sparse debris field under a dim orange star, a small spacecraft holding position nearby while faint sensor distortions ripple around the relay, grounded realistic far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/khepri_null.png)
@@ -126,8 +125,6 @@ Useful stakes:
 - **Success:** clean baseline plus one extra technical clue.
 - **Partial Success:** baseline secured; choose +1 **Bearer Synchronization**, minor equipment **Complication**, or reduced access later.
 - **Fumble:** the baseline is incomplete or contaminated and **Bearer Synchronization** advances; the crew must either repair the dataset or rely on a noisier comparison later.
-
-<GameCard type="EffectCard" slug="complication" />
 
 💡 A Fumble should complicate comparison, not erase all progress.
 
@@ -295,8 +292,6 @@ Request one if:
 - **Success:** clean Spin departure on the intended route.
 - **Partial Success:** jump succeeds; choose a rough transition, temporary ship **Complication**, lost sensor lock, or arrival slightly off the ideal position.
 - **Fumble:** jump still may occur if fiction supports it, but at serious cost: ship damage, route uncertainty, separated external equipment, or arrival into immediate danger.
-
-<GameCard type="EffectCard" slug="complication" />
 
 💡 This should feel like a meaningful test of the ship’s new capability, not a random chance to destroy the vessel.
 

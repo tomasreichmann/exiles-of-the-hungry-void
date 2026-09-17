@@ -29,34 +29,33 @@ stages: ["Examples"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" />
+<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="smash" /> <GameCard type="StuntCard" slug="penetration" /> <GameCard type="StuntCard" slug="animalFriend" /> <GameCard type="StuntCard" slug="animalTrainer" />
 
 - **Sense Danger** — Identify the creatures before wave one.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Reconstruct the outbreak from the manifest or ship logs.
 
-<GameCard type="StuntCard" slug="survivor" />
+
 
 - **Survivor** — Cross a solar-heated or decompressed zone unharmed.
 
-<GameCard type="StuntCard" slug="smash" />
+
 
 - **Smash** — Break a charging pack.
 
-<GameCard type="StuntCard" slug="penetration" />
+
 
 - **Penetration** — Fire through a clustered wave.
 
-<GameCard type="StuntCard" slug="animalFriend" />
+
 
 - **Animal Friend** — Calm the frightened healthy Mallowtail.
 
-<GameCard type="StuntCard" slug="animalTrainer" />
+
 
 - **Animal Trainer** — Lead the healthy Mallowtail through the escape route.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — a battered Smuggler corvette with destroyed engines tumbling toward a blazing star, empty escape-pod sockets and ragged patchwork hull plating visible, ejected pods dwindling behind it while the starward side glows dull red, harsh gold-white sunlight against deep black space, desperate salvage-adventure mood, original grimdark far-future setting, no text, no logos.](../assets/scenes/fangs_in_the_sun.png)
@@ -164,8 +163,6 @@ stages: ["Examples"]
 
 - **Partial Success:** dock safely; choose damaged gear, loud entry, or advance **Solar Heat**.
 
-<GameCard type="EffectCard" slug="injury" />
-
 - **Fumble:** forced entry succeeds; take 1 **Injury** or begin with a sealed route blocked.
 
 <GameCard type="CounterCard" slug="time" title="Solar Heat" />
@@ -226,11 +223,11 @@ stages: ["Examples"]
 
 **Trigger:** inspect the bodies, open stimulant storage, or cross the mess.
 
-<GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+<GameCard type="ActorCard" slug="swarm" roleSlug="minion" />
 
 - **2–3 PCs:** one **Enraged Mallowtail Pack**.
 
-<GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+<GameCard type="ActorCard" slug="swarm" roleSlug="minion" />
 
 - **4–5 PCs:** two **Enraged Mallowtail Pack** Actors.
 - Enter through different vents; attack the loudest or most isolated target.
@@ -267,7 +264,7 @@ stages: ["Examples"]
 - They know the hangar override and can identify intact cargo.
 - Rescue options: escort them to the player ship, repair their pod, or secure a protected escape route.
 
-<GameCard type="AssetCard" slug="smuggler-rescue-debt" />
+
 
 - 🏺 **Smuggler Rescue Debt** — Call on the survivors for one future introduction, warning, or minor illicit service.
 - ⚖️ Saving them grants `+1 Smugglers Relations` after the encounter.
@@ -283,11 +280,11 @@ stages: ["Examples"]
 
 **Trigger:** move survivors or the manifest through the cargo spine.
 
-<GameCard type="ActorCard" slug="mallowtail-rusher" />
+<GameCard type="ActorCard" slug="beast" roleSlug="skirmisher" />
 
 - **2–3 PCs:** one **Mallowtail Rusher**.
 
-<GameCard type="ActorCard" slug="mallowtail-rusher" /> <GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+<GameCard type="ActorCard" slug="beast" roleSlug="skirmisher" /> <GameCard type="ActorCard" slug="swarm" roleSlug="minion" />
 
 - **4–5 PCs:** one **Mallowtail Rusher** and one **Enraged Mallowtail Pack**.
 - Rusher enters from an adjacent zone and charges the carrier of the manifest, an injured survivor, or the nearest moving target.
@@ -321,7 +318,7 @@ stages: ["Examples"]
 
 ### Alpha Tactics
 
-<GameCard type="ActorCard" slug="alpha-mallowtail" />
+<GameCard type="ActorCard" slug="beast" roleSlug="brute" />
 
 - Use one **Alpha Mallowtail**: `Brute + Alpha`.
 - Holds the center route between cargo spine and external lock.
@@ -353,56 +350,44 @@ stages: ["Examples"]
 
 Use [standard Actor Cards](../reference/mighty-decks/actor-cards.csv). Each actor combines one base tactical role with at most one modifier.
 
-<GameCard type="ActorCard" slug="enraged-mallowtail-pack" />
+<GameCard type="ActorCard" slug="swarm" roleSlug="minion" />
 
 ### **Enraged Mallowtail Pack** — `Minion + Fast`
 
 - **Toughness:** 2.
 - **Speed:** base Speed; `Fast` moves one extra zone per turn.
 
-<GameCard type="EffectCard" slug="injury" />
-
 - **Primary:** melee, 1 **Injury**.
-
-<GameCard type="EffectCard" slug="injury" />
 
 - **Secondary:** ranged 1–2 zones, 1 **Injury**; describe as a vent leap or pack pounce.
 - **Tactics:** use vents, mob isolated targets, withdraw from sealed or burning zones.
 
-<GameCard type="ActorCard" slug="mallowtail-rusher" />
+<GameCard type="ActorCard" slug="beast" roleSlug="skirmisher" />
 
 ### **Mallowtail Rusher** — `Skirmisher + Charging`
 
 - **Toughness:** 2.
 - **Speed:** base Speed.
 
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="injury" />
-
 - **Primary:** two melee attacks, 1 **Injury** each; when entering a zone, `Charging` adds 2 **Injury** to the primary attack.
-
-<GameCard type="EffectCard" slug="injury" />
 
 - **Secondary:** two ranged attacks at 1–2 zones, 1 **Injury** each; describe as rapid leaps through cover.
 - **Tactics:** enter at speed, strike a carrier or vulnerable survivor, keep moving between cargo zones.
 
-<GameCard type="ActorCard" slug="alpha-mallowtail" />
+<GameCard type="ActorCard" slug="beast" roleSlug="brute" />
 
 ### **Alpha Mallowtail** — `Brute + Alpha`
 
 - **Toughness:** 4; Brute 3 plus 1 from `Alpha`.
 
-<GameCard type="EffectCard" slug="injury" />
-
 - **Primary:** melee, 3 **Injury**; Brute 2 plus 1 from `Alpha`.
-
-<GameCard type="EffectCard" slug="injury" />
 
 - **Secondary:** splash melee, 2 **Injury**; Brute 1 plus 1 from `Alpha`.
 - **Tactics:** hold the hangar center, punish clustered characters, threaten objectives, retreat behind cargo when pressured.
 
 ## ⚖️ Resolution
 
-<GameCard type="AssetCard" slug="smuggler-rescue-debt" />
+
 
 - **Survivors saved:** `+1 Smugglers Relations` and **Smuggler Rescue Debt**.
 
@@ -427,9 +412,7 @@ Use [standard Actor Cards](../reference/mighty-decks/actor-cards.csv). Each acto
 
 - **Success:** everyone aboard the player ship with carried objectives.
 
-<GameCard type="EffectCard" slug="burning" /> <GameCard type="EffectCard" slug="injury" />
-
-- **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 **Burning**, or 1 **Injury** to a survivor.
+<GameCard type="EffectCard" slug="burning" /> - **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 **Burning**, or 1 **Injury** to a survivor.
 - **Fumble:** escape in separated groups or through a hull breach; abandon all uncarried objectives and apply a serious personal or ship cost without negating completed rescues.
 
 ### Where the Crew Can Go Next

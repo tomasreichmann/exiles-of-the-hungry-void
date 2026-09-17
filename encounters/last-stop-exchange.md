@@ -27,33 +27,30 @@ stages: ["1 — The First System"]
 - Both marks are bound to the bearer's DNA. Cutting, burning, replacing skin, or amputating the marked hand causes them to reappear somewhere else visible on the body.
 - The mark reacts to overall progress and prolonged delay, not movement between rooms. Do not use it to dictate a character's choices.
 
-<GameCard type="EffectCard" slug="freezing" /> <GameCard type="EffectCard" slug="distress" />
-
-- Telegraph the cold before applying consequences. Meaningful delay or travel against the Mark's pull causes each marked character to gain 1 **Freezing** after a clear warning. At the end of each round, a character with 2 or more **Freezing** gains 1 **Distress**. At 4 **Distress**, the character is freezing to death, becomes helpless, and needs immediate help. Resuming meaningful progress stops additional delay-triggered **Freezing** but does not automatically remove existing Effects.
+<GameCard type="EffectCard" slug="freezing" /> - Telegraph the cold before applying consequences. Meaningful delay or travel against the Mark's pull causes each marked character to gain 1 **Freezing** after a clear warning. At the end of each round, a character with 2 or more **Freezing** gains 1 **Distress**. At 4 **Distress**, the character is freezing to death, becomes helpless, and needs immediate help. Resuming meaningful progress stops additional delay-triggered **Freezing** but does not automatically remove existing Effects.
 - Keep the executioner's role and the destination secret. This encounter reveals only the compulsion, the cold, and the failure of removal.
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="readEmotions" />
+<GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="safecracker" />
 
 - **Read Emotions** — Expose one of Carl's knowingly false claims.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Turn one of Carl's novelty gadgets into something useful.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Recognize that the cold is coming from the brands before accumulated **Freezing** causes **Distress**.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Uncover revealing fine print, decode old station labels, or identify meaningful annotations on the star chart.
 
-<GameCard type="StuntCard" slug="safecracker" />
+
 
 - **Safecracker** — Bypass Carl's locked counter shutters or secure storage if bargaining fails.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide interior — a cramped independent trade station assembled inside a decommissioned customs checkpoint, crooked shelves crowded with dubious survival gadgets, ration tins, patched tools, dangling cables, handwritten price tags without readable text, a scarred counter beneath weak amber lamps, frost gathering subtly around one blanket-covered patron slumped in a chair, an elderly smuggler watching newly arrived exiles from behind the counter, cold stars visible through scratched docking-port glass, weathered industrial metal, desperate darkly comic frontier atmosphere, original grimdark far-future setting, no logos.](../assets/scenes/last_stop_exchange_interior.png)
@@ -132,8 +129,6 @@ stages: ["1 — The First System"]
 - Do not advance it for ordinary questions, careful inspection, purchasing an item, accepting a refusal, or a new good-faith offer.
 - Reduce it by 1, once, if the crew makes Carl laugh, reveals profitable information, or offers a favor he actually values.
 - At maximum, Carl says, “Shop's closed to people who confuse need with authority,” locks the counter shutters, and withdraws into the station's private module.
-
-<GameCard type="EffectCard" slug="distress" />
 
 - If the crew simply waits for him, the cold inside every Exile Brand deepens. Each exile gains 1 **Distress**, and Carl does not return while they remain passive.
 - The crew can still leave, take the bundled patron away, find leverage, copy or steal the chart, or force entry. Those actions may carry consequences, but the encounter never stalls.
@@ -258,15 +253,13 @@ Use his answers in any order that matches the questions.
 - Any superficial attempt reveals that the cold originates below the visible scar.
 - Serious removal is beyond the safe scope of this scene. Evidence from the dead exile makes the likely consequence clear before a character commits.
 
-<GameCard type="EffectCard" slug="injury" />
-
 - If a character proceeds despite the warning, the Exile Brand and hidden Void Mark reappear together on another visible part of their body. The attempt may cause **Injury** appropriate to the method but never removes the compulsion.
 
 ## The Updated Chart
 
 Carl transfers the chart once the patron is off his station, even if the crew gives the body a respectful place aboard the shuttle. If the crew obtained the chart another way, use the same information.
 
-<GameCard type="AssetCard" slug="current-system-star-chart" />
+<GameCard type="AssetCard" slug="base_document" />
 
 🏺 **Current System Star Chart** — Reveals safe local routes, identifies major artificial signals, and allows the shuttle to travel between known points of interest without risking navigation through sensor noise.
 

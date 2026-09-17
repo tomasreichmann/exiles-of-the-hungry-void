@@ -32,24 +32,23 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" />
+<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="genusLoci" /> <GameCard type="StuntCard" slug="volatileMastery" />
 
 - **Sense Danger** — Identify that the external contact is matching the crew’s movement before it closes dangerously.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose cutter machinery to extract the synchronizer, move fuel, isolate the anomaly, or create an escape route.
 
-<GameCard type="StuntCard" slug="genusLoci" />
+
 
 - **Genus Loci** — Read the lingering history of the aft chamber or black-ceramic device and uncover a hidden truth about what happened there.
 
-<GameCard type="StuntCard" slug="volatileMastery" />
+
 
 - **Volatile Mastery** — Destroy the anomalous device through a controlled overload or explosive chain reaction without harming yourself.
 
 💡 In solo play, offer at least two of these opportunities and allow an exile to gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide exterior — a battered compact navigation-service cutter drifting near a dim relay structure in black space, one side scorched and patched, running lights intermittent, a small maintenance beacon still blinking, debris hanging unnaturally still around the aft section while distant stars subtly distort behind it, realistic grounded far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/peregrine_service.png)
@@ -164,8 +163,6 @@ Useful stakes:
 - **Partial Success:** recover it intact, but choose extra time, damaged service hardware, a leaking coolant line, or +1 **Mirror Contact**.
 - **Fumble:** the current removal method fails cleanly or partially succeeds with a serious consequence: stuck clamps, a damaged tool, coolant leak, or temporary loss of safe access.
 
-<GameCard type="EffectCard" slug="complication" />
-
 💡 Recovering the primary objective should not require dealing with the aft anomaly.
 
 ## Central Spine — The Ship Shows Its Wound
@@ -181,8 +178,6 @@ At **Mirror Contact 2/4** or when the crew crosses the central spine after a maj
 - Minor objects begin duplicating for fractions of a second.
 - Reflections and sensor readings may show positions before they happen.
 - The effect is localized toward the aft section.
-
-<GameCard type="EffectCard" slug="distress" />
 
 An exile witnessing an especially impossible manifestation may risk **1 Distress** only if the fiction supports genuine shock. Do not force Distress merely because the phenomenon is strange.
 
@@ -331,8 +326,6 @@ On a strong success, let the destruction feel decisive.
 - The cutter takes visible structural damage.
 - Movement through one Zone may become unsafe.
 
-<GameCard type="EffectCard" slug="complication" />
-
 ### `4/4` — The Match
 
 > _Every sensor aboard the cutter returns the same impossible result: another object now occupies exactly the same coordinates as the aft quarter._
@@ -368,9 +361,7 @@ At **Escape 4/4**, the crew reaches their ship or another safe extraction point.
 
 On failures during the escape:
 
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="stuck" /> <GameCard type="EffectCard" slug="complication" />
-
-- 1 **Injury** from collapsing structure,
+<GameCard type="EffectCard" slug="stuck" /> - 1 **Injury** from collapsing structure,
 - 1 **Stuck** beneath warped debris,
 - damaged carried Asset,
 - lost optional salvage,

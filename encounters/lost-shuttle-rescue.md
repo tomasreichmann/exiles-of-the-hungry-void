@@ -29,14 +29,13 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="powerfulRhetoric" /><GameCard type="StuntCard" slug="readEmotions" /><GameCard type="StuntCard" slug="forger" /><GameCard type="StuntCard" slug="tinkerer" /><GameCard type="StuntCard" slug="senseDanger" />
+<GameCard type="StuntCard" slug="powerfulRhetoric" /> <GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="forger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" />
 
 - **Powerful Rhetoric** — Convince a rescuer that living exiles are worth more than harvested bodies, bad debts, or silent cargo.
 - **Read Emotions** — Identify what the rescuer wants badly enough to soften the rescue cost.
 - **Forger** — Present false authority, collateral, delivery papers, or medical exemptions before the rescuer verifies them.
 - **Tinkerer** — Make the ruined shuttle, rescue pod, parasite-containment unit, or hearse systems useful enough to reduce the price.
 - **Sense Danger** — Notice the parasitic infestation, tracking beacon, surgical intent, or hostile reputation before the crew commits.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide interior — a coffin-sized emergency rescue pod crammed with exhausted far-future exiles shoulder-to-shoulder, frost spreading over scratched pressure glass, red emergency lamps, failing air gauges, torn restraint webbing, distant wreckage of a decommissioned shuttle outside the viewport, stars vast and merciless beyond, desperate survival atmosphere, original grimdark far-future setting, no readable text, no logos.](../assets/scenes/lost_shuttle_rescue.png)
@@ -56,8 +55,6 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 ## The Price of Rescue
 
 💡 Select one rescuer. The first responder arrives before another delay-triggered **Freezing** applies.
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
 | Rescuer                 | Rescue offered                                                                                                                                        | Full price                                                                                                                                                                                | Reduced price                                                                                                                                                                                       |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -81,15 +78,9 @@ Paying the full price needs no Outcome Card. If the crew haggles, deceives, thre
 
 - **Success or Special Action:** pay the reduced price.
 
-<GameCard type="EffectCard" slug="complication" />
-
 - **Partial Success:** pay the listed full price, but choose the least immediately dangerous version; the negotiator gains 1 **Complication** representing tracking, resentment, infection signs, or debt paperwork.
 
-<GameCard type="EffectCard" slug="distress" />
-
 - **Fumble:** pay the full price, and the acting character gains 1 **Distress** or an equivalent faction complication.
-
-<GameCard type="EffectCard" slug="injury" />
 
 💡 Support unexpected solutions, but never erase the rescue cost. Replace payment with equivalent **Injury**, reduced capacity, debt, infection, or hostile faction leverage when that better fits the crew's approach.
 

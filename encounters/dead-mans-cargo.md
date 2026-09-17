@@ -37,24 +37,23 @@ stages: ["3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="safecracker" />
+<GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" />
 
 - **Safecracker** — Defeat the container’s physical actuator locks without damaging the core.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose ship systems, a maintenance drone if one is aboard, shielding, or the airlock to isolate the beacon or open the container.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Notice the hidden handshake or recognize that the container is calling something before the recovery fleet becomes visible.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Decode Meridian Wake metadata or reconstruct the first useful Survey Data Core records.
 
 💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Realistic digital painting, 3:2 interior — a reinforced black-and-gray security container strapped inside a small starship cargo bay, heavy actuator locks, sealed service hatch, faint internal status lights, a compact utility drone nearby with tools extended, a crew workbench and cables around it, restrained amber and blue industrial lighting, clean grounded far-future style, lower detail density, no readable text, no logos.](../assets/scenes/dead_mans_cargo.png)
@@ -279,7 +278,7 @@ They are not hypothetical.
 
 Use two types.
 
-<GameCard type="ActorCard" slug="minion" />
+<GameCard type="ActorCard" slug="construct" roleSlug="pawn" />
 
 ### Recovery Drone — `Minion + Fast`
 
@@ -288,7 +287,7 @@ Use two types.
 - **Behavior:** disable engines, cut antennas, clamp to hull, recover cargo.
 - **Priority:** reclaim the container rather than kill crew.
 
-<GameCard type="ActorCard" slug="stalker" />
+<GameCard type="ActorCard" slug="construct" roleSlug="stalker" />
 
 ### Recovery Controller — `Stalker + Harassing`
 
@@ -438,8 +437,6 @@ Drones attempt to clamp onto the ship.
 
 Incoming threats might be:
 
-<GameCard type="EffectCard" slug="complication" />
-
 - **Engine Feed Cut** — Complication.
 - **Sensor Mast Disabled** — Complication.
 - **Cargo Lock Breached** — Complication.
@@ -492,8 +489,6 @@ Good Fumble consequences:
 - one optional Material reward becomes inaccessible.
 
 Good physical consequences once drones arrive:
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="distress" /> <GameCard type="EffectCard" slug="complication" />
 
 - 1 **Injury** during violent maneuvering or boarding,
 - 1 **Distress** when the swarm surrounds the ship,

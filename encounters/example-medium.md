@@ -23,26 +23,25 @@ stages: ["Examples"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" />
+<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="safecracker" />
 
 - **Tinkerer** — Improvise a stabilization or pumping solution.
 
-<GameCard type="StuntCard" slug="survivor" />
+
 
 - **Survivor** — Cross vacuum or escape a structural failure unharmed.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Identify the Void influence before Stage 3.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Uncover a contradiction in the station logs.
 
-<GameCard type="StuntCard" slug="safecracker" />
+
 
 - **Safecracker** — Defeat the office, pump, or stash lock.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — a small abandoned refueling station in decaying orbit above a colossal banded gas giant, twisted docking gantry and ruptured compartments silhouetted against luminous storms, intact fuel tanks visible beneath the service spine, the player ship approaching cautiously, cold emergency lights against deep violet and rust-red planetary glow, weathered industrial metal, lonely ominous mood, original grimdark far-future setting, no text, no logos.](../assets/scenes/the_station_that_whispered_back.png)
@@ -57,7 +56,7 @@ stages: ["Examples"]
 
 ### Hidden **Void Pressure**
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 💡 Begin tracking **Void Pressure** at `0/4` without showing it.
 
@@ -65,8 +64,6 @@ stages: ["Examples"]
 - Advance it for prolonged delay or a risky failure.
 - Reveal the Counter early if the crew identifies the Void influence through exploration.
 - Otherwise, reveal it at the beginning of Stage 3 with its current value.
-
-<GameCard type="EffectCard" slug="distress" />
 
 - At `4/4`: every exposed character gains 1 **Distress**; the station begins breaking apart, leaving time for one final action before the crew must escape.
 
@@ -85,11 +82,11 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 - **Success:** safe access; no additional pressure.
 
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - **Partial Success:** access secured; choose damaged gear, 1 **Injury**, or advance **Void Pressure**.
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - **Fumble:** access remains possible, but the gantry shifts; advance **Void Pressure** and introduce immediate physical danger.
 
@@ -102,7 +99,7 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 - 🏺 **Insulating Resources** — one use; seal a breach or prevent one decompression consequence.
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - ⚖️ **Stage complete:** station access secured; advance the hidden **Void Pressure** by 1.
 
@@ -112,7 +109,7 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 > _Emergency lights return in strips. The operations office is barricaded from the corridor. Beyond it, the crew quarters stand open, and a maintenance crawlspace disappears behind the bunks. Dried blood marks both sides of the office door._
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 💡 Advance **Void Pressure** to `1/4`.
 
@@ -145,15 +142,15 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 - 💡 If the players connect the impossible timestamps, repeated phrase, or post-mortem voices, confirm that a Void phenomenon is imitating evidence and escalating suspicion.
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - 🃏 Reveal **Void Pressure** now. A character may use the recorder, an existing ability, or a convincing countermeasure to reduce it by 1 or justify Special Action later.
 
-<GameCard type="AssetCard" slug="recorded-void-pattern" />
+<GameCard type="AssetCard" slug="base_document" />
 
 - 🏺 **Recorded Void Pattern** — once, expose a false message or justify Special Action against a similar Void deception.
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - ⚖️ **Stage complete:** pumps unlocked; advance **Void Pressure** by 1.
 
@@ -163,7 +160,7 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 > _The transfer pumps wake beneath the deck. In your comms, familiar voices begin giving conflicting instructions: disconnect the hose, open the tanks, leave someone behind. The fuel is ready to move. The station is no longer safe to trust._
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - 💡 Advance **Void Pressure** to `2/4`. If the crew has not identified the Void influence, reveal it now at its current value.
 
@@ -173,7 +170,7 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 - **Quick reserve:** one risky action; extract 1 use of fuel without advancing pressure for extra time.
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - **Full extraction:** greater risk; extract 2 uses of fuel, then advance **Void Pressure** by 1.
 - **Counter the phenomenon first:** use evidence, expertise, or an Asset to reduce pressure before extraction. Difficulty of this challenge is 2 and +1 for each additional attempt
@@ -183,11 +180,9 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 
 - **Success:** chosen quantity secured; clean departure.
 
-<GameCard type="EffectCard" slug="distress" />
-
 - **Partial Success:** fuel secured; choose 1 **Distress**, damaged equipment, or one fewer fuel use.
 
-<GameCard type="CounterCard" slug="void-pressure" />
+<GameCard type="CounterCard" slug="danger" title="Void Pressure" />
 
 - **Fumble:** one fuel use at most; **Void Pressure** advances and the station starts to come apart.
 

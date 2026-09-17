@@ -28,24 +28,23 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" />
+<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="linguist" />
 
 - **Sense Danger** — Realize the evacuation system is reacting to the crew's own biosignature before it traps them.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose a rescue or maintenance system to perform salvage or create a safe route.
 
-<GameCard type="StuntCard" slug="safecracker" />
+
 
 - **Safecracker** — Defeat the emergency reserve cradle, sealed locker, or a rescue-system lockdown.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Reconstruct the corrupted navigation buffer and identify the impossible timestamp.
 
 💡 In solo play, offer at least two of these opportunities and remember that an exile can gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — a small battered civilian transport drifting powerless in the shadow of a cratered moon, one docking light blinking weakly along a scarred hull, a repeating emergency beacon implied by a pulsing antenna, several escape-pod sockets standing empty, cold blue starlight with dim amber emergency lamps, lonely salvage-rescue mood, weathered grounded far-future industrial design, no readable text, no logos.](../assets/scenes/the_last_passenger.png)
@@ -94,11 +93,7 @@ stages: ["1 — The First System"]
 - **Success:** stable connection and clean access.
 - **Partial Success:** board safely, but choose a strained docking clamp, noisy impact, or immediate protocol attention.
 
-<GameCard type="EffectCard" slug="complication" />
-
 - **Fumble:** access is still possible, but the wreck's motion damages the docking setup or throws an exile hard enough for 1 **Injury**; alternatively attach a persistent **Complication** to the crew ship if that better fits the approach.
-
-<GameCard type="EffectCard" slug="injury" />
 
 ### Inside the Lock
 
@@ -191,8 +186,6 @@ A useful default:
 - **Success:** reserve recovered intact; gain **2 Fuel**.
 - **Partial Success:** reserve recovered, but choose meaningful delay, damaged equipment, a ship **Complication**, or protocol escalation.
 
-<GameCard type="EffectCard" slug="complication" />
-
 - **Fumble:** the current method fails or becomes immediately dangerous. The cradle may jam, the cell may start leaking, a bulkhead may trap the character, or the protocol may advance and physically intervene. Do not turn this into a cosmetic inconvenience.
 
 💡 A successful improvised use of ship machinery can fulfill **Tinkerer**. Defeating the locked cradle or a hard lockdown can fulfill **Safecracker**.
@@ -223,9 +216,7 @@ Use these events when the **Evacuation Protocol** reaches the corresponding leve
 
 Examples:
 
-<GameCard type="EffectCard" slug="stuck" /> <GameCard type="EffectCard" slug="injury" />
-
-- pinned by an arm: 1 **Stuck**,
+<GameCard type="EffectCard" slug="stuck" /> - pinned by an arm: 1 **Stuck**,
 - struck by moving machinery: 1 **Injury**,
 - decompression catches unsecured equipment: lose or damage an exposed Asset.
 
@@ -251,8 +242,6 @@ A harsh default if the crew stays for one last objective:
 - **Success:** complete it and escape with carried rewards.
 - **Partial Success:** escape, but abandon one optional reward or take a persistent ship/equipment consequence.
 - **Fumble:** escape under force; lose uncarried salvage and suffer 1 **Injury**, damaged equipment, or separation from the preferred exit route.
-
-<GameCard type="EffectCard" slug="injury" />
 
 💡 Do not kill a competent character for following the encounter premise. The danger should hurt, strand, damage, or cost them something.
 

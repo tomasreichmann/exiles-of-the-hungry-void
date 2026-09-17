@@ -30,14 +30,13 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ## Stunt Suggestions
 
+<GameCard type="StuntCard" slug="powerfulRhetoric" /> <GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="forger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="flex" />
+
 - **Powerful Rhetoric** — Make the case that living future customers are worth more than frozen corpses.
 - **Read Emotions** — Expose what the rescuer truly needs and identify the reduced price.
 - **Forger** — Present convincing proof of payment, authority, or future collateral long enough to secure the reduced price.
 - **Tinkerer** — Modify the disabled shuttle, fuel lines, or salvageable systems into useful collateral.
 - **Flex** — Intimidate the rescuer into softening the price without starting a fight.
-
-<GameCard type="StuntCard" slug="powerfulRhetoric" /><GameCard type="StuntCard" slug="readEmotions" /><GameCard type="StuntCard" slug="forger" /><GameCard type="StuntCard" slug="tinkerer" /><GameCard type="StuntCard" slug="flex" />
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide interior close-up — an empty shuttle fuel tank exposed behind a frost-rimed service panel, cracked pressure glass showing a needle pinned at zero, drained fuel lines crusted with ice, weak amber emergency lamps reflecting on worn metal, condensation freezing across warning labels rendered unreadable, gloved hands hovering near useless valves, distant cold starlight through a small viewport, desperate survival atmosphere, original grimdark far-future setting, no text, no logos.](../assets/scenes/fuel_for_the_freezing.png)
@@ -84,15 +83,9 @@ Paying the full price needs no Outcome Card. If the crew haggles, deceives, thre
 
 - **Success or Special Action:** pay the reduced price for every **Fuel** purchased.
 
-<GameCard type="EffectCard" slug="complication" />
-
 - **Partial Success:** pay the reduced price, but the negotiator gains 1 **Complication** representing tracking, blackmail, or an exposed weakness.
 
-<GameCard type="EffectCard" slug="distress" />
-
 - **Fumble:** pay the full price, and the negotiator gains 1 **Distress**.
-
-<GameCard type="EffectCard" slug="injury" />
 
 💡 Support unexpected solutions, but never erase the survival cost. Replace payment with equivalent **Injury**, shuttle damage, debt, or hostile faction leverage when that better fits the crew's approach.
 

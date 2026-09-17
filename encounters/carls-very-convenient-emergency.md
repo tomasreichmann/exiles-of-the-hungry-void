@@ -32,24 +32,23 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" />
+<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="stagedAccident" /> <GameCard type="StuntCard" slug="penetration" />
 
 - **Sense Danger** — Identify that the constructs are tracking rather than simply attacking, and predict which objective they will move toward next.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose station machinery, doors, cargo equipment, or sensors into a defensive tool.
 
-<GameCard type="StuntCard" slug="stagedAccident" />
+
 
 - **Staged Accident** — Destroy or disable a construct indirectly using the station environment.
 
-<GameCard type="StuntCard" slug="penetration" />
+
 
 - **Penetration** — Destroy one Hound and carry excess ranged Injury into another target in the same firing lane.
 
 💡 In solo play, offer at least two of these opportunities and allow an exile to gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide interior shot — a battered independent trading station corridor under emergency amber lighting, market shutters half-closed, scattered crates and overturned stalls, several small sleek black quadruped tracking robots moving through smoke while civilians shelter behind improvised barricades, a heavier elongated black-ceramic tracker visible farther down the corridor heading toward a secure control section, grounded realistic far-future industrial style, moderate detail density, no readable text, no logos.](../assets/scenes/carls_very_convenient_emergency.png)
@@ -108,7 +107,7 @@ Do not advance it for quick tactical movement or routine actions.
 
 ![Character concept art, 1:1 isolated render — a compact four-legged black-ceramic tracking robot, smaller than a large dog, smooth angular armor, narrow sensor head, red optical slit, lightweight articulated limbs built for speed and climbing rather than combat, restrained utilitarian design, solid neutral gray background, realistic hard-surface digital painting, no text.](../assets/characters/execution_hound.png)
 
-<GameCard type="ActorCard" slug="minion" />
+<GameCard type="ActorCard" slug="construct" roleSlug="pawn" />
 
 ### **Execution Hound** — `Minion + Fast`
 
@@ -116,11 +115,7 @@ Do not advance it for quick tactical movement or routine actions.
 - **Role:** disposable tracker and interference unit.
 - **Movement:** describe `Fast` as low, rapid four-legged movement through clutter and service gaps.
 
-<GameCard type="EffectCard" slug="injury" />
-
 - **Bite / impact:** 1 **Injury** in melee.
-
-<GameCard type="EffectCard" slug="complication" />
 
 - **Target mark:** instead of attacking, place a **Tracked** **Complication** on a visible character, ship system, or fleeing civilian. The next construct pursuing that target knows its route automatically.
 - **Behavior:** avoid fair fights, scan first, move toward route data or bearer signatures, attack only when blocked.
@@ -174,8 +169,6 @@ Do not flood the table. Reinforce only when the fight becomes too static or an O
 
 ### If the Dock Is Ignored at `2/4`
 
-<GameCard type="EffectCard" slug="complication" />
-
 - The crew ship gains a persistent **Complication** such as **Damaged Docking Umbilical**, **Scored Sensor Housing**, or **Compromised Transponder Port**.
 - Choose a consequence that will matter in a later scene until repaired.
 - A Hound may also place a **Tracked** Complication on the ship itself.
@@ -188,7 +181,7 @@ The Stalker is the most important enemy in the encounter.
 
 ![Character concept art, 1:1 isolated render — a larger black quadruped execution tracker built from the same ceramic design language as the smaller Hounds, long low armored torso, sophisticated sensor head, antennae and route-analysis optics, stronger articulated legs but no oversized weapons, purposeful and predatory rather than monstrous, solid neutral gray background, realistic far-future digital painting, no text.](../assets/characters/execution_stalker.png)
 
-<GameCard type="ActorCard" slug="stalker" />
+<GameCard type="ActorCard" slug="construct" roleSlug="stalker" />
 
 ### **Execution Stalker** — `Stalker + Harassing`
 
@@ -196,11 +189,7 @@ The Stalker is the most important enemy in the encounter.
 - **Role:** route extraction, bearer confirmation, target coordination.
 - **Movement:** uses maintenance passages and alternate routes rather than charging directly into gunfire.
 
-<GameCard type="EffectCard" slug="injury" />
-
 - **Close strike:** 1 **Injury**.
-
-<GameCard type="EffectCard" slug="complication" />
 
 - **Sensor lance:** at range, inflicts a **Tracked** or **Exposed** **Complication** instead of Injury.
 - **Behavior:** retreats from unnecessary combat, prioritizes the navigation core, and transmits only when it has useful data.
@@ -245,8 +234,6 @@ The exiles should get to feel powerful when attacking them.
 - **2 Effect:** destroy one Hound decisively, or destroy the Stalker.
 - **3+ Effect:** allow a cinematic extra benefit if the fiction supports it: destroy another nearby Hound, close a route, protect a civilian, or gain a tactical **Boost**.
 
-<GameCard type="EffectCard" slug="boost" />
-
 💡 Do not artificially preserve enemies because a fight “should last longer.”
 
 ## Fumbles and Catastrophes
@@ -254,8 +241,6 @@ The exiles should get to feel powerful when attacking them.
 Fumbles should make the multi-front situation worse.
 
 Good Fumble consequences:
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="distress" /> <GameCard type="EffectCard" slug="complication" />
 
 - 1 **Injury** from a close strike, ricochet, fall, or machinery impact.
 - 1 **Distress** when a construct suddenly identifies or broadcasts the protagonist’s bearer signature.
@@ -360,7 +345,7 @@ The crew chooses the direction.
 
 ### Raider Path — Light Coil Turret
 
-<GameCard type="AssetCard" slug="base_artillery_weapon" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_artillery_weapon" />
 
 - Install a **Permanent Artillery Weapon** as a light coil turret.
 - Enables the ship to meaningfully attack other small vessels.
@@ -368,14 +353,14 @@ The crew chooses the direction.
 
 ### Trader Path — Cargo Expansion Rig
 
-<GameCard type="AssetCard" slug="base_package" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_package" />
 
 - Install a **Permanent Package** upgrade representing expanded external cargo clamps and reinforced handling systems.
 - The ship can safely carry one additional large salvage objective, bulky cargo, or trade shipment that would otherwise require abandoning something else.
 
 ### Explorer Path — Deep-Spectrum Sensor Array
 
-<GameCard type="AssetCard" slug="base_tools" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_tools" />
 
 - Install **Permanent Tools** as a deep-spectrum sensor suite.
 - Allows detailed anomaly, hidden-object, and long-range scientific scans that ordinary ship sensors cannot perform.

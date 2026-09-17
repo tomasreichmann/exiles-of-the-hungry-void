@@ -31,24 +31,23 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" />
+<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="weaponMaintenance" /> <GameCard type="StuntCard" slug="academic" /> <GameCard type="StuntCard" slug="powerfulRhetoric" />
 
 - **Tinkerer** — Help repurpose a major ship component into an unconventional but functional upgrade.
 
-<GameCard type="StuntCard" slug="weaponMaintenance" />
+
 
 - **Weapon Maintenance** — Restore a badly damaged weapon or ship armament to reliable working condition.
 
-<GameCard type="StuntCard" slug="academic" />
+
 
 - **Academic** — Teach a crew member or yard worker a technique that meaningfully helps complete a project.
 
-<GameCard type="StuntCard" slug="powerfulRhetoric" />
+
 
 - **Powerful Rhetoric** — Negotiate a difficult multi-part deal where both sides genuinely give something up.
 
 💡 In solo play, offer at least two if this visit is substantial enough to award a Stunt. Allow at most one earned Stunt during the scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide exterior — a sprawling improvised orbital repair yard built around an old refinery spine, mismatched workshops, habitation cans, fuel bladders, docking trusses, patched ships, welding lights, hanging gantries, and a huge salvaged Spin ring suspended from a crane, warm industrial amber lights against cold deep space, grounded realistic far-future style, moderate detail density, no readable text, no logos.](../assets/scenes/patchwork_yard.png)
@@ -104,8 +103,6 @@ Routine maintenance should be simple.
 - Persistent ship **Complications**: often cost **1 Material** or a short repair scene.
 - Major structural or propulsion damage: may cost **2+ Materials**, specialized salvage, or a favor.
 
-<GameCard type="EffectCard" slug="complication" />
-
 ### Repairing a Ship Complication
 
 If the crew has the right part, tools, and time, routine installation may simply work.
@@ -159,7 +156,7 @@ When a major upgrade opportunity exists, present **at least three meaningful dir
 
 ### Raider Path — Light Coil Turret
 
-<GameCard type="AssetCard" slug="base_artillery_weapon" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_artillery_weapon" />
 
 - Install a **Permanent Artillery Weapon**.
 - Enables meaningful ship-to-ship attacks against small craft.
@@ -168,7 +165,7 @@ When a major upgrade opportunity exists, present **at least three meaningful dir
 
 ### Trader Path — Cargo Expansion Rig
 
-<GameCard type="AssetCard" slug="base_package" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_package" />
 
 - Install a **Permanent Package** upgrade.
 - Carry one additional bulky salvage objective, cargo shipment, or large Asset without abandoning another.
@@ -177,7 +174,7 @@ When a major upgrade opportunity exists, present **at least three meaningful dir
 
 ### Explorer Path — Deep-Spectrum Sensor Array
 
-<GameCard type="AssetCard" slug="base_tools" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_tools" />
 
 - Install **Permanent Tools** for anomaly, long-range, hidden-object, and detailed scientific scans.
 - Enables actions normal sensors cannot attempt.
@@ -185,7 +182,7 @@ When a major upgrade opportunity exists, present **at least three meaningful dir
 
 ### Defender Path — Reinforced Hull Grid
 
-<GameCard type="AssetCard" slug="base_heavy_armor" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_heavy_armor" />
 
 - Install **Permanent Heavy Armor** plating and compartment reinforcement.
 - Once per ship encounter, reduce one fitting incoming ship consequence by 1 Effect.
@@ -202,7 +199,7 @@ When a major upgrade opportunity exists, present **at least three meaningful dir
 
 ### Smuggler Path — Masked Transponder Suite
 
-<GameCard type="AssetCard" slug="base_hidden" />
+<GameCard type="AssetCard" slug="base_tools" modifierSlug="base_hidden" />
 
 - Install a concealed identity / emissions package.
 - Allows the ship to attempt false-identity or low-signature approaches that would otherwise be impossible.
@@ -507,8 +504,6 @@ Good consequences:
 - another buyer acquires the rare component first,
 - reveal sensitive information to the wrong person,
 - create a persistent equipment **Complication**.
-
-<GameCard type="EffectCard" slug="complication" />
 
 Do not inflict Injury because somebody haggled badly unless the fiction actually became physical.
 

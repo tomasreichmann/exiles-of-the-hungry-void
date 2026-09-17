@@ -31,24 +31,23 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="linguist" />
+<GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" />
 
 - **Linguist** — Decode a restricted route table, service archive, or bearer-network record.
 
-<GameCard type="StuntCard" slug="safecracker" />
+
 
 - **Safecracker** — Defeat the physical shielded-subsystem lock after the relay denies electronic access.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose the relay's service hardware, maintenance bus, or external systems to bypass a security boundary.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Recognize a quarantine, trap, or automated security response before it closes off access or escape.
 
 💡 In solo play, offer at least two of these. An exile may gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — an isolated navigation relay shaped like a tall spindle in deep space, broken antenna spars and skeletal docking arms silhouetted against a faint dusty starfield, one battered service tender drifting nearby, small amber and cyan maintenance lights still alive across the relay, cold industrial realism, lower detail density, ominous but functional far-future atmosphere, no readable text, no logos.](../assets/scenes/on_vector.png)
@@ -199,8 +198,6 @@ Useful stakes:
 - **Partial Success:** gain access, but choose loud entry, damaged equipment, lost time, or +1 **Relay Security**.
 - **Fumble:** access remains possible only through a more dangerous route; seal one entrance, damage the tool being used, or jump **Relay Security** and create immediate docking/escape pressure.
 
-<GameCard type="EffectCard" slug="complication" />
-
 💡 Defeating the physical security can fulfill **Safecracker**. Repurposing maintenance hardware for entry can fulfill **Tinkerer**.
 
 ## Bearer Archive — Hidden Truths
@@ -273,8 +270,6 @@ This is the first evidence that the bearer network can be disrupted locally, eve
 - Docking clamps begin cycling toward automatic release.
 - If the crew ship is attached, this can become a persistent ship **Complication** on a bad outcome.
 
-<GameCard type="EffectCard" slug="complication" />
-
 ### `4/4` — Incident Transmission
 
 > _A narrow-beam transmitter pivots away from the relay and fires a burst into deep space. Whatever you were hiding from, the station has just written down that someone was here._
@@ -289,8 +284,6 @@ This is the first evidence that the bearer network can be disrupted locally, eve
 - **Success:** complete the final objective and detach cleanly.
 - **Partial Success:** escape, but take a persistent docking, maneuvering, or equipment **Complication**.
 - **Fumble:** escape under force; 1 **Injury**, damaged ship system, lost uncarried Asset, or separation from the preferred route.
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
 💡 A Catastrophe here should create a lasting campaign problem: damaged maneuvering system, hostile network attention, lost credentials, or a new hunter/rival picking up the incident report.
 

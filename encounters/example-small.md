@@ -25,18 +25,17 @@ stages: ["Examples"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="readEmotions" />
+<GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" />
 
 - **Read Emotions** — Expose the trader's knowingly false salvage story.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Detect the hidden tracker or approaching claimant ship before it arrives.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Find the original ownership evidence in the relief manifest.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — a battered independent freight tug drifting beside a rugged player spacecraft in deep space, presenting a sealed pallet of emergency ration packets through an open cargo hatch, the trader visible as a hurried silhouette behind scratched cockpit glass, faint Refugee Fleet markings scraped from the pallet wrapping, cold starlight and amber work lamps, weathered patchwork hull plating, tense suspicious mood, original grimdark far-future setting, no text, no logos.](../assets/scenes/relief_for_sale.png)
@@ -74,7 +73,7 @@ stages: ["Examples"]
 - **Keep or sell the pallet, or protect the thief:** `-1 Refugee Fleet Relations`.
 - **Refuse before taking custody:** no Relations change; end the encounter unless the crew chooses to expose or pursue the thief.
 
-<GameCard type="AssetCard" slug="relief-ration-pallet" />
+<GameCard type="AssetCard" slug="base_package" />
 
 🏺 **Optional reward:** **Relief Ration Pallet** — sustain a group through one shortage or justify Special Action during a survival or rescue effort; discard when depleted. Keeping it still causes the Relations loss above.
 

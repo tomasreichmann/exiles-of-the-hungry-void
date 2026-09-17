@@ -33,16 +33,15 @@ stages: ["3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="historian" />
+<GameCard type="StuntCard" slug="historian" /> <GameCard type="StuntCard" slug="genusLoci" />
 
 - **Historian** — Identify the origin of one frontier rite and uncover a useful connection to an older migration or exile tradition.
 
-<GameCard type="StuntCard" slug="genusLoci" />
+
 
 - **Genus Loci** — Connect with a memorial object or shrine and glimpse a hidden truth about someone who passed through Sable.
 
 💡 In solo play, if Stunt opportunities are used here, offer both and allow at most one earned Stunt.
-
 ## Introduction
 
 ![Realistic digital painting, 3:2 wide interior — a busy independent deep-space station concourse built from old industrial modules, layered catwalks, food stalls, maintenance kiosks, second-hand shops, shrine alcoves, people from many crews moving through warm amber light and cool blue signage, worn but maintained surfaces, restrained detail density, no readable text, no logos.](../assets/scenes/sable_junction.png)
@@ -120,8 +119,6 @@ Useful stakes:
 - **Success:** clean registry.
 - **Partial Success:** registry issued with inspection note, delayed secondary approval, or minor documentation **Complication**.
 - **Fumble:** registration is delayed or one inconsistency must be resolved before approval. Do not turn a paperwork Fumble into sudden arrest without a real reason.
-
-<GameCard type="EffectCard" slug="complication" />
 
 💡 A legitimate registry is a useful persistent reward. Treat it as something that can later simplify docking, trade, and identity checks.
 
@@ -263,8 +260,6 @@ A useful baseline:
 - **Success:** recorder recovered cleanly.
 - **Partial Success:** recovered, but choose extra anomaly data exposure, equipment **Complication**, or +1 **Anomaly Instability**.
 - **Fumble:** retrieval fails or partially succeeds with a serious consequence: lost tool, damaged tether, 1 **Injury**, positional displacement, or immediate escalation.
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
 ### Optional Scientific Readings
 
@@ -739,8 +734,6 @@ unless scarcity itself is currently the point of play.
 Most hub activities do not need Outcome cards.
 
 When risk is real, suitable consequences include:
-
-<GameCard type="EffectCard" slug="complication" />
 
 - paperwork delay,
 - poor contract terms,

@@ -31,10 +31,10 @@
 - Use an explicit `<CardRow>` block when a related row must remain grouped through rich editing. It accepts only `GameCard` children and whitespace; keep prose outside the block.
 - In prose, refer to a rendered component by its bold card name instead of repeating or injecting the component. Include quantities outside the bold name, for example: `Gain 2x **Freezing**`, `advance **Solar Heat** to 3/6`, or `face one **Mallowtail Rusher**`.
 - Place the display-only component line immediately above or below the prose block that references it.
-- Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter. Place the Stunt embeds on display-only lines, then list each opportunity in prose using its bold card name; the rendered card supplies its title and requirement.
+- Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter. Put every encounter's Stunt embeds together on one display-only row immediately below `## Stunt Suggestions`, then list each opportunity in prose using its bold card name; the rendered card supplies its title and requirement. Let a long row wrap on narrow screens rather than shrinking its cards.
 - Do not list Stunt Cards from `../docs/player-characters/`; those are already assigned character abilities, not encounter rewards.
 - Request an Outcome Card only for genuine risk, after stating success, partial-success, and failure stakes. Do not require one for ordinary choices.
-- Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card (`roleSlug` or `specialSlug`). Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
+- Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card (`roleSlug` or `specialSlug`). A role or special may never stand alone, and an Actor cannot use both overlays. Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
 - Use optional location, map, creature, or Actor images when they materially help run or visualize the encounter.
 - Write each image-generation prompt as the Markdown image's complete alt text. Link to an underscore-named relative path under `../assets/scenes/`, `../assets/locations/`, `../assets/characters/`, or `../assets/maps/` as appropriate.
 - Treat missing image targets as intentional placeholders. Do not create or generate the image assets unless the user explicitly requests them.
@@ -74,13 +74,12 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 ## Canonical Component Embeds
 
 - Outcome cards: `<GameCard type="OutcomeCard" slug="<outcome-key>" />`.
-- Effect cards: `<GameCard type="EffectCard" slug="<effect-key>" />`.
+- Situational Effect cards: `<GameCard type="EffectCard" slug="burning" />`, `<GameCard type="EffectCard" slug="freezing" />`, or `<GameCard type="EffectCard" slug="stuck" />`.
 - Stunt cards: `<GameCard type="StuntCard" slug="<stunt-key>" />`.
-- Actor cards: `<GameCard type="ActorCard" slug="<actor-slug>" />`.
+- Actor cards: `<GameCard type="ActorCard" slug="<actor-base-slug>" />`, with at most one `roleSlug` or `specialSlug` overlay. Never use a role- or special-only Actor.
 - Counter cards: `<GameCard type="CounterCard" slug="<counter-slug>" title="<actual counter name>" />`; `title` is optional, the slug selects the icon, and the title supplies the counter's displayed name.
 - Supported CounterCard slugs are only: `agreement` | `construction` | `crafting` | `danger` | `defense` | `destruction` | `distance` | `drop` | `energy` | `escape` | `euphoria` | `incognito` | `investigation` | `morale` | `performance` | `persuasion` | `race` | `reputation` | `resources` | `stealth` | `study` | `time` | `tracking` | `wealth`.
-- Custom Assets: `<GameCard type="AssetCard" slug="<asset-slug>" />`.
-- Generic built-in Assets: `<GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />`; omit `modifierSlug` when no modifier is selected.
+- Assets: `<GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />`; omit `modifierSlug` when no modifier is selected. Never use a modifier-only Asset. Represent a custom item, debt, clue, or equipment name with the closest real generic base and adjacent prose; social obligations can remain prose.
 - Composed Actors: `<GameCard type="ActorCard" slug="<base-actor-slug>" roleSlug="<role-slug>" />` or use `specialSlug` instead. The renderer can preview both, but encounter authoring permits only one overlay.
 - Durable card rows: `<CardRow>\n  <GameCard type="StuntCard" slug="<stunt-key>" />\n  <GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />\n</CardRow>`.
 - Encounters: `<EncounterCard slug="<encounter-slug>" />`.
@@ -88,6 +87,7 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 - Use exact catalog keys, including existing camel-case Stunt keys.
 - Embed explicit Counters, Actor appearances, awarded Assets, and applied Effects on display-only lines. Refer to them in adjacent prose by bold card name. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
 - Continue describing Counter totals, quantities, threats, rewards, one-use limits, and other encounter-specific behavior in adjacent prose.
+- Do not render the basic **Injury**, **Distress**, **Boost**, or **Complication** Effect cards. Preserve every trigger, quantity, removal condition, and consequence in prose. Situational **Burning**, **Freezing**, and **Stuck** cards may remain when they clarify the scene.
 - Do not invent custom card slugs for ordinary descriptive objects that have not been established as game components.
 
 ## Mighty Decks Component References

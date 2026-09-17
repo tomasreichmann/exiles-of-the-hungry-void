@@ -30,24 +30,23 @@ stages: ["3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" />
+<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="inventor" />
 
 - **Tinkerer** — Repair or repurpose the maintenance drone for a new role.
 
-<GameCard type="StuntCard" slug="safecracker" />
+
 
 - **Safecracker** — Defeat the sealed emergency locker or fuel-control housing without destroying the contents.
 
-<GameCard type="StuntCard" slug="survivor" />
+
 
 - **Survivor** — Cross the unstable exterior or debris field without consequences.
 
-<GameCard type="StuntCard" slug="inventor" />
+
 
 - **Inventor** — Build a new attachment or workaround that gives the drone a capability it was never designed for.
 
 💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Realistic digital painting, 3:2 wide exterior — a battered spindle-shaped navigation relay drifting amid broken antenna spars and metallic debris, several modules dark, one lower service deck faintly illuminated, a small maintenance drone silhouette visible behind a cracked service window, loose panels and cables floating around the station, cold blue-black space with sparse amber emergency lights, lower detail density, no readable text, no logos.](../assets/scenes/damaged_relay.png)
@@ -213,7 +212,7 @@ Useful stakes:
 
 ### Persistent Drone Asset
 
-<GameCard type="AssetCard" slug="base_tools" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_tools" />
 
 🏺 **Permanent Tools** — A repaired utility drone can perform routine maintenance, carry tools, inspect hazardous spaces, and assist with appropriate technical tasks.
 
@@ -311,8 +310,6 @@ If the crew ship actively sweeps through debris while the drone collects salvage
 - **Partial Success:** choose **1 Material** worth of salvage with minor ship scraping, or less salvage with no ship damage.
 - **Fumble:** choose what matters more: protect the drone / EVA character, or protect the ship. The unprotected side takes a persistent consequence.
 
-<GameCard type="EffectCard" slug="complication" />
-
 Examples:
 
 - **Scored Hull Plating**
@@ -395,8 +392,6 @@ The crew has time for:
 - **Success:** complete the final objective and escape.
 - **Partial Success:** complete it, but take ship or equipment damage.
 - **Fumble:** escape under force; abandon unsecured salvage and suffer a persistent consequence.
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
 ## Catastrophe
 

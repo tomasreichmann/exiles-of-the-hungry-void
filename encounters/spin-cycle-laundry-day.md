@@ -32,24 +32,23 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" />
+<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="academic" /> <GameCard type="StuntCard" slug="weaponMaintenance" /> <GameCard type="StuntCard" slug="historian" />
 
 - **Tinkerer** — Build a useful ship fixture or modify a device for a new purpose using second-hand parts.
 
-<GameCard type="StuntCard" slug="academic" />
+
 
 - **Academic** — Teach a companion something useful while working together on a project.
 
-<GameCard type="StuntCard" slug="weaponMaintenance" />
+
 
 - **Weapon Maintenance** — Properly restore a damaged weapon or combat tool during downtime.
 
-<GameCard type="StuntCard" slug="historian" />
+
 
 - **Historian** — Recognize the origin or significance of an unusual piece of second-hand clothing, ship decoration, or salvaged furniture and uncover a useful story attached to it.
 
 💡 In solo play, offer at least two opportunities if this visit is substantial enough to award a Stunt. Allow at most one earned Stunt during the scene. Buying a jacket alone is not enough to earn Historian.
-
 ## Introduction
 
 ![Realistic digital painting, 3:2 interior — a cheerful improvised laundromat built inside a traveling space barge, rows of industrial front-loading washers, drying racks for pressure suits, patched couches, second-hand clothing rails, paint cans, folding furniture, colorful fabric panels, a small barber chair, a compact manicure robot, several rough spacers waiting with laundry baskets, warm amber light and restrained blue utility lighting, lower detail density, clean lived-in far-future style, no readable text, no logos.](../assets/scenes/laundry_day.png)
@@ -293,7 +292,7 @@ Additional minor decorations are free if they do not create mechanical benefits.
 - cable organization,
 - labeled salvage bins.
 
-<GameCard type="AssetCard" slug="base_tools" modifierSlug="base_permanent" />
+<GameCard type="AssetCard" slug="base_tools" />
 
 🏺 **Permanent Tools** — Allows routine small repairs and personal equipment projects aboard ship without needing a dedicated workshop elsewhere.
 
@@ -572,8 +571,6 @@ The hook should not interrupt the downtime scene.
 Most actions here should not require Outcome cards.
 
 If the crew deliberately attempts risky modification or an ambitious project breakthrough, good Fumble consequences are comedic or practical:
-
-<GameCard type="EffectCard" slug="complication" />
 
 - paint job comes out wrong and becomes a persistent cosmetic **Complication** until fixed,
 - furniture is mounted in an inconvenient place,

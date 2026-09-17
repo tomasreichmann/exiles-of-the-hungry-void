@@ -30,24 +30,23 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="safecracker" />
+<GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" />
 
 - **Safecracker** — Defeat the locked Service Control cabinet or the fuel cradle after hard lockdown.
 
-<GameCard type="StuntCard" slug="tinkerer" />
+
 
 - **Tinkerer** — Repurpose maintenance machinery, cargo handling, or damaged ship systems for an unintended salvage or escape use.
 
-<GameCard type="StuntCard" slug="senseDanger" />
+
 
 - **Sense Danger** — Identify the reclamation machinery's pattern before it directly traps or attacks anyone.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Reconstruct the corrupted service log and identify the unexplained `BIOBOUND SUPPORT` classification.
 
 💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — an old battered relay-service tender tumbling slowly beside a tall spindle-shaped navigation relay, one bent antenna boom scraping across the tender's scarred hull, loose service panels and cable bundles drifting around it, a few amber maintenance lights flickering inside otherwise dark compartments, cold blue-black deep space, grounded industrial far-future design, realistic moderate detail density, no readable text, no logos.](../assets/scenes/wayfarer_nine.png)
@@ -108,11 +107,7 @@ The tender has four meaningful areas. They can be approached in any order.
 - **Success:** secure connection, no additional attention.
 - **Partial Success:** dock safely; choose a strained clamp, noisy impact, or advance **Reclamation Cycle**.
 
-<GameCard type="EffectCard" slug="complication" />
-
 - **Fumble:** access remains possible, but the crew ship takes a persistent docking or maneuvering **Complication**, or an exile crossing externally takes 1 **Injury** from the moving structure.
-
-<GameCard type="EffectCard" slug="injury" />
 
 🔎 **Early warning:** a loose maintenance wrench drifting near the hull is suddenly snatched by an automated magnetic arm and locked into a rack.
 
@@ -205,8 +200,6 @@ At `3/4`, it may:
 - A successful grab can inflict 1 **Stuck**.
 - A crushing or high-speed strike can threaten 1 **Injury**.
 
-<GameCard type="EffectCard" slug="injury" />
-
 The crew may evade, disable, trap, deceive, dismantle, or destroy it.
 
 ## Fuel Reserve / Cargo Bay — The Greedy Choice
@@ -234,8 +227,6 @@ The crew can:
 
 - **Success:** recover the cylinder intact; gain **2 Fuel**.
 - **Partial Success:** recover it, but choose meaningful delay, damaged equipment, a leaking transfer connection, or immediate escalation.
-
-<GameCard type="EffectCard" slug="complication" />
 
 - **Fumble:** the current method fails and the cylinder becomes dangerous: cradle jam, slow leak, loose cylinder, collapsing route, or direct intervention by reclamation machinery.
 
@@ -297,8 +288,6 @@ Possible final goals:
 - **Success:** complete the final objective and escape.
 - **Partial Success:** escape with the objective, but lose another uncarried reward or take a persistent ship/equipment consequence.
 - **Fumble:** escape under violent conditions; abandon all unsecured salvage and suffer meaningful Injury, equipment loss, or ship damage.
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
 💡 This is a good place for a Catastrophe to change the whole scene: the tender tears loose, a corridor depressurizes, the crew ship is yanked sideways, or the fuel cylinder becomes a free-floating hazard. Let prior successes stand, but make the escape genuinely costly.
 

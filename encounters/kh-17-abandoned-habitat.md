@@ -32,24 +32,23 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" />
+<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="linguist" />
 
 - **Tinkerer** — Repurpose the maintenance skiff, cargo tram, recovery pod, or station machinery to solve the rescue.
 
-<GameCard type="StuntCard" slug="survivor" />
+
 
 - **Survivor** — Cross a depressurized or unstable exterior section without consequences.
 
-<GameCard type="StuntCard" slug="safecracker" />
+
 
 - **Safecracker** — Defeat the skiff locker, archive security cabinet, or a power-dead mechanical lock.
 
-<GameCard type="StuntCard" slug="linguist" />
+
 
 - **Linguist** — Recover a useful clue from the corrupted traffic-control archive or Imperial transmission.
 
 💡 In solo play, offer at least two of these opportunities. An exile can gain at most one offered Stunt during this scene.
-
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide exterior — an abandoned civilian orbital habitat made from several aging cylindrical modules and connecting trusses, most windows dark, one module glowing weakly with emergency amber light, a small maintenance skiff still attached beneath the station, loose insulation and abandoned cargo drifting nearby, a rugged crew spacecraft approaching cautiously, cold blue-black space with a dim distant star, realistic grounded far-future industrial design, moderate detail density, no readable text, no logos.](../assets/scenes/kh_17_abandoned_habitat.png)
@@ -144,8 +143,6 @@ A useful default:
 
 - **Success:** Mara and the pod reach safety cleanly.
 - **Partial Success:** rescue succeeds; choose extra power drain, damaged equipment, a pod **Complication**, or physical harm to the rescuer.
-
-<GameCard type="EffectCard" slug="complication" /> <GameCard type="EffectCard" slug="injury" />
 
 - **Fumble:** the current method fails or becomes immediately dangerous. The pod may lose stabilization, a powered door may trap it, the cargo rail may jam, or a rescuer may take 1 **Injury**. Do not simply ask for the same action again.
 
@@ -332,8 +329,6 @@ The crew has time for **one final significant objective** before leaving becomes
 - **Success:** finish it and reach the ship safely.
 - **Partial Success:** finish it, but choose abandoned secondary salvage, damaged gear, or a persistent docking/ship **Complication**.
 - **Fumble:** escape becomes violent; lose unsecured salvage and suffer 1 **Injury**, damaged equipment, or ship damage.
-
-<GameCard type="EffectCard" slug="injury" /> <GameCard type="EffectCard" slug="complication" />
 
 💡 A Catastrophe here should be severe: pod damage, separation during EVA, the skiff tearing loose, a damaged docking assembly, or the encrypted archive being partially destroyed. Preserve successes already achieved.
 
