@@ -41,6 +41,7 @@ requested from an external host while the editor is running.
 - **Edit** provides formatted Markdown editing with inline Mighty Decks cards.
 - **Source** exposes the complete file, including frontmatter, for direct repair.
 - Counter cards show their artwork and title without a numeric value; the editor does not track current or maximum counter values.
+- Related cards wrap in rows. A same-line, card-only group remains supported; use `<CardRow>` around `GameCard` children when row membership must survive rich editing. Asset modifiers layer over an Asset base, while Actor `roleSlug` and `specialSlug` layer over an Actor base. Invalid layers remain visible as diagnostics so their source can be repaired.
 - **Filter by stage** narrows the left column using each encounter’s `stages` frontmatter list. Shared encounters appear in every assigned stage; examples have their own filter and older files without stages appear under **Unassigned**. Reference documents stay available alongside the filtered encounters.
 - **Sort encounters** switches between stage order (then title) and alphabetical title order. Shared encounters sort by their earliest assigned stage. Search also matches stage names.
 - Each encounter’s **Where the Crew Can Go Next** section links to other local encounters. These links open the destination even when it is outside the current sidebar filter; change or clear the filter to show it in the list.

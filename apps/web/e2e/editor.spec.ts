@@ -1,10 +1,9 @@
 import { expect, test } from "@playwright/test";
 
 test("browses an encounter and renders embedded cards", async ({ page }) => {
-  await page.goto("/");
+  await page.goto("/?document=the-damaged-relay");
 
   await expect(page.getByRole("heading", { name: "Exiles of the Hungry Void" })).toBeVisible();
-  await page.getByRole("button", { name: /The Damaged Relay/i }).click();
   await expect(page.getByText("The Damaged Relay", { exact: true }).first()).toBeVisible();
   await page.getByRole("button", { name: "Source" }).click();
   await expect(page.getByRole("textbox", { name: "Markdown source" })).toContainText("# The Damaged Relay");

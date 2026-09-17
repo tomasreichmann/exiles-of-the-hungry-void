@@ -28,12 +28,13 @@
 - Insert Mighty Decks components with the canonical embeds below; do not add UI code or CLI payloads.
 - Put every rendered `<GameCard ... />` component on a display-only line. A component must never share a line with prose, a heading, a list marker, a blockquote, or a table cell because it renders as a large card and breaks the surrounding sentence or structure.
 - Multiple `<GameCard ... />` components may share the same display-only line when they form a related card row. Do not put any other content on that line.
+- Use an explicit `<CardRow>` block when a related row must remain grouped through rich editing. It accepts only `GameCard` children and whitespace; keep prose outside the block.
 - In prose, refer to a rendered component by its bold card name instead of repeating or injecting the component. Include quantities outside the bold name, for example: `Gain 2x **Freezing**`, `advance **Solar Heat** to 3/6`, or `face one **Mallowtail Rusher**`.
 - Place the display-only component line immediately above or below the prose block that references it.
 - Treat encounter Stunt lists as opportunities to gain new standard Stunt Cards. Include only Stunts whose listed requirement can be fulfilled in the encounter. Place the Stunt embeds on display-only lines, then list each opportunity in prose using its bold card name; the rendered card supplies its title and requirement.
 - Do not list Stunt Cards from `../docs/player-characters/`; those are already assigned character abilities, not encounter rewards.
 - Request an Outcome Card only for genuine risk, after stating success, partial-success, and failure stakes. Do not require one for ordinary choices.
-- Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card. Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
+- Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card (`roleSlug` or `specialSlug`). Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
 - Use optional location, map, creature, or Actor images when they materially help run or visualize the encounter.
 - Write each image-generation prompt as the Markdown image's complete alt text. Link to an underscore-named relative path under `../assets/scenes/`, `../assets/locations/`, `../assets/characters/`, or `../assets/maps/` as appropriate.
 - Treat missing image targets as intentional placeholders. Do not create or generate the image assets unless the user explicitly requests them.
@@ -80,6 +81,8 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 - Supported CounterCard slugs are only: `agreement` | `construction` | `crafting` | `danger` | `defense` | `destruction` | `distance` | `drop` | `energy` | `escape` | `euphoria` | `incognito` | `investigation` | `morale` | `performance` | `persuasion` | `race` | `reputation` | `resources` | `stealth` | `study` | `time` | `tracking` | `wealth`.
 - Custom Assets: `<GameCard type="AssetCard" slug="<asset-slug>" />`.
 - Generic built-in Assets: `<GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />`; omit `modifierSlug` when no modifier is selected.
+- Composed Actors: `<GameCard type="ActorCard" slug="<base-actor-slug>" roleSlug="<role-slug>" />` or use `specialSlug` instead. The renderer can preview both, but encounter authoring permits only one overlay.
+- Durable card rows: `<CardRow>\n  <GameCard type="StuntCard" slug="<stunt-key>" />\n  <GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />\n</CardRow>`.
 - Encounters: `<EncounterCard slug="<encounter-slug>" />`.
 - Quests: `<QuestCard slug="<quest-slug>" />`.
 - Use exact catalog keys, including existing camel-case Stunt keys.

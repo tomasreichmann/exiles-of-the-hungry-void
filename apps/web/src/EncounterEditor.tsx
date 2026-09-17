@@ -30,6 +30,7 @@ import {
 } from "@mdxeditor/editor";
 import type { CardRecord } from "./api.js";
 import { createGameCardEditor } from "./cards.js";
+import { CardRowEditor } from "./cardRows.js";
 
 interface EncounterEditorProps {
   markdown: string;
@@ -45,9 +46,9 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange }: Encount
     tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
     jsxPlugin({ jsxComponentDescriptors: [{
       name: "GameCard", kind: "text", hasChildren: false,
-      props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "modifierSlug", type: "string" }],
+      props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "modifierSlug", type: "string" }, { name: "roleSlug", type: "string" }, { name: "specialSlug", type: "string" }],
       Editor: createGameCardEditor(cards, editable),
-    }] }),
+    }, { name: "CardRow", kind: "flow", hasChildren: true, props: [], Editor: CardRowEditor }] }),
     markdownShortcutPlugin(), diffSourcePlugin({ viewMode: "rich-text" }),
     ...(editable ? [toolbarPlugin({ toolbarContents: () => <DiffSourceToggleWrapper options={["rich-text", "source"]}><UndoRedo /><Separator /><BoldItalicUnderlineToggles /><CodeToggle /><Separator /><BlockTypeSelect /><ListsToggle /><CreateLink /><InsertImage /><InsertTable /><InsertCodeBlock /></DiffSourceToggleWrapper> })] : []),
   ], [cards, editable]);

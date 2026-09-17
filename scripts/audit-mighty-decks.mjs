@@ -40,6 +40,8 @@ export const findGameCardReferences = (source, path) => {
         type: attributes.type,
         slug: attributes.slug,
         modifierSlug: attributes.modifierSlug,
+        roleSlug: attributes.roleSlug,
+        specialSlug: attributes.specialSlug,
       });
     }
   }
@@ -112,6 +114,7 @@ const audit = async () => {
   const missingReferences = [];
   const ambiguousReferences = [];
   const invalidModifiers = [];
+  const invalidCompositions = [];
   for (const reference of references) {
     const matches = catalogMatches(reference.type, reference.slug);
     if (matches.length === 0) missingReferences.push(reference);
@@ -122,6 +125,19 @@ const audit = async () => {
     ) {
       invalidModifiers.push(reference);
     }
+    const hasComposition = reference.modifierSlug || reference.roleSlug || reference.specialSlug;
+    const primary = matches.length === 1 ? catalogByFamilyAndSlug.get(`${matches[0]}:${reference.slug}`) : undefined;
+    const invalid = [];
+    if (reference.modifierSlug && reference.type !== "AssetCard") invalid.push("modifierSlug is only valid for AssetCard");
+    if (reference.roleSlug && reference.type !== "ActorCard") invalid.push("roleSlug is only valid for ActorCard");
+    if (reference.specialSlug && reference.type !== "ActorCard") invalid.push("specialSlug is only valid for ActorCard");
+    if (reference.modifierSlug && !catalogByFamilyAndSlug.has(`asset-modifier:${reference.modifierSlug}`)) invalid.push(`Unknown asset modifier: ${reference.modifierSlug}`);
+    if (reference.roleSlug && !catalogByFamilyAndSlug.has(`actor-role:${reference.roleSlug}`)) invalid.push(`Unknown actor role: ${reference.roleSlug}`);
+    if (reference.specialSlug && !catalogByFamilyAndSlug.has(`actor-special:${reference.specialSlug}`)) invalid.push(`Unknown actor special: ${reference.specialSlug}`);
+    if (reference.type === "AssetCard" && reference.modifierSlug && primary?.family !== "asset-base") invalid.push("Asset compositions require an asset-base primary card");
+    if (reference.type === "ActorCard" && hasComposition && primary?.family !== "actor-base") invalid.push("Actor compositions require an actor-base primary card");
+    if (reference.type === "ActorCard" && reference.roleSlug && reference.specialSlug && reference.path.startsWith("encounters/")) invalid.push("Encounter Actor cards allow one modifier (role or special), not both");
+    if (invalid.length) invalidCompositions.push({ ...reference, diagnostics: invalid });
   }
   const legacyCoverage = legacyDatasets.map(({ file, rows }) => {
     const unmatched = rows
@@ -148,6 +164,7 @@ const audit = async () => {
       missingKeys,
       ambiguous: ambiguousReferences,
       invalidModifiers,
+      invalidCompositions,
     },
     legacyCoverage,
     localArtwork: {
@@ -167,7 +184,7 @@ const audit = async () => {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const result = await audit();
   console.log(JSON.stringify(result, null, 2));
-  if (process.argv.includes("--strict") && result.references.missing.length > 0) process.exitCode = 1;
+  if (process.argv.includes("--strict") && (result.references.missing.length > 0 || result.references.ambiguous.length > 0 || result.references.invalidCompositions.length > 0)) process.exitCode = 1;
 }
 
 export { audit };
