@@ -5,6 +5,7 @@ import { parse } from "csv-parse/sync";
 import { cardCatalog, contentVersion } from "@mighty-decks/components";
 
 const repositoryRoot = dirname(dirname(fileURLToPath(import.meta.url)));
+const componentPackage = JSON.parse(await readFile(fileURLToPath(import.meta.resolve("@mighty-decks/components/package.json")), "utf8"));
 const legacyFiles = [
   "outcomes-en.csv",
   "effects-en.csv",
@@ -157,7 +158,7 @@ const audit = async () => {
   );
   const missingKeys = [...new Set(missingReferences.map((reference) => `${reference.type}:${reference.slug}`))];
   return {
-    package: { version: "0.1.3", contentVersion, cards: cardCatalog.length, families },
+    package: { version: componentPackage.version, contentVersion, cards: cardCatalog.length, families },
     references: {
       total: references.length,
       missing: missingReferences,
@@ -168,7 +169,7 @@ const audit = async () => {
     },
     legacyCoverage,
     localArtwork: {
-      packageGenerated: files.filter((file) => file.startsWith(join(repositoryRoot, "apps", "web", "public", "mighty-decks"))).length,
+      installedCatalogCards: cardCatalog.length,
       adventureCandidates: files
         .filter((file) => /\.(png|jpe?g|webp|svg)$/i.test(file))
         .filter(

@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { EncounterEditor } from "./EncounterEditor.js";
 import { EditorErrorFallback } from "./EditorErrorFallback.js";
+import { DocumentOutline } from "./DocumentOutline.js";
+import { headingsFromMarkdown, type OutlineHeading } from "./outline.js";
 import {
   type CardRecord,
   type DocumentSummary,
@@ -16,14 +18,6 @@ const matches = (document: DocumentSummary, query: string): boolean =>
   `${document.title} ${document.size ?? ""} ${document.duration ?? ""} ${document.stages?.join(" ") ?? ""}`
     .toLocaleLowerCase()
     .includes(query.toLocaleLowerCase());
-const headingsFromSource = (source: string): string[] =>
-  splitDocument(source)
-    .body.split(/\r?\n/)
-    .map((line) =>
-      /^#{1,3}\s+(.+)$/.exec(line)?.[1]?.replace(/\*|`/g, "").trim(),
-    )
-    .filter((heading): heading is string => Boolean(heading));
-
 export const App = (): JSX.Element => {
   const [documents, setDocuments] = useState<DocumentSummary[]>([]);
   const [cards, setCards] = useState<CardRecord[]>([]);
@@ -44,8 +38,10 @@ export const App = (): JSX.Element => {
   const loadRequest = useRef(0);
   const latestSource = useRef(source);
   const [stageFilter, setStageFilter] = useState("");
-  const [sidebarOpen, setSidebarOpen] = useState(true);
   const [sortBy, setSortBy] = useState<"stage" | "title">("stage");
+  const [activeHeadingId, setActiveHeadingId] = useState("");
+  const [renderedHeadings, setRenderedHeadings] = useState<HTMLElement[]>([]);
+  const toolbar = useRef<HTMLElement>(null);
   const selected =
     documents.find((document) => document.id === selectedId) ?? null;
   const dirty = source !== savedSource;
@@ -226,16 +222,39 @@ export const App = (): JSX.Element => {
     [documents, query, stageFilter, sortBy],
   );
   const body = splitDocument(source).body;
-  const headings = useMemo(() => headingsFromSource(source), [source]);
-  const jumpToHeading = (heading: string): void => {
-    if (!heading) return;
-    Array.from(
-      document.querySelectorAll<HTMLElement>(
-        ".encounter-content h1, .encounter-content h2, .encounter-content h3",
-      ),
-    )
-      .find((candidate) => candidate.textContent?.trim() === heading)
-      ?.scrollIntoView({ behavior: "smooth", block: "start" });
+  const headings = useMemo(() => headingsFromMarkdown(source), [source]);
+  useEffect(() => {
+    const element = toolbar.current;
+    if (!element) return;
+    const update = (): void => document.documentElement.style.setProperty("--sticky-stack-height", `${element.getBoundingClientRect().height}px`);
+    const observer = new ResizeObserver(update);
+    observer.observe(element); update();
+    return () => observer.disconnect();
+  }, []);
+  useEffect(() => {
+    renderedHeadings.forEach((element, index) => {
+      const heading = headings[index];
+      if (heading) element.id = heading.id;
+    });
+    const observed = renderedHeadings.filter((_, index) => headings[index]);
+    if (!observed.length) return;
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+      if (visible) setActiveHeadingId(visible.target.id);
+    }, { rootMargin: "calc(-1 * var(--sticky-stack-height)) 0px -65% 0px", threshold: 0 });
+    observed.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, [headings, renderedHeadings]);
+  const navigateToHeading = (heading: OutlineHeading): void => {
+    if (mode === "source") {
+      const textarea = document.querySelector<HTMLTextAreaElement>("textarea[aria-label='Markdown source']");
+      if (textarea) { textarea.focus(); textarea.setSelectionRange(heading.offset, heading.offset + heading.label.length); textarea.scrollTop = Math.max(0, textarea.value.slice(0, heading.offset).split(/\r?\n/).length * 22 - textarea.clientHeight / 3); }
+      return;
+    }
+    const target = renderedHeadings.find((element) => element.id === heading.id);
+    target?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    window.history.replaceState(null, "", `${window.location.search}#${encodeURIComponent(heading.id)}`);
+    setActiveHeadingId(heading.id);
   };
   const insertCard = (): void => {
     const card = cards.find((entry) => entry.id === insertCardKey);
@@ -267,18 +286,10 @@ export const App = (): JSX.Element => {
   };
   return (
     <>
-      <button
-        className="sidebar-toggle"
-        aria-controls="adventure-sidebar"
-        aria-expanded={sidebarOpen}
-        onClick={() => setSidebarOpen((open) => !open)}
-      >
-        {sidebarOpen ? "Hide encounters" : "Show encounters"}
-      </button>
       <main className="app-shell">
         <aside
           id="adventure-sidebar"
-          className={`sidebar ${sidebarOpen ? "" : "collapsed"}`}
+          className="sidebar"
         >
           <p className="eyebrow">Local storyteller desk</p>
           <h1>Exiles of the Hungry Void</h1>
@@ -347,6 +358,7 @@ export const App = (): JSX.Element => {
                           ? "document-link selected"
                           : "document-link"
                       }
+                      aria-current={document.id === selectedId ? "page" : undefined}
                       onClick={() => void selectDocument(document.id)}
                     >
                       <strong>{document.title}</strong>
@@ -371,7 +383,7 @@ export const App = (): JSX.Element => {
           </nav>
         </aside>
         <section className="workspace">
-          <header className="workspace-header">
+          <header className="workspace-header" ref={toolbar}>
             <div>
               <p className="eyebrow">
                 {selected?.kind === "reference" ? "Reference" : "Encounter"}
@@ -384,18 +396,6 @@ export const App = (): JSX.Element => {
               {cardContentVersion ? <p className="eyebrow">Mighty Decks {cardContentVersion}</p> : null}
             </div>
             <div className="controls">
-              <select
-                aria-label="Jump to heading"
-                defaultValue=""
-                onChange={(event) => jumpToHeading(event.target.value)}
-              >
-                <option value="">Jump to...</option>
-                {headings.map((heading, index) => (
-                  <option key={`${heading}-${index}`} value={heading}>
-                    {heading}
-                  </option>
-                ))}
-              </select>
               {mode === "edit" ? (
                 <>
                   <select
@@ -465,7 +465,7 @@ export const App = (): JSX.Element => {
                 />
               ) : (
                 <EditorErrorFallback source={source}>
-                  <EncounterEditor
+                    <EncounterEditor
                     key={`${selectedId}:${mode}`}
                     markdown={body}
                     cards={cards}
@@ -473,6 +473,7 @@ export const App = (): JSX.Element => {
                     onChange={(nextBody) =>
                       setSource(replaceBody(source, nextBody))
                     }
+                    onHeadingsRendered={setRenderedHeadings}
                   />
                 </EditorErrorFallback>
               )}
@@ -481,6 +482,13 @@ export const App = (): JSX.Element => {
             <div className="empty">{status}</div>
           )}
         </section>
+        <aside className="outline-rail">
+          <DocumentOutline
+            headings={headings}
+            activeId={activeHeadingId}
+            onNavigate={navigateToHeading}
+          />
+        </aside>
       </main>
       {pendingDocumentId ? (
         <div

@@ -1,25 +1,16 @@
 # Mighty Decks components
 
-The editor vendors a pinned Mighty Decks distribution rather than downloading card art at runtime. `mighty-decks.config.json` records the upstream repository, immutable commit, delivery mode, and runtime and public destinations. `mighty-decks.lock.json` records every selected file and SHA-256 digest.
+Exiles installs one immutable prebuilt Components package through pnpm. The pinned SHA is identical in the root, server, and web manifests; `pnpm-lock.yaml` records its resolution. Fastify directly serves the package's `assets`, `generated`, `docs`, and notices under existing `/mighty-decks/` URLs.
 
-## Prepare and verify
-
-Run the networked updater after changing the pinned commit or distribution selection:
+## Setup, verification, and upgrades
 
 ```powershell
-pnpm components:update
-```
-
-It downloads the configured commit into the local cache, synchronizes the runtime catalog and public assets, then rewrites the lock. The editor selects every upstream PNG group because its card selector offers the complete catalog; do not add a partial group list unless the selector is intentionally restricted too.
-
-Verify the installed distribution without network access:
-
-```powershell
+pnpm install --frozen-lockfile
 pnpm components:verify
 ```
 
-Verification checks every locked file and requires a `full/1024` PNG for every catalog card when PNG delivery is enabled. A catalog entry and its source artwork alone do not prove that the renderer's final PNG was installed.
+`components:verify` is read-only and offline: it requires a full-size PNG for every catalog card, along with the documentation, CSV, font, and notice resources the editor exposes. It never downloads, generates, or copies package files.
 
-Run `pnpm cards:audit` to find unresolved Markdown references before authoring migrations. Component keys are case-sensitive. Asset modifiers are valid only as `modifierSlug` values on an Asset base; counter state stays in encounter prose.
+To upgrade, change the same full Git SHA in all three importing manifests, run `pnpm install`, verify, and commit those manifests with `pnpm-lock.yaml`. Roll back by restoring the prior pins and matching lockfile, reinstalling, and rebuilding.
 
-The 2026-09-17 repair removed the obsolete core/medieval-only group selection, restoring standard Stunt and Asset-modifier images from the already pinned distribution. The update restored managed text files from verified upstream blobs where Windows line-ending conversion had changed their bytes; do not edit managed resources by hand.
+Run `pnpm cards:audit` before authoring migrations. Component keys remain case-sensitive; Asset modifiers apply only to Asset bases, and counter state remains encounter prose.

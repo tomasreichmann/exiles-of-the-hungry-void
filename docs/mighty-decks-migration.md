@@ -1,5 +1,7 @@
 # Mighty Decks component migration audit
 
+> **Superseded for runtime delivery:** this 2026-09-17 audit preserves the former vendoring investigation. Components now come from the immutable pnpm Git dependency described in [the integration guide](mighty-decks-components.md); no release archive, managed public mirror, or consumer resource lock is active.
+
 Audit date: 2026-09-17. Run `node scripts/audit-mighty-decks.mjs` to refresh the
 read-only inventory. Add `--strict` in CI or before an upgrade to make unresolved
 encounter references fail the command.

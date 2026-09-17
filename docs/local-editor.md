@@ -24,25 +24,16 @@ Open `http://127.0.0.1:3001`. Set `ADVENTURE_ROOT` to point the server at a diff
 
 ## Mighty Decks card assets
 
-The editor renders `<GameCard />` Markdown from the pinned Mighty Decks distribution. Refresh managed runtime and image resources after changing its configured pin:
+The editor renders `<GameCard />` Markdown from the installed, pinned Mighty Decks package. Fastify serves its resources under `/mighty-decks/`; neither development nor production copies card art into this repository.
+
+To upgrade, change the same full Git SHA in the root, server, and web manifests, then install and verify:
 
 ```powershell
-pnpm components:update
-```
-
-`mighty-decks.lock.json` records the installed files and hashes. Verify the
-installation offline before development or release work:
-
-```powershell
+pnpm install --frozen-lockfile
 pnpm components:verify
 ```
 
-The editor selects every distribution PNG group because its card picker exposes
-the full catalog. The resulting `apps/web/public/mighty-decks/` directory is
-served locally at `/mighty-decks/`; no card art is requested from an external
-host while the editor is running. A catalog entry or source illustration does
-not guarantee that its rendered PNG was downloaded, so verification requires
-the full-size image for each catalog card.
+The verifier checks every catalog card's full-size PNG plus required docs, CSVs, fonts, and notices without network access. Roll back by restoring the previous three pins and matching lockfile, reinstalling, and rebuilding.
 
 ## Working with documents
 

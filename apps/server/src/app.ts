@@ -1,4 +1,3 @@
-import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, extname, resolve } from "node:path";
@@ -18,13 +17,9 @@ export interface AppOptions {
 }
 
 const editorRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..", "web");
-const componentDocsRoot = resolve(editorRoot, "..", "..", "vendor", "mighty-decks", "components", "docs");
-const packageResourcesRoot = () => {
-  const built = resolve(editorRoot, "dist", "mighty-decks");
-  return existsSync(resolve(built, "generated", "png", "en", "outcome", "success", "full", "1024.png"))
-    ? built
-    : resolve(editorRoot, "public", "mighty-decks");
-};
+export const componentResourceRoot = () => dirname(fileURLToPath(
+  import.meta.resolve("@mighty-decks/components/package.json"),
+));
 
 const errorReply = (message: string) => ({ error: message });
 const assetTypes: Record<string, string> = {
@@ -35,6 +30,7 @@ const assetTypes: Record<string, string> = {
 export const buildApp = async ({ adventureRoot }: AppOptions): Promise<FastifyInstance> => {
   const app = Fastify({ logger: false });
   const store = new DocumentStore(resolve(adventureRoot));
+  const componentRoot = componentResourceRoot();
 
   await app.register(staticPlugin, {
     root: resolve(adventureRoot, "assets"),
@@ -48,17 +44,24 @@ export const buildApp = async ({ adventureRoot }: AppOptions): Promise<FastifyIn
     decorateReply: false,
   });
 
-  await app.register(staticPlugin, {
-    root: componentDocsRoot,
-    prefix: "/mighty-decks/docs/",
-    decorateReply: false,
-  });
+  for (const [directory, prefix] of [
+    ["assets", "/mighty-decks/assets/"],
+    ["generated", "/mighty-decks/generated/"],
+    ["docs", "/mighty-decks/docs/"],
+    ["LICENSES", "/mighty-decks/LICENSES/"],
+  ] as const) {
+    await app.register(staticPlugin, {
+      root: resolve(componentRoot, directory),
+      prefix,
+      decorateReply: false,
+    });
+  }
 
-  await app.register(staticPlugin, {
-    root: packageResourcesRoot(),
-    prefix: "/mighty-decks/",
-    decorateReply: false,
-  });
+  for (const name of ["LICENSE", "NOTICE"] as const) {
+    app.get(`/mighty-decks/${name}`, async (_request, reply) =>
+      reply.type("text/plain; charset=utf-8").send(await readFile(resolve(componentRoot, name))),
+    );
+  }
 
   app.get("/", async (_request, reply) => {
     const index = await readFile(resolve(editorRoot, "dist", "index.html"), "utf8");

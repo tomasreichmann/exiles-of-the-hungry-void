@@ -1,4 +1,0 @@
-# Managed Mighty Decks distribution files are verified byte-for-byte against
-# the pinned upstream manifest; never rewrite their line endings on checkout.
-apps/web/public/mighty-decks/** -text
-vendor/mighty-decks/components/** -text

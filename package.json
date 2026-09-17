@@ -5,18 +5,16 @@
   "packageManager": "pnpm@10.29.3",
   "scripts": {
     "cards:audit": "node scripts/audit-mighty-decks.mjs",
-    "components:update": "node scripts/sync-mighty-decks.mjs",
-    "components:verify": "node scripts/sync-mighty-decks.mjs --check",
-    "cards:prepare": "pnpm components:verify",
-    "dev": "pnpm --filter @exiles/spec build && pnpm cards:prepare && pnpm -r --parallel --if-present dev",
-    "build": "pnpm cards:prepare && pnpm --filter @exiles/spec build && pnpm -r --if-present build",
+    "components:verify": "node scripts/verify-mighty-decks.mjs",
+    "dev": "pnpm --filter @exiles/spec build && pnpm components:verify && pnpm -r --parallel --if-present dev",
+    "build": "pnpm components:verify && pnpm --filter @exiles/spec build && pnpm -r --if-present build",
     "start": "pnpm --filter @exiles/server start",
     "typecheck": "pnpm --filter @exiles/spec build && pnpm -r --if-present typecheck",
-    "test": "pnpm -r --if-present test",
+    "test": "node --test scripts/verify-mighty-decks.test.mjs && pnpm -r --if-present test",
     "test:e2e": "pnpm --filter @exiles/web test:e2e"
   },
   "dependencies": {
-    "@mighty-decks/components": "workspace:*"
+    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#98598c99463000e51f752e911261a0520a19dd27"
   },
   "devDependencies": {
     "csv-parse": "5.6.0"

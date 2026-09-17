@@ -1,8 +1,7 @@
 # Legacy Mighty Decks references
 
 This directory is not a runtime card catalog. The local editor reads standard
-card data from the pinned `@mighty-decks/components` v0.1.3 package and prepares
-its images with `pnpm cards:prepare`.
+card data and resources from the pinned `@mighty-decks/components` Git package.
 
 The CSV files remain historical and authoring references while the migration
 audit reports unmatched legacy Outcomes, Effects, and Stunts. They must not be

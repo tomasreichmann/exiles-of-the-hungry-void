@@ -37,10 +37,12 @@ interface EncounterEditorProps {
   cards: CardRecord[];
   editable: boolean;
   onChange: (markdown: string) => void;
+  onHeadingsRendered?: (headings: HTMLElement[]) => void;
 }
 
-export const EncounterEditor = ({ markdown, cards, editable, onChange }: EncounterEditorProps): JSX.Element => {
+export const EncounterEditor = ({ markdown, cards, editable, onChange, onHeadingsRendered }: EncounterEditorProps): JSX.Element => {
   const editor = useRef<MDXEditorMethods>(null);
+  const container = useRef<HTMLDivElement>(null);
   const plugins = useMemo(() => [
     headingsPlugin(), listsPlugin(), quotePlugin(), thematicBreakPlugin(), linkPlugin(), linkDialogPlugin(), imagePlugin({ imagePreviewHandler: async (source) => source.startsWith("../assets/") ? `/api/assets?path=${encodeURIComponent(`assets/${source.slice("../assets/".length)}`)}` : source }),
     tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
@@ -53,6 +55,13 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange }: Encount
     ...(editable ? [toolbarPlugin({ toolbarContents: () => <DiffSourceToggleWrapper options={["rich-text", "source"]}><UndoRedo /><Separator /><BoldItalicUnderlineToggles /><CodeToggle /><Separator /><BlockTypeSelect /><ListsToggle /><CreateLink /><InsertImage /><InsertTable /><InsertCodeBlock /></DiffSourceToggleWrapper> })] : []),
   ], [cards, editable]);
   useEffect(() => { editor.current?.setMarkdown(markdown); }, [markdown]);
+  useEffect(() => {
+    const publish = (): void => onHeadingsRendered?.(Array.from(container.current?.querySelectorAll<HTMLElement>(".encounter-content h1, .encounter-content h2, .encounter-content h3") ?? []));
+    const observer = new MutationObserver(publish);
+    if (container.current) observer.observe(container.current, { childList: true, subtree: true, characterData: true });
+    const timer = window.setTimeout(publish, 0);
+    return () => { observer.disconnect(); window.clearTimeout(timer); };
+  }, [markdown, editable, onHeadingsRendered]);
   useEffect(() => {
     const markMissingImage = (event: Event | HTMLImageElement): void => {
       const image = event instanceof HTMLImageElement ? event : event.target instanceof HTMLImageElement ? event.target : null;
@@ -68,7 +77,7 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange }: Encount
     }), 0);
     return () => { document.removeEventListener("error", markMissingImage, true); window.clearTimeout(scan); };
   }, []);
-  return <MDXEditor ref={editor} markdown={markdown} plugins={plugins} readOnly={!editable} onChange={(nextMarkdown, initialNormalize) => {
+  return <div ref={container}><MDXEditor ref={editor} markdown={markdown} plugins={plugins} readOnly={!editable} onChange={(nextMarkdown, initialNormalize) => {
     if (editable && !initialNormalize) onChange(nextMarkdown);
-  }} contentEditableClassName="encounter-content" />;
+  }} contentEditableClassName="encounter-content" /></div>;
 };
