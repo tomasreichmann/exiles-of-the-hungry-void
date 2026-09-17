@@ -13,7 +13,7 @@
   "dependencies": {
     "@exiles/spec": "workspace:*",
     "@fastify/static": "^8.2.0",
-    "@mighty-decks/components": "https://github.com/tomasreichmann/mighty-decks-components/releases/download/v0.1.3/runtime.tgz",
+    "@mighty-decks/components": "workspace:*",
     "fastify": "^5.2.1"
   },
   "devDependencies": {

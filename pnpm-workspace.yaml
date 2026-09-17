@@ -1,3 +1,4 @@
 packages:
   - apps/*
   - spec
+  - vendor/mighty-decks/components
