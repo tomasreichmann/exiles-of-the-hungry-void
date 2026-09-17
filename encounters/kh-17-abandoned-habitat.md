@@ -7,6 +7,7 @@ objective: "Reach the weak life sign in Module C and decide what else is worth s
 pressure: "Only three parts of the abandoned habitat still have power, and the emergency grid is failing fast enough that rescue, salvage, and investigation compete for time."
 structure: "Nonlinear rescue-and-salvage encounter with three competing objectives, a declining power Counter, an open-ended medical extraction, and an optional Imperial mystery reveal."
 imageUri: "../assets/scenes/kh_17_abandoned_habitat.png"
+stages: ["2 — Khepri-Null"]
 ---
 
 # The Last Controller
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/kh_17_abandoned_habitat.png"
 💡 Explore the abandoned KH-17 habitat, rescue its final living resident, and choose what to recover before the station’s failing emergency grid goes dark.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 2 — Khepri-Null. Optional habitat rescue and bearer-network evidence in Stage 2.
 
 - **Habitat:** KH-17, a small civilian orbital settlement whose population dwindled from 312 before a final evacuation roughly eighteen days ago.
 - **Last resident:** **Mara Venn**, a traffic-control specialist left behind in Module C because her bulky recovery pod could not fit the last evacuation shuttle.
@@ -383,3 +386,13 @@ A useful first conversation prompt:
 - If the crew left valuable salvage behind, KH-17 remains a possible return location—but future salvagers may reach it first.
 
 💡 End once Mara’s fate is settled and the crew decides whether to leave, spend resources stabilizing KH-17, or make one final salvage attempt.
+
+### Where the Crew Can Go Next
+
+- [Patchwork Yard](./patchwork-yard.md) — Close within the arrival region, 0 Fuel. Bring rescued people and salvage to a repair hub; buy Fuel or negotiate the Spin Drive job.
+- [Peregrine Service 4](./peregrine-service-4.md) — Far, 1 Fuel when the salvage lead is known. Recover the Synchronizer for the yard’s deal; the missing salvage crew’s report warns of a contact that copies movement.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Stage 2’s relay encounter, once independent Spin capability is ready. Compare bearer-network snapshots and escape; rescue and archive success at KH-17 are not prerequisites.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

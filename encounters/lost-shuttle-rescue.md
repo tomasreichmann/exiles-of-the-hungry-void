@@ -7,6 +7,7 @@ objective: "Survive helpless drift and return to shuttle-based travel."
 pressure: "The rescue pod is cramped, cold, low on air, and broadcasting to anyone close enough to profit from desperation."
 structure: "Trigger at 0 Shuttle Integrity, select one rescuer, pay the rescue cost or risk one leverage attempt, then resume travel in a repaired or replacement shuttle."
 imageUri: "../assets/scenes/lost_shuttle_rescue.png"
+stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
 # Lost Shuttle Rescue
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/lost_shuttle_rescue.png"
 💡 Ejected into space after the shuttle dies, the crew must accept ruinous rescue from whoever answers the pod's distress signal.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 1 — The First System; 2 — Khepri-Null; 3 — The Deeper Frontier. Triggered fallback in any stage when the shuttle is lost and the crew cannot secure safety.
 
 <GameCard type="CounterCard" slug="defense" title="Shuttle Integrity" /> <GameCard type="CounterCard" slug="energy" title="Fuel" /> <GameCard type="CounterCard" slug="resources" title="Materials" />
 
@@ -98,3 +101,13 @@ Paying the full price needs no Outcome Card. If the crew haggles, deceives, thre
 - **Every bargain refused:** the rescuer still preserves the crew and a shuttle, then records the full price as debt, ownership, infection, tracking, or a dangerous favor. The campaign cannot dead-end here.
 - **Changed state:** the crew can move again, but survival has marked their bodies, reputation, cargo space, or future obligations.
 - Existing **Freezing**, **Injury**, **Distress**, and **Complications** remain until removed normally. Resuming travel prevents further delay-triggered **Freezing**.
+
+### Where the Crew Can Go Next
+
+- **Resume the current stage** with access to a usable shuttle and the recorded rescue obligation. Establish the actual drop-off location and vessel resources before presenting travel choices; rescue does not automatically skip a regional gate.
+- **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) offers trade; [The Last Passenger](./the-last-passenger.md) and [Wayfarer Nine](./wayfarer-nine.md) offer risky Fuel salvage; [On Vector](./on-vector.md) opens the next region.
+- **Stage 2:** [Patchwork Yard](./patchwork-yard.md) offers repairs and Fuel, while [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) offers emergency reserves. Reassess access to a Spin Drive before returning to [Eleven Minutes](./eleven-minutes-khepri-null.md); the replacement shuttle does not inherit lost upgrades.
+- **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) offers risky Fuel salvage; [Sable Junction](./sable-junction.md) offers supplies and paid work.
+- If the available shuttle has 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md). Neither resource failure ends play.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.

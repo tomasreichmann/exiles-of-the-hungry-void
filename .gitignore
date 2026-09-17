@@ -1,0 +1,9 @@
+node_modules/
+dist/
+apps/*/dist/
+spec/dist/
+playwright-report/
+test-results/
+.env.local
+apps/web/public/mighty-decks/
+.cache/

@@ -7,6 +7,7 @@ objective: "Recover useful supplies or answers from Hearthlight and leave safely
 pressure: "The wreck still has valuable emergency reserves, but its automated evacuation protocol becomes more aggressive the longer a living person remains aboard."
 structure: "Open salvage-and-investigation encounter with a rising evacuation countdown, several competing objectives, and a non-hostile system that becomes physically dangerous while trying to save the crew."
 imageUri: "../assets/scenes/the-last-passenger.png"
+stages: ["1 — The First System"]
 ---
 
 # The Last Passenger
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/the-last-passenger.png"
 💡 Board the silent civilian wreck Hearthlight, decide what is worth recovering, and escape before its damaged rescue system decides to evacuate you by force.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 1 — The First System. Optional rescue-protocol and salvage detour before On Vector.
 
 - **Wreck:** _Hearthlight_, a small civilian transport damaged several days ago. No original crew remain alive aboard.
 - **False survivor:** its distress beacon reports `1 biological occupant` only after a living character boards. The damaged rescue computer counts whoever is currently aboard as the survivor it still needs to evacuate.
@@ -284,3 +287,13 @@ A Fumble while attacking the protocol should create a serious escalation: advanc
 - The impossible pre-echo in the navigation log remains unexplained.
 
 💡 End once the crew escapes or decisively neutralizes the protocol and chooses what to keep. Do not extend the scene into exhaustive salvage accounting.
+
+### Where the Crew Can Go Next
+
+- [Wayfarer Nine](./wayfarer-nine.md) — Investigate the other resource lead for Fuel and relay-access hardware; active industrial machinery threatens boarding crews.
+- [On Vector](./on-vector.md) — Follow the outer-relay route to leave Stage 1; the public navigation package remains available without Wayfarer Nine’s credentials.
+- [Last Stop Exchange](./last-stop-exchange.md) — Return to trade recovered valuables or negotiate supplies while Carl’s beacon remains in this system.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

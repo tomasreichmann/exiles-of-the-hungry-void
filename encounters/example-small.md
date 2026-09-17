@@ -7,6 +7,7 @@ objective: "Decide who gets the stolen supplies—and what happens to the thief.
 pressure: "A large food supply is offered at a suspiciously low price, and the trader demands an immediate answer."
 structure: "Single trade decision followed by the arrival of the rightful claimants."
 imageUri: "../assets/scenes/relief_for_sale.png"
+stages: ["Examples"]
 ---
 
 # Relief for Sale
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/relief_for_sale.png"
 💡 A trader offers the crew a cheap pallet of emergency food stolen from a refugee ship.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** Examples. Unassigned example; insert only when its situation fits the current route.
 
 - **Trader:** stole the pallet from the Refugee Fleet and calls it abandoned salvage.
 - **Tracker:** hidden inside the pallet frame and already leading the refugees here.
@@ -74,3 +77,14 @@ imageUri: "../assets/scenes/relief_for_sale.png"
 <GameCard type="AssetCard" slug="relief-ration-pallet" />
 
 🏺 **Optional reward:** **Relief Ration Pallet** — sustain a group through one shortage or justify Special Action during a survival or rescue effort; discard when depleted. Keeping it still causes the Relations loss above.
+
+### Where the Crew Can Go Next
+
+- This example has no fixed adventure stage. Resume the stage in which it was inserted; its resolution does not satisfy a regional gate.
+- **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) for trade, [Wayfarer Nine](./wayfarer-nine.md) for Fuel and relay credentials, or [On Vector](./on-vector.md) to obtain the onward route.
+- **Stage 2:** [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) for rescue and reserves, [Patchwork Yard](./patchwork-yard.md) for repairs and Fuel, or [Eleven Minutes](./eleven-minutes-khepri-null.md) once Spin-ready.
+- **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) for risky Fuel salvage or [Sable Junction](./sable-junction.md) for supplies, work, and onward routes.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

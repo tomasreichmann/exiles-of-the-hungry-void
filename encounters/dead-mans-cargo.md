@@ -7,6 +7,7 @@ objective: "Disarm the container’s security response, recover its Survey Data 
 pressure: "Tampering with the container silently wakes a three-stage security beacon. Once activated, an automated recovery fleet begins converging on the crew’s position."
 structure: "Multi-stage technical heist with discovery, electronic countermeasures, physical lock defeat, a real incoming drone threat, and an investigation payoff that introduces the Meridian Wake temporal-anomaly data."
 imageUri: "../assets/scenes/dead-manscargo.png"
+stages: ["3 — The Deeper Frontier"]
 ---
 
 # Dead Man’s Cargo
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/dead-manscargo.png"
 💡 Crack open a sealed security container recovered from the relay debris field, survive the security beacon hidden inside it, and extract the Survey Data Core before an automated recovery swarm arrives.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 3 — The Deeper Frontier. Conditional frontier follow-up to the relay’s recovered container; playable aboard ship whenever opened.
 
 - **Setup:** the crew recovered a sealed security container from the debris field around the damaged relay.
 - **Contents:** a hardened **Survey Data Core**, specialist field-analysis hardware, and small pieces of valuable technical salvage.
@@ -553,3 +556,14 @@ The first clean result is simple:
 That pattern should recur later.
 
 💡 End when the crew is safely away with or without the Data Core. Do not immediately dump every Meridian Wake revelation in the same scene.
+
+### Where the Crew Can Go Next
+
+- [Sable Junction](./sable-junction.md) — Bring the Survey Data Core to Quill & Vector if recovered, or trade other salvage and seek work if it was lost. First frontier approach is Far, 1 Fuel; no travel cost if already docked there.
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Follow an active emergency beacon for combat and a ship-specialization reward; a Far diversion costs 1 Fuel.
+- [Spin Cycle](./spin-cycle-laundry-day.md) — Close passing contact, 0 Fuel if available after the crew escapes pursuit. Offer recovery or study without adding a mandatory crisis.
+- If opened during another journey, resume that journey after resolving the security response. Do not charge Fuel merely for playing this aboard-ship encounter.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

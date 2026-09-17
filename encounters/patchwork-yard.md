@@ -7,6 +7,7 @@ objective: "Repair, resupply, negotiate useful upgrades, and leave Patchwork wit
 pressure: "Patchwork is safe enough to breathe, but every major improvement competes for limited Materials, favors, and attention while better opportunities disappear if the crew waits too long."
 structure: "Low-tension recurring hub with modular social, trade, repair, customization, and job-offer scenes; designed to be revisited between high-tension encounters."
 imageUri: "../assets/scenes/patchwork_yard.png"
+stages: ["2 — Khepri-Null"]
 ---
 
 # Patchwork Yard
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/patchwork_yard.png"
 💡 Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 2 — Khepri-Null. Stage 2 repair and upgrade hub; revisitable if later routes reconnect.
 
 - **Purpose:** Patchwork Yard is a recurring low-tension hub for repairs, upgrades, trade, gossip, crew scenes, and job offers.
 - **Tone:** improvised but competent. Nothing matches, everything works because someone personally made it work.
@@ -573,3 +576,13 @@ Once the major business is complete:
 🎭 **Where does the crew go, and do they slow down before leaving or press on immediately?**
 
 💡 End the scene here unless the crew deliberately wants more Patchwork roleplay.
+
+### Where the Crew Can Go Next
+
+- [Peregrine Service 4](./peregrine-service-4.md) — Far, 1 Fuel. Accept the Synchronizer recovery job for the negotiated Spin Drive deal; emergency Fuel and research salvage are optional risks.
+- [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel within the region if unresolved. Seek survivors, Fuel, and bearer records before the habitat’s emergency systems fail.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Proceed to Stage 2’s relay test once the Spin Drive is installed and calibrated. Buying or bargaining for an alternative component remains possible if Peregrine was skipped or its Synchronizer lost.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

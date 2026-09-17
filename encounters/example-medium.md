@@ -7,6 +7,7 @@ objective: "Stabilize the station and extract its remaining fuel."
 pressure: "The tanks are nearly full, but ruptured structure, locked pumps, and rising Void influence make extraction increasingly unsafe."
 structure: "Three-stage montage with optional investigation between required stabilization tasks."
 imageUri: "../assets/scenes/the_station_that_whispered_back.png"
+stages: ["Examples"]
 ---
 
 # The Station That Whispered Back
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/the_station_that_whispered_back.png"
 💡 Stabilize an abandoned refueling station, recover its fuel, and uncover why its owners turned on one another before the same influence reaches the crew.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** Examples. Unassigned example; insert only when its situation fits the current route.
 
 - **Conflict amplified by the Void:** subtle Void phenomena turned small misunderstandings between the owners of the gas station into false accusations, violence, and the death of the entire station crew. The Void influence comes from a gas giant the station orbits. The influence is subtle and inaccessible, deep in the crushing pressure of the planet core.
 - **Fuel recovery:** there are tanks with leftover fuel, but the station needs to be patched up before the fuel can be extracted.
@@ -191,3 +194,14 @@ The pressure creates false evidence and misleading voices. It never dictates wha
 ## ⚖️ Resolution
 
 Crew leaves with whatever fuel they managed to extract and perhaps optional loot before the station collapses and falls into the gas giant to be crushed by its atmosphere.
+
+### Where the Crew Can Go Next
+
+- This example has no fixed adventure stage. Resume the stage in which it was inserted; its resolution does not satisfy a regional gate.
+- **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) for trade, [Wayfarer Nine](./wayfarer-nine.md) for Fuel and relay credentials, or [On Vector](./on-vector.md) to obtain the onward route.
+- **Stage 2:** [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) for rescue and reserves, [Patchwork Yard](./patchwork-yard.md) for repairs and Fuel, or [Eleven Minutes](./eleven-minutes-khepri-null.md) once Spin-ready.
+- **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) for risky Fuel salvage or [Sable Junction](./sable-junction.md) for supplies, work, and onward routes.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

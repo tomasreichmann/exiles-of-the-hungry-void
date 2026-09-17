@@ -18,6 +18,21 @@ The intended backbone is:
 
 Everything else either strengthens the crew, reveals more of the mystery, changes later scenes, or provides a fallback when resources run out.
 
+## Stages for the Encounter List
+
+An **adventure stage** is one of the regions below, not an encounter’s internal numbered phases. The editor reads the `stages` list in each encounter’s frontmatter; shared scenes can belong to several stages.
+
+| Stage | Encounters | Exit |
+| --- | --- | --- |
+| **1 — The First System** | [Last Stop Exchange](./last-stop-exchange.md), [The Last Passenger](./the-last-passenger.md), [Wayfarer Nine](./wayfarer-nine.md), [On Vector](./on-vector.md) | Obtain On Vector’s public route and arrange Spin passage or a tow. |
+| **2 — Khepri-Null** | [KH-17](./kh-17-abandoned-habitat.md), [Patchwork Yard](./patchwork-yard.md), [Peregrine Service 4](./peregrine-service-4.md), [Eleven Minutes](./eleven-minutes-khepri-null.md) | Acquire independent Spin capability, resolve Eleven Minutes, and depart. |
+| **3 — The Deeper Frontier** | [The Damaged Relay](./the-damaged-relay.md), conditional [Dead Man’s Cargo](./dead-mans-cargo.md), [Sable Junction](./sable-junction.md) | Use Sable’s information and route choices to launch the next chapter. |
+| **Shared: Stages 2–3** | [Spin Cycle](./spin-cycle-laundry-day.md), [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) | Optional downtime or floating combat; neither automatically completes a stage. |
+| **Shared: Stages 1–3** | [Fuel for the Freezing](./fuel-for-the-freezing.md), [Lost Shuttle Rescue](./lost-shuttle-rescue.md) | Triggered safety nets; resume the interrupted stage. |
+| **Examples** | [Relief for Sale](./example-small.md), [The Station That Whispered Back](./example-medium.md), [Fangs in the Sun](./example-large.md) | Unassigned examples; use only when they fit the current route. |
+
+The regional flow is the extended campaign route. For the roughly four-hour first segment, preserve [the game-design endpoint](../docs/game-design.md#first-segment-endpoint): an opportunity to acquire a larger, upgradeable ship. A Spin Drive installation or Carl’s specialization upgrade alone does not fulfill that endpoint.
+
 ---
 
 # Travel Structure
@@ -307,6 +322,15 @@ Allow a short transition such as:
 
 The price should matter, but the campaign should move forward.
 
+## End of Stage 1 — Where the Crew Can Go Next
+
+After [On Vector](./on-vector.md), arrange Spin passage or a tow and disclose its price. On arrival in Khepri-Null, offer both:
+
+- [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel. Rescue, emergency Fuel, and records compete with failing habitat systems.
+- [Patchwork Yard](./patchwork-yard.md) — Close, 0 Fuel. Buy Fuel, repair, and negotiate independent Spin capability; hardware costs salvage or favors.
+
+If the crew needs Fuel before passage, [Wayfarer Nine](./wayfarer-nine.md) remains a possible local source while its tender is accessible. At 0 Fuel trigger [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another way to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume the route after the fallback. Optional salvage and restricted bearer records are not required to leave Stage 1.
+
 ---
 
 # Region 2 — Khepri-Null
@@ -508,7 +532,22 @@ The Storyteller can simply ask:
 
 ---
 
+## End of Stage 2 — Where the Crew Can Go Next
+
+After installing a Spin Drive through [Patchwork Yard](./patchwork-yard.md) and resolving [Eleven Minutes](./eleven-minutes-khepri-null.md), use the completed departure to open Stage 3. If the Synchronizer was lost or its job skipped, let the crew negotiate an expensive alternative at Patchwork; do not close the route permanently.
+
+- [Spin Cycle](./spin-cycle-laundry-day.md) — Optional Close passing contact, 0 Fuel, for safe recovery and one personal project before the next decision.
+- [The Damaged Relay](./the-damaged-relay.md) — Close in the new region, 0 Fuel; seek Fuel and maintenance salvage before structural collapse.
+- [Sable Junction](./sable-junction.md) — Far onward trip, 1 Fuel; trade, registration, paid work, and information buyers.
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Far diversion, 1 Fuel, if the emergency beacon is active; dangerous combat with a major specialization upgrade at stake.
+
+Do not charge twice for a departure already paid. For a pre-departure shortage, buy Fuel at [Patchwork Yard](./patchwork-yard.md) or recover still-accessible reserves at [KH-17](./kh-17-abandoned-habitat.md). At 0 Fuel use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without safety use [Lost Shuttle Rescue](./lost-shuttle-rescue.md).
+
+---
+
 # Region 3 — The Deeper Frontier
+
+## Stage 3 Arrival
 
 After Khepri-Null, avoid returning to a single-track sequence.
 
@@ -719,6 +758,19 @@ In exchange, she can provide several deeper destinations.
 At that point, the current encounter collection has done its job.
 
 The adventure should end this chapter by presenting **new routes beyond Sable**, not by forcing another existing encounter.
+
+## End of Stage 3 — Where the Crew Can Go Next
+
+At [Sable Junction](./sable-junction.md), use **Ending the Visit** to compare **Ashfall Depot** (repairs and trade), **Carillon Relay** (questionable services and a stronger mystery lead), and **Pale Crossing** (limited support on the inward route). These are next-chapter hooks without separate encounter files. Quote travel costs and known risks before the crew commits.
+
+Existing encounter options remain conditional:
+
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Respond to an active beacon; a Far diversion costs 1 Fuel and risks combat for an upgrade.
+- [The Damaged Relay](./the-damaged-relay.md) — Pursue unclaimed Fuel and maintenance salvage only if the relay remains accessible; quote distance from the crew’s current position.
+- [Dead Man’s Cargo](./dead-mans-cargo.md) — Open the recovered container if still aboard and sealed; no travel cost, but security-response risk remains.
+- [Spin Cycle](./spin-cycle-laundry-day.md) — Optional Close passing contact, 0 Fuel, for downtime before the next chapter.
+
+Fuel is available through trade or the Close, 0-Fuel **Black Box Recovery** job at [Sable Junction](./sable-junction.md). At 0 Fuel use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without safety use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). A fallback preserves progress and records a cost; it does not force a new chapter.
 
 ---
 

@@ -7,6 +7,7 @@ objective: "Obtain an up-to-date star chart and learn why the crew's brands are 
 pressure: "The shuttle can explore this system but cannot make inter-system jumps, its supplies will last only a couple of days, and its sensors show only one nearby trade station."
 structure: "Cold open, open-ended trade scene, then a timed revelation."
 imageUri: "../assets/scenes/last_stop_exchange_interior.png"
+stages: ["1 — The First System"]
 ---
 
 # Last Stop Exchange
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/last_stop_exchange_interior.png"
 💡 Secure an up-to-date system chart from a predatory station keeper and discover what is hidden beneath the crew's Exile Brands.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 1 — The First System. Required opening and first navigation hub.
 
 - The Solarian Empire has discarded the exiles in a decommissioned shuttle and erased its useful navigation data.
 - The nearby **Last Stop Exchange** is their only known source of an up-to-date system chart.
@@ -269,7 +272,7 @@ Carl transfers the chart once the patron is off his station, even if the crew gi
 
 The chart reveals three immediate destinations:
 
-- **Resource opportunity:** An automated extraction site still broadcasts inventory telemetry. It may hold fuel, food, or repair materials.
+- **Resource opportunity:** Wayfarer Nine, a derelict relay-service tender, still broadcasts inventory telemetry. It may hold Fuel, relay-access hardware, or repair materials; autonomous machinery remains active.
 - **Distress signal:** A damaged civilian transmission repeats from the shadow of a moon. Its timestamp updates, but nobody answers a hail.
 - **Route deeper:** An old navigation relay near the system's outer boundary contains the route data needed to continue toward the Hungry Void. Something intermittently blocks its signal.
 
@@ -292,3 +295,13 @@ Before the crew leaves, Carl adds Last Stop Exchange's retail beacon to the char
 - **Patron discarded:** Carl approves; the crew still carries the knowledge of what the marks will do to them.
 - **Crew departs without the chart:** They may attempt to explore unresolved sensor contacts, but state the navigation risk before requesting an Outcome Card. The outer relay or another information source can still provide the chart later; the campaign cannot dead-end.
 - **Changed state:** The crew has met under pressure, secured or identified a route forward, and learned that exile was not the Empire's final sentence.
+
+### Where the Crew Can Go Next
+
+- [The Last Passenger](./the-last-passenger.md) — Close, 0 Fuel. Answer a civilian distress signal; emergency reserves may contain Fuel, but damaged evacuation systems make boarding dangerous.
+- [Wayfarer Nine](./wayfarer-nine.md) — Close, 0 Fuel from the opening hub. Recover technical salvage and Fuel under active reclamation machinery; relay credentials can help at On Vector.
+- [On Vector](./on-vector.md) — Far, 1 Fuel from the opening hub. Obtain the route out of Stage 1; restricted relay systems carry security risks. Neither salvage detour is required.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

@@ -1,0 +1,73 @@
+import { useEffect, useMemo, useRef } from "react";
+import {
+  BlockTypeSelect,
+  BoldItalicUnderlineToggles,
+  CodeToggle,
+  CreateLink,
+  DiffSourceToggleWrapper,
+  InsertCodeBlock,
+  InsertImage,
+  InsertTable,
+  ListsToggle,
+  MDXEditor,
+  type MDXEditorMethods,
+  Separator,
+  UndoRedo,
+  codeBlockPlugin,
+  codeMirrorPlugin,
+  diffSourcePlugin,
+  headingsPlugin,
+  imagePlugin,
+  jsxPlugin,
+  linkDialogPlugin,
+  linkPlugin,
+  listsPlugin,
+  markdownShortcutPlugin,
+  quotePlugin,
+  tablePlugin,
+  thematicBreakPlugin,
+  toolbarPlugin,
+} from "@mdxeditor/editor";
+import type { CardRecord } from "./api.js";
+import { createGameCardEditor } from "./cards.js";
+
+interface EncounterEditorProps {
+  markdown: string;
+  cards: CardRecord[];
+  editable: boolean;
+  onChange: (markdown: string) => void;
+}
+
+export const EncounterEditor = ({ markdown, cards, editable, onChange }: EncounterEditorProps): JSX.Element => {
+  const editor = useRef<MDXEditorMethods>(null);
+  const plugins = useMemo(() => [
+    headingsPlugin(), listsPlugin(), quotePlugin(), thematicBreakPlugin(), linkPlugin(), linkDialogPlugin(), imagePlugin({ imagePreviewHandler: async (source) => source.startsWith("../assets/") ? `/api/assets?path=${encodeURIComponent(`assets/${source.slice("../assets/".length)}`)}` : source }),
+    tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
+    jsxPlugin({ jsxComponentDescriptors: [{
+      name: "GameCard", kind: "text", hasChildren: false,
+      props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "modifierSlug", type: "string" }],
+      Editor: createGameCardEditor(cards, editable),
+    }] }),
+    markdownShortcutPlugin(), diffSourcePlugin({ viewMode: "rich-text" }),
+    ...(editable ? [toolbarPlugin({ toolbarContents: () => <DiffSourceToggleWrapper options={["rich-text", "source"]}><UndoRedo /><Separator /><BoldItalicUnderlineToggles /><CodeToggle /><Separator /><BlockTypeSelect /><ListsToggle /><CreateLink /><InsertImage /><InsertTable /><InsertCodeBlock /></DiffSourceToggleWrapper> })] : []),
+  ], [cards, editable]);
+  useEffect(() => { editor.current?.setMarkdown(markdown); }, [markdown]);
+  useEffect(() => {
+    const markMissingImage = (event: Event | HTMLImageElement): void => {
+      const image = event instanceof HTMLImageElement ? event : event.target instanceof HTMLImageElement ? event.target : null;
+      if (!image?.closest(".encounter-content")) return;
+      const originalAlt = image.alt;
+      image.classList.add("image-missing");
+      image.alt = `Missing local image: ${image.getAttribute("src") ?? "unknown target"}. ${originalAlt}`;
+      image.title = originalAlt;
+    };
+    document.addEventListener("error", markMissingImage, true);
+    const scan = window.setTimeout(() => document.querySelectorAll<HTMLImageElement>(".encounter-content img").forEach((image) => {
+      if (image.complete && image.naturalWidth === 0) markMissingImage(image);
+    }), 0);
+    return () => { document.removeEventListener("error", markMissingImage, true); window.clearTimeout(scan); };
+  }, []);
+  return <MDXEditor ref={editor} markdown={markdown} plugins={plugins} readOnly={!editable} onChange={(nextMarkdown, initialNormalize) => {
+    if (editable && !initialNormalize) onChange(nextMarkdown);
+  }} contentEditableClassName="encounter-content" />;
+};

@@ -7,6 +7,7 @@ objective: "Secure 1–3 Fuel and resume travel."
 pressure: "The shuttle is motionless, the Void Marks are freezing, and every rescuer demands a ruinous price."
 structure: "Apply Freezing, select one rescuer, choose how much Fuel to buy, then pay or risk one leverage attempt."
 imageUri: "../assets/scenes/fuel_for_the_freezing.png"
+stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
 # Fuel for the Freezing
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/fuel_for_the_freezing.png"
 💡 Stranded without Fuel, the crew must buy survival from rescuers who know they have no leverage.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 1 — The First System; 2 — Khepri-Null; 3 — The Deeper Frontier. Triggered fallback in any stage when Fuel reaches 0; resume the interrupted route after the bargain.
 
 <GameCard type="CounterCard" slug="energy" title="Fuel" />
 
@@ -99,3 +102,13 @@ Paying the full price needs no Outcome Card. If the crew haggles, deceives, thre
 - **Every bargain refused:** the rescuer tows the shuttle to the nearest dangerous known destination, leaves it with 1 **Fuel**, and records the reduced-rate price for that **Fuel** as debt.
 - **Changed state:** the crew can move again, but survival has consumed something precious or placed its future in another faction's hands.
 - Existing **Freezing** and **Distress** remain until removed normally. Resuming travel prevents further delay-triggered **Freezing**.
+
+### Where the Crew Can Go Next
+
+- **Resume the current stage**, recording the price and restored Fuel. Rescue does not skip a regional gate or teleport the crew to the next system.
+- **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) for trade, [The Last Passenger](./the-last-passenger.md) or [Wayfarer Nine](./wayfarer-nine.md) for risky Fuel salvage, then [On Vector](./on-vector.md) for the route forward.
+- **Stage 2:** [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) for emergency reserves or [Patchwork Yard](./patchwork-yard.md) for Fuel and repairs; resume [Peregrine Service 4](./peregrine-service-4.md) if its job is active, or [Eleven Minutes](./eleven-minutes-khepri-null.md) once Spin-ready.
+- **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) for risky Fuel salvage or [Sable Junction](./sable-junction.md) for trade and paid work.
+- If Shuttle Integrity is also 0 and the crew cannot secure safety, resolve [Lost Shuttle Rescue](./lost-shuttle-rescue.md) before resuming travel.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.

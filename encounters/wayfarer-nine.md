@@ -7,6 +7,7 @@ objective: "Recover useful relay-access hardware and choose what else to salvage
 pressure: "Wayfarer Nine is slowly breaking apart while an automated reclamation system wakes section by section and begins securing anything it considers loose property."
 structure: "Nonlinear salvage-heist across a damaged service tender with competing loot, an escalating reclamation counter, and several ways to escape or turn the machinery to the crew's advantage."
 imageUri: "../assets/scenes/wayfarer_nine.png"
+stages: ["1 — The First System"]
 ---
 
 # Wayfarer Nine
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/wayfarer_nine.png"
 💡 Board a tumbling service tender tangled in an outer navigation relay, steal its credentials and reserves, and get out before the ship's reclamation machinery decides you are part of the salvage.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 1 — The First System. Optional technical salvage that improves access to On Vector.
 
 - **Tender:** _Wayfarer Nine_, an old relay-service vessel drifting without crew near an outer navigation relay.
 - **Why it matters:** its service hardware can authenticate against the relay without using the crew's own identity.
@@ -331,3 +334,13 @@ A distant salvage beacon appears on sensors: another independent ship is approac
 - The meaning of `BIOBOUND SUPPORT` remains unresolved.
 
 💡 End once the crew escapes the tender or deliberately abandons further salvage. The nearby navigation relay should become the next meaningful decision, not an automatic continuation of the same scene.
+
+### Where the Crew Can Go Next
+
+- [On Vector](./on-vector.md) — Close, 0 Fuel once at the tender/relay approach. Use recovered credentials if available; the public route forward does not require them.
+- [The Last Passenger](./the-last-passenger.md) — If still unresolved, follow the civilian distress lead for emergency supplies and the sensor anomaly; weigh the backtrack against delay.
+- [Last Stop Exchange](./last-stop-exchange.md) — Trade salvage or secure supplies if Carl’s local beacon is still active. Keep the Industrial Power Cell if the crew wants leverage for a later ship upgrade.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

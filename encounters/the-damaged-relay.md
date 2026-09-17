@@ -7,6 +7,7 @@ objective: "Recover useful supplies from the relay and leave before the station 
 pressure: "The relay is slowly shedding debris and losing attitude control; every major salvage objective brings the structure closer to breaking apart."
 structure: "Open salvage-and-repair encounter with competing rewards, a recoverable maintenance drone, optional fuel and technical salvage, and a final exterior extraction sequence."
 imageUri: "../assets/scenes/damaged_relay.png"
+stages: ["3 — The Deeper Frontier"]
 ---
 
 # The Damaged Relay
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/damaged_relay.png"
 💡 Board a half-dead navigation relay, recover what you can before its orbit deteriorates, and decide whether a broken maintenance drone is scrap, a tool, or the newest member of the crew.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 3 — The Deeper Frontier. Optional frontier salvage; can unlock Dead Man’s Cargo.
 
 - **Location:** a degraded navigation relay drifting in a loose debris field.
 - **Primary opportunity:** the relay is still carrying emergency fuel, technical salvage, and maintenance equipment.
@@ -468,3 +471,13 @@ It is not transmitting externally.
 Yet.
 
 💡 End once the crew leaves the failing relay and chooses whether to open the container now, later, or sell it sealed.
+
+### Where the Crew Can Go Next
+
+- [Dead Man’s Cargo](./dead-mans-cargo.md) — No travel or Fuel cost; only available if the sealed security container was recovered and the crew chooses to open it. Tampering carries a security-response risk. It can remain sealed.
+- [Sable Junction](./sable-junction.md) — Far, 1 Fuel on the first approach. Sell salvage or a sealed container, buy Fuel, and seek a specialist for recovered evidence.
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Far, 1 Fuel if responding to an active beacon requires a diversion. Combat may earn a major ship upgrade.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.

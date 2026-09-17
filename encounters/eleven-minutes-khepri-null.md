@@ -7,6 +7,7 @@ objective: "Recover two comparable navigation snapshots, isolate what belongs to
 pressure: "The relay’s hidden network is only desynchronized briefly; every deep query risks accelerating its return, and once synchronization restores the station begins actively identifying and constraining the crew."
 structure: "Timed investigation-and-escape encounter with two data-capture phases, a visible synchronization Counter, optional sabotage, and a final Spin departure under pressure."
 imageUri: "../assets/scenes/khepri_null.png"
+stages: ["2 — Khepri-Null"]
 ---
 
 # Eleven Minutes
@@ -14,6 +15,8 @@ imageUri: "../assets/scenes/khepri_null.png"
 💡 Use Khepri-Null Relay during a rare bearer-network desynchronization, compare what changes when the hidden system comes back online, and jump before the relay locks onto you.
 
 ## 💡 Storyteller Overview
+
+- **Adventure stage:** 2 — Khepri-Null. Required Stage 2 exit and independent Spin departure into the frontier.
 
 - **Relay:** Khepri-Null, a degraded deep navigation relay already known to interact with the bearer network.
 - **Opportunity:** recent physical interference has forced the hidden bearer system out of sync for roughly **eleven minutes**.
@@ -358,7 +361,7 @@ A distant sensor contact appears at the edge of relay range.
 - **Relay reaches `4/4`:** a fresh network trace may exist and current service access may be burned.
 - **Spin departure succeeds:** confirm the ship can reliably perform independent Spin travel.
 
-## Low-Tension Fallout
+### Low-Tension Fallout
 
 A far jump gives enough time for one meaningful downtime action.
 
@@ -377,3 +380,15 @@ A useful NPC prompt:
 🎭 **Does the crew want to make the filter a priority, or keep moving before the network adapts?**
 
 💡 End once the crew has left Khepri-Null and chosen what the new technical discovery means for their next leg.
+
+### Where the Crew Can Go Next
+
+- **Enter Stage 3:** use the departure already resolved above to open the deeper-frontier route. Do not charge a second arrival cost for the same jump.
+- [Spin Cycle](./spin-cycle-laundry-day.md) — Close passing contact, 0 Fuel. Take a safe downtime beat, customize the ship, or work on the Bearer Filter Project if established.
+- [The Damaged Relay](./the-damaged-relay.md) — Close within the new frontier region, 0 Fuel. Recover Fuel, maintenance hardware, or a utility drone before the structure collapses.
+- [Sable Junction](./sable-junction.md) — Far, 1 Fuel for the onward trip. Find registration, supplies, jobs, and information buyers; valuable data may attract attention.
+- [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Far, 1 Fuel if Carl’s emergency beacon is active. Risk combat to help a recurring trader and gain a major ship-specialization upgrade.
+
+💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
+
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.
