@@ -30,8 +30,8 @@ test("serves Mighty Decks resources independently of the adventure workspace", a
   const missing = await app.inject({ method: "GET", url: "/mighty-decks/generated/png/en/stunt/not-a-card/full/1024.png" });
   const escaped = await app.inject({ method: "GET", url: "/mighty-decks/../package.json" });
 
-  for (const response of artwork) {
-    assert.equal(response.statusCode, 200);
+  for (const [index, response] of artwork.entries()) {
+    assert.equal(response.statusCode, 200, artworkPaths[index]);
     assert.match(response.headers["content-type"] ?? "", /^image\/png/);
   }
   assert.equal(guide.statusCode, 200);

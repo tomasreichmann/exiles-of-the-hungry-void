@@ -46,9 +46,23 @@ if (check) {
   if (await exists(journalPath)) throw new Error("A previous Mighty Decks update was interrupted; recover it before checking.");
   if (!await exists(lockPath)) throw new Error("Mighty Decks distribution has not been initialized. Run `pnpm components:update` to download the pinned distribution; this check remains offline.");
   const lock = JSON.parse(await readFile(lockPath, "utf8"));
+  const lockedDestinations = new Set((lock.files ?? []).map((file) => file.destination));
   for (const file of lock.files ?? []) {
     const local = lockTarget(file.destination);
     if (!await exists(local) || hash(await readFile(local)) !== file.sha256) throw new Error(`Managed file differs from lock: ${file.destination}`);
+  }
+  if (config.mode === "png" || config.mode === "both") {
+    const catalogPath = resolve(runtimeRoot, "generated", "manifest.json");
+    if (!await exists(catalogPath)) throw new Error(`Installed Mighty Decks catalog is missing: ${relative(root, catalogPath).replaceAll("\\", "/")}`);
+    const catalog = JSON.parse(await readFile(catalogPath, "utf8"));
+    if (!Array.isArray(catalog.cards)) throw new Error("Installed Mighty Decks catalog is invalid: expected a cards array.");
+    const missing = [];
+    for (const card of catalog.cards) {
+      if (typeof card.family !== "string" || typeof card.slug !== "string") continue;
+      const destination = relative(root, target(`generated/png/en/${card.family}/${card.slug}/full/1024.png`, config.publicDestination, ownedRoots)).replaceAll("\\", "/");
+      if (!lockedDestinations.has(destination) || !await exists(lockTarget(destination))) missing.push(`${card.family}:${card.slug} (${destination})`);
+    }
+    if (missing.length) throw new Error(`Mighty Decks catalog images are missing from the installed PNG distribution:\n${missing.join("\n")}`);
   }
   console.log(`Verified ${lock.files?.length ?? 0} local Mighty Decks files without network access.`);
   process.exit(0);
@@ -79,6 +93,10 @@ const wantPng = config.mode === "png" || config.mode === "both";
 const selection = manifest.files.flatMap((file) => {
   const path = safeRelative(file.path);
   const notice = /^public\/mighty-decks\/(?:LICENSE|NOTICE|LICENSES\/)/.test(path);
+  if (wantRuntime && (path.startsWith("runtime/docs/") || path.startsWith("runtime/generated/csv/"))) return [
+    { sourcePath: path, destination: relative(root, target(path.slice("runtime/".length), config.runtimeDestination, ownedRoots)).replaceAll("\\", "/"), sha256: file.sha256 },
+    { sourcePath: path, destination: relative(root, target(path.slice("runtime/".length), config.publicDestination, ownedRoots)).replaceAll("\\", "/"), sha256: file.sha256 },
+  ];
   if (wantRuntime && path.startsWith("runtime/")) return [{ sourcePath: path, destination: relative(root, target(path.slice("runtime/".length), config.runtimeDestination, ownedRoots)).replaceAll("\\", "/"), sha256: file.sha256 }];
   if (wantRuntime && (path.startsWith("public/mighty-decks/assets/") || notice)) return [{ sourcePath: path, destination: relative(root, target(path.slice("public/mighty-decks/".length), config.publicDestination, ownedRoots)).replaceAll("\\", "/"), sha256: file.sha256 }];
   if (wantPng && (selectedPngs.has(path) || notice)) return [{ sourcePath: path, destination: relative(root, target(path.slice("public/mighty-decks/".length), config.publicDestination, ownedRoots)).replaceAll("\\", "/"), sha256: file.sha256 }];

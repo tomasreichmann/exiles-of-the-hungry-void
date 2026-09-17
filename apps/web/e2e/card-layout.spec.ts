@@ -15,6 +15,9 @@ test("renders explicit rows and retains composition attributes through source an
   }));
   expect(layers).toHaveLength(3);
   expect(layers.every((layer) => Math.abs(layer.x - layers[0].x) <= 1 && Math.abs(layer.y - layers[0].y) <= 1 && Math.abs(layer.width - layers[0].width) <= 1 && Math.abs(layer.height - layers[0].height) <= 1)).toBe(true);
+  const assetLayers = row.locator(".package-card-images").nth(1).locator("img");
+  await expect(assetLayers).toHaveCount(2);
+  expect(await assetLayers.evaluateAll((images) => images.every((image) => image.complete && image.naturalWidth > 0))).toBe(true);
   await expect(page.getByText("Unknown asset modifier: missing_overlay.")).toBeVisible();
 
   await page.getByRole("button", { name: "Edit" }).click();

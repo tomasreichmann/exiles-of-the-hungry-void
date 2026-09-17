@@ -2,7 +2,6 @@
   "repository": "https://github.com/tomasreichmann/mighty-decks-components.git",
   "commit": "fd6af844271a2aaaad04833f3d97f2ab1d9f5ffa",
   "mode": "both",
-  "groups": ["core", "medieval"],
   "runtimeDestination": "vendor/mighty-decks/components",
   "publicDestination": "apps/web/public/mighty-decks"
 }

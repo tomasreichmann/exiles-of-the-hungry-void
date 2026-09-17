@@ -18,6 +18,7 @@ export interface AppOptions {
 }
 
 const editorRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..", "web");
+const componentDocsRoot = resolve(editorRoot, "..", "..", "vendor", "mighty-decks", "components", "docs");
 const packageResourcesRoot = () => {
   const built = resolve(editorRoot, "dist", "mighty-decks");
   return existsSync(resolve(built, "generated", "png", "en", "outcome", "success", "full", "1024.png"))
@@ -44,6 +45,12 @@ export const buildApp = async ({ adventureRoot }: AppOptions): Promise<FastifyIn
   await app.register(staticPlugin, {
     root: resolve(editorRoot, "dist"),
     prefix: "/ui/",
+    decorateReply: false,
+  });
+
+  await app.register(staticPlugin, {
+    root: componentDocsRoot,
+    prefix: "/mighty-decks/docs/",
     decorateReply: false,
   });
 

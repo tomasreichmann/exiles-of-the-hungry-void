@@ -6,7 +6,13 @@
     "mode": "both",
     "groups": [
       "core",
-      "medieval"
+      "Brawler",
+      "Spy",
+      "Ranger",
+      "Scholar",
+      "Mystic",
+      "medieval",
+      "base mod"
     ]
   },
   "files": [
@@ -3626,6 +3632,246 @@
       "sha256": "c2ce149a0b1ce6dc212cddefa1fdf62b3662f6255a6997ccd8329439161e13d5"
     },
     {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_annoying/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_annoying/compact/256.png",
+      "sha256": "e71d4c2509b1e299bc97abce1ecf18b47e68e110231ca76509628bf191bd897e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_annoying/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_annoying/full/1024.png",
+      "sha256": "19799605f926a6a0804557bc618a0b064f1fd30f1c6290ad6643711a7945e3d5"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_annoying/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_annoying/full/512.png",
+      "sha256": "6c431c115be91bbcc85b34422147356ec488ed21e3670db671aab2a2d23bbcc3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_area/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_area/compact/256.png",
+      "sha256": "a71f7162f76c7cc560b095a0473dbc590c3fb0f522a2f44e9d6b46ee60d30695"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_area/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_area/full/1024.png",
+      "sha256": "a07b40cba85c8af65ab7399beae43e91238b9acb17f5ac5493a441a47410ae24"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_area/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_area/full/512.png",
+      "sha256": "818d642c3be1a17816ddcef5331757946e3cf840d2ecc06ec0015f38fe5d324c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_burning/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_burning/compact/256.png",
+      "sha256": "36e179496b0c5c25c85e3d8d9bc3243189089e616c8a65dc14888e3ed46eb924"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_burning/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_burning/full/1024.png",
+      "sha256": "638fd3d1f5c2efe1d50d738d05b2385a15fbee2321084938a9a816588c8fdea4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_burning/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_burning/full/512.png",
+      "sha256": "59c7cdf0e33d1391e518444584e381023f3d0cd9c024b22a406bca42f2ddadd1"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_dangerous/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_dangerous/compact/256.png",
+      "sha256": "8159d5a355f651e84b5f088042efad98e8654562b6e8792f43fe9f90815d7d50"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_dangerous/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_dangerous/full/1024.png",
+      "sha256": "4cb18ba8b862b17f99532ee581b65cf9e083a63eedc4b6517e1d33a2d92da7c3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_dangerous/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_dangerous/full/512.png",
+      "sha256": "da56d43e8467c15f38db2f0bd0a3227e93952e7582d3a68374321f0e4d9d1e8e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_empowered/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_empowered/compact/256.png",
+      "sha256": "14052c7aab8faf34f356b43e1c5cfe84543b71225a78bd075740399ea35674f3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_empowered/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_empowered/full/1024.png",
+      "sha256": "58ae1823959d1af29f50beeb8206614d2a6855b925e7259ff925e5908dace7f2"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_empowered/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_empowered/full/512.png",
+      "sha256": "917a7b5c438adb920ea899349a3641e5725cfb761b2630847aa516979538ff42"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_fast/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_fast/compact/256.png",
+      "sha256": "e83aa0f0953e030d0ff6a11d7ccec6c51b29f62bf1e2eb98fc26a691b3dfda6a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_fast/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_fast/full/1024.png",
+      "sha256": "c3401c9020b5a497c1b8fb4234cc8ad67cccf1fe674feea685248d7efa38aaab"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_fast/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_fast/full/512.png",
+      "sha256": "5fd7ffe9603aa53cddd2c47017d4c008be56306cc07fc1de06a1368a02baa70b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_fragile/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_fragile/compact/256.png",
+      "sha256": "a5bf1edb6cc91131d1adc45c772b9d3920c31d84d19905226bdcba3bfbb3e611"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_fragile/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_fragile/full/1024.png",
+      "sha256": "d7ce93e67606794a07902883b1d9c1c77dfc95c4f183fef2cab9dc9630818f76"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_fragile/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_fragile/full/512.png",
+      "sha256": "06dbd2413d76f2c6eeebf0531e68b393cd9e745545c9a4cef9446e904c4bdecb"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_freezing/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_freezing/compact/256.png",
+      "sha256": "9e3d41f0df4cabbbb437068bc48c58460acc570f23aafd69ba0498d13f4224a8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_freezing/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_freezing/full/1024.png",
+      "sha256": "29c3cd1817110b6727a8440c5c3763002f7785249b494c7b5925be639ff8acc6"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_freezing/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_freezing/full/512.png",
+      "sha256": "a99991ef947a1efb0cf0f1502e47eca3c37ad51092dcf05f91e1223db324befa"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_hidden/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_hidden/compact/256.png",
+      "sha256": "ac500510bb871e939d1e733128eede79023b61ec64119c66adf7d6e862629cf5"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_hidden/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_hidden/full/1024.png",
+      "sha256": "210bb597315e7f29481fda805de3411b67f101e25bf660d4318b50d96bf3afae"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_hidden/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_hidden/full/512.png",
+      "sha256": "a0e2e5894f065dcb4694a3fdff1aee5e82844996cfeac38ea50bcacb7ca87888"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_insulating/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_insulating/compact/256.png",
+      "sha256": "9b23c4d6835941ddc608db24776a6a89071d25e74a5b1e591b9ab78cb228cad7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_insulating/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_insulating/full/1024.png",
+      "sha256": "8c1cd17aa6fda43b84428d746ce932624f83b122c1e6a7e45958c8686f2eccb1"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_insulating/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_insulating/full/512.png",
+      "sha256": "96d1d48f2815a85f0a09b34326d054fa86f71168ab33d025d71a03a3e34fe5ea"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_irritating/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_irritating/compact/256.png",
+      "sha256": "777862c3ec2aaa745b304bf7bb16b5e1d52cd2285bb4011b9fbe9386f8da1455"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_irritating/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_irritating/full/1024.png",
+      "sha256": "cf66d76ff2aa669a4b584dd4dd9609cf459fd2387d7b1a5790b276634b1b498a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_irritating/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_irritating/full/512.png",
+      "sha256": "f83b0d9c76e098b4bcd3d8ff8087de1b3b90297dad9d4e5a78ee0c57acc43df7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_penetrating/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_penetrating/compact/256.png",
+      "sha256": "f41083b0a9e615e33dbfe52372110f0a98f1aa2769c43c344af4e3c8cb07fb5a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_penetrating/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_penetrating/full/1024.png",
+      "sha256": "3995c59e73434be4556cc4562db2caeee8aba1b66867d91d9245c8e3e7b972d1"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_penetrating/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_penetrating/full/512.png",
+      "sha256": "4d7d7af64f7b8369515b9ef372ea5f5a291d6a5b03a851438c6509343ece88aa"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_permanent/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_permanent/compact/256.png",
+      "sha256": "24f38e436909ef7315948473394618c5eed1f88c77cf19c6bd71c19dc47ac8a5"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_permanent/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_permanent/full/1024.png",
+      "sha256": "cb1dfd8a24acbe559ae3699b783d3b1a8ca7c800043fb485569cefd3e0f417e2"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_permanent/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_permanent/full/512.png",
+      "sha256": "9e584ac1f702c00faff19507cd107b5ab5857a273ace424a0cb746a2a991cc35"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_pulling/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_pulling/compact/256.png",
+      "sha256": "26ac765979647959f241aa783052a29bd6bafac8d6c1678ef5dad8228509c285"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_pulling/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_pulling/full/1024.png",
+      "sha256": "36831babf23468333f0543eb0206b8f298e6fb480818181f47b084ece6f2f90c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_pulling/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_pulling/full/512.png",
+      "sha256": "5da66fcb60ef87ff9d9075afb7833bea56710dde85022c5789c38064934ff4e9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_pushing/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_pushing/compact/256.png",
+      "sha256": "6b6a16496af237b8458c158c2b8efe144c2f26849cc2d88179b6ab48c4cfdbc8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_pushing/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_pushing/full/1024.png",
+      "sha256": "9f6ad2c6431bc27285acef5fb19ce1f9c5443a3f29fa2cd192c25dd7bda3b035"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_pushing/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_pushing/full/512.png",
+      "sha256": "1e6be38dcfc23614226b3d9a508731db0ea4dd00097df1172862829bb9996a59"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_wide/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_wide/compact/256.png",
+      "sha256": "cca716a3d628ca3482b99a0321943da027fe427635acf18127624821ecb92093"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_wide/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_wide/full/1024.png",
+      "sha256": "f885c1fc414b635ef1eee33a09b41e47a58b4f482726924642cf8ae7c8ce4192"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/asset-modifier/base_wide/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/asset-modifier/base_wide/full/512.png",
+      "sha256": "047c8d2ebaf8f31131be4e6fb94e724808fdf503270265079e1d6d71a4d9672d"
+    },
+    {
       "sourcePath": "public/mighty-decks/generated/png/en/counter/agreement/compact/256.png",
       "destination": "apps/web/public/mighty-decks/generated/png/en/counter/agreement/compact/256.png",
       "sha256": "f59538733ab6ff095edc474cec4f70c881fcdfc4af1f67685d6d4d1007cb57fa"
@@ -4226,6 +4472,846 @@
       "sha256": "b4db73817335668e612bfde1463178f36114e74daed3a004749093a3da27ebe4"
     },
     {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/academic/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/academic/compact/256.png",
+      "sha256": "d577c6ec46d48eb68f89e17c5dc1fec97861831d5240a233bfcf21c8f18bc123"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/academic/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/academic/full/1024.png",
+      "sha256": "8d7239956843eb8f0bb75f630224790fc96d65c48057d5f466c40a3c4c4f2df1"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/academic/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/academic/full/512.png",
+      "sha256": "35f51d116a841e19cbad4144be9f0f05167f1e5987598c443f99d75ae6425285"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/animalFriend/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/animalFriend/compact/256.png",
+      "sha256": "00e0d28ece151820f0b33df0851f55d3d01de91000ee29459f630045574e202e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/animalFriend/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/animalFriend/full/1024.png",
+      "sha256": "2b1ace835bc494e1fd6b95ea39a0c246ca21ee53c49a661cc39041b749998487"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/animalFriend/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/animalFriend/full/512.png",
+      "sha256": "d727c638bff142335ee6cb66c8579e023bf9608d4f5086c7c870b7f9c1986c86"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/animalTrainer/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/animalTrainer/compact/256.png",
+      "sha256": "631b8bf3ac3162a4ded07847de62eef667992d0728b0eeebe3cc739759ef81db"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/animalTrainer/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/animalTrainer/full/1024.png",
+      "sha256": "a722698342e0399b4890ae7a15c2c873e11c3d2e871b5086a8ccc3af7cd485b8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/animalTrainer/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/animalTrainer/full/512.png",
+      "sha256": "3d43598d9188b85b832165cde0877dd7589c39849e1af3eb5b2737f5097e054f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/bless/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/bless/compact/256.png",
+      "sha256": "72cbf57b1526231aad162f0fb051f7048b15c62b4933bccaf2cd2adf0db6d8b3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/bless/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/bless/full/1024.png",
+      "sha256": "b15c9b500fb1751e3d51832d159911df9d9962aa55b6b2aaf8d3ae1d2c72c114"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/bless/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/bless/full/512.png",
+      "sha256": "0be93d01d7fb8b5e00220f0b70f142926a80f4e2d67324a4c1a762c143403974"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/botanist/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/botanist/compact/256.png",
+      "sha256": "26505ebd589eca5d540fdac9af897f7a46fe02203d8e4e6fae5a08cbdfdf84ab"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/botanist/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/botanist/full/1024.png",
+      "sha256": "5e820636b044696a75163b6066d6440cbd7ebd64e821f89ce5e557289674d09b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/botanist/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/botanist/full/512.png",
+      "sha256": "a098c27dfec16d5223bdccfaa6f760c829e4775fbde60e14688795e1821705b7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/bringThePain/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/bringThePain/compact/256.png",
+      "sha256": "739ab06e05954b01cd2f9cc4a95df85298c13da4f46af0ffe409d1799f639763"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/bringThePain/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/bringThePain/full/1024.png",
+      "sha256": "07d1fb71ba358f552a35d12d0e5a07c6a15dc550b45d56b5673c78e80e373c8b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/bringThePain/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/bringThePain/full/512.png",
+      "sha256": "0807a7afe2995a8bbc236148b349a507f4fa7e25e385510e9ea492efd5925852"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/camouflage/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/camouflage/compact/256.png",
+      "sha256": "8026feb29a47bf06b5eed0745165870ec25c4fae107517ceff9df8eccb90bbe4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/camouflage/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/camouflage/full/1024.png",
+      "sha256": "927489b442b1956f5be2e4304ec8d67582fe8f5077f7d80fda00141b4bc04538"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/camouflage/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/camouflage/full/512.png",
+      "sha256": "717f1a8263caeb78df9ba1734ca5dac751cfcfe428e9db2dde498cdf86a3b28b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/chemist/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/chemist/compact/256.png",
+      "sha256": "01d6e65b9e2c62fb69df9aea28ebca13a0d438f463c6808b82898ddda4990af4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/chemist/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/chemist/full/1024.png",
+      "sha256": "f08aedd4d9b80d5682ee7a0bbe9d360e6ceaa3252b6c0a0a0886afb9717d203e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/chemist/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/chemist/full/512.png",
+      "sha256": "f4644f6ace3a626a0831feb8f2cfac6e9dc1f483215dbd595c7ec338e2f46f95"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/chokeOut/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/chokeOut/compact/256.png",
+      "sha256": "9ed897a19c8002be5b4cf1eb875d14d4e888ddda08c2cb791d20650e1e7c6b42"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/chokeOut/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/chokeOut/full/1024.png",
+      "sha256": "321cbfd2b757684b9b0001a27413099b5a478a0496d47ce19bf68c41bee6e24c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/chokeOut/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/chokeOut/full/512.png",
+      "sha256": "a914d072366d17e70f25884c3b46c0de00b6d653189bbaa726375e729b36ac5e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/circleOfProtection/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/circleOfProtection/compact/256.png",
+      "sha256": "b386ad9e1f4c2eb3a93554f2afb96976ed00fa63b49bd8417e15f9ca3182252c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/circleOfProtection/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/circleOfProtection/full/1024.png",
+      "sha256": "76a397889cd486050db152a40fe1bb9209da02e7644766c0848701f01d1d95d3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/circleOfProtection/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/circleOfProtection/full/512.png",
+      "sha256": "60c8840e88f0b1b50f23194cddac9becac80b06b63ce4db0abf15fb75bb5f7a6"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/crowdControl/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/crowdControl/compact/256.png",
+      "sha256": "ff1c466a8462c882d6d05b9344de653f6d957e208eb628e7a56a9bac6b1d853a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/crowdControl/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/crowdControl/full/1024.png",
+      "sha256": "362b532fb64fa95999b1b7b1a2a5da90f117ebb5b7bc545a0ca752c089efe1be"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/crowdControl/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/crowdControl/full/512.png",
+      "sha256": "8e42caba271c26dddd3a5f229ad66071323b5cc57e8926413e2413f0a8d7aa1b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/dontGiveUp/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/dontGiveUp/compact/256.png",
+      "sha256": "a38f19aaffa1e674f33d645f3c116a7a6c3be86969b2682117d0ab8fc50ac45c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/dontGiveUp/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/dontGiveUp/full/1024.png",
+      "sha256": "c84c4cde90da2c0bcfff8a6267c2e4796e1cdf190ade1c2df201dff34125bea4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/dontGiveUp/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/dontGiveUp/full/512.png",
+      "sha256": "2612c07223fd2196b8402feda54ebabb402a2451a293216debda78dc8608c04f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/elusive/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/elusive/compact/256.png",
+      "sha256": "2420d1fa9fd7c698efb38d47eaa4813b33f4fc4f49930a3cfaeab83a0025ed4e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/elusive/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/elusive/full/1024.png",
+      "sha256": "157a625142010710baf2a270729868317b51b63ebc06310e179d4a38bac261f9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/elusive/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/elusive/full/512.png",
+      "sha256": "bc710a34e507cfefd3df57d708031d4d6485592f7367a60e3564218499e9bdd1"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/fearless/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/fearless/compact/256.png",
+      "sha256": "6087c6cc8c203f568ae9954e831e0b3f210ea4dd17fa3b5376206454ffbe8b97"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/fearless/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/fearless/full/1024.png",
+      "sha256": "0879b3cdf0664e6b954984de90b9eb41256896987b3694e675365fb342cf9799"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/fearless/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/fearless/full/512.png",
+      "sha256": "d05494edc39da4e61bde90a489148e8176d1b7b81b1ca13493da446ce4a3db56"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/flex/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/flex/compact/256.png",
+      "sha256": "1a8afb81c2cc863538e27b0d3b630841c254effea2ac861f741e918f97079a92"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/flex/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/flex/full/1024.png",
+      "sha256": "901af6074250943e8c9ffe42657855ab70332bd7c6a801c596bd444d494be6eb"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/flex/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/flex/full/512.png",
+      "sha256": "77f32ddf427cea6b3ae630aafb6aa6daf67625e6b368018fdffaa7f26b02a206"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/forager/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/forager/compact/256.png",
+      "sha256": "91abf308dc987b4e3f7e598aaef70073046ebd56cccbd35289eebb294cc537b9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/forager/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/forager/full/1024.png",
+      "sha256": "d95d96a011598cbff47ce894407010482696f31712b75dac7c5437273275e27f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/forager/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/forager/full/512.png",
+      "sha256": "166e42ac92ef757650ceaa7dd3bdfea1026502fa237fdc44b50e7c0a16bba359"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/foresight/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/foresight/compact/256.png",
+      "sha256": "e655e87b8b54a870ef03080929556723399b4fc96e59097cab802196c1640ddc"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/foresight/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/foresight/full/1024.png",
+      "sha256": "a7eb25d78dab48a441ff7b4ad3035dcd7c64bf39bb1d6b24db34c02d438e9d4f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/foresight/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/foresight/full/512.png",
+      "sha256": "6bd07a0bec93d1d3c968e02794ad7f832427272179eae18b968d33632d5d1f60"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/forger/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/forger/compact/256.png",
+      "sha256": "47c8cf347e2398109c69d5dbc929e8c50215a9ec9d60c0bbbe8d8b2e697166a0"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/forger/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/forger/full/1024.png",
+      "sha256": "1c3ee0ed78b03d0ca13da2e844965c625a84228def6d4c1b2dc24371a92ccb14"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/forger/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/forger/full/512.png",
+      "sha256": "3207f04ff32bb48144042166944dc32130587db337454dd6bd3b452145f9addc"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/genusLoci/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/genusLoci/compact/256.png",
+      "sha256": "d199ebbc6cfd83c3bb9654091a032cd17af84de0de83efd27edc6f06b70fa6ba"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/genusLoci/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/genusLoci/full/1024.png",
+      "sha256": "42341e910d3200aec21981763bc76f651dbdd024fa1be1687511099ffcd95990"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/genusLoci/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/genusLoci/full/512.png",
+      "sha256": "913190ff42ebc8f4eff45d37ec40cace46c7b661000b4680d3731e952244c5d4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/ghostStep/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/ghostStep/compact/256.png",
+      "sha256": "f29873947cdd9d0f471fff423ed3f8384eb9256966b20dad4e0b75f8c5efd771"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/ghostStep/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/ghostStep/full/1024.png",
+      "sha256": "2c0341437b3ac4c108538b679ba797f28a74d6b0ca4a80cb4a9d4073bdd63ee8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/ghostStep/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/ghostStep/full/512.png",
+      "sha256": "df3a0d86bc2bb1726b57b5160fa45f28fb4679b05f431a3936027152cc0b2c99"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/grapple/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/grapple/compact/256.png",
+      "sha256": "b1b6eac53a6d318e8f2ab234a87eb8e0e27c9a623c710d9164a67702517b06c6"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/grapple/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/grapple/full/1024.png",
+      "sha256": "a3f046c8250ec6324269daa0457fb8fb968384bdaeff3f78e9499e9eaa9d3ccc"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/grapple/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/grapple/full/512.png",
+      "sha256": "753dc01de3c09e30f64695934ba451587544455090d3ddd864391a9ce87ed890"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/guideEmotions/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/guideEmotions/compact/256.png",
+      "sha256": "ac3093cd47e88be203b339fd505f0364bbcb3596737630828ed1d3e124f48d9a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/guideEmotions/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/guideEmotions/full/1024.png",
+      "sha256": "216e5e5a69d82021d4d50e58785c277b7de6cf34c3cb4fb2061e69a9c0624b55"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/guideEmotions/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/guideEmotions/full/512.png",
+      "sha256": "1c6b083bbd5d2aa0ad98206a867b16b3bcb27ced52a24429061656bc5c59c55a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/hiddenArsenal/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/hiddenArsenal/compact/256.png",
+      "sha256": "0d76376de4f33311fc7e1d77874fb915349bf3e9136c09d0312b965c57e5d6f9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/hiddenArsenal/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/hiddenArsenal/full/1024.png",
+      "sha256": "e88ca1c153e91858c888360e57a96a3031b0cfe485db9c7758bd58138de5b4ac"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/hiddenArsenal/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/hiddenArsenal/full/512.png",
+      "sha256": "1e5f3d478a1bb090f93e00fc142f36aa211bbcf434ce1aaa26f04f06871f8189"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/historian/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/historian/compact/256.png",
+      "sha256": "3f3640b85245c52fc9fb4d49a27b4494244cce6ee31466caea37a8099b4901fa"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/historian/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/historian/full/1024.png",
+      "sha256": "d102869f24047c31cbe7e3dbb04dc362fc8718e5e21031c0088b07f6e658d383"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/historian/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/historian/full/512.png",
+      "sha256": "5b9bb745ffe4c177a134a0f3ab6bf6699e88a9e243e756b9fb2dfd0b56b5fd6c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/hunter/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/hunter/compact/256.png",
+      "sha256": "b08531456ecd474cf67329872e02252742ecfbbd488a8444ec946edcd06827b7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/hunter/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/hunter/full/1024.png",
+      "sha256": "4499fed5637dc3219be2eede318fab7bae1c5cf67ec29132f1a200fe7a31401d"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/hunter/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/hunter/full/512.png",
+      "sha256": "aac30e2e3bcaca84c21d0a5725759100f186842f1f423e7a852d71c9784b5e7b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/inventor/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/inventor/compact/256.png",
+      "sha256": "c061ab97e6f24a1c7405c4f0b89f4b68fe8505ee01c952b29a65fdc647d91243"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/inventor/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/inventor/full/1024.png",
+      "sha256": "65995a03b209c56ef2aea3a9786db46d18c4437b320f6d1cdf33df730b6739a9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/inventor/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/inventor/full/512.png",
+      "sha256": "eb2c7f4abadb0856ba38749b902838aed1949e680f86857906afd31004311112"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/linguist/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/linguist/compact/256.png",
+      "sha256": "05824e78277408bbafd194ed71c17705dff9f444fd2beef4494906bd8dbcd7b2"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/linguist/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/linguist/full/1024.png",
+      "sha256": "d28d614c0844dd87226eef04d3de4d9d26f9179495444a2b4e6b9eead5d91532"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/linguist/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/linguist/full/512.png",
+      "sha256": "b4dd7210839c28358da8bb28aee7f6dd801f90225afdfe39427499be51ee1371"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/markAnOmen/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/markAnOmen/compact/256.png",
+      "sha256": "903282214647aa1d51a68f4eacc5b8f744031850b4a695b453b570d1d89179f8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/markAnOmen/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/markAnOmen/full/1024.png",
+      "sha256": "ab5f95a2f1dbe3df84e0588e3689e3b0542ba9beb6ed44b4df70f9d3641686e3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/markAnOmen/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/markAnOmen/full/512.png",
+      "sha256": "da69a36ce8f2f3a6bab45202de27d9ecb57775f5a284282ecc948b5311a97b4f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/marksman/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/marksman/compact/256.png",
+      "sha256": "595103ccd4198318af7108612eece3239f8ec58cdfa8457be87e88b892b400d3"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/marksman/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/marksman/full/1024.png",
+      "sha256": "bd653b851bad3d367456048bf9c81c534a638f69a54b44636e9760f760b9093e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/marksman/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/marksman/full/512.png",
+      "sha256": "e1d545075ac61dde7709fd68e57f44357294ba8fde621e4be2bd5e9de763b791"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/masterOfDisguise/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/masterOfDisguise/compact/256.png",
+      "sha256": "0a41223d5ee4b07b5821d4629eafee226ef20ea2188a9537d190cfa29b2b487d"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/masterOfDisguise/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/masterOfDisguise/full/1024.png",
+      "sha256": "adb8d478921bb6c8707b0e06f9983063b7f53193b6596abf3d9196cde30b3b81"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/masterOfDisguise/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/masterOfDisguise/full/512.png",
+      "sha256": "506dc0c4ab718f8e7bd8497e5a32b3e3ee3514542a4d49b9982d377e8c6bb85e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/medic/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/medic/compact/256.png",
+      "sha256": "04ea66cb5d07c6b36a38cab5a4623a91e94dc201f256ebe1bc8fbd3fc8cf30c4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/medic/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/medic/full/1024.png",
+      "sha256": "6d571e96221771b4cd7c34590e5483caaadc5c31b8e066c58ade62cf2bca0861"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/medic/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/medic/full/512.png",
+      "sha256": "2ce2d6acd0c8628bd48ccd1c36fc83e14701e0b9023be6d7398e1cb9e62ad9fc"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/offensiveThrow/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/offensiveThrow/compact/256.png",
+      "sha256": "7f400efd87093e45566559a088c72ff46b31d73efce99bbf44e1b10823753e39"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/offensiveThrow/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/offensiveThrow/full/1024.png",
+      "sha256": "42bbdb0bfb024405d0f523bd1a818c3f68ebf26d650866bbf6db72048883919a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/offensiveThrow/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/offensiveThrow/full/512.png",
+      "sha256": "db98b513a6dc3a644cdffcd94a47222477610472b288485688cd76ac25a088a7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/oversizedWeaponry/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/oversizedWeaponry/compact/256.png",
+      "sha256": "b99d21bd8d0e61ee9d494253003377c339b22d6c40e565f2f47fb5410a1adf27"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/oversizedWeaponry/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/oversizedWeaponry/full/1024.png",
+      "sha256": "fbc2eec803e3643dd1ea7a20b66342954e9a4873344bb9ac7bc0eb13f306d497"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/oversizedWeaponry/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/oversizedWeaponry/full/512.png",
+      "sha256": "c37541c2b1239977bfe539f044c00cf44b14688b502c09f77c7175ff40633833"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/penetration/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/penetration/compact/256.png",
+      "sha256": "c265900ad660f54e5c551c863772a8ae59bfafc30a9fe1542f8db0c0e8a80c99"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/penetration/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/penetration/full/1024.png",
+      "sha256": "129978588eab9da32e17d9c5dde14e7297e51d2511f549bd8fd3a21444e73e0a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/penetration/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/penetration/full/512.png",
+      "sha256": "448a1b40ab7bd6629f64d8363b8cfe964a86f3f034d3c5ec6215786c190644c9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/physician/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/physician/compact/256.png",
+      "sha256": "fca3ed340dcd02f8fa70de0b2ca677c092c87e14074264839aff64cd9adfc35c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/physician/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/physician/full/1024.png",
+      "sha256": "101dc5c843b1a1d7af5d7c24a217d9f1fb59ced9cd3d71561de374d867c7fbfa"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/physician/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/physician/full/512.png",
+      "sha256": "ee8047f50e6b868a30ed67b34793689b58d49af11553bde28678b75e1cb3302e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/pickpocket/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/pickpocket/compact/256.png",
+      "sha256": "0ff4a5a35ed8979bc2d7daa3c2c44faea256c70608077aa4e3f1eacb47f1faff"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/pickpocket/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/pickpocket/full/1024.png",
+      "sha256": "518a1bb535535c7f7beb2cabc61b09ae00866cab9e3798340609af7885caa364"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/pickpocket/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/pickpocket/full/512.png",
+      "sha256": "16864c279e1cb9a4fbee3665802c8ea73ae1ddaae91b613ebb8f50221ceaedbd"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/powerAttack/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/powerAttack/compact/256.png",
+      "sha256": "bbb80999597a928c96fe116660a7804ad161637335579c4181843396774892ca"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/powerAttack/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/powerAttack/full/1024.png",
+      "sha256": "9b915493adc001ab4ec4f8a6d5ade71f551dddc0cd8fb739f1f0dce2322c687a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/powerAttack/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/powerAttack/full/512.png",
+      "sha256": "5ba9bad6ec6f3c3fae858990666e9d3c61776c8bfe189ef64f5c9a0cc0261197"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/powerfulRhetoric/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/powerfulRhetoric/compact/256.png",
+      "sha256": "9e012067e71eb8e8f3982fed53cb4a5ea9fcb2cb81051a6a44354d32d55d05b4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/powerfulRhetoric/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/powerfulRhetoric/full/1024.png",
+      "sha256": "80e4b6ea1e2f0f926abb20930671dd3bd215318f87ae750d3b1950bc6ee7fc19"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/powerfulRhetoric/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/powerfulRhetoric/full/512.png",
+      "sha256": "3e24f4ff90853b15be718c8cc57d2cd0e5a524282b3fd66b3dc2b61ea061bef9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/pummel/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/pummel/compact/256.png",
+      "sha256": "8d5070979b3e4c3dddac2cb3fdfc92b1f16b5a52e1959e58ab1b71a43480f9f9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/pummel/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/pummel/full/1024.png",
+      "sha256": "aee0529ba5f2a448de6ff2c6e5ff39b3a58c6e1f3696d9eef47cc0bb5029eba7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/pummel/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/pummel/full/512.png",
+      "sha256": "561e8b7b05cd90c657f84d2365024f6f03fbf6e774ee6cff1537b7cfd158c6e6"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/rallyingCall/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/rallyingCall/compact/256.png",
+      "sha256": "4ab2f5aae24e453c450141debcfc385d944f534200ed2bb719fea73399ee60cd"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/rallyingCall/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/rallyingCall/full/1024.png",
+      "sha256": "f11bc9856fa81755dd4d3f3d966244419654abc6f9a9c174b8416cdbe181aef8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/rallyingCall/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/rallyingCall/full/512.png",
+      "sha256": "eb09e2e58d95a2f1e2e1e13f9eeb2ef98e454ecd203536f977a76f0e9b0c7b32"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/readEmotions/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/readEmotions/compact/256.png",
+      "sha256": "e3f86f580e113084c19d6c3bf04f70ee03caa0e1919d492b80f177bd57029dd5"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/readEmotions/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/readEmotions/full/1024.png",
+      "sha256": "5301f58fa86327b56796e8c5b6d08c87dbb57864d968df4cc39ad59b7e08c3d7"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/readEmotions/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/readEmotions/full/512.png",
+      "sha256": "8d342080fea026dc8c13d402e9df5faa3762503a8b20f3c8f18986f99fec5835"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/safecracker/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/safecracker/compact/256.png",
+      "sha256": "190c4598240d58a3c55043e893fb1474295591a7dc0ea04c6e1643b0ffa725ac"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/safecracker/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/safecracker/full/1024.png",
+      "sha256": "3f55964a35bbef405d8bbd359d8b455abb8b66eb5aac1188b963082136071e38"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/safecracker/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/safecracker/full/512.png",
+      "sha256": "c30865036209bf5b7a0b547deba3e0c14d28301ca9a840ca7bc72908c16dca05"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/seductive/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/seductive/compact/256.png",
+      "sha256": "e6668eac368aecb99e1f1b5cbcb7f16d61a4e5e5bccef1aeef6f225897b5feaa"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/seductive/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/seductive/full/1024.png",
+      "sha256": "6cfad5b75d1061b3b8332c7ea2a6c3effe35741b3afa0b09464b2c117281a0a8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/seductive/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/seductive/full/512.png",
+      "sha256": "09b092a3e586a520b8710f1f92d0fe263052995fe5fe4ef84bbb18ab94a51da4"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/senseDanger/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/senseDanger/compact/256.png",
+      "sha256": "1369b21be25da4999315d60e011cf3b38326ecb3e995e45641ae00b6720a3b56"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/senseDanger/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/senseDanger/full/1024.png",
+      "sha256": "41e6961874b09c3bec6b235c5cf4e6f416e78009a85b98e5296eb93f90446359"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/senseDanger/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/senseDanger/full/512.png",
+      "sha256": "2138a7b1c49b64f58cd249d16523fed031f2ed99bd32981196cc4f99344757ae"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/smash/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/smash/compact/256.png",
+      "sha256": "27a06d657018527c60451e3c71b3aba7048df2975e2616bc42b32c315b1ee888"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/smash/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/smash/full/1024.png",
+      "sha256": "6c2c1f0ac6e4017a296b1c92c86c9daef71995854921f90188b152fd69bbf330"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/smash/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/smash/full/512.png",
+      "sha256": "c1d8f353b0bdb7b150bc952bc329a3aaad4099926bde91e4608b5c028f64e519"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/stagedAccident/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/stagedAccident/compact/256.png",
+      "sha256": "2db4c2c3fea30ebc2f2ce0ba26be116535b5f59e004ab253fa60829d1d8d259c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/stagedAccident/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/stagedAccident/full/1024.png",
+      "sha256": "b7e280a40af2380b9ad990da1b378b14a11733d43059651045468e16bc7ac51b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/stagedAccident/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/stagedAccident/full/512.png",
+      "sha256": "b6e2412bc54f5a1665ac9c8b328ab37a5b49d79ff5cb0b61ca365c54c9ffa32e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/stalker/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/stalker/compact/256.png",
+      "sha256": "f032087c6c4ab3559ee7b419b5188371e5d23963f557a5622b5da0a168cc8764"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/stalker/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/stalker/full/1024.png",
+      "sha256": "98d18df35c90e4c5137e4461f7346d1cd5ed0a9d1855964d2e49fc50912139a9"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/stalker/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/stalker/full/512.png",
+      "sha256": "00142ce18fcc3a69775bbccb3b12c4f31081cfb4d1a9a00975b3f6677b252a91"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/strategist/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/strategist/compact/256.png",
+      "sha256": "7eeb57643094ae45161f62fc74dcbc29dd5a2a0374e5f400f860348f23607e90"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/strategist/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/strategist/full/1024.png",
+      "sha256": "59e0563a33207547ef750c77f207fd691a8e1bfc1ca4a34a9795e583d58de9ca"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/strategist/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/strategist/full/512.png",
+      "sha256": "f823266c33e7900cd0bd1dedea71f2ea353f846546f0fc3dbd20c5ec197bc094"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/survivor/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/survivor/compact/256.png",
+      "sha256": "ecb5c23de4c8449135ce7120cdb4b247d9d807e4301b763ef15806491394c21e"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/survivor/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/survivor/full/1024.png",
+      "sha256": "661c86a2bcd52c9b6b5f56e6c49ac983fdd9ae33e69ff729ebbbd5782d9480ec"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/survivor/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/survivor/full/512.png",
+      "sha256": "bf6f890cc249e529f59d06b2d87a916d6dfc74301d23f60af8dd879ca0e24e6c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/tinkerer/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/tinkerer/compact/256.png",
+      "sha256": "d4192b93129b161be2a82462997cb408ce615a0bf80dd2652ef279aee8fa6463"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/tinkerer/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/tinkerer/full/1024.png",
+      "sha256": "22ff912d693a53534658a027dea31b6995087c3c155fc3a3efa6ca50ce4d3752"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/tinkerer/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/tinkerer/full/512.png",
+      "sha256": "c566f6d71fc3916f63f104acab5647ed1839d03f73e8e661704f338aaba5735c"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/tracker/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/tracker/compact/256.png",
+      "sha256": "45f18e777ecd9df65d0209431be57ba2a9ef6063adc4a2d44270b71ac1fd9064"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/tracker/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/tracker/full/1024.png",
+      "sha256": "2a40d1afc7f7edc3bef5a5338cd9f49b323e90a38a0b1bcf5c37840a0ca508c1"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/tracker/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/tracker/full/512.png",
+      "sha256": "e2e750adf40f55742018b2a9015e9e79a1c14095cd291fe61ffc9560effd000d"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/trapper/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/trapper/compact/256.png",
+      "sha256": "4784b34b4e61e267c516d880fee500b1abf28dc33799092f3045fb920d841a2b"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/trapper/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/trapper/full/1024.png",
+      "sha256": "1dd7817a9b1ee1b2b17a31c8fd76843a2874cf53c2543595e4df44fb43bbc563"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/trapper/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/trapper/full/512.png",
+      "sha256": "ec05b27cee3d0b7ea3df153ce7c633708b239c66584b711e5348e72fd82c846a"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/venomous/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/venomous/compact/256.png",
+      "sha256": "aa65fa70f6de067a3953c3c547fdf27d90b2b0eec506d6fe495b4436503085c8"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/venomous/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/venomous/full/1024.png",
+      "sha256": "cd8a48f37dc8ed1b248512f0a383bf72f77d2915594250d3376e95cc22a11c2f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/venomous/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/venomous/full/512.png",
+      "sha256": "577ba0d8d5f5c49ed7fc5c3ed2388b7d0dfe22e6ceb796491c6b48e861f525f6"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/volatileMastery/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/volatileMastery/compact/256.png",
+      "sha256": "5a7120cdf5526a015538eb7c6b0eb6cc5b2922d0495e6c30d7c0150aecc81861"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/volatileMastery/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/volatileMastery/full/1024.png",
+      "sha256": "4edacbf20d9976b67cb1ccbb9fd93ad2c3e9ad64a8073ad7d5c337878199e992"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/volatileMastery/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/volatileMastery/full/512.png",
+      "sha256": "cff3b0924459846a0325033a4e3b0c5f4389c41a9599dc25015c088b8433197f"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/warCry/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/warCry/compact/256.png",
+      "sha256": "643164a0433de4b6e884f9f33f2920d2256779c5679906c6694d139e7bd1808d"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/warCry/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/warCry/full/1024.png",
+      "sha256": "a6d133e810453bebbafe76b7193f7afd336c6c934fbbd122a210a312ce1bec73"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/warCry/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/warCry/full/512.png",
+      "sha256": "d8352ea6de71f5f040bf402feeda45e37e563c5b475556d562037c32f6a4a145"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/weaponMaintenance/compact/256.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/weaponMaintenance/compact/256.png",
+      "sha256": "bedf409f8108e6218d8a3350eba7b1562be82a5c01774a1122fdab26b8232b74"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/weaponMaintenance/full/1024.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/weaponMaintenance/full/1024.png",
+      "sha256": "14a13d121addeba7e202059bd24a98e19f0417b07a519c5811f72c1cc27ed8af"
+    },
+    {
+      "sourcePath": "public/mighty-decks/generated/png/en/stunt/weaponMaintenance/full/512.png",
+      "destination": "apps/web/public/mighty-decks/generated/png/en/stunt/weaponMaintenance/full/512.png",
+      "sha256": "bb8e66643c3a938e6ab2cfebca83a44c4a7017a04a8f94fe596aeb7bd1f92ac9"
+    },
+    {
       "sourcePath": "public/mighty-decks/LICENSE",
       "destination": "apps/web/public/mighty-decks/LICENSE",
       "sha256": "57e3e69cba1631ffcb2546d7de4e50d980e2adfa78df9ca5727c5cd601827ffe"
@@ -4386,8 +5472,18 @@
       "sha256": "df3e65b0d515ab9803e04b0358d90254fcdbbb383b44012c97ac96800305b2bf"
     },
     {
+      "sourcePath": "runtime/docs/en/guide-differences.md",
+      "destination": "apps/web/public/mighty-decks/docs/en/guide-differences.md",
+      "sha256": "df3e65b0d515ab9803e04b0358d90254fcdbbb383b44012c97ac96800305b2bf"
+    },
+    {
       "sourcePath": "runtime/docs/en/guide-provenance.md",
       "destination": "vendor/mighty-decks/components/docs/en/guide-provenance.md",
+      "sha256": "dc46597fcb9371132f95a3d9a8bcbb34d4212b921a0dbf8784d5ff1532d9320a"
+    },
+    {
+      "sourcePath": "runtime/docs/en/guide-provenance.md",
+      "destination": "apps/web/public/mighty-decks/docs/en/guide-provenance.md",
       "sha256": "dc46597fcb9371132f95a3d9a8bcbb34d4212b921a0dbf8784d5ff1532d9320a"
     },
     {
@@ -4396,8 +5492,18 @@
       "sha256": "be7b0583481c61971f157f47cb6b05b1ad7612a87fa2672d5e56becd06dec006"
     },
     {
+      "sourcePath": "runtime/docs/en/localization-roadmap.md",
+      "destination": "apps/web/public/mighty-decks/docs/en/localization-roadmap.md",
+      "sha256": "be7b0583481c61971f157f47cb6b05b1ad7612a87fa2672d5e56becd06dec006"
+    },
+    {
       "sourcePath": "runtime/docs/en/mighty-decks-fast-session-storyteller-system-prompt.md",
       "destination": "vendor/mighty-decks/components/docs/en/mighty-decks-fast-session-storyteller-system-prompt.md",
+      "sha256": "97352ab36c28624fd22b3ddec2d8fe0148df0eb42d76c5c5de8094892960403e"
+    },
+    {
+      "sourcePath": "runtime/docs/en/mighty-decks-fast-session-storyteller-system-prompt.md",
+      "destination": "apps/web/public/mighty-decks/docs/en/mighty-decks-fast-session-storyteller-system-prompt.md",
       "sha256": "97352ab36c28624fd22b3ddec2d8fe0148df0eb42d76c5c5de8094892960403e"
     },
     {
@@ -4406,8 +5512,18 @@
       "sha256": "660f7add879466004d369eff6cc92e2c1416de901743385ef2529f4dd54e08bf"
     },
     {
+      "sourcePath": "runtime/docs/en/mighty-decks-rulebook.md",
+      "destination": "apps/web/public/mighty-decks/docs/en/mighty-decks-rulebook.md",
+      "sha256": "660f7add879466004d369eff6cc92e2c1416de901743385ef2529f4dd54e08bf"
+    },
+    {
       "sourcePath": "runtime/docs/en/README.md",
       "destination": "vendor/mighty-decks/components/docs/en/README.md",
+      "sha256": "b714724c9298e5d60b86cf05686bb467ab0c49410178691b6258516d7c4556f4"
+    },
+    {
+      "sourcePath": "runtime/docs/en/README.md",
+      "destination": "apps/web/public/mighty-decks/docs/en/README.md",
       "sha256": "b714724c9298e5d60b86cf05686bb467ab0c49410178691b6258516d7c4556f4"
     },
     {
@@ -4416,8 +5532,18 @@
       "sha256": "a79b405a250fe59c12d600d3106aa49fe7d7ae5236a1b2e757c743ea5f9f6dba"
     },
     {
+      "sourcePath": "runtime/generated/csv/actor-base.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/actor-base.csv",
+      "sha256": "a79b405a250fe59c12d600d3106aa49fe7d7ae5236a1b2e757c743ea5f9f6dba"
+    },
+    {
       "sourcePath": "runtime/generated/csv/actor-role.csv",
       "destination": "vendor/mighty-decks/components/generated/csv/actor-role.csv",
+      "sha256": "704a3e1dbd7af4c7b1b33be62a389129b2cab2a13fc3f5d70372cdf60f6befaf"
+    },
+    {
+      "sourcePath": "runtime/generated/csv/actor-role.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/actor-role.csv",
       "sha256": "704a3e1dbd7af4c7b1b33be62a389129b2cab2a13fc3f5d70372cdf60f6befaf"
     },
     {
@@ -4426,8 +5552,18 @@
       "sha256": "d70b869bfd15b07aaf7c1a416dc13ea49814cf45621fae50a8d3449512097800"
     },
     {
+      "sourcePath": "runtime/generated/csv/actor-special.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/actor-special.csv",
+      "sha256": "d70b869bfd15b07aaf7c1a416dc13ea49814cf45621fae50a8d3449512097800"
+    },
+    {
       "sourcePath": "runtime/generated/csv/asset-base.csv",
       "destination": "vendor/mighty-decks/components/generated/csv/asset-base.csv",
+      "sha256": "7306071f4a6c9d40a1369ec5cc25bd79cc324be75981f8f35aafd323f8c09624"
+    },
+    {
+      "sourcePath": "runtime/generated/csv/asset-base.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/asset-base.csv",
       "sha256": "7306071f4a6c9d40a1369ec5cc25bd79cc324be75981f8f35aafd323f8c09624"
     },
     {
@@ -4436,8 +5572,18 @@
       "sha256": "33c2bedf57bbc3fee7c30c9edd6d088affdbb564f7562335ffad406bed0ad844"
     },
     {
+      "sourcePath": "runtime/generated/csv/asset-modifier.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/asset-modifier.csv",
+      "sha256": "33c2bedf57bbc3fee7c30c9edd6d088affdbb564f7562335ffad406bed0ad844"
+    },
+    {
       "sourcePath": "runtime/generated/csv/counter.csv",
       "destination": "vendor/mighty-decks/components/generated/csv/counter.csv",
+      "sha256": "476371efbf43780a232fdf8a007fb19acb9159076a6ae30587e31346edbf4433"
+    },
+    {
+      "sourcePath": "runtime/generated/csv/counter.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/counter.csv",
       "sha256": "476371efbf43780a232fdf8a007fb19acb9159076a6ae30587e31346edbf4433"
     },
     {
@@ -4446,13 +5592,28 @@
       "sha256": "9669195d91860cc1f7aeceb9ad449c2f2a1532352eb5f6243a72c9c75e193341"
     },
     {
+      "sourcePath": "runtime/generated/csv/effect.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/effect.csv",
+      "sha256": "9669195d91860cc1f7aeceb9ad449c2f2a1532352eb5f6243a72c9c75e193341"
+    },
+    {
       "sourcePath": "runtime/generated/csv/outcome.csv",
       "destination": "vendor/mighty-decks/components/generated/csv/outcome.csv",
       "sha256": "d48d03e791628b0ccea8b9c0eb47116eddebc5a86d799a370685a885ff8c8b5f"
     },
     {
+      "sourcePath": "runtime/generated/csv/outcome.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/outcome.csv",
+      "sha256": "d48d03e791628b0ccea8b9c0eb47116eddebc5a86d799a370685a885ff8c8b5f"
+    },
+    {
       "sourcePath": "runtime/generated/csv/stunt.csv",
       "destination": "vendor/mighty-decks/components/generated/csv/stunt.csv",
+      "sha256": "a6a35d1cdfbaef5d1bf3797d0142821575a4440f5c0789c8583d3cc43a488918"
+    },
+    {
+      "sourcePath": "runtime/generated/csv/stunt.csv",
+      "destination": "apps/web/public/mighty-decks/generated/csv/stunt.csv",
       "sha256": "a6a35d1cdfbaef5d1bf3797d0142821575a4440f5c0789c8583d3cc43a488918"
     },
     {

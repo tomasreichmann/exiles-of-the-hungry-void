@@ -24,16 +24,25 @@ Open `http://127.0.0.1:3001`. Set `ADVENTURE_ROOT` to point the server at a diff
 
 ## Mighty Decks card assets
 
-The editor renders `<GameCard />` Markdown with the pinned published release.
-Prepare its version-matched resources once per package version:
+The editor renders `<GameCard />` Markdown from the pinned Mighty Decks distribution. Refresh managed runtime and image resources after changing its configured pin:
 
 ```powershell
-pnpm cards:prepare
+pnpm components:update
 ```
 
-The resulting `apps/web/public/mighty-decks/` directory is intentionally
-ignored by Git. It is served locally at `/mighty-decks/`; no card art is
-requested from an external host while the editor is running.
+`mighty-decks.lock.json` records the installed files and hashes. Verify the
+installation offline before development or release work:
+
+```powershell
+pnpm components:verify
+```
+
+The editor selects every distribution PNG group because its card picker exposes
+the full catalog. The resulting `apps/web/public/mighty-decks/` directory is
+served locally at `/mighty-decks/`; no card art is requested from an external
+host while the editor is running. A catalog entry or source illustration does
+not guarantee that its rendered PNG was downloaded, so verification requires
+the full-size image for each catalog card.
 
 ## Working with documents
 
