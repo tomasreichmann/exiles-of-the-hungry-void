@@ -17,8 +17,8 @@ const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const exists = async (path) => access(path).then(() => true).catch(() => false);
 const git = async (argumentsList, options = {}) => exec("git", argumentsList, { maxBuffer: 1024 * 1024 * 1024, ...options });
 const text = async (argumentsList, options = {}) => (await git(argumentsList, options)).stdout.toString().trim();
-const safeRelative = (path) => {
-  if (typeof path !== "string" || path.includes("\\") || path.startsWith("/") || path.split("/").some((part) => !part || part === "." || part === "..")) throw new Error(`Unsafe distribution path: ${String(path)}`);
+const safeRelative = (path, label = "distribution") => {
+  if (typeof path !== "string" || path.includes("\\") || path.startsWith("/") || path.split("/").some((part) => !part || part === "." || part === "..")) throw new Error(`Unsafe ${label} path: ${String(path)}`);
   return path;
 };
 const target = (path, destination, roots) => {
@@ -32,13 +32,23 @@ if (!config.runtimeDestination || !config.publicDestination) throw new Error("mi
 if (!/^[a-f0-9]{40}$/i.test(config.commit ?? "")) throw new Error("mighty-decks.config.json must include a full 40-character commit SHA.");
 const refIndex = args.indexOf("--ref");
 const ref = refIndex === -1 ? config.commit : args[refIndex + 1];
+const runtimeRoot = resolve(root, config.runtimeDestination);
+const publicRoot = resolve(root, config.publicDestination);
+const ownedRoots = [runtimeRoot, publicRoot];
+if (ownedRoots.some((path) => path !== root && !path.startsWith(`${root}${sep}`))) throw new Error("Configured destination must stay within the consumer root.");
+const lockTarget = (destination) => {
+  const output = resolve(root, ...safeRelative(destination, "lock destination").split("/"));
+  if (!ownedRoots.some((allowed) => output === allowed || output.startsWith(`${allowed}${sep}`))) throw new Error(`Lock destination escapes owned roots: ${destination}`);
+  return output;
+};
 
 if (check) {
   if (await exists(journalPath)) throw new Error("A previous Mighty Decks update was interrupted; recover it before checking.");
   if (!await exists(lockPath)) throw new Error("Mighty Decks distribution has not been initialized. Run `pnpm components:update` to download the pinned distribution; this check remains offline.");
   const lock = JSON.parse(await readFile(lockPath, "utf8"));
   for (const file of lock.files ?? []) {
-    if (!await exists(resolve(root, file.destination)) || hash(await readFile(resolve(root, file.destination))) !== file.sha256) throw new Error(`Managed file differs from lock: ${file.destination}`);
+    const local = lockTarget(file.destination);
+    if (!await exists(local) || hash(await readFile(local)) !== file.sha256) throw new Error(`Managed file differs from lock: ${file.destination}`);
   }
   console.log(`Verified ${lock.files?.length ?? 0} local Mighty Decks files without network access.`);
   process.exit(0);
@@ -46,10 +56,6 @@ if (check) {
 
 if (!/^[a-f0-9]{40}$/i.test(ref ?? "")) throw new Error("--ref must be a full 40-character commit SHA.");
 if (await exists(journalPath)) throw new Error("A previous Mighty Decks update was interrupted; recover it before starting another update.");
-const runtimeRoot = resolve(root, config.runtimeDestination);
-const publicRoot = resolve(root, config.publicDestination);
-const ownedRoots = [runtimeRoot, publicRoot];
-if (ownedRoots.some((path) => path !== root && !path.startsWith(`${root}${sep}`))) throw new Error("Configured destination must stay within the consumer root.");
 await mkdir(dirname(cache), { recursive: true });
 if (!await exists(resolve(repositoryDirectory, ".git"))) await git(["clone", "--filter=blob:none", "--no-checkout", config.repository, repositoryDirectory]);
 await git(["-C", repositoryDirectory, "fetch", "--depth=1", "origin", ref]);
@@ -81,7 +87,7 @@ const selection = manifest.files.flatMap((file) => {
 if (selection.length === 0) throw new Error("The selected distribution content is empty.");
 const oldLock = await readFile(lockPath, "utf8").then(JSON.parse).catch(() => ({ files: [] }));
 for (const file of oldLock.files ?? []) {
-  const local = resolve(root, file.destination);
+  const local = lockTarget(file.destination);
   if (await exists(local) && hash(await readFile(local)) !== file.sha256) throw new Error(`Refusing to overwrite locally modified managed file: ${file.destination}`);
 }
 const staging = resolve(cache, `staging-${process.pid}`);
@@ -101,7 +107,7 @@ try {
   }
   await writeFile(journalPath, `${JSON.stringify({ schemaVersion: 1, staging, files: selection.map((file) => file.destination) })}\n`);
   const selected = new Set(selection.map((file) => file.destination));
-  for (const file of oldLock.files ?? []) if (!selected.has(file.destination)) await rm(resolve(root, file.destination), { force: true });
+  for (const file of oldLock.files ?? []) if (!selected.has(file.destination)) await rm(lockTarget(file.destination), { force: true });
   for (const file of selection) {
     if (!stagedFiles.has(file.destination)) continue;
     const output = resolve(root, file.destination);
