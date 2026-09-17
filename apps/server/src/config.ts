@@ -9,7 +9,7 @@ export const getAdventureRoot = (): string =>
     : resolve(here, "../../../");
 
 export const getPort = (): number => {
-  const port = Number(process.env.PORT ?? "3001");
+  const port = Number(process.env.PORT ?? "3017");
   if (!Number.isInteger(port) || port < 1 || port > 65535) {
     throw new Error("PORT must be a valid TCP port.");
   }
