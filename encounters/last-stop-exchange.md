@@ -102,6 +102,8 @@ stages: ["1 — The First System"]
 
 ### Carl Day
 
+<GameCard type="ActorCard" slug="merchant" />
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper standing behind the scarred counter of a cramped trade station, deeply lined face with grounded human realism, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand resting possessively on an old data slate, shelves of dubious gadgets receding into shadow behind him, warm amber practical light against cold blue starlight and faint atmospheric haze, worn leather, weathered fabric, scorched alloy and exposed cabling, restrained desaturated palette with brass and amber accents, original grimdark far-future character design, isolated readable silhouette, no text, no logos.](../assets/characters/carl_day.png)
 
 - **Appearance:** Lean and stooped; nicotine-yellow moustache; one artificial eye behind an auto-focusing lens; fingertips darkened by sealant and machine grease.
@@ -134,6 +136,8 @@ stages: ["1 — The First System"]
 - The crew can still leave, take the bundled patron away, find leverage, copy or steal the chart, or force entry. Those actions may carry consequences, but the encounter never stalls.
 
 ## Carl's Essential Merchandise
+
+<GameCard type="AssetCard" slug="base_tools" /> <GameCard type="AssetCard" slug="base_resources" modifierSlug="base_insulating" /> <GameCard type="AssetCard" slug="base_package" /> <GameCard type="AssetCard" slug="base_healing" />
 
 Carl encourages the crew to browse, then treats every question as proof that they desperately need the item. Plausible expertise or close inspection reveals an item's truth without an Outcome Card. Request one only when the method adds genuine risk, such as covert tampering or theft.
 
@@ -199,6 +203,8 @@ If the crew cannot or will not meet the chart's price, Carl nods toward the blan
 ![Cinematic full-body digital painting, 2:3 character concept — a gaunt human exile collapsed on a metal chair of a shabby trade station, unconscious, one arm amputated at the elbow, a stark branded mark (marking him an exile of the Solarian Empire) visible above the amputation line, the sealed stump and shoulder covered in spreading white frost, ice crystals webbing across torn prison clothing and pale skin, cold blue-white Void light against weak amber station lamps, tragic urgent mood, original grimdark far-future setting, no gore, no readable text, no logos, limit details in background.](../assets/characters/freezing_exile.png)
 
 ### The Freezing Exile
+
+<GameCard type="ActorCard" slug="civilian" />
 
 - The right arm ends at the elbow. A fresh Exile Brand has reappeared above the amputation line.
 - The sealed stump is healed enough that the amputation itself is not killing him.

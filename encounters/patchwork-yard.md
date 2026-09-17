@@ -66,6 +66,8 @@ stages: ["2 — Khepri-Null"]
 
 ## Tamsin Korr
 
+<GameCard type="ActorCard" slug="specialist" />
+
 ![Character concept art, full-body — broad middle-aged woman in grease-stained work clothes and heavy utility boots, scarred hands, tool belt, practical short hair, standing in a chaotic orbital shipyard workshop with hanging cables and engine parts, confident stance, realistic grounded sci-fi digital painting, no readable text.](../assets/characters/tamsin_korr.png)
 
 - **Role:** yard broker, shipwright, salvage evaluator, job source.
@@ -358,6 +360,8 @@ Each job should state:
 💡 Reuse known people whenever plausible: Carl, Joren/Bren, Quill, Grey Wake’s captain, or another established contact.
 
 ## The Spin Drive Deal
+
+<GameCard type="AssetCard" slug="base_key" />
 
 Use this module when a crew without a Spin Drive reaches Patchwork.
 

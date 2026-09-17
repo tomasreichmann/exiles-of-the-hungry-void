@@ -191,6 +191,8 @@ This optional job is designed to fit inside the Sable visit.
 
 ## Orris Dane
 
+<GameCard type="ActorCard" slug="specialist" />
+
 - **Role:** independent black-box recovery contractor.
 - **Voice:** precise, hurried, legally cautious.
 - **Want:** the recorder intact before the anomaly shifts again.
@@ -208,6 +210,8 @@ If the anomaly is clearly more dangerous than advertised, or the crew negotiates
 💡 Do not make the crew spend 1 Fuel on a job whose best realistic reward is only 1 Fuel unless there is another compelling reward.
 
 ## Recovery Site
+
+<GameCard type="AssetCard" slug="base_document" />
 
 The wreck fragment is **close**:
 
@@ -300,6 +304,8 @@ Quill’s office is deliberately quiet.
 ![Realistic digital painting, 3:2 interior — compact information brokerage office inside an industrial space station, privacy glass, old physical data cartridges, restrained terminal lighting, cluttered desk, a composed older information broker seated behind it, realistic grounded far-future style, lower detail density, no readable text.](../assets/scenes/quill_and_vector.png)
 
 ## Veyra Quill
+
+<GameCard type="ActorCard" slug="merchant" />
 
 - **Role:** information broker.
 - **Voice:** measured, understated, exact.

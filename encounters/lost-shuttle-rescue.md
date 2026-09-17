@@ -63,6 +63,8 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 | **Void cultists**       | Silently attach the rescue pod to an abandoned shuttle with an empty bio-container unit bolted to the deck.                                           | Every character is infected by void-born parasites and reduces maximum **Injury** by 1 until healed by a specialist.                                                                      | Every character is infected, but only one character reduces maximum **Injury** by 1 until healed by a specialist; the others show symptoms without the reduced maximum unless they delay treatment. |
 | **Doomsayers**          | Hand over a hearse shuttle with cold lockers, devotional hooks, and enough control access to keep moving.                                             | The crew must accept dead bodies from people who recognize the vessel. Each body occupies 1 **Materials** storage space. The Doomsayers track the shuttle and recover it when it is full. | The first body is already aboard and occupies 1 **Materials** storage space; further collections remain an obligation instead of an immediate storage loss.                                         |
 
+💡 Show one fitting Actor card for the selected responder (for example, `merchant`, `specialist`, or `zealot`), never cards for every mutually exclusive option.
+
 🎭 **What cost do you accept, and what do you try to change before the rescuer controls your survival?**
 
 ### Paying the Price

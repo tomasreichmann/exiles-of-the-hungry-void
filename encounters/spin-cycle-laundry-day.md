@@ -203,6 +203,8 @@ Advance it by 1 after each substantial downtime activity or social beat.
 
 ## Recurring Faces
 
+<GameCard type="ActorCard" slug="commander" /> <GameCard type="ActorCard" slug="specialist" />
+
 Use whichever established NPCs fit campaign continuity. Two is usually enough.
 
 ### Grey Wake Captain — If Previously Met

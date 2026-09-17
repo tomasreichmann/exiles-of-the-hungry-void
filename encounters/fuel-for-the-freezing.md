@@ -59,6 +59,8 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 💡 Select one rescuer. Multiply every listed cost by the number of **Fuel** requested.
 
+💡 Show one fitting Actor card for the selected responder (for example, `merchant`, `specialist`, or `zealot`), never cards for every mutually exclusive option.
+
 <GameCard type="AssetCard" slug="base_valuables" />
 
 | Rescuer           | Full price per **Fuel**                                                                                                        | Reduced price per **Fuel**                               |

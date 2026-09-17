@@ -161,6 +161,8 @@ Useful stakes:
 
 ## Maintenance Bay — Useful Machinery
 
+<GameCard type="ActorCard" slug="construct" />
+
 - One articulated maintenance machine remains powered.
 - Industrial hydraulic system, magnetic feet, heavy manipulator arm.
 - It is still physically capable despite corrupted task logic.

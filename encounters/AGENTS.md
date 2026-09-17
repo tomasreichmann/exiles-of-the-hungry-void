@@ -54,7 +54,7 @@
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="<stunt-key>" />
+<GameCard type="StuntCard" slug="<stunt-key>" /> <GameCard type="StuntCard" slug="<another-stunt-key>" />
 
 - **Stunt Name:** Opportunity to fulfill it.
 
@@ -85,7 +85,7 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 - Encounters: `<EncounterCard slug="<encounter-slug>" />`.
 - Quests: `<QuestCard slug="<quest-slug>" />`.
 - Use exact catalog keys, including existing camel-case Stunt keys.
-- Embed explicit Counters, Actor appearances, awarded Assets, and applied Effects on display-only lines. Refer to them in adjacent prose by bold card name. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
+- Embed explicit Counters, meaningful Actor introductions, and awarded Assets on display-only lines. Refer to them in adjacent prose by bold card name. Do not add cards inside tables or ordinary prose. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
 - Continue describing Counter totals, quantities, threats, rewards, one-use limits, and other encounter-specific behavior in adjacent prose.
 - Do not render the basic **Injury**, **Distress**, **Boost**, or **Complication** Effect cards. Preserve every trigger, quantity, removal condition, and consequence in prose. Situational **Burning**, **Freezing**, and **Stuck** cards may remain when they clarify the scene.
 - Do not invent custom card slugs for ordinary descriptive objects that have not been established as game components.

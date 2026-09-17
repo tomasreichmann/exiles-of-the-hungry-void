@@ -239,6 +239,8 @@ stages: ["Examples"]
 
 ## Stage 4 — Save Lives or Secure Proof
 
+<GameCard type="ActorCard" slug="civilian" />
+
 > _A weak transmission breaks through the static: three survivors behind a failing safe-room seal. At the same time, the bridge archive confirms an intact cargo manifest. Heat distortion rolls across both routes._
 
 🎭 **Which objective comes first, and who carries it through the next attack?**
@@ -330,6 +332,8 @@ stages: ["Examples"]
 - On a mixed player outcome, knock over cargo, separate allies, threaten the pod, or advance **Solar Heat** instead of adding unsupported card effects.
 
 ### Final Objectives
+
+<GameCard type="ActorCard" slug="beast" />
 
 - **Healthy Mallowtail:** calm, release, and carry or command it to safety.
 

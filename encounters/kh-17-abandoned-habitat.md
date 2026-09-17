@@ -110,6 +110,8 @@ Completing one may make another easier or harder.
 
 ### Mara Venn
 
+<GameCard type="ActorCard" slug="specialist" />
+
 - **Role:** former KH-17 traffic controller.
 - **Condition:** severely weakened; short conversations are possible, exertion is not.
 - **Voice:** controlled, practical, professionally precise even when exhausted.

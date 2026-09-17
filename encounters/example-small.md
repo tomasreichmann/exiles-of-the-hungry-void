@@ -52,6 +52,8 @@ stages: ["Examples"]
 
 ### Discoverable Details
 
+<GameCard type="ActorCard" slug="merchant" />
+
 - 🔎 **Trader's want:** payment and a clean escape before the tracker leads the refugees here.
 - 🔎 **Trader's tell:** rushes every decision, objects to scans, and cannot describe where the cargo was salvaged.
 - 🔎 **When exposed:** bargains, blames refugees, then flees if the crew tries to detain them.
@@ -59,6 +61,8 @@ stages: ["Examples"]
 - 🔎 **Tracker:** active inside the pallet frame and broadcasting the cargo's position.
 
 ## 📅 The Claimants Arrive
+
+<GameCard type="ActorCard" slug="civilian" />
 
 **Trigger:** the crew takes custody of the pallet or spends time investigating it.
 

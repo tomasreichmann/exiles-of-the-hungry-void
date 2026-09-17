@@ -142,6 +142,8 @@ Do not flood the table. Reinforce only when the fight becomes too static or an O
 
 ### Carl Day
 
+<GameCard type="ActorCard" slug="merchant" />
+
 - **Voice:** sharp, opportunistic, defensive when embarrassed.
 - **Want:** survive, preserve his station, and avoid explaining the illegal routing hardware until forced.
 - **Offer during crisis:** station access, door control, local sensor feeds, and increasingly extravagant promises.
