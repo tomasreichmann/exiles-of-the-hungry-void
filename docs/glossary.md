@@ -68,6 +68,11 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Wayfarer Nine         | A damaged service tender caught in a relay, with an automated reclamation system. | Ship name; source of relay-access hardware. |
 | Second Chance | The rival exile crew's battered vessel, captained by Nera Holt with Fenn Aster as engineer. | A separate crew with its own survival priorities; not automatically hostile. |
 | Far Horizon | Joren Vale and Bren's vessel in the recorded solo campaign. | Returning playtest contact only after introduction; not secretly the rival marked crew. |
+| Blue Ronin | Scratt Davis's original exile vessel, registered as an independent former Imperial military corvette in the recorded campaign. | Preserve its identity, ownership, and installed equipment when applying the utility-hull progression through the continuation adapter. |
+| Grey Wake | The independent tug hired for an exceptional early Spin tow in the recorded campaign. | Historical payment and journey remain true; not a routine bypass for the revised opening. |
+| Returned Light | Sable's pluralistic memorial shrine, associated with the Three Lanterns' return. | The saved visit does not imply prior knowledge of the Still Lanterns or Hush Reliquaries. |
+| Three Lanterns | The three ships remembered for returning after a convoy disappeared in Sable's recorded history. | A memorial tradition; distinct from the Still Lanterns group. |
+| Red Thread | Sable's back-market shop for charms, medicine, and ritual goods. | An unvisited lead in Scratt's saved game; optional, not the sole route to Mark relief. |
 
 ## Characters and Archetypes
 
@@ -96,6 +101,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Joren Vale | Far Horizon's captain, who attempted to ambush Scratt before accepting terms to save Bren in the recorded campaign. | Conditional returning contact; gratitude is not automatic loyalty. |
 | Bren | Far Horizon's engineer, saved by Scratt in the recorded campaign. | Conditional returning contact with a personal reason to remember that rescue. |
 | Kellan Ryse | The freezing exile who died in the recorded solo campaign; formerly an Imperial civil engineer convicted of sabotage. | Historical playtest identity; do not resurrect him or require every fresh campaign to reproduce his fate. |
+| Scratt Davis | The Hemomancer player character in the recorded solo campaign. | A played protagonist, not an NPC to introduce into other campaigns. Preserve player agency and the saved state. |
 
 ## Technology, Resources, and Threats
 
@@ -140,6 +146,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Severance | Permanent removal of one person's Mark binding before fatal commitment. | Earned through the Pale Crossing reference and interruption procedure; cannot restore consumed people or halt the wider project by itself. |
 | Horror Approach | A telegraphed 0–6 counter for an acquired threat to an exposed site. | Ordinary sensory signs do not automatically advance it or inflict Freezing. At 6 the Horror reaches the site; the response still plays out. |
 | Spin Phase Synchronizer        | A specialist component needed for a major compatible Spin Drive installation or upgrade. | The intact unit is recovered from _Peregrine Service 4_. |
+| Ronin-01 | Blue Ronin's rebuilt maintenance drone in the recorded solo campaign. | A personalized Asset with simple task capability, not an independent combat intelligence. |
 
 ## Mighty Decks Rules Terms
 
