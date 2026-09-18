@@ -58,21 +58,22 @@ If contact was never secured, replace the last line with a damaged repeating req
 
 ## Put the Real State on the Table
 
-<GameCard type="CounterCard" slug="construction" title="Opening Progress" /> <GameCard type="CounterCard" slug="danger" title="Horror Approach" />
+<CardRow>
+  <GameCard type="CounterCard" slug="construction" title="Opening Progress" />
+  <GameCard type="CounterCard" slug="danger" title="Horror Approach" />
+</CardRow>
 
 Keep **Opening Progress** and **Horror Approach** separate. A sacrifice advances the former permanently; detection rises and can be reduced under the rules below.
 
-| State | Default or question to settle before the first action |
-| --- | --- |
-| Opening | **3/6**, plus only actual completed contributions. At 3–5 limited rescue is possible; at 6 full opening needs power. At 0–2 this bypass cannot pass people; complete prior sealing also ended contact. Do not secretly offer working access through destroyed anchors. |
-| Captives | Record every actual captive, location, and rescue state. Galen Marr or a known rival is present only if their transfer occurred; otherwise retain the zero-captive result. No unnamed replacement. |
-| Deadline | Carry Carillon's announced **48-hour** deadline for its specific captive, or the explicitly bargained twelve-hour extension. There is no new earlier deadline. Alignment takes ten actual minutes, beginning no earlier than ten minutes before the deadline. Carry elapsed alignment forward if witnessed; late delivery delays the procedure rather than compressing it. |
-| Agents | Rusk alive/present/captured/dead; Iona and Halden only where prior routes place them. A missing agent's private knowledge and trust do not transfer to another. |
-| Refuge | Elian plus **five attendants**, unless prior contact established another number. Carry Elian's actual consent, priority, destination, and command terms. |
-| Transport | Crew hull: actual crew plus at most two emergency evacuees for one Far leg; powered passenger berths add four sustained places. Rusk's cutter has a pilot's station and **six passenger seats**, initially reserved for his extraction plan. |
-| Other people | Two civilian dock workers service the facility by default; they want transport clear of an active opening. Do not automatically put them into unused rooms or leave their fate unstated. |
-| Crew | Whose Marks are severed, who has suppression and its expiry, current Freezing/Distress/Injury, Fuel, Materials, Integrity, occupied rooms, and allocated PU. |
-| Prepared help | Only allies who actually agreed and can reach here; operational reliquary charge and setup if one was brought; no assumed allied flotilla. |
+- **Opening:** **3/6**, plus only actual completed contributions. At 3–5 limited rescue is possible; at 6 full opening needs power. At 0–2 this bypass cannot pass people; complete prior sealing also ended contact. Do not secretly offer working access through destroyed anchors.
+- **Captives:** Record every actual captive, location, and rescue state. Galen Marr or a known rival is present only if their transfer occurred; otherwise retain the zero-captive result. No unnamed replacement.
+- **Deadline:** Carry Carillon's announced **48-hour** deadline for its specific captive, or the explicitly bargained twelve-hour extension. There is no new earlier deadline. Alignment takes ten actual minutes, beginning no earlier than ten minutes before the deadline. Carry elapsed alignment forward if witnessed; late delivery delays the procedure rather than compressing it.
+- **Agents:** Rusk alive/present/captured/dead; Iona and Halden only where prior routes place them. A missing agent's private knowledge and trust do not transfer to another.
+- **Refuge:** Elian plus **five attendants**, unless prior contact established another number. Carry Elian's actual consent, priority, destination, and command terms.
+- **Transport:** Crew hull: actual crew plus at most two emergency evacuees for one Far leg; powered passenger berths add four sustained places. Rusk's cutter has a pilot's station and **six passenger seats**, initially reserved for his extraction plan.
+- **Other people:** Two civilian dock workers service the facility by default; they want transport clear of an active opening. Do not automatically put them into unused rooms or leave their fate unstated.
+- **Crew:** Whose Marks are severed, who has suppression and its expiry, current Freezing/Distress/Injury, Fuel, Materials, Integrity, occupied rooms, and allocated PU.
+- **Prepared help:** Only allies who actually agreed and can reach here; operational reliquary charge and setup if one was brought; no assumed allied flotilla.
 
 **No captive branch:** Rusk can bargain over existing progress, equipment, Elian, and his cutter. The crew can rescue, seal, expose, or leave. There is no automatic opening at 6 because the script wants a chase.
 

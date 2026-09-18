@@ -196,7 +196,11 @@ Tamsin marks four sealed hatches on the crew's own deck plan. Every room below t
 
 Offer **workshop, infirmary, and cargo hold** on a first visit, substituting passenger berths if rescued people need a home. Offer science or weapons support when those interests emerge. Display only the card for a room actually commissioned; these generic Assets represent its fittings, not extra benefits.
 
-<GameCard type="AssetCard" slug="base_tools" /> <GameCard type="AssetCard" slug="base_healing" modifierSlug="base_permanent" /> <GameCard type="AssetCard" slug="base_package" />
+<CardRow>
+  <GameCard type="AssetCard" slug="base_tools" />
+  <GameCard type="AssetCard" slug="base_healing" modifierSlug="base_permanent" />
+  <GameCard type="AssetCard" slug="base_package" />
+</CardRow>
 
 | Room | Parts / uninterrupted installation | Benefit and competing need |
 | --- | --- | --- |
