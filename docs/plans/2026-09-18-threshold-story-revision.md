@@ -10,7 +10,7 @@
 
 ## Status and Scope
 
-**Planning deliverable:** glossary revised; [main story](../main-story.md) and [recurring actors](../recurring-actors.md) written. All encounter rewrites and game-rule migration below remain pending. This plan does not claim that their new behavior is already implemented.
+**Execution status:** T01 shared rules accepted; encounter rewrites and integration continue below. Task checkboxes record verified completion. Application working-copy edits remain outside this plan.
 
 **Authority:** the user's selected successor story and existing-ship progression supersede older alternatives. `docs/glossary.md` controls names; `docs/main-story.md` controls hidden causal truth; `docs/recurring-actors.md` controls motives and portrayal. `docs/game-design.md` remains the numerical rules reference and must be reconciled in T01 before encounter workers start. Do not follow an old larger-ship endpoint simply because it remains in an earlier plan.
 
@@ -41,10 +41,10 @@ Checkboxes mark accepted completion, not merely a worker's report. Status values
 | Done | ID | Work | Depends on | Owner | Status | Acceptance evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | [x] | T00 | Glossary, story truth, recurring actors, executable plan | — | Planning coordinator | done | New docs and glossary reviewed; Markdown links, named-NPC initials, task graph, and changed-line whitespace checked. |
-| [ ] | T01 | Canonical rules, repository agreements, capacity and pressure contracts | T00 | Coordinator | ready | Recorded mechanical decisions and targeted consistency review. |
-| [ ] | T02 | Opening, relays, Mark evidence, Mara rescue | T01 | Worker A | waiting | Four scripts; ordinary route and optional-clue walkthrough. |
-| [ ] | T03 | Same-ship progression, fallbacks, upgrade recovery | T01 | Worker B | waiting | Five scripts; 0 Fuel, 0 Integrity, and drive failure walkthrough. |
-| [ ] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | waiting | Three scripts; initial visit, return, concealment limits, refusal outcomes. |
+| [x] | T01 | Canonical rules, repository agreements, capacity and pressure contracts | T00 | Coordinator | done | Four-room/2-PU hull; explicit recovery, suppression, concealment, maturation, and commitment defaults; story reconciliation and changed-line whitespace passed. |
+| [ ] | T02 | Opening, relays, Mark evidence, Mara rescue | T01 | Worker A | in progress | Four scripts; ordinary route and optional-clue walkthrough. |
+| [ ] | T03 | Same-ship progression, fallbacks, upgrade recovery | T01 | Worker B | in progress | Five scripts; 0 Fuel, 0 Integrity, and drive failure walkthrough. |
+| [ ] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | in progress | Three scripts; initial visit, return, concealment limits, refusal outcomes. |
 | [ ] | T05 | Ashfall and Carillon: agents, arrival queue, captives | T02, T03, T04 | Worker A | waiting | Two new scripts; clue redundancy and safe continuation checks. |
 | [ ] | T06 | Pale Crossing and Threshold: severance, successor, climax | T02, T03, T04 | Worker B | waiting | Two new scripts; all finale branches and agency checks. |
 | [ ] | T07 | Optional salvage and evidence distribution | T02, T03, T04 | Worker C | waiting | Four scripts; no optional-item bottleneck or repetitive mandatory Horror attacks. |
@@ -86,15 +86,15 @@ Run at most three workers plus the coordinator. T01 is serial. T02–T04 may run
 
 **Files:** modify `AGENTS.md`, `docs/game-design.md`, `docs/glossary.md`, `docs/main-story.md`, and `docs/recurring-actors.md` only where shared rules need reconciliation. Do not change encounter scripts yet.
 
-- [ ] Replace the repository's mandatory larger-ship endpoint with restoring and incrementally expanding the existing ship. Keep first-segment closure and campaign hooks.
-- [ ] Specify the stripped utility hull, finite reclaimable compartments, and starting usable capacity. Retain Fuel 3/6, Shuttle Integrity 5/6, Materials 1/6. Keep `Shuttle Integrity` as the compatible early track name unless one coordinated rename is deliberately approved and tracked; do not rename it piecemeal.
-- [ ] Define a small initial upgrade menu: workshop, infirmary, cargo, passenger berths, science, weapons support. Give each a parts cost, installation time, space/power demand, real benefit, and opportunity cost. First compartment reclamation fits the first-segment reward. Expansion of a tank or hold, not generic level progression, raises its maximum after the initial phase.
-- [ ] Resolve 0 Integrity consistently: disabled, evacuation required if unsafe, expensive tow/recovery when the hull survives; irretrievable loss only when separately telegraphed. No free restoration or automatic protection of possessions. State what a rescue restores, when installation remains offline, and how debt/substitute transport continues play.
-- [ ] Define numerical pressure defaults: early Mark warnings and existing cold effects; a usable middle-stage suppression interval; late severance prerequisites and consequences; a simple telegraphed Horror approach counter. Preserve the rule that sensory foreshadowing alone does not inflict Freezing.
-- [ ] Define one runnable Hush Reliquary default: covered area/attendance allowance sufficient for a market, allowance for an ordinary marked party, stated operating window, charge use, setup and recovery intervals, warning thresholds, and costs. No passive doubling through stacking; no cure, network immunity, instant deployment, or masking contributions.
-- [ ] Define maturation in understandable milestones, including multiple viable exposure routes and a plateau. Include agents' scheduled holds so the Mark does not kill someone for obeying a legitimate arrival delay. Avoid tracking every minute or making optional shopping mandatory preparation.
-- [ ] Define final-rift progress/commitment and what can be interrupted, rescued, reversed, or destroyed; keep fatal commitment and full-opening detection clear. State how partial opening from earlier contributions can support a risky rescue without a new forced player sacrifice.
-- [ ] Record defaults and verify them against `main-story.md`; update terminology once, then release T02–T04. Do not expand the entire ship-combat system to support a room choice.
+- [x] Replace the repository's mandatory larger-ship endpoint with restoring and incrementally expanding the existing ship. Keep first-segment closure and campaign hooks.
+- [x] Specify the stripped utility hull, finite reclaimable compartments, and starting usable capacity. Retain Fuel 3/6, Shuttle Integrity 5/6, Materials 1/6. Keep `Shuttle Integrity` as the compatible early track name unless one coordinated rename is deliberately approved and tracked; do not rename it piecemeal.
+- [x] Define a small initial upgrade menu: workshop, infirmary, cargo, passenger berths, science, weapons support. Give each a parts cost, installation time, space/power demand, real benefit, and opportunity cost. First compartment reclamation fits the first-segment reward. Expansion of a tank or hold, not generic level progression, raises its maximum after the initial phase.
+- [x] Resolve 0 Integrity consistently: disabled, evacuation required if unsafe, expensive tow/recovery when the hull survives; irretrievable loss only when separately telegraphed. No free restoration or automatic protection of possessions. State what a rescue restores, when installation remains offline, and how debt/substitute transport continues play.
+- [x] Define numerical pressure defaults: early Mark warnings and existing cold effects; a usable middle-stage suppression interval; late severance prerequisites and consequences; a simple telegraphed Horror approach counter. Preserve the rule that sensory foreshadowing alone does not inflict Freezing.
+- [x] Define one runnable Hush Reliquary default: covered area/attendance allowance sufficient for a market, allowance for an ordinary marked party, stated operating window, charge use, setup and recovery intervals, warning thresholds, and costs. No passive doubling through stacking; no cure, network immunity, instant deployment, or masking contributions.
+- [x] Define maturation in understandable milestones, including multiple viable exposure routes and a plateau. Include agents' scheduled holds so the Mark does not kill someone for obeying a legitimate arrival delay. Avoid tracking every minute or making optional shopping mandatory preparation.
+- [x] Define final-rift progress/commitment and what can be interrupted, rescued, reversed, or destroyed; keep fatal commitment and full-opening detection clear. State how partial opening from earlier contributions can support a risky rescue without a new forced player sacrifice.
+- [x] Record defaults and verify them against `main-story.md`; update terminology once, then release T02–T04. Do not expand the entire ship-combat system to support a room choice.
 
 **Acceptance:** a worker can state exactly what the three countermeasures do, what 0 resources means, how the first ship upgrade works, and why a protected festival does not solve the Threshold operation. No unresolved shared mechanical decisions are delegated independently.
 
@@ -243,4 +243,7 @@ Coordinator records T02–T04 outputs before releasing the next batch:
 | 2026-09-18 | T00 | Existing workspace includes unrelated UI and ongoing navigation/encounter changes. | Preserve them; no reset, worktree, broad staging, or historical-save rewrite. |
 | 2026-09-18 | T00 | Python 3 document audit passed: four documents, 11 Markdown links, 15 distinct NPC initials, ten task IDs, and 20 exclusively owned worker files; dependencies are acyclic and only T00 is complete. Changed glossary whitespace check passed; new-document whitespace checked separately. | Planning/reference deliverable verified. Encounter audits, numerical-rule checks, and browser review remain pending under T01–T09. |
 
-**Execution handoff:** begin with T01 in the current working copy, then dispatch the three disjoint encounter tasks. This deliverable authorizes preparation of the plan and reference documents; it does not mark the encounter execution complete.
+**Execution handoff:** T01 accepted; T02–T04 are released against the frozen shared rules. Continue in the current working copy and commit each accepted self-contained change, as requested.
+
+| 2026-09-18 | T01 | Fixed four reclaimable rooms, 2 room PU, 2-Materials first-room allowance; rescue patch 1 Integrity/1 Fuel with paid recommissioning; 24-hour suppression; six-hour 200-person/eight-mark concealment; three maturation states; progress 3/6 and a four-round limited aperture. | Encounter authors share explicit defaults; no unique class, optional witness, relic, or fresh sacrifice is mandatory. |
+| 2026-09-18 | T01 | Compared game rules with main story and glossary; changed-line whitespace passed. Baseline cards audit: 235 references, no missing/ambiguous/invalid references; legacy CSV unmatched rows are pre-existing. | T02–T04 released; no application/dependency edits included. |

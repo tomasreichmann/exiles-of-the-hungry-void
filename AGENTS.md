@@ -60,7 +60,7 @@ The adventure should be fast-paced, episodic, and organized around star-system p
 - At every stage of the first sector, include at least one discoverable way to gain Fuel. It may demand risk, sacrifice, or another resource, but ordinary resource loss must not permanently block play.
 - Reaching 0 Fuel or 0 Shuttle Integrity triggers an expensive or dangerous fallback encounter that lets the adventure continue. Do not make either state an automatic campaign ending.
 - Keep resource maximums tied to vessel capacity. The starting shuttle holds at most 6 Fuel, 6 Shuttle Integrity, and 6 Materials.
-- The first segment should culminate in an opportunity to acquire a larger, upgradeable ship, providing both a one-shot resolution and a campaign hook.
+- The first segment should culminate in restored independent travel and one reclaimed functional compartment in the crew's existing utility hull. Expand that home in finite increments; a replacement vessel is a loss fallback, not the mandatory reward.
 
 ## Relationships and Ecosystem
 
