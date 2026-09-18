@@ -399,7 +399,7 @@ These bearings and destination notes retain their value later. Reaching these ot
 | Carillon Relay | Old route junction that could reveal further destinations. | Listed offline; intermittent broadcasts need investigation. |
 | Pale Crossing | Mapped inward Spin corridor through difficult territory. | Current transit windows and support along the way. |
 
-💡 Ashfall, Carillon, and Pale Crossing are future campaign hooks, not additional authored encounters. Later contacts sell current access, opportunities, and secrets rather than these same names again.
+💡 [Ashfall](./ashfall-depot.md), [Carillon](./carillon-relay.md), and [Pale Crossing](./pale-crossing.md) are authored later encounters, reached after earning Spin capability. Later contacts provide current approaches, opportunities, and secrets rather than reselling these same names. Naming a distant destination here does not skip the current system's travel costs or crises.
 
 > _Carl taps the nearby symbols, then drags the display outward until whole routes become scratches. “This tells you what's out there. The relay tells you which bits are trying to kill you today. Your engines will get you to Khepri-Null. Beyond this system, you'll need a Spin Drive—and no, that isn't included.”_
 

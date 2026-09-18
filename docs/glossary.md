@@ -4,7 +4,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 
 ## Usage Guardrail
 
-- Storyteller-only definitions below now include the approved Threshold story direction. See [main story](main-story.md), [recurring actors](recurring-actors.md), and the [tracked migration plan](plans/2026-09-18-threshold-story-revision.md). Encounter migration is pending; do not treat hidden glossary knowledge as player knowledge. Existing numerical rules remain in `game-design.md` until the plan updates them.
+- Storyteller-only definitions below match the authored Threshold encounters. See [main story](main-story.md), [recurring actors](recurring-actors.md), and the [implementation and verification plan](plans/2026-09-18-threshold-story-revision.md). Do not treat hidden glossary knowledge as player knowledge. [Game design](game-design.md) is the numerical authority; the [continuation adapter](threshold-continuation-adapter.md) distinguishes revised premises from witnessed saved-game events.
 - Prefer the canonical term listed here over variants found in older reference drafts.
 - Add new terms before or alongside their first use in script text.
 - Keep definitions short and useful for future authors.

@@ -891,19 +891,19 @@ Then present the next leg in broad terms.
 Example:
 
 ### Ashfall Depot
-- **Far**
+- **Far, 1 Fuel**, local engines in this system; [Ashfall Depot](./ashfall-depot.md) is then Close to Carillon.
 - likely repairs and salvage trade,
 - ordinary independent traffic,
 - reliable but not glamorous.
 
 ### Carillon Relay
-- **Far**
+- **Far, 1 Fuel** directly from Sable; [Carillon Relay](./carillon-relay.md) is this system's required transfer crisis.
 - questionable services,
 - stronger mystery lead,
 - strange route reports.
 
 ### Pale Crossing
-- **Farther inward**
+- [Pale Crossing](./pale-crossing.md) is in the next inward system: reach Carillon first, then take a separate **Spin Far leg, 1 Fuel, six hours**.
 - efficient deeper route,
 - limited support,
 - strong Threshold relevance.
@@ -932,7 +932,9 @@ Leaving before the festival, refusing Leda, skipping every archive, or arriving 
 
 ### Where the Crew Can Go Next
 
-- **Finish Stage 3:** choose a deeper destination from **14. Ending the Visit** above: Ashfall Depot for support, Carillon Relay for a riskier mystery lead, or Pale Crossing for the inward route. These are campaign hooks; separate encounter files have not yet been authored. State travel cost, support, and known danger before commitment.
+- [Ashfall Depot](./ashfall-depot.md) — **Far, 1 Fuel**, local engines. Optional recovery, supplies, and a rescuer's unequal passenger terms; Carillon is Close, 0 Fuel from there.
+- [Carillon Relay](./carillon-relay.md) — **Far, 1 Fuel** directly from Sable, local engines. Resolve its scheduled captive transfer by intervention, agreement, or informed refusal; public onward navigation stays available.
+- [Pale Crossing](./pale-crossing.md) — After Carillon, a separate **Spin Far leg, 1 Fuel**, taking six hours into the next inward system. Independent contact, limited support, and the means of severance lead toward the actual [Threshold](./threshold.md). Sable is a hub within Stage 3, not the end of the authored campaign.
 - [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — An active beacon can open the next leg with combat and a ship-specialization reward. A Far diversion costs 1 Fuel.
 - [The Damaged Relay](./the-damaged-relay.md) — Revisit the salvage lead only if it remains unresolved and accessible; potential Fuel and a utility drone compete with collapse risk.
 - [Dead Man’s Cargo](./dead-mans-cargo.md) — No travel cost if the recovered container is still aboard and unopened. Docking does not make its security beacon safe; choose where to risk opening it.

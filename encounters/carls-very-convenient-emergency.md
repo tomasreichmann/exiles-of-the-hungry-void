@@ -559,6 +559,7 @@ After everything that just happened, he may even be willing to call it a discoun
 ### Where the Crew Can Go Next
 
 - [Sable Junction](./sable-junction.md) — Far, 1 Fuel on the frontier approach. Repair, register the ship, sell evidence, and ask about Carl’s route fragment.
+- [Ashfall Depot](./ashfall-depot.md) — Follow the recovered Halden order if the crew chooses. From Sable this is Far, 1 Fuel by local engines; from another placement quote the actual route first. The order is a useful lead, not a requirement for finding the depot or Carillon.
 - [The Damaged Relay](./the-damaged-relay.md) — Optional Fuel and utility salvage if the frontier relay is still accessible; its structure is failing.
 - [Spin Cycle](./spin-cycle-laundry-day.md) — Close passing contact, 0 Fuel if available; recover and personalize the upgraded ship.
 - If used during Stage 2, resume [Patchwork Yard](./patchwork-yard.md) for unfinished Spin Drive work or [Eleven Minutes](./eleven-minutes-khepri-null.md) once ready. Saving Carl does not automatically resolve the regional relay encounter.

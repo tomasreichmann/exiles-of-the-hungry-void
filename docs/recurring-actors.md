@@ -1,6 +1,6 @@
 # Recurring Actors
 
-**Storyteller reference.** Hidden allegiances are not player introductions. This cast implements the [main story](main-story.md); scene placement is pending in the [tracked plan](plans/2026-09-18-threshold-story-revision.md). Use [glossary](glossary.md) names exactly.
+**Storyteller reference.** Hidden allegiances are not player introductions. This cast implements the [main story](main-story.md); the [continuity reference](encounter-continuity-overview.md#recurrence-map) maps authored introductions and changed returns through the finale. Use [glossary](glossary.md) names exactly. Show noncombat actors through full-body portrait images and concise portrayal; reserve composed Actor Cards for useful combat rules. Missing portraits are tracked in [image TODOs](image-todos.md).
 
 ## Running a Recurring Cast
 
@@ -123,6 +123,8 @@ New NPC initials D, E, I, H, L, N, and F are distinct from established C, M, T, 
 Joren Vale and Bren are conditional playtest contacts aboard Far Horizon, separate from Second Chance. Joren balances survival against a debt; Bren personally remembers being saved. Use a recovery contract or parts delivery to bring them back, without retroactively branding them or rewriting their old ambush as an Imperial operation. Kellan Ryse is dead in the saved campaign; his engineering history or notes may recur, not his living presence. The maintenance drone remains a companion Asset with its established limits.
 
 ## Relationship Links That Generate Scenes
+
+**Galen Marr** is the unrelated courier introduced at [Carillon](../encounters/carillon-relay.md) when no established rival is already captive. He wants to account for his fellow passengers and deliver their family messages. After rescue, checking an independent berth or asking the crew to carry one message gives him a changed return. His list does not make its names captives, and he is never substituted for someone the crew already freed. If absent, the actual captive supplies the immediate human stakes; equipment and public records still supply required clues.
 
 - Iona feeds Halden partial routes; he complains when her protective exceptions endanger his team. Rusk can exploit that disagreement.
 - Nera trusts Iona's material help; Fenn wants Tamsin to independently inspect a component. Tamsin refuses to confiscate a customer's ship on a stranger's request.

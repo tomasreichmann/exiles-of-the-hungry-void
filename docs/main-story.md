@@ -2,7 +2,7 @@
 
 **Audience:** Storyteller and authors. These are hidden truths, not an opening player briefing.
 
-**Status:** Story direction selected on 2026-09-18; encounter and numerical-rule migration is tracked in the [implementation plan](plans/2026-09-18-threshold-story-revision.md). Names are canonical in the [glossary](glossary.md); relationships and portrayal live in [recurring actors](recurring-actors.md). The concrete names, successor history, and operational limits below are authoring defaults established for execution, not previously witnessed playtest facts.
+**Status:** Authored campaign spine through the Threshold, with numerical rules in [game design](game-design.md), routes and a four-hour opening itinerary in the [adventure flow](../encounters/exiles-adventure-flow.md), and verification tracked in the [implementation plan](plans/2026-09-18-threshold-story-revision.md). Names are canonical in the [glossary](glossary.md); relationships and portrayal live in [recurring actors](recurring-actors.md). These are authoring defaults, not previously witnessed playtest facts; use the [continuation adapter](threshold-continuation-adapter.md) for the saved campaign.
 
 ## The Truth Behind the Journey
 
@@ -94,9 +94,9 @@ Provide at least two independent avenues to each essential answer, including one
 
 1. **First system:** survival, first Horror signs, a substantive handler rescue or service, and a first meeting with the rival crew. In a short run, fold these into existing encounters rather than adding a mandatory tour.
 2. **Khepri-Null:** expose network behavior; make the initial ship operationally independent with a Spin Drive and a reclaimed compartment. Escape or defy local control for a satisfying one-shot finish. Leave most of the Threshold truth for continuation.
-3. **Deeper frontier:** make relationships recur, experience a protected gathering, uncover failed mass deliveries and the arrival queue, and demonstrate that the handlers' help has a purpose.
-4. **Threshold approach:** free or lose captives through play, establish the lethal contribution process, contact Elian, and earn a credible route to severance. One required local crisis per system; optional opportunities improve outcomes.
-5. **Threshold climax:** the extraction operation, Horror pressure, and local evacuation collide. The crew enters with enough knowledge to choose whom to protect and which project capabilities to destroy, steal, or bargain over.
+3. **Deeper frontier:** [Sable](../encounters/sable-junction.md) makes relationships and protected gatherings tangible; optional [Ashfall](../encounters/ashfall-depot.md) exposes selective rescue. [Carillon](../encounters/carillon-relay.md) supplies the frontier system's transfer crisis and an actionable sacrifice revelation.
+4. **Threshold approach:** [Pale Crossing](../encounters/pale-crossing.md), in the next inward system, establishes independent contact with Elian and the means of severance. Resolve or explicitly refuse its contact crisis; optional preparation improves the terms.
+5. **Threshold climax:** at the [Threshold](../encounters/threshold.md), extraction, Horror pressure, and local evacuation collide. The crew enters with enough knowledge to choose whom to protect and which project capabilities to destroy, steal, or bargain over, or to leave after severance.
 
 Endings include refusing and leaving after severance; destroying or sealing the rift with known consequences; rescuing Elian through an already-partly-open breach while dismantling further sacrifices; or allowing recovery on negotiated terms the crew has real leverage to enforce. Do not require a player sacrifice or make rescue a cost-free universal outcome. Prior sacrifices already made by the project can provide partial access; rescue requires earned information, practical stabilization, transport capacity, and a temporary window whose limits are revealed in advance. Allies and ship rooms improve the terms but are not compulsory collectibles. Failure can force retreat or leave Elian beyond reach without ending the crew's campaign.
 
