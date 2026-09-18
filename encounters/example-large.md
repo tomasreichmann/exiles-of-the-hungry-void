@@ -13,7 +13,7 @@ stages: ["Examples"]
 
 # Fangs in the Sun
 
-💡 Board a doomed Smuggler corvette, rescue its trapped crew, and salvage what remains before stimulant-rabid cargo and rising solar heat tear the ship apart.
+**💡 Board a doomed Smuggler corvette, rescue its trapped crew, and salvage what remains before stimulant-rabid cargo and rising solar heat tear the ship apart.**
 
 ## 💡 Storyteller Overview
 
