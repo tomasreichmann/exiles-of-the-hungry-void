@@ -38,6 +38,7 @@ test("renders explicit rows and retains composition attributes through source an
 test("wraps a mixed card row without horizontal page overflow", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 900 });
   await page.goto("/");
+  await page.getByRole("button", { name: "Show navigation" }).click();
   await page.getByRole("button", { name: "Card layout fixture" }).click();
   const row = page.locator(".card-row").first();
   const tops = await row.locator(".game-card-item").evaluateAll((items) => items.map((item) => item.getBoundingClientRect().top));

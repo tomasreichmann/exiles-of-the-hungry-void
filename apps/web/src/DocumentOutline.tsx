@@ -4,12 +4,14 @@ interface DocumentOutlineProps {
   headings: OutlineHeading[];
   activeId: string;
   onNavigate: (heading: OutlineHeading) => void;
+  expanded: boolean;
+  onExpandedChange: () => void;
 }
 
-export const DocumentOutline = ({ headings, activeId, onNavigate }: DocumentOutlineProps): JSX.Element => (
+export const DocumentOutline = ({ headings, activeId, onNavigate, expanded, onExpandedChange }: DocumentOutlineProps): JSX.Element => (
   <nav className="document-outline" aria-label="On this page">
-    <h2>On this page</h2>
-    <div className="outline-list">
+    <button className="outline-toggle" type="button" aria-expanded={expanded} aria-controls="outline-links" onClick={onExpandedChange}>On this page</button>
+    <div id="outline-links" className="outline-list" hidden={!expanded}>
       {headings.map((heading) => (
         <a
           key={heading.id}

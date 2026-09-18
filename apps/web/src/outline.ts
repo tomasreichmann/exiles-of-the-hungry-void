@@ -18,7 +18,7 @@ export const headingsFromMarkdown = (source: string): OutlineHeading[] => {
   const headings: OutlineHeading[] = [];
   const used = new Map<string, number>();
   let fenced = false;
-  let offset = frontmatter.length;
+  let offset = source.length - body.length;
   for (const line of body.split(/(?<=\n)/)) {
     const content = line.replace(/\r?\n$/, "");
     if (/^\s*(```|~~~)/.test(content)) fenced = !fenced;

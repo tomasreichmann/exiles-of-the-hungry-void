@@ -14,6 +14,7 @@ import {
 import { replaceBody, splitDocument } from "./document.js";
 
 type Mode = "run" | "edit" | "source";
+type NavigationPanel = "encounters" | "outline";
 const matches = (document: DocumentSummary, query: string): boolean =>
   `${document.title} ${document.size ?? ""} ${document.duration ?? ""} ${document.stages?.join(" ") ?? ""}`
     .toLocaleLowerCase()
@@ -40,6 +41,10 @@ export const App = (): JSX.Element => {
   const [stageFilter, setStageFilter] = useState("");
   const [sortBy, setSortBy] = useState<"stage" | "title">("stage");
   const [activeHeadingId, setActiveHeadingId] = useState("");
+  const [outlineExpanded, setOutlineExpanded] = useState(true);
+  const [navigationPanel, setNavigationPanel] = useState<NavigationPanel>("encounters");
+  const [compactNavigation, setCompactNavigation] = useState(() => window.innerWidth < 1280);
+  const [phoneNavigationOpen, setPhoneNavigationOpen] = useState(() => window.innerWidth >= 720);
   const toolbar = useRef<HTMLElement>(null);
   const headingObserver = useRef<IntersectionObserver>();
   const headingRecords = useRef<OutlineHeading[]>([]);
@@ -50,12 +55,12 @@ export const App = (): JSX.Element => {
   useEffect(() => {
     latestSource.current = source;
   }, [source]);
-  const loadDocumentById = async (id: string): Promise<void> => {
+  const loadDocumentById = async (id: string): Promise<boolean> => {
     const request = ++loadRequest.current;
     setStatus("Loading...");
     try {
       const document = await loadDocument(id);
-      if (request !== loadRequest.current) return;
+      if (request !== loadRequest.current) return false;
       setSelectedId(id);
       setSource(document.source);
       setSavedSource(document.source);
@@ -67,17 +72,19 @@ export const App = (): JSX.Element => {
         `?document=${encodeURIComponent(id)}`,
       );
       setStatus("");
+      return true;
     } catch {
       if (request === loadRequest.current)
         setStatus("Could not load this document.");
+      return false;
     }
   };
-  const selectDocument = async (id: string): Promise<void> => {
+  const selectDocument = async (id: string): Promise<boolean> => {
     if (dirty && selectedId && id !== selectedId) {
       setPendingDocumentId(id);
-      return;
+      return false;
     }
-    await loadDocumentById(id);
+    return loadDocumentById(id);
   };
   useEffect(() => {
     void Promise.all([listDocuments(), loadCards()])
@@ -96,6 +103,17 @@ export const App = (): JSX.Element => {
         else setStatus("No Markdown documents found in encounters.");
       })
       .catch(() => setStatus("The local editor API is unavailable."));
+  }, []);
+  useEffect(() => {
+    const updateNavigationLayout = (): void => {
+      const nextCompact = window.innerWidth < 1280;
+      setCompactNavigation(nextCompact);
+      if (window.innerWidth >= 720) setPhoneNavigationOpen(true);
+      if (!nextCompact) setNavigationPanel("encounters");
+    };
+    updateNavigationLayout();
+    window.addEventListener("resize", updateNavigationLayout);
+    return () => window.removeEventListener("resize", updateNavigationLayout);
   }, []);
   const save = async (): Promise<boolean> => {
     if (!selectedId || !dirty) return false;
@@ -235,7 +253,7 @@ export const App = (): JSX.Element => {
     const current = atBottom
       ? observed.at(-1)
       : observed
-          .filter((element) => element.getBoundingClientRect().top <= 1)
+          .filter((element) => element.getBoundingClientRect().top <= Number.parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--sticky-stack-height")) + 1)
           .at(-1) ?? observed[0];
     if (current) setActiveHeadingId(current.id);
   }, []);
@@ -274,7 +292,12 @@ export const App = (): JSX.Element => {
   const navigateToHeading = (heading: OutlineHeading): void => {
     if (mode === "source") {
       const textarea = document.querySelector<HTMLTextAreaElement>("textarea[aria-label='Markdown source']");
-      if (textarea) { textarea.focus(); textarea.setSelectionRange(heading.offset, heading.offset + heading.label.length); textarea.scrollTop = Math.max(0, textarea.value.slice(0, heading.offset).split(/\r?\n/).length * 22 - textarea.clientHeight / 3); }
+      if (textarea) {
+        const offset = source.slice(0, heading.offset).replace(/\r\n/g, "\n").length;
+        textarea.focus(); textarea.setSelectionRange(offset, offset + heading.label.length);
+        const lineHeight = Number.parseFloat(getComputedStyle(textarea).lineHeight) || 22;
+        textarea.scrollTop = Math.max(0, textarea.value.slice(0, offset).split(/\r?\n/).length * lineHeight - textarea.clientHeight / 3);
+      }
       return;
     }
     const target = document.getElementById(heading.id);
@@ -310,6 +333,23 @@ export const App = (): JSX.Element => {
       setStatus("Could not copy the draft. Select it in Source mode instead.");
     }
   };
+  const selectDocumentFromNavigation = async (id: string): Promise<void> => {
+    const changed = await selectDocument(id);
+    if (changed && window.innerWidth < 720) setPhoneNavigationOpen(false);
+  };
+  const chooseNavigationPanel = (panel: NavigationPanel): void => {
+    setNavigationPanel(panel);
+    setPhoneNavigationOpen(true);
+  };
+  const navigateNavigationTabs = (event: React.KeyboardEvent<HTMLButtonElement>): void => {
+    const panels: NavigationPanel[] = ["encounters", "outline"];
+    const current = panels.findIndex((panel) => event.currentTarget.id === `navigation-tab-${panel}`);
+    const next = event.key === "Home" ? 0 : event.key === "End" ? panels.length - 1 : event.key === "ArrowLeft" ? (current + panels.length - 1) % panels.length : event.key === "ArrowRight" ? (current + 1) % panels.length : -1;
+    if (next < 0) return;
+    event.preventDefault();
+    chooseNavigationPanel(panels[next]);
+    requestAnimationFrame(() => document.getElementById(`navigation-tab-${panels[next]}`)?.focus());
+  };
   return (
     <>
       <main className="app-shell">
@@ -317,6 +357,14 @@ export const App = (): JSX.Element => {
           id="adventure-sidebar"
           className="sidebar"
         >
+          <div className="navigation-compact-header">
+            <button type="button" className="navigation-disclosure" aria-expanded={phoneNavigationOpen} aria-controls="navigation-content" onClick={() => setPhoneNavigationOpen((open) => !open)}>{phoneNavigationOpen ? "Hide navigation" : "Show navigation"}</button>
+            <div className="navigation-tabs" role="tablist" aria-label="Document navigation">
+              {(["encounters", "outline"] as const).map((panel) => <button key={panel} id={`navigation-tab-${panel}`} type="button" role="tab" aria-selected={navigationPanel === panel} aria-controls={`navigation-panel-${panel}`} tabIndex={navigationPanel === panel ? 0 : -1} onClick={() => chooseNavigationPanel(panel)} onKeyDown={navigateNavigationTabs}>{panel === "encounters" ? "Encounters" : "On this page"}</button>)}
+            </div>
+          </div>
+          <div id="navigation-content" className="navigation-content" hidden={window.innerWidth < 720 && !phoneNavigationOpen}>
+          <section id="navigation-panel-encounters" className="encounters-panel" role="tabpanel" aria-labelledby="navigation-tab-encounters" hidden={compactNavigation && navigationPanel !== "encounters"}>
           <p className="eyebrow">Local storyteller desk</p>
           <h1>Exiles of the Hungry Void</h1>
           <label className="search">
@@ -385,7 +433,7 @@ export const App = (): JSX.Element => {
                           : "document-link"
                       }
                       aria-current={document.id === selectedId ? "page" : undefined}
-                      onClick={() => void selectDocument(document.id)}
+                      onClick={() => void selectDocumentFromNavigation(document.id)}
                     >
                       <strong>{document.title}</strong>
                       <small>
@@ -407,21 +455,23 @@ export const App = (): JSX.Element => {
               ) : null;
             })}
           </nav>
+          </section>
+          <section id="navigation-panel-outline" className="outline-panel" role="tabpanel" aria-labelledby="navigation-tab-outline" hidden={compactNavigation && navigationPanel !== "outline"}>
+            <DocumentOutline headings={headings} activeId={activeHeadingId} onNavigate={navigateToHeading} expanded={compactNavigation ? true : outlineExpanded} onExpandedChange={() => setOutlineExpanded((expanded) => !expanded)} />
+          </section>
+          </div>
         </aside>
         <section className="workspace">
           <header className="workspace-header" ref={toolbar}>
             <div>
-              <p className="eyebrow">
-                {selected?.kind === "reference" ? "Reference" : "Encounter"}
-              </p>
               <h2>{selected?.title ?? "Adventure files"}</h2>
               {selected?.diagnostics.length ? (
                 <p className="warning">Metadata needs source repair.</p>
               ) : null}
               {cardDiagnostics.length ? <p className="warning">{cardDiagnostics.join(" ")}</p> : null}
-              {cardContentVersion ? <p className="eyebrow">Mighty Decks {cardContentVersion}</p> : null}
             </div>
             <div className="controls">
+              {cardContentVersion ? <span className="catalog-version">Mighty Decks {cardContentVersion}</span> : null}
               {mode === "edit" ? (
                 <>
                   <select
@@ -464,7 +514,7 @@ export const App = (): JSX.Element => {
               </button>
             </div>
           </header>
-          <p className={status === "Saved" ? "status saved" : "status"}>
+          {status || dirty || hasDiskConflict ? <p className={status === "Saved" ? "status saved" : "status"}>
             {status || (dirty ? "Unsaved changes" : "")}
             {hasDiskConflict && selectedId ? (
               <>
@@ -479,7 +529,7 @@ export const App = (): JSX.Element => {
                 </button>
               </>
             ) : null}
-          </p>
+          </p> : null}
           {selected ? (
             <div className="document-frame">
               {mode === "source" ? (
@@ -508,13 +558,6 @@ export const App = (): JSX.Element => {
             <div className="empty">{status}</div>
           )}
         </section>
-        <aside className="outline-rail">
-          <DocumentOutline
-            headings={headings}
-            activeId={activeHeadingId}
-            onNavigate={navigateToHeading}
-          />
-        </aside>
       </main>
       {pendingDocumentId ? (
         <div
