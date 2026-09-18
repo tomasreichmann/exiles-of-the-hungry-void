@@ -56,7 +56,7 @@ stages: ["Examples"]
 
 ### Discoverable Details
 
-<GameCard type="ActorCard" slug="merchant" />
+![Painterly realistic full-body character portrait, 2:3 vertical — an unnamed human frontier ration trader in a patched short freight jacket, practical trousers, and scuffed deck boots, hurried calculating expression, clutching a cargo manifest slate and keeping a gloved hand near a battered utility pouch, visibly worn civilian clothing without military insignia, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no pallet or counter obscuring the figure, no readable text, no logos.](../assets/characters/relief_ration_trader.png)
 
 - 🔎 **Trader's want:** payment and a clean escape before the tracker leads the refugees here.
 - 🔎 **Trader's tell:** rushes every decision, objects to scans, and cannot describe where the cargo was salvaged.
@@ -66,7 +66,7 @@ stages: ["Examples"]
 
 ## 📅 The Claimants Arrive
 
-<GameCard type="ActorCard" slug="civilian" />
+![Painterly realistic full-body character portrait, 2:3 vertical — an unnamed human Refugee Fleet claimant, an exhausted determined civilian in repeatedly repaired travel clothes and heavy worn boots, emergency ration pouch at the waist, holding a folded relief manifest in one hand and an empty soft supply bag in the other, protective rather than threatening posture, weathered practical fabrics, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/refugee_claimant.png)
 
 **Trigger:** the crew takes custody of the pallet or spends time investigating it.
 

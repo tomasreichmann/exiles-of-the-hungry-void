@@ -121,7 +121,7 @@ stages: ["1 — The First System"]
 
 ### Carl Day
 
-![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper standing behind the scarred counter of a cramped trade station, deeply lined face with grounded human realism, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand resting possessively on an old data slate, shelves of dubious gadgets receding into shadow behind him, warm amber practical light against cold blue starlight and faint atmospheric haze, worn leather, weathered fabric, scorched alloy and exposed cabling, restrained desaturated palette with brass and amber accents, original grimdark far-future character design, isolated readable silhouette, no text, no logos.](../assets/characters/carl_day.png)
+![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper, deeply lined face, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes and heavy boots, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand holding an old data slate, warm amber light with cool blue edge lighting, worn leather and weathered fabric, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear readable silhouette, minimal neutral background, no counter or foreground objects obscuring the figure, no text, no logos.](../assets/characters/carl_day.png)
 
 - **Appearance:** Lean and stooped; nicotine-yellow moustache; one artificial eye behind an auto-focusing lens; fingertips darkened by sealant and machine grease.
 - **Manner:** Grandfatherly until challenged, then cold and exact. Calls every piece of junk “the difference between a story and an obituary.”
@@ -140,7 +140,7 @@ stages: ["1 — The First System"]
 
 ### Iona Rell — A Useful Delivery
 
-<GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Iona Rell, an adult human frontier relief coordinator standing in a practical charcoal flight coat over worn olive work clothes and sturdy boots, neatly tied dark hair, composed attentive expression, precisely folded supply lists held in one hand and a compact medical supply case in the other, understated utilitarian equipment, no visible military insignia, warm amber docking-bay light against cool blue starlight, sparse industrial background, weathered fabric and grounded anatomy, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/iona_rell.png)
 
 > _The woman checks the shuttle's coupling before naming herself. “Iona Rell. Relief deliveries. I can get you through this stretch. Tell me exactly who is aboard.”_
 
@@ -313,8 +313,6 @@ If the crew cannot or will not meet the chart's price, Carl nods toward the blan
 ![Cinematic full-body digital painting, 2:3 character concept — a gaunt human exile collapsed on a metal chair of a shabby trade station, unconscious, one arm amputated at the elbow, a stark branded mark (marking him an exile of the Solarian Empire) visible above the amputation line, the sealed stump and shoulder covered in spreading white frost, ice crystals webbing across torn prison clothing and pale skin, cold blue-white Void light against weak amber station lamps, tragic urgent mood, original grimdark far-future setting, no gore, no readable text, no logos, limit details in background.](../assets/characters/freezing_exile.png)
 
 ### The Freezing Exile
-
-<GameCard type="ActorCard" slug="civilian" />
 
 - The right arm ends at the elbow. A fresh Exile Brand has reappeared above the amputation line.
 - The sealed stump is healed enough that the amputation itself is not killing him.

@@ -75,9 +75,7 @@ stages: ["2 — Khepri-Null"]
 
 ## Tamsin Korr
 
-<GameCard type="ActorCard" slug="specialist" />
-
-![Character concept art, full-body — broad middle-aged woman in grease-stained work clothes and heavy utility boots, scarred hands, tool belt, practical short hair, standing in a chaotic orbital shipyard workshop with hanging cables and engine parts, confident stance, realistic grounded sci-fi digital painting, no readable text.](../assets/characters/tamsin_korr.png)
+![Painterly realistic full-body character portrait, 2:3 vertical — Tamsin Korr, a broad middle-aged human woman with practical short hair and scarred hands, grease-stained work clothes, sturdy tool belt, and heavy utility boots, standing confidently with a shipwright's diagnostic tool held at her side, practical value-focused expression, worn industrial fabrics and metal fittings, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no foreground machinery, no text, no logos.](../assets/characters/tamsin_korr.png)
 
 - **Role:** yard broker, shipwright, salvage evaluator, job source.
 - **Voice:** blunt, dry, impatient with theatrics.
@@ -109,9 +107,11 @@ The crew can skip any beat.
 
 ## Second Chance Needs the Same Berth
 
-<GameCard type="ActorCard" slug="commander" /> <GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Nera Holt, an adult human exile captain in a worn civilian flight jacket, practical pressure trousers, and scuffed boots, decisive watchful expression, one hand holding a guarded route slate and the other resting on a belt of shared maintenance tools, a small Exile Brand visible at the wrist, resourceful independent crew leader rather than an Imperial officer, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/nera_holt.png)
 
-Introduce **Nera Holt**, captain of *Second Chance*, as the **Commander**, and **Fenn Aster**, her engineer, as the **Specialist**. Both bear Marks. They want their ship repaired before an assigned arrival slot; they believe completed service earns release because their handlers have already supplied real repairs. They do not know about fatal commitment.
+![Painterly realistic full-body character portrait, 2:3 vertical — Fenn Aster, an adult human exile engineer in patched charcoal work coveralls and magnetic work boots, alert thoughtful expression, holding a usable coolant coupling in one hand and a folded repair receipt covered with indistinct correction marks in the other, compact tool belt, a small Exile Brand visible at the wrist, loyal practical crewmate with a questioning gaze, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/fenn_aster.png)
+
+Introduce **Nera Holt**, captain of *Second Chance*, and **Fenn Aster**, her engineer. Both bear Marks. They want their ship repaired before an assigned arrival slot; they believe completed service earns release because their handlers have already supplied real repairs. They do not know about fatal commitment.
 
 - **Conflict:** only one pressure-tested berth is available for the next four hours. Nera needs its coolant rig; the protagonists need it for hull work or a compartment. Tamsin honors whoever already paid and refuses to confiscate either ship.
 - **Cooperate:** Fenn lends their spare coupling; the crew helps run *Second Chance*'s coolant test, then moves its test rig to an outside service cradle. One hour of shared work frees the berth for the crew's full installation time. Nera accepts the extra hour on her own repair and owes one comparable maintenance favor. No Materials cost, installation time, or room limit is waived.
@@ -124,9 +124,9 @@ Introduce **Nera Holt**, captain of *Second Chance*, as the **Commander**, and *
 
 ### Iona's Fallback Introduction
 
-Only if Iona has never appeared and is alive, introduce her as a relief coordinator checking the waiting crews. Use **Specialist** for her practical service role.
+Only if Iona has never appeared and is alive, introduce her as a relief coordinator checking the waiting crews.
 
-<GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Iona Rell, an adult human frontier relief coordinator standing in a practical charcoal flight coat over worn olive work clothes and sturdy boots, neatly tied dark hair, composed attentive expression, precisely folded supply lists held in one hand and a compact medical supply case in the other, understated utilitarian equipment, no visible military insignia, warm amber docking-bay light against cool blue starlight, sparse industrial background, weathered fabric and grounded anatomy, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/iona_rell.png)
 
 She offers a real **1 Fuel** voucher or the **1 Materials** cost of a hull patch; the patch still uses the ordinary repair action and Outcome Effect. Her visible terms are names, crew count, and a preferred onward route written on a relief form. Acceptance authorizes that report; it grants no berth priority and is not required for Tamsin's deal or public travel. Refusal leaves her offer declined, not secretly accepted.
 

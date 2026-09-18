@@ -77,7 +77,7 @@ Use this as a short social situation, not a mandatory tour of Sable. On a first 
 
 ### Leda Noll
 
-<GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Leda Noll, an adult human frontier market custodian in a well-repaired work coat and practical boots, maintenance satchel across her shoulder, one hand holding a small boundary-lamp fitting and the other an attendance slate, firm hospitable expression with an attentive sideways glance, discreet practical clothing without overt occult symbols, warm amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/leda_noll.png)
 
 - **Role:** market custodian and Still Lanterns keeper; the latter is initially private.
 - **Recognize:** maintenance satchel, frequent checks of boundary lamps, a warm welcome with exact limits.
@@ -276,7 +276,7 @@ This optional job is designed to fit inside the Sable visit.
 
 ## Orris Dane
 
-<GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Orris Dane, an adult human independent recovery contractor in scuffed utility workwear and reinforced boots, compact recovery harness and a belt-mounted tether reel, holding a rugged recorder case and a contract slate, precise hurried expression, competent civilian salvage worker with worn practical equipment, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/orris_dane.png)
 
 - **Role:** independent black-box recovery contractor.
 - **Voice:** precise, hurried, legally cautious.
@@ -392,7 +392,7 @@ Quill’s office is deliberately quiet.
 
 ## Veyra Quill
 
-<GameCard type="ActorCard" slug="merchant" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Veyra Quill, a composed older human information broker in a carefully maintained dark civilian coat, tailored practical trousers, and polished worn boots, measured appraising expression, holding a physical data cartridge between gloved fingers with a slim document case at her side, discreet professional elegance among frontier wear, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no desk or foreground objects obscuring the figure, no text, no logos.](../assets/characters/veyra_quill.png)
 
 - **Role:** information broker.
 - **Voice:** measured, understated, exact.

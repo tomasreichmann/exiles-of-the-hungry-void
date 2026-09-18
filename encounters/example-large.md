@@ -132,7 +132,7 @@ stages: ["Examples"]
 
 ### Mallowtail
 
-![Creature concept art prompt, isolated 1:1 character portrait — a healthy Mallowtail, a cat-sized six-limbed alien companion animal with huge glossy dark eyes, rounded ears, plush cream-and-coral insulating fur, tiny dexterous forepaws, broad soft hind feet, and a long curling prehensile tail with a luminous tip, irresistibly cute but biologically plausible, alert and slightly frightened pose, neutral dark studio background, full body, consistent original far-future creature design, no harness, no text.](../assets/characters/mallowtail.png)
+![Painterly realistic full-body creature portrait, 2:3 vertical — a healthy Mallowtail, a cat-sized six-limbed alien companion animal with huge glossy dark eyes, rounded ears, plush cream-and-coral insulating fur, tiny dexterous forepaws, broad soft hind feet, and a long curling prehensile tail with a luminous tip, cute but biologically plausible, alert and slightly frightened standing pose, complete animal with every limb, both hind feet, and the entire tail visible, clear silhouette suitable for a paper miniature, minimal neutral background, consistent original far-future creature design, no harness, no text, no logos.](../assets/characters/mallowtail.png)
 
 - Curious, social, rapid-brooding companion animal.
 - Healthy specimen is frightened and defensive, not rabid.
@@ -247,7 +247,7 @@ stages: ["Examples"]
 
 ## Stage 4 — Save Lives or Secure Proof
 
-<GameCard type="ActorCard" slug="civilian" />
+![Painterly realistic full-body character portrait, 2:3 vertical — an unnamed human smuggler survivor from a failing civilian corvette, exhausted soot-streaked face, scorched practical flight overalls with reinforced knees and heavy deck boots, one hand holding a compact emergency respirator and the other steadying a small personal bag, frightened but cooperative posture, amber emergency illumination against cool edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no foreground wreckage, no text, no logos.](../assets/characters/smuggler_survivor.png)
 
 > _A weak transmission breaks through the static: three survivors behind a failing safe-room seal. At the same time, the bridge archive confirms an intact cargo manifest. Heat distortion rolls across both routes._
 
@@ -341,8 +341,6 @@ stages: ["Examples"]
 
 ### Final Objectives
 
-<GameCard type="ActorCard" slug="beast" />
-
 - **Healthy Mallowtail:** calm, release, and carry or command it to safety.
 
 <GameCard type="AssetCard" slug="base_valuables" />
@@ -424,8 +422,10 @@ Use [standard Actor Cards](../reference/mighty-decks/actor-cards.csv). Each acto
 
 - **Success:** everyone aboard the player ship with carried objectives.
 
-<GameCard type="EffectCard" slug="burning" /> - **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 **Burning**, or 1 **Injury** to a survivor.
+- **Partial Success:** escape; choose lost optional cargo, damaged equipment, 1 **Burning**, or 1 **Injury** to a survivor.
 - **Fumble:** escape in separated groups or through a hull breach; abandon all uncarried objectives and apply a serious personal or ship cost without negating completed rescues.
+
+<GameCard type="EffectCard" slug="burning" />
 
 ### Where the Crew Can Go Next
 

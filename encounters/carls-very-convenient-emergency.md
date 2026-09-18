@@ -150,7 +150,7 @@ These are the deployment's totals, plus one Stalker. In solo play, declare the o
 
 ### Carl Day
 
-<GameCard type="ActorCard" slug="merchant" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper, deeply lined face, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes and heavy boots, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand holding an old data slate, warm amber light with cool blue edge lighting, worn leather and weathered fabric, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear readable silhouette, minimal neutral background, no counter or foreground objects obscuring the figure, no text, no logos.](../assets/characters/carl_day.png)
 
 - **Voice:** sharp, opportunistic, defensive when embarrassed.
 - **Want:** survive, preserve his station, and avoid explaining the illegal routing hardware until forced.

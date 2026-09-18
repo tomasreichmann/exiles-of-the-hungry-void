@@ -36,10 +36,11 @@
 - Aim for diverse Stunt Suggestions within each encounter and across likely routes through a stage. Before choosing, compare nearby encounters and browse the standard catalog for less-used Stunts whose requirements fit the scene. Favor different approaches and specialist contributions, including opportunities for teamwork, rather than several variations of the same action.
 - Treat repeated defaults such as **Tinkerer**, **Sense Danger**, **Safecracker**, and **Linguist** as a prompt to reconsider the selection. When nearby encounters already offer most of the same list, aim to replace one or two suggestions with equally natural alternatives and describe concrete opportunities to earn them. This is a soft design preference, not a quota, ban, or validation failure: keep a repeat when it is a strong scene-specific fit, and never force an unsuitable Stunt or weaken its catalog requirement just for variety. The suggested list is not exhaustive; other Stunts can still be earned when their requirements are met.
 - Request an Outcome Card only for genuine risk, after stating success, partial-success, and failure stakes. Do not require one for ordinary choices.
-- Build each encounter Actor from one base Actor Card and no more than one modifier Actor Card (`roleSlug` or `specialSlug`). A role or special may never stand alone, and an Actor cannot use both overlays. Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
+- Use a character image for a noncombat actor; do not add an empty Actor Card. For combat actors, compose one base Actor Card with one meaningful modifier (`roleSlug` or `specialSlug`). A role or special may never stand alone, and an Actor cannot use both overlays. Put additional behavior, priorities, and tactics in Storyteller-facing text instead of stacking modifiers.
+- Prefer portrait-format, full-body character images (usually 2:3) with an unobstructed silhouette, visible feet, and a restrained background so the image can also serve as a paper miniature. Reuse each recurring character's image path.
 - Use optional location, map, creature, or Actor images when they materially help run or visualize the encounter.
 - Write each image-generation prompt as the Markdown image's complete alt text. Link to an underscore-named relative path under `../assets/scenes/`, `../assets/locations/`, `../assets/characters/`, or `../assets/maps/` as appropriate.
-- Treat missing image targets as intentional placeholders. Do not create or generate the image assets unless the user explicitly requests them.
+- A broken Markdown image link is an intentional placeholder when its complete alt text supplies the generation prompt. Record each missing target and its source in [the image TODO list](../docs/image-todos.md). Do not create or generate the image assets unless the user explicitly requests them.
 - Use canonical terms from `../docs/glossary.md`; add any new named setting term to the glossary in the same change.
 - Before naming a new NPC, check `../docs/glossary.md`. A new NPC’s first-name initial must be distinct from every existing named NPC so Storytellers can tell characters apart at a glance.
 
@@ -81,7 +82,7 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 - Outcome cards: `<GameCard type="OutcomeCard" slug="<outcome-key>" />`.
 - Situational Effect cards: `<GameCard type="EffectCard" slug="burning" />`, `<GameCard type="EffectCard" slug="freezing" />`, or `<GameCard type="EffectCard" slug="stuck" />`.
 - Stunt cards: `<GameCard type="StuntCard" slug="<stunt-key>" />`.
-- Actor cards: `<GameCard type="ActorCard" slug="<actor-base-slug>" />`, with at most one `roleSlug` or `specialSlug` overlay. Never use a role- or special-only Actor.
+- Combat Actor cards: `<GameCard type="ActorCard" slug="<actor-base-slug>" roleSlug="<role-slug>" />`, or one `specialSlug` instead. Never use a role- or special-only Actor; noncombat actors use images.
 - Counter cards: `<GameCard type="CounterCard" slug="<counter-slug>" title="<actual counter name>" />`; `title` is optional, the slug selects the icon, and the title supplies the counter's displayed name.
 - Supported CounterCard slugs are only: `agreement` | `construction` | `crafting` | `danger` | `defense` | `destruction` | `distance` | `drop` | `energy` | `escape` | `euphoria` | `incognito` | `investigation` | `morale` | `performance` | `persuasion` | `race` | `reputation` | `resources` | `stealth` | `study` | `time` | `tracking` | `wealth`.
 - Assets: `<GameCard type="AssetCard" slug="<base-asset-slug>" modifierSlug="<modifier-slug>" />`; omit `modifierSlug` when no modifier is selected. Never use a modifier-only Asset. Represent a custom item, debt, clue, or equipment name with the closest real generic base and adjacent prose; social obligations can remain prose.
@@ -90,7 +91,7 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 - Encounters: `<EncounterCard slug="<encounter-slug>" />`.
 - Quests: `<QuestCard slug="<quest-slug>" />`.
 - Use exact catalog keys, including existing camel-case Stunt keys.
-- Embed explicit Counters, meaningful Actor introductions, and awarded Assets on display-only lines. Refer to them in adjacent prose by bold card name. Do not add cards inside tables or ordinary prose. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
+- Embed explicit Counters, meaningful combat Actors, and awarded Assets on display-only lines. Introduce noncombat actors with images and adjacent prose. Refer to cards in adjacent prose by bold card name. Do not add cards inside tables or ordinary prose. Generic instructions such as “request an Outcome Card” remain prose when no keyed card is selected.
 - Continue describing Counter totals, quantities, threats, rewards, one-use limits, and other encounter-specific behavior in adjacent prose.
 - Do not render the basic **Injury**, **Distress**, **Boost**, or **Complication** Effect cards. Preserve every trigger, quantity, removal condition, and consequence in prose. Situational **Burning**, **Freezing**, and **Stuck** cards may remain when they clarify the scene.
 - Do not invent custom card slugs for ordinary descriptive objects that have not been established as game components.

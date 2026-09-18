@@ -73,7 +73,7 @@ If evacuation was necessary, frame the same call inside the launched pod: should
 | **Decaying Machinists** | One willing volunteer takes 2 Injury from organic or synthetic graft harvesting, plus 2 Materials debt. Declare the procedure first. | No harvesting; 3 Materials debt for useful technical cooperation. |
 | **Doomsayers** | Transport one sealed coffin to the next named reachable mortuary berth and owe 2 Materials. It occupies the common cabin's two emergency passenger places until unloaded. | Transport the same coffin and owe 1 Materials. |
 
-💡 Show one fitting Actor card for the selected responder (for example, `merchant`, `specialist`, or `zealot`), never cards for every mutually exclusive option.
+💡 Present only the selected responder and their terms. Use their portrait for the negotiation; no combat Actor card is needed for this service scene.
 
 🎭 **What cost do you accept, and what do you try to change before the rescuer controls your survival?**
 
@@ -89,9 +89,9 @@ If evacuation was necessary, frame the same call inside the launched pod: should
 
 In Stage 3 only, Halden can offer the same tow/patch if alive and within range. Introduce or return him according to the actor ledger; he is an option, never an automatic sponsor.
 
-<GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Halden Pike, an adult human frontier recovery specialist standing in weathered slate-gray pressure workwear and heavy magnetic boots, carefully maintained rescue harness with orange webbing and metal carabiners, short practical hair, tired watchful face, one gloved hand checking an air-line coupling and the other resting beside a compact rescue winch, a holstered sidearm secondary to his rescue equipment, cool docking-bay light with restrained amber accents, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/halden_pike.png)
 
-Use **Specialist** for Halden. He asks **3 Materials debt**, passenger identities, and permission to escort the hull to a named local recovery berth. He explicitly wants a later arrival check-in; this does not authorize an unseen forced onward journey. Boarding restraints and orders prioritizing marked survivors over cargo are discoverable before boarding. He fulfills the immediate rescue. His conventional report can expose what he observed or was told; a working Bearer Filter blocks subsequent bearer telemetry, not those observations. If confronted or refused, the independent recovery alternative remains. If defeated earlier, leave him absent; no replacement inherits his private knowledge.
+He asks **3 Materials debt**, passenger identities, and permission to escort the hull to a named local recovery berth. He explicitly wants a later arrival check-in; this does not authorize an unseen forced onward journey. Boarding restraints and orders prioritizing marked survivors over cargo are discoverable before boarding. He fulfills the immediate rescue. His conventional report can expose what he observed or was told; a working Bearer Filter blocks subsequent bearer telemetry, not those observations. If confronted or refused, the independent recovery alternative remains. If defeated earlier, leave him absent; no replacement inherits his private knowledge.
 
 ### One Attempt at Leverage
 

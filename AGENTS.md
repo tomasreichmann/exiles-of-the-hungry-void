@@ -17,6 +17,8 @@ Do not import this material into the Mighty Decks CLI or mutate `D:\projects\mig
 - Existing `reference/scripts/*.mdx` files are reference material; do not rewrite or convert them unless asked.
 - Do not create CLI import JSON, campaign/module payloads, generated Mighty Decks records, or new generated assets as part of normal script development unless the user explicitly requests it.
 - When writing adventure content, keep it human-storyteller-usable: clear scene framing, concise read-aloud text, explicit choices, visible pressure, and easy state tracking.
+- Represent noncombat actors with a character image rather than an empty Actor Card. Prefer portrait-format, full-body pictures with the whole silhouette and feet visible so they can also be reused as paper miniatures. Combat Actor Cards should supply a meaningful role or special modifier.
+- An image may be a broken Markdown image link until its asset exists: write the complete generation prompt as its alt text and record the missing target in [docs/image-todos.md](docs/image-todos.md). Reuse the same target for recurring characters; do not generate assets unless requested.
 - Maintain [docs/glossary.md](docs/glossary.md) as the canonical glossary for setting, faction, location, character, technology, and rules terms.
 - Use glossary terms consistently in spelling, casing, and meaning. When introducing a new named term for the first time, add it to the glossary in the same change.
 

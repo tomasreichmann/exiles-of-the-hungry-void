@@ -176,7 +176,7 @@ Copying these readable lines during the same inspection adds no extra salvage ob
 
 ## Maintenance Bay — Useful Machinery
 
-<GameCard type="ActorCard" slug="construct" />
+![Painterly realistic full-body machine portrait, 2:3 vertical — an industrial reclamation machine from an old relay-service tender, heavy articulated hydraulic frame on magnetic feet, one powerful manipulator arm and a compact sensor head, battered yellow-gray safety panels, exposed hoses and a large removable power-cell housing, utilitarian civilian maintenance design, arm held ready to collect loose tools, complete machine from sensor head to feet with every limb visible, clear silhouette suitable for a paper miniature, restrained amber and cool blue lighting, minimal neutral background, no loose cargo obscuring the machine, no readable text, no logos.](../assets/characters/reclamation_machine.png)
 
 - One articulated maintenance machine remains powered.
 - Industrial hydraulic system, magnetic feet, heavy manipulator arm.

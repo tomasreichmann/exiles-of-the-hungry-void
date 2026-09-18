@@ -213,13 +213,13 @@ Advance it by 1 after each substantial downtime activity or social beat, represe
 
 ## Recurring Faces
 
-<GameCard type="ActorCard" slug="commander" /> <GameCard type="ActorCard" slug="specialist" />
-
-Use whichever established NPCs fit campaign continuity. Two is usually enough.
+Use whichever established NPCs fit campaign continuity. Two is usually enough; show the portraits of the faces actually present.
 
 Check the actor ledger first: introduced is not the same as alive, healed, friendly, or currently reachable. A dead, captive, estranged, or distant contact does not appear merely to fill the scene. If nobody fits, an unnamed laundry regular asks to borrow a clamp and offers to help mount the crew's chosen furnishing in return; accepting, declining, or talking is sufficient. No prior friendship or hidden allegiance is implied.
 
 ### Grey Wake Captain — If Previously Met
+
+![Painterly realistic full-body character portrait, 2:3 vertical — the unnamed captain of the independent tug Grey Wake, an experienced human spacer in plain dark utility overalls and oil-scuffed magnetic boots, worn towing gloves tucked into a belt, relaxed dry expression, standing with a folded bundle of identical work overalls under one arm, practical civilian captain without military insignia, warm amber light and restrained cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/grey_wake_captain.png)
 
 If Grey Wake has appeared before, its tug crew is here because towing ships apparently creates astonishing quantities of filthy workwear.
 
@@ -241,6 +241,10 @@ Possible conversation:
 - whether the crew plans to keep going deeper indefinitely.
 
 ### Joren Vale and Bren — If Previously Met
+
+![Painterly realistic full-body character portrait, 2:3 vertical — Joren Vale, an adult human captain of a battered independent ship, wary embarrassed expression softened by dry humor, patched civilian flight jacket over faded work clothes, heavy worn boots, carrying a large closed laundry sack at his side without hiding his legs, practical survivor's posture, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/joren_vale.png)
+
+![Painterly realistic full-body character portrait, 2:3 vertical — Bren, an adult human ship engineer recovering from a leg injury, practical patched engineering coveralls and worn work boots, modest support wrap at one thigh, steady self-supported stance and tired wry expression, small hand tool held loosely at his side, approachable capable civilian crewmate, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/bren.png)
 
 Use this beat only if Joren and Bren were introduced, survived, and can plausibly meet here. They and _Far Horizon_ remain separate from Nera, Fenn, and _Second Chance_; do not add Marks or Imperial orders to their history.
 

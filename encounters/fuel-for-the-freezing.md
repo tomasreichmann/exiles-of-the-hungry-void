@@ -60,7 +60,7 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 💡 Select one rescuer. Multiply every listed cost by the number of **Fuel** requested.
 
-💡 Show one fitting Actor card for the selected responder (for example, `merchant`, `specialist`, or `zealot`), never cards for every mutually exclusive option.
+💡 Present only the selected responder and their terms. Use their portrait for the negotiation; no combat Actor card is needed for this service scene.
 
 <GameCard type="AssetCard" slug="base_valuables" />
 
@@ -82,9 +82,9 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ### A Later Offer From Halden
 
-Only in Stage 3, if Halden is alive and his recovery route can actually reach the crew, he may be the selected supplier. Use **Specialist** for his rescue expertise.
+Only in Stage 3, if Halden is alive and his recovery route can actually reach the crew, he may be the selected supplier.
 
-<GameCard type="ActorCard" slug="specialist" />
+![Painterly realistic full-body character portrait, 2:3 vertical — Halden Pike, an adult human frontier recovery specialist standing in weathered slate-gray pressure workwear and heavy magnetic boots, carefully maintained rescue harness with orange webbing and metal carabiners, short practical hair, tired watchful face, one gloved hand checking an air-line coupling and the other resting beside a compact rescue winch, a holstered sidearm secondary to his rescue equipment, cool docking-bay light with restrained amber accents, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/halden_pike.png)
 
 His price for **1 Fuel** is **2 Materials debt** plus a declared onward check-in at the named local recovery berth. He offers only local assistance; no free Spin passage or mandatory early sponsorship. Before agreeing, a manifest exposes his priority for living marked passengers over valuable cargo; medical restraints among his equipment provide a second investigable sign. He honors the Fuel delivery. He can report only what he observed or the crew disclosed. A working Bearer Filter blocks subsequent bearer handshakes; it does not erase that conventional report or let him recover missing telemetry. Refusal leaves the ordinary alternative below available. If previously defeated, absent, or dead, do not replace him with an identical omniscient agent.
 

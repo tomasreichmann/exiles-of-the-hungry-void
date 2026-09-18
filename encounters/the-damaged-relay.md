@@ -152,11 +152,9 @@ Possible approaches:
 
 ## The Clanking — Maintenance Drone
 
-<GameCard type="ActorCard" slug="construct" />
-
 Behind a jammed service hatch lies the source of the noise.
 
-![Realistic digital painting, 1:1 — compact battered utility maintenance drone inside a dim industrial service bay, boxy torso on articulated magnetic legs, one manipulator arm, hydraulic lines exposed, scratched paint, practical civilian-industrial design, clearly damaged but repairable, solid neutral presentation, no readable text.](../assets/assets/utility_drone.png)
+![Painterly realistic full-body machine portrait, 2:3 vertical — a compact battered utility maintenance drone with a boxy torso on articulated magnetic legs, one manipulator arm, exposed hydraulic lines, scratched civilian-industrial paint and missing protective panels, clearly damaged but repairable, complete machine from sensor housing to magnetic feet with every limb visible, stable readable pose suitable for a paper miniature, restrained amber and cool blue lighting, minimal neutral background, grounded original far-future design, no foreground machinery, no readable text, no logos.](../assets/assets/utility_drone.png)
 
 The drone is:
 
