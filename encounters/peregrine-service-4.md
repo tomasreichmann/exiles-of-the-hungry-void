@@ -12,11 +12,12 @@ stages: ["2 — Khepri-Null"]
 
 # Peregrine Service 4
 
-💡 Board a silent navigation-service cutter, recover the missing Spin Phase Synchronizer, and survive the impossible machine in its aft section before something outside learns your movement.
+**💡 Board a silent navigation-service cutter, recover the missing Spin Phase Synchronizer, and survive the impossible machine in its aft section before something outside learns your movement.**
 
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 2 — Khepri-Null. Spin Drive salvage job in Stage 2; return to Patchwork to claim the upgrade.
+- **Travel and reward:** the Far job route costs 1 Fuel, charged on departure from Patchwork; return costs no additional Fuel. Normal propulsion suffices. Delivery restores the present utility hull's Spin Drive and earns the first 2-Materials room allowance; it does not purchase a replacement ship.
 
 - **Job source:** Tamsin Korr at Patchwork Yard.
 - **Missing cutter:** _Peregrine Service 4_, an old navigation-service vessel sent out with a salvage crew that never returned.
@@ -25,6 +26,7 @@ stages: ["2 — Khepri-Null"]
 - **Missing crew:** no survivors remain aboard. Their final logs indicate they noticed an object or contact “matching our movement” despite nothing visible outside.
 - **Recurring threat:** the same broad temporal/spatial phenomenon previously hinted by impossible sensor echoes.
 - **Aft anomaly:** the cutter contains a black-ceramic temporal field device that does not belong to the original ship.
+- **Hidden connection:** its eleven-second overlap samples the displaced refuge at the Threshold. **Mirror Contact** measures the local machinery aligning incompatible positions, not the Void Horror approaching. One brief glimpse below can reveal that something else hunts beyond the overlap; no automatic attack or cold follows it.
 - **Pressure:** the longer the crew remains, the more strongly **Mirror Contact** tracks their motion and the more unstable the aft field becomes.
 - **Open solutions:** the crew can grab the synchronizer and leave, investigate the missing crew, salvage fuel, study the anomaly, destroy or isolate the strange device, or use the cutter’s systems against it.
 - **Do not force the anomaly:** the primary objective can be completed without understanding or destroying the device.
@@ -142,6 +144,7 @@ The synchronizer is mounted inside a vibration-isolated service rack.
 - Intact.
 - Valuable.
 - Heavy but portable.
+- The service cradle secures it in the common cabin for the return journey; a cargo room is helpful but never required. If carrying evacuees, state the crowded seating and arrange another ride for the unit or passengers before launching.
 - Held by mechanical clamps and two active coolant lines.
 - Designed for safe removal with proper service equipment.
 
@@ -165,7 +168,7 @@ Possible removal methods:
 Useful stakes:
 
 - **Success:** recover the Synchronizer intact.
-- **Partial Success:** recover it intact, but choose extra time, damaged service hardware, a leaking coolant line, or +1 **Mirror Contact**.
+- **Partial Success:** recover it intact, but choose extra time, damaged service hardware, a leaking coolant line, or +1 **Mirror Contact**. A failed extraction leaves a clearly described retry or retreat route.
 - **Fumble:** the current removal method fails cleanly or partially succeeds with a serious consequence: stuck clamps, a damaged tool, coolant leak, or temporary loss of safe access.
 
 💡 Recovering the primary objective should not require dealing with the aft anomaly.
@@ -191,6 +194,7 @@ An exile witnessing an especially impossible manifestation may risk **1 Distress
 The emergency reserve survived because the cutter’s main drive never used it.
 
 - Worth **2 Fuel** if transferred intact.
+- Add it only up to the ship's actual tank capacity, initially 6. Show the crew the usable reserve before they commit to another optional objective.
 - Tank is mounted in a damaged cradle.
 - One transfer line is already stressed.
 - Removing it takes time and creates noise through the cutter’s structure.
@@ -250,7 +254,15 @@ It appears to be:
 
 The external “contact” may therefore be another state of the same local space rather than a conventional ship.
 
-Do not fully resolve this here.
+The crew can establish that the machine is aligning places, not identify the refuge or its occupant from this scene alone. This eleven-second signature is separate from Khepri-Null's eleven-minute outage.
+
+### One Glimpse Beyond the Field
+
+When the crew inspects the apparatus or the central spine first overlaps, show this once, with a retreat still open:
+
+> _Your work light catches a second corridor where the bulkhead should be. Then its beam vanishes into a moving patch of blackness. The stars visible beyond bend around it. Eleven seconds later, the steel is solid again._
+
+🔎 A recorded comparison separates the repeating machine cycle from the moving light-swallowing shape. **Storyteller truth:** the opening briefly exposed a hunting opportunity to the Void Horror; the machinery and the hunter are different threats. The glimpse does not add Freezing or start Horror Approach. Shutting the apparatus ends this local exposure; ordinary eleven-second echoes elsewhere do not all mean another attack.
 
 ## Approaches to the Device
 
@@ -366,7 +378,9 @@ At **Escape 4/4**, the crew reaches their ship or another safe extraction point.
 
 On failures during the escape:
 
-<GameCard type="EffectCard" slug="stuck" /> - 1 **Injury** from collapsing structure,
+<GameCard type="EffectCard" slug="stuck" />
+
+- 1 **Injury** from collapsing structure,
 - 1 **Stuck** beneath warped debris,
 - damaged carried Asset,
 - lost optional salvage,
@@ -381,6 +395,8 @@ A Catastrophe should be severe:
 - the anomaly leaves behind a persistent sensor trace.
 
 Do not automatically destroy the primary Synchronizer if it was already successfully recovered unless the crew knowingly gambles it.
+
+**Before risking the home ship:** name the threatened system, held cargo, and safe separation route. Ordinary damage can take Shuttle Integrity to 0, disabling engines and all installed rooms; it does not destroy the hull. A whole-hull overlap or loss of the towable section must be separately announced before the crew chooses to stay. A recovered hull retains installed rooms and secured possessions, offline pending repair; a vanished section loses only the equipment and cargo actually left in it. Evacuation carries the pod's seated crew and handheld belongings, not rooms or all stored Assets. Use Lost Shuttle Rescue if they cannot secure safety themselves.
 
 ## Optional Scientific Reward
 
@@ -445,7 +461,9 @@ This encounter should hurt more than an ordinary salvage job if the crew pushes 
 - **Device destroyed:** the local overlap ends and the external contact disappears or becomes ordinary noise.
 - **Device left active:** the phenomenon may continue to track the cutter or local space after departure.
 - **Transmission / sensor trace survives:** a future anomaly encounter may begin with the crew being recognized more quickly.
-- **Primary job completed:** Tamsin can honor the previously negotiated Spin Drive installation or equivalent major reward.
+- **Primary job completed:** Tamsin fits/tests the Spin Drive in the existing hull, then reclaims the chosen room using the earned 2-Materials allowance. A science or weapons room requires 1 additional Materials and six hours; other initial rooms take four hours. Existing specializations remain, with at most four rooms and 2 PU operating initially.
+- **Synchronizer lost or irretrievably damaged:** record where and why; optional data and personal Assets already secured are not erased. Return to Tamsin for another attempt or her post-failure procurement contract: 4 Materials debt and two four-hour yard shifts before the replacement arrives. The drive and first-room allowance are earned once when that contract completes. No local rescue supplies the missing drive in advance.
+- **Ship disabled, recovered, or lost:** record Integrity, surviving compartments, secured cargo, handheld belongings saved, and the explicitly lost section. Tow and paid patch restore only 1 Integrity/1 Fuel; surviving rooms need 1 Materials and one safe hour to recommission.
 
 ### Low-Tension Fallout
 
@@ -466,7 +484,7 @@ A companion can ask one concrete question:
 
 - [Patchwork Yard](./patchwork-yard.md) — Return trip included in the job route, 0 additional Fuel. Deliver the Synchronizer, settle payment, and install/calibrate the Spin Drive. If it was lost, agree a costly recovery, rebuild, or replacement-component job; no instant off-the-shelf substitute. This journey still uses normal propulsion within the starting system.
 - [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Optional local stop after returning to the region, if still unresolved; rescue and reserves compete with failing emergency power.
-- [Eleven Minutes](./eleven-minutes-khepri-null.md) — After installation, test the crew’s independent Spin capability at Khepri-Null. The temporal dataset helps interpretation but is not required.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Close from Patchwork, 0 Fuel. After installation, face the relay crisis and test independent departure capability. The temporal dataset helps interpretation but is not required.
 
 💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
 

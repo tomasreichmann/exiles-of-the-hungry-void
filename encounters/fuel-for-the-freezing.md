@@ -4,15 +4,15 @@ prompt: "Stranded without Fuel, the crew must buy survival from rescuers who kno
 size: S
 duration: "3–5 minutes"
 objective: "Secure 1–3 Fuel and resume travel."
-pressure: "The shuttle is motionless, the Void Marks are freezing, and every rescuer demands a ruinous price."
-structure: "Apply Freezing, select one rescuer, choose how much Fuel to buy, then pay or risk one leverage attempt."
+pressure: "The ship has no travel reserve, existing cold still needs treatment, and the first supplier charges for the crew's lack of options."
+structure: "State the known route and rescue terms, select one supplier, then buy Fuel, bargain, or choose a costly alternative."
 imageUri: "../assets/scenes/fuel_for_the_freezing.png"
 stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
 # Fuel for the Freezing
 
-💡 Stranded without Fuel, the crew must buy survival from rescuers who know they have no leverage.
+**💡 Stranded without Fuel, the crew must buy survival from rescuers who know they have no leverage.**
 
 ## 💡 Storyteller Overview
 
@@ -20,13 +20,13 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 <GameCard type="CounterCard" slug="energy" title="Fuel" />
 
-- Trigger this encounter when **Fuel** reaches `0/6`.
-- Each marked character gains 1 **Freezing** for waiting for rescue. Apply this once for the encounter; do not remove existing Effects.
+- Trigger this encounter when **Fuel** reaches 0, normally `0/6`; use an earned larger tank's actual capacity later. If Integrity is also 0, resolve Lost Shuttle Rescue first; its paid patch already includes 1 Fuel, so do not charge twice.
+- Necessary rescue and repair count as progress. Apply no automatic Freezing merely for running out of Fuel or negotiating rescue. Existing cold remains; warn before a deliberately abandoned objective or avoidable delay of roughly four hours, then apply 1 Freezing only for a further chosen delay.
 - If bargaining completes a round, a character with 2 or more **Freezing** gains 1 **Distress** at the end of that round as normal.
-- Choose the rescuer that best fits the current system and hurts the crew's available resources. The ship arrives before another delay-triggered **Freezing** applies.
+- Choose a supplier plausibly within the current system. State its identity, approach, and known reachable destination before payment; no silent towing or relocation.
 - The rescuer has 1–3 **Fuel** available, never exceeding the shuttle's remaining capacity. One **Fuel** is enough to reach one known destination.
 - Every price is **per Fuel**. The crew declares how much it wants before negotiating, then multiplies the chosen price by that amount.
-- Rescue is never free. If the crew cannot pay a preferred cost, convert the shortfall into a specific debt or dangerous favor so play continues.
+- Rescue is never free. Offer a specific debt for a shortfall and let the crew accept or reject it. A rescue contract does not silently surrender the ship or its installed rooms.
 
 ## Stunt Suggestions
 
@@ -47,19 +47,14 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ![Cinematic digital painting, 3:2 wide interior close-up — an empty shuttle fuel tank exposed behind a frost-rimed service panel, cracked pressure glass showing a needle pinned at zero, drained fuel lines crusted with ice, weak amber emergency lamps reflecting on worn metal, condensation freezing across warning labels rendered unreadable, gloved hands hovering near useless valves, distant cold starlight through a small viewport, desperate survival atmosphere, original grimdark far-future setting, no text, no logos.](../assets/scenes/fuel_for_the_freezing.png)
 
-> _The engines cough once and fall silent. Frost crawls from every Exile Brand as the shuttle begins its endless drift. Much later, a drive flare appears against the dark. Its captain answers your hail, listens to your situation, and names a price meant for people who cannot leave._
+> _The engines cough once and fall silent. The remaining gauge reads zero. A drive flare appears against the dark. Its captain answers your hail, listens to your situation, and names a price meant for people who cannot leave._
 
 <GameCard type="CounterCard" slug="energy" title="Fuel" />
 
-- **Fuel** is at `0/6`.
-- You waited along time before someone showed up. The cold is creeping up your arm. Every marked character +1 **Freezing**.
-- But there it is, an approaching ship is hailing you.
-- It is clear they know you are stranded, you will not get a good deal here.
-  - 💡 Pick one option:
-    - The **Hemomancers** ask for 2 units of blood (each unit drawn causes Distress) for 1 unit of fuel.
-    - The **Refugees** ask for 2 units of Materials for 1 unit of fuel.
-    - The **Smugglers** ask for 2 assets for 1 unit of fuel.
-    - The **Pirates** ask for 2 pieces of your hull (reducing the stability maximum) for 1 unit of fuel.
+- **Fuel** is at 0; hull condition, Materials, rooms, and personal Assets remain as recorded.
+- The approaching supplier can transfer enough for one known Far leg. Name that destination, its services, and the 1 Fuel travel cost now.
+- The price is per Fuel. You can request only one unit and keep the rest of your possessions.
+- Existing Freezing can be treated in suitable shelter: ten minutes and a practical medical or engineering method remove 1, without a Materials cost. Distress recovery is separate.
 
 ## The Price of Motion
 
@@ -72,18 +67,26 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 | Rescuer           | Full price per **Fuel**                                                                                                        | Reduced price per **Fuel**                               |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------- |
 | **Hemomancers**   | 2 Blood units, or 2 **Distress** divided among organic characters as blood is taken directly.                                  | 1 Blood unit, or 1 **Distress** to an organic character. |
-| **Refugee Fleet** | 2 **Materials**. Any shortfall becomes a binding **Materials** debt claimed from the crew's next gains.                        | 1 **Materials**, with any shortfall recorded as debt.    |
+| **Refugee Fleet** | 2 **Materials**, with any agreed shortfall recorded as debt under the terms below. | 1 **Materials**, with any agreed shortfall recorded as debt. |
 | **Smugglers**     | Two useful, non-plot-critical items or Asset Cards. They will not take anything required to continue the adventure.            | One useful, non-plot-critical item or Asset Card.        |
-| **Pirates**       | Two **hull claims**. Each claim reduces maximum **Shuttle Integrity** by 1 or takes one useful Asset, including **Valuables**. | One hull claim.                                          |
+| **Pirates**       | Two useful removable Assets, including **Valuables**, or a debt of 2 Materials. Name the property before agreeing. | One removable Asset or 1 Materials debt. |
 
 🎭 **How much Fuel do you ask for, and what are you willing to sacrifice for it?**
 
 ### Paying the Price
 
-- **Hemomancers:** Blood-taking **Distress** may be divided among willing organic characters. If Blood and safe donors cannot cover the cost, the remainder becomes a blood debt or dangerous favor; do not deny the **Fuel**.
-- **Refugee Fleet:** **Materials** debt must be paid from newly gained **Materials** before the crew may spend those **Materials** elsewhere.
-- **Smugglers:** If the crew runs out of eligible items, record one equipment debt for each missing item. The scavengers claim suitable future finds.
-- **Pirates:** Reducing maximum **Shuttle Integrity** also reduces current **Shuttle Integrity** to the new maximum if necessary. Maximum **Shuttle Integrity** cannot fall below 2; remaining hull claims must be paid with useful Assets or a dangerous favor.
+- **Hemomancers:** divide blood-taking Distress among willing organic characters. If donors or Blood are unavailable, including an all-synthetic crew, offer one four-hour cargo-handling shift per unpaid Blood unit at the next named local berth. State that labor term before transfer; no involuntary extraction.
+- **Refugee Fleet:** record the Materials debt and its claimant. Payment comes from the next discretionary salvage sale; reserve the parts needed for emergency hull repair and one onward Fuel purchase so debt cannot strand the crew again.
+- **Smugglers:** with consent, record one equipment debt per missing item, payable from later nonessential finds. List exclusions: continuity records, the required Synchronizer, life support, and the only working drive are not collateral.
+- **Pirates:** these are property claims, not an automatic reduction in maximum Integrity. Installed rooms, their contents, or named components are surrendered only if the crew explicitly offers them after hearing the lost function and alternative debt price. A surrendered room's fittings must later be replaced at the canonical room cost; debt alone removes nothing.
+
+### A Later Offer From Halden
+
+Only in Stage 3, if Halden is alive and his recovery route can actually reach the crew, he may be the selected supplier. Use **Specialist** for his rescue expertise.
+
+<GameCard type="ActorCard" slug="specialist" />
+
+His price for **1 Fuel** is **2 Materials debt** plus a declared onward check-in at the named local recovery berth. He offers only local assistance; no free Spin passage or mandatory early sponsorship. Before agreeing, a manifest exposes his priority for living marked passengers over valuable cargo; medical restraints among his equipment provide a second investigable sign. He honors the Fuel delivery. He can report only what he observed or the crew disclosed. A working Bearer Filter blocks subsequent bearer handshakes; it does not erase that conventional report or let him recover missing telemetry. Refusal leaves the ordinary alternative below available. If previously defeated, absent, or dead, do not replace him with an identical omniscient agent.
 
 ### One Attempt at Leverage
 
@@ -95,18 +98,24 @@ Paying the full price needs no Outcome Card. If the crew haggles, deceives, thre
 
 - **Fumble:** pay the full price, and the negotiator gains 1 **Distress**.
 
-💡 Support unexpected solutions, but never erase the survival cost. Replace payment with equivalent **Injury**, shuttle damage, debt, or hostile faction leverage when that better fits the crew's approach.
+💡 Support unexpected solutions and state their equivalent cost before commitment. A failed leverage attempt leaves the full offer available; it does not force payment or authorize a hidden seizure.
+
+### Refusing the First Offer
+
+The supplier does not move the ship or impose a contract. Offer a public distress alternative: an independent local tug can deliver **1 Fuel for 3 Materials debt**, payable from a later discretionary salvage sale, or take the crew and towable hull to the named reachable berth for **two four-hour loading shifts**. The tug confirms the endpoint and accepted price before approach; a berth trip does not supply free departure Fuel. If no tug can reach this exact position, a local service cache or abandoned reserve provides the same 1 Fuel after a risky manual transfer; announce success (1 Fuel), partial (1 Fuel and a damaged tool), and failure (blocked coupling, retry from another access point) before an Outcome Card. Subsequent attempts take time, not an invented fatal price.
+
+The crew can still decline and propose another rescue or recovery. Play that choice with announced air, cold, and hazard warnings. Do not turn refusal itself into an automatic campaign ending or accept debt on their behalf.
 
 ## ⚖️ Resolution
 
-- **Deal made:** add the purchased 1–3 **Fuel**, up to `6/6`; remove the paid resources and record all debts, reduced **Shuttle Integrity** maximums, **Complications**, or faction consequences.
-- **Every bargain refused:** the rescuer tows the shuttle to the nearest dangerous known destination, leaves it with 1 **Fuel**, and records the reduced-rate price for that **Fuel** as debt.
+- **Deal made:** add the purchased 1–3 Fuel, up to actual tank capacity, initially 6. Remove only paid resources or explicitly surrendered Assets; record debt, claimant, due condition, and any Complication. Integrity, installed rooms, and unsurrendered belongings are unchanged.
+- **Alternative chosen:** apply its stated price and actual destination. A delivered Fuel unit leaves the crew where found; towing changes position only as agreed. Record whether they still need departure Fuel.
 - **Changed state:** the crew can move again, but survival has consumed something precious or placed its future in another faction's hands.
 - Existing **Freezing** and **Distress** remain until removed normally. Resuming travel prevents further delay-triggered **Freezing**.
 
 ### Where the Crew Can Go Next
 
-- **Resume the current stage**, recording the price and restored Fuel. Rescue does not skip a regional gate or teleport the crew to the next system.
+- **Resume the current stage**, recording the price and restored Fuel. Rescue does not complete an unresolved relay crisis, supply an unearned drive, or move the crew to another system.
 - **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) for trade, [The Last Passenger](./the-last-passenger.md) or [Wayfarer Nine](./wayfarer-nine.md) for risky Fuel salvage, then [On Vector](./on-vector.md) for the route forward.
 - **Stage 2:** [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) for emergency reserves or [Patchwork Yard](./patchwork-yard.md) for Fuel and repairs; resume [Peregrine Service 4](./peregrine-service-4.md) if its job is active, or [Eleven Minutes](./eleven-minutes-khepri-null.md) once Spin-ready.
 - **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) for risky Fuel salvage or [Sable Junction](./sable-junction.md) for trade and paid work.

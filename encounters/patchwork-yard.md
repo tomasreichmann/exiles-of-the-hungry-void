@@ -12,7 +12,7 @@ stages: ["2 — Khepri-Null"]
 
 # Patchwork Yard
 
-💡 Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming.
+**💡 Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming.**
 
 ## 💡 Storyteller Overview
 
@@ -22,12 +22,14 @@ stages: ["2 — Khepri-Null"]
 - **Purpose:** Patchwork Yard is a recurring low-tension hub for repairs, upgrades, trade, gossip, crew scenes, and job offers.
 - **Tone:** improvised but competent. Nothing matches, everything works because someone personally made it work.
 - **Recurring NPC:** **Tamsin Korr**, yard broker and practical shipwright, should remain the main face of Patchwork unless the fiction demands otherwise.
-- **Core choice:** the crew should rarely be able to afford everything at once. Present **2–4 meaningful opportunities** that compete for Materials, salvage, favors, or time.
+- **Core choice:** offer two or three relevant room choices per visit, competing for Materials, berth time, four compartments, and 2 Power Units (PU). Keep the other choices available on later visits.
 - **No shopping spreadsheet:** exact prices matter only when they create a real choice. Wave away trivial food, drink, small tools, and routine berth fees.
-- **Ship progression:** this is the natural place to offer branching upgrades—combat, trade, exploration/science, protection, rescue, stealth, or mobility.
+- **Ship progression:** restore the crew's present utility hull. Its cockpit, engine space, and cramped common cabin already work; four sealed compartments can become a home one room at a time. Keep Fuel, Shuttle Integrity, and Materials capped at 6 during the initial phase.
 - **Crew progression:** equipment, personal spaces, roles, and customized gear can grow here too.
 - **Recurring jobs:** Patchwork should occasionally connect back to established NPCs, old salvage, or campaign threats rather than producing only unrelated errands.
 - **Downtime:** after a dangerous scene, explicitly offer the crew a chance to slow down, recover, repair, customize, eat, argue, celebrate, or talk.
+- **Pressure:** necessary repairs, the recovery job, and a legitimate arrival hold count as progress. Do not add Mark cold for installation time. Warn before avoidable delays of roughly four hours; a further chosen delay causes the established 1 Freezing.
+- **Conditional cast:** introduce Nera and Fenn through the berth problem below, even if every previous optional scene was skipped. Introduce Iona here only if her earlier service offer never occurred; do not restore her after death or treat refusal as friendship.
 - **Exit condition:** once the crew has made one or two meaningful choices and has a clear next destination, end the hub scene. Do not exhaustively roleplay every purchase.
 
 ## Stunt Suggestions
@@ -67,6 +69,7 @@ stages: ["2 — Khepri-Null"]
 - Salvage buyers operate openly.
 - Several ships are being stripped for parts.
 - The yard has no single polished storefront; everything is negotiated face to face.
+- A marked captain is arguing for the same working berth Tamsin has offered you; her engineer holds a usable coolant coupling and a receipt covered in corrections.
 
 🎭 **What matters most right now: repairs, fuel, weapons, upgrades, selling salvage, information, or simply getting off the ship for a while?**
 
@@ -104,9 +107,38 @@ A Patchwork visit usually works best in four beats:
 
 The crew can skip any beat.
 
+## Second Chance Needs the Same Berth
+
+<GameCard type="ActorCard" slug="commander" /> <GameCard type="ActorCard" slug="specialist" />
+
+Introduce **Nera Holt**, captain of *Second Chance*, as the **Commander**, and **Fenn Aster**, her engineer, as the **Specialist**. Both bear Marks. They want their ship repaired before an assigned arrival slot; they believe completed service earns release because their handlers have already supplied real repairs. They do not know about fatal commitment.
+
+- **Conflict:** only one pressure-tested berth is available for the next four hours. Nera needs its coolant rig; the protagonists need it for hull work or a compartment. Tamsin honors whoever already paid and refuses to confiscate either ship.
+- **Cooperate:** Fenn lends their spare coupling; the crew helps run *Second Chance*'s coolant test, then moves its test rig to an outside service cradle. One hour of shared work frees the berth for the crew's full installation time. Nera accepts the extra hour on her own repair and owes one comparable maintenance favor. No Materials cost, installation time, or room limit is waived.
+- **Take turns:** either crew can wait four hours, use the public bench, and keep its supplies. Necessary repairs and the rival crew's signed hold do not trigger cold. Record who yielded; nobody must buy friendship.
+- **Force priority:** a plausible purchase or threat can claim the berth, but the extra cost must be named before an Outcome Card. Success gains the berth; partial success gains it with a promised four-hour shift owed to Tamsin; failure leaves the existing reservation intact. Taking Nera's paid berth by force creates a remembered grievance.
+
+🔎 Fenn will show the corrected receipt if asked: one form promises “recovery after service,” another lists “arrival viable / exposed / mature” without any return treatment. This is an inconsistency to investigate, not proof of death. Nera asks for evidence before abandoning a promise that has kept them alive.
+
+**Record:** introduced, alive/absent, berth decision, coupling returned or owed, favor or grievance, and their next intended stop. They may meet the crew at Sable or Ashfall if their route still overlaps; they can also fall behind or leave. If already introduced, use their actual debts and condition. If lost or absent, ordinary yard customers create the berth conflict without impersonating them. Joren and Bren remain separate contacts aboard *Far Horizon*.
+
+### Iona's Fallback Introduction
+
+Only if Iona has never appeared and is alive, introduce her as a relief coordinator checking the waiting crews. Use **Specialist** for her practical service role.
+
+<GameCard type="ActorCard" slug="specialist" />
+
+She offers a real **1 Fuel** voucher or the **1 Materials** cost of a hull patch; the patch still uses the ordinary repair action and Outcome Effect. Her visible terms are names, crew count, and a preferred onward route written on a relief form. Acceptance authorizes that report; it grants no berth priority and is not required for Tamsin's deal or public travel. Refusal leaves her offer declined, not secretly accepted.
+
+🔎 Two investigable signs: she fills in the crew's compelled bearing before they mention it; her forms use Fenn's same viability categories. If challenged, she claims access to shared relief traffic. Comparing records or confronting her can expose that explanation now. She can be refused, exposed, or removed; yard services continue independently. If she was introduced earlier, omit this scene rather than repeating the grant or forcing a return. Record introduced, terms, refused/exposed/missing/dead, and the requested relay check-in separately from any friendship.
+
 ## 1. What Broke? — Repairs
 
-Routine maintenance should be simple.
+Routine maintenance should be simple. Hull damage still costs real parts:
+
+- **Shuttle Integrity:** spend an action and draw an Outcome Card. For each point of Outcome Effect, spend 1 Materials to restore 1 Integrity, up to 6. No more Integrity returns than Materials spent.
+- **Disabled hull:** a tow alone restores nothing. A paid recovery patch produces 1/6 Integrity and 1/6 Fuel; retained Materials stay unchanged. Installed rooms remain offline until 1 Materials and one safe hour recommission them. A specifically announced destroyed component needs its named replacement too.
+- **Cold treatment:** suitable shelter and a practical medical or engineering method remove 1 Freezing in ten minutes, with no Materials cost. Distress recovers separately.
 
 - Minor cosmetic damage: free or negligible.
 - Small practical repairs using carried tools: usually no resource cost unless scarcity matters.
@@ -158,74 +190,28 @@ She may say:
 
 💡 This helps preserve specialist NPC roles and creates reasons to revisit Quill or other established contacts.
 
-## 3. What Do You Want to Become? — Ship Upgrades
+## 3. What Do You Want to Become? — Reclaim a Room
 
-Patchwork is the main progression hub for a persistent ship.
+Tamsin marks four sealed hatches on the crew's own deck plan. Every room below takes **one compartment and 1 PU while operating**; the hull supplies **2 PU for rooms** beyond its reserved engine, life-support, and Spin supply. Switch allocation safely between scenes, not during a risky action. An offline room retains its contents but grants no powered benefit. An unreclaimed compartment is unsafe for cargo or passengers.
 
-When a major upgrade opportunity exists, present **at least three meaningful directions** when possible.
+Offer **workshop, infirmary, and cargo hold** on a first visit, substituting passenger berths if rescued people need a home. Offer science or weapons support when those interests emerge. Display only the card for a room actually commissioned; these generic Assets represent its fittings, not extra benefits.
 
-### Raider Path — Light Coil Turret
+<GameCard type="AssetCard" slug="base_tools" /> <GameCard type="AssetCard" slug="base_healing" modifierSlug="base_permanent" /> <GameCard type="AssetCard" slug="base_package" />
 
-<GameCard type="AssetCard" slug="base_artillery_weapon" />
+| Room | Parts / uninterrupted installation | Benefit and competing need |
+| --- | --- | --- |
+| Workshop | 2 Materials / four hours | Safe repair/project bench underway; once per visit spend 1 extra Materials for 1 extra repaired Integrity without another action. No free parts. **Tools** fittings. |
+| Infirmary | 2 Materials / four hours | Treat two patients' Freezing in the same ten minutes; safe bench for continuity scans and learned severance. No automatic cure or procedure knowledge. **Permanent Healing** fittings. |
+| Cargo hold | 2 Materials / four hours | Secure one bulky mission recovery beyond ordinary Materials. Powered clamps/environment; Materials maximum stays 6. **Package** fittings. |
+| Passenger berths | 2 Materials / four hours | Four sustained passenger places beyond the crew cabin. Uses the same power needed by other rooms. **Tools** fittings. |
+| Science room | 3 Materials / six hours | Analyze phase data and research suppression underway; one safe research step can use a Far leg's downtime. Evidence is still required. **Tools** fittings. |
+| Weapons support | 3 Materials / six hours | Once per engagement create a covering-fire opportunity for boarding, escape, or rescue. Requires an actual weapon and operator; no free damage. **Tools** fittings. |
 
-- Install a **Permanent Artillery Weapon**.
-- Enables meaningful ship-to-ship attacks against small craft.
-- Do not give a blanket bonus to all ship actions.
-- Typical cost: **2–3 Materials**, salvage equivalent, or a specialized job.
+All installations need a safe berth and tools. Helpers enable the work without discounting parts or time. The common cabin supports one to four crew plus at most two emergency evacuees for one Far leg; permanent passengers need berths or other transport. No science room or prescribed character is necessary for the adventure.
 
-### Trader Path — Cargo Expansion Rig
+**First earned room:** the Peregrine deal below pays 2 Materials of installation, not cash in advance. Choose a four-hour room, or contribute 1 Materials and take six hours for science/weapons support. An already specialized hull reclaims its next room under the same limits; if all four are occupied, apply the 2 Materials allowance to refitting. Salvaged equipment outside rooms keeps its established benefit without secretly gaining a room cost.
 
-<GameCard type="AssetCard" slug="base_package" />
-
-- Install a **Permanent Package** upgrade.
-- Carry one additional bulky salvage objective, cargo shipment, or large Asset without abandoning another.
-- Useful for trade jobs, salvage, rescue pods, or moving large components.
-- Typical cost: **2 Materials**.
-
-### Explorer Path — Deep-Spectrum Sensor Array
-
-<GameCard type="AssetCard" slug="base_tools" />
-
-- Install **Permanent Tools** for anomaly, long-range, hidden-object, and detailed scientific scans.
-- Enables actions normal sensors cannot attempt.
-- Typical cost: **2–3 Materials** or specialist hardware.
-
-### Defender Path — Reinforced Hull Grid
-
-<GameCard type="AssetCard" slug="base_heavy_armor" />
-
-- Install **Permanent Heavy Armor** plating and compartment reinforcement.
-- Once per ship encounter, reduce one fitting incoming ship consequence by 1 Effect.
-- Typical cost: **3 Materials**.
-
-### Rescue Path — Expanded Medical Bay
-
-<GameCard type="AssetCard" slug="base_healing" modifierSlug="base_permanent" />
-
-- Install **Permanent Healing** facilities.
-- Allows serious medical stabilization and better downtime recovery aboard.
-- Can support evacuation or rescue jobs.
-- Typical cost: **2 Materials** plus appropriate medical salvage.
-
-### Smuggler Path — Masked Transponder Suite
-
-<GameCard type="AssetCard" slug="base_tools" modifierSlug="base_hidden" />
-
-- Install a concealed identity / emissions package.
-- Allows the ship to attempt false-identity or low-signature approaches that would otherwise be impossible.
-- Typical cost: **2–3 Materials** and a trustworthy specialist.
-
-💡 Do not show every option every time. Pick the 3–4 most relevant to current fiction, but avoid always showing only the path the campaign already favors.
-
-## Upgrade Slots — Optional Campaign Rule
-
-If you want harder long-term ship choices, give the ship **3 Major Upgrade Slots**.
-
-- A major permanent ship upgrade occupies 1 slot.
-- Replacing an upgrade is possible but costs work and usually loses part of its value.
-- Cosmetic modifications and small utility improvements do not consume slots.
-
-💡 This rule is optional. Use it only if the campaign benefits from real specialization.
+**Return project, after the first segment:** 3 Materials and four hours can add a compartment-mounted Fuel tank (maximum 6 → 8, 1 PU during pumping), or refit an installed cargo hold (Materials maximum 6 → 8). Only one such capacity expansion fits this hull. A separate 3-Materials/four-hour power refit raises room supply from 2 to 3 PU; a later equivalent refit reaches the hull limit of 4 PU. Integrity remains capped at 6. Tamsin can offer a parts shipment toward the next chosen project; record its actual value and terms before accepting.
 
 ## 4. Customization and Buy-In
 
@@ -309,6 +295,8 @@ A useful default:
 - **1 Material → 1 Fuel** in ordinary barter,
 - or better rates when the crew brings valuable salvage.
 
+With no saleable stock, one four-hour yard shift earns **1 Fuel or 1 Materials**, chosen beforehand. This is useful repair/resupply work, not a cold penalty. Cap the initial offer at two shifts before the yard needs the berth for other customers; later work requires a newly offered job. Gain resources only up to current capacity.
+
 Change this when local scarcity or fiction makes it interesting.
 
 ### Materials
@@ -339,9 +327,9 @@ Each job should state:
 
 #### Ghost Salvage
 
-- **Distance:** close.
+- **Distance:** Far, 1 Fuel for the Peregrine job route; return included.
 - **Objective:** recover a specialized Spin component from a silent service cutter.
-- **Likely reward:** major discount on a Spin installation or another high-value upgrade.
+- **Likely reward:** fit and test the crew's Spin Drive and reclaim one compartment under the deal below.
 - **Hazard:** previous salvage crew vanished; strange sensor contacts reported.
 
 #### Tug Escort
@@ -365,7 +353,7 @@ Each job should state:
 - **Likely reward:** relationship, favor, unique equipment, or story progress.
 - **Hazard:** depends on the recurring character.
 
-💡 Reuse known people whenever plausible: Carl, Joren/Bren, Quill, Grey Wake’s captain, or another established contact.
+💡 Reuse known people only after introduction: Carl, Joren/Bren, Quill, or another established contact. Their jobs pursue their own interests.
 
 ## The Spin Drive Deal
 
@@ -387,24 +375,18 @@ Tamsin has the ring, controller, and installation capability, but no working com
 
 ### Recovery and Installation Deal
 
-Negotiate payment before the crew accepts the recovery job.
+Agree Tamsin's salvage share before departure: deliver the intact **Spin Phase Synchronizer** and assign her the remaining ordinary cutter machinery that can safely be recovered later. The crew keeps its explicitly optional Fuel, data, and black-ceramic salvage. Her appraisal funds compatible drive hardware, installation, calibration, the diagnostic test, and **one 2-Materials compartment installation** in the present hull. She is paying for a dangerous recovery, not giving away unlimited parts.
 
-Example structure:
-
-> Deliver the missing **Spin Phase Synchronizer**, plus **3 Materials** and one valuable technical power component.
-
-In exchange:
-
-- Spin Drive hardware,
-- installation,
-- field calibration,
-- first diagnostic test.
-
-The crew can barter salvage, labor, or debt against the Materials and power-component portion. The Industrial Power Cell from Wayfarer Nine is useful leverage, not a prerequisite. They may repair, explore KH-17, or pursue other local work before accepting; normal engines serve all these destinations.
+Drive fitting and testing take one eight-hour yard shift after delivery; the selected room then needs its full four or six hours. Necessary work creates no delay-triggered cold. Existing hull repairs are separate and use the ordinary Materials rule. No additional power component is mandatory; the Industrial Power Cell from Wayfarer Nine remains useful barter. The crew can repair, explore KH-17, or take local work before accepting.
 
 **Acquisition milestone:** recover the Synchronizer through Peregrine Service 4, return, and install/calibrate the drive. Do not replace that encounter with an upfront cash purchase, easy DIY shortcut, or hired Spin passage. The relay chart and On Vector rewards are information and leverage, not substitutes for the component.
 
-**If the recovery fails:** at this later milestone, offer a costly continuation: recover and rebuild the damaged unit, make a second salvage attempt under changed conditions, or accept a concrete replacement-component job and debt. Establish its danger, price, and objective before play. Failure changes the route to the drive; it neither grants an instant replacement nor ends the adventure.
+**If the recovery fails:** offer these only after the attempted Peregrine recovery, at this later milestone:
+
+- **Another attempt:** a surviving unit remains where play left it, with the known blocked route or active overlap. Tamsin lends a service clamp; repeat the Far job route for 1 Fuel, with the return included. State the actual changed hazard before departure. Successful delivery earns the original package once, not twice.
+- **Procurement instead:** if the unit is destroyed, unreachable, or the crew rejects another attempt, Tamsin schedules a compatible part on the next local salvage tender. The crew owes **4 Materials** and completes **two four-hour yard shifts** stripping Tamsin's purchased stock. Delivery follows those shifts; only then can fitting/testing and the same first-room allowance proceed. The debt is due before a later optional paid refit, never seized from the emergency Fuel or repair needed to continue. Accepting it does not secretly transfer ownership of the ship. This is an expensive replacement contract, unavailable before the failed recovery.
+
+If the crew rejects both, leave the local routes, Fuel work, and berth services open while they propose another concrete recovery bargain. There is no automatic drive or compulsory new ship.
 
 💡 Telegraph the commitment. The crew chooses when to undertake it; interstellar destinations remain future options until the drive is earned.
 
@@ -521,7 +503,7 @@ Possible arrivals:
 
 - Carl’s station tender or courier,
 - _Far Horizon_,
-- Grey Wake,
+- *Second Chance*, only if Nera or Fenn survived and their route reconnects,
 - Quill’s contracted courier,
 - a ship previously rescued or cheated,
 - a vessel carrying evidence of a recurring threat.
@@ -545,7 +527,7 @@ The crew must choose which project gets the part now.
 
 The other may return later at a higher price or after a job.
 
-💡 This creates specialization without arbitrary slot rules.
+💡 This creates a parts choice within the four-compartment and power limits. State any delay or surcharge before committing.
 
 ## ⚖️ Resolution
 
@@ -561,6 +543,8 @@ A successful Patchwork visit should end with **one or more concrete changes**:
 - relationship with Tamsin changed,
 - one personal customization established,
 - next destination clarified.
+- **First recovery paid:** record the restored drive, named reclaimed compartment, occupied rooms out of four, allocated PU out of two, and any remaining hull damage or debt. Keep the original hull and its possessions unless a loss was actually established.
+- **Relationships:** record Nera/Fenn's favor or grievance and route, any first Iona offer and disclosure, and Tamsin's next parts request. Mara appears only if rescued and present; nobody becomes crew automatically.
 
 ### Good Exit Question
 
@@ -578,7 +562,7 @@ Once the major business is complete:
 
 - [Peregrine Service 4](./peregrine-service-4.md) — Far, 1 Fuel. Accept the Synchronizer recovery job for the negotiated Spin Drive deal; emergency Fuel and research salvage are optional risks.
 - [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel within the region if unresolved. Seek survivors, Fuel, and bearer records before the habitat’s emergency systems fail.
-- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Proceed to Stage 2’s relay test once the drive is installed and calibrated after the Peregrine recovery arc. If recovery failed, complete the costly continuation agreed above first.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Close, 0 Fuel within the Khepri-Null region. Proceed to Stage 2’s relay crisis and departure test once the drive is installed/calibrated and the chosen room reclaimed. If recovery failed, complete the costly continuation agreed above first.
 
 💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
 

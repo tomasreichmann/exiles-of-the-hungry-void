@@ -1,32 +1,33 @@
 ﻿---
 title: "Lost Shuttle Rescue"
-prompt: "Ejected into space after the shuttle dies, the crew must accept ruinous rescue from whoever answers the pod's distress signal."
+prompt: "With their home disabled, the crew must buy rescue, decide what can be recovered, and keep the cost from taking everything."
 size: S
 duration: "5-10 minutes"
-objective: "Survive helpless drift and return to shuttle-based travel."
-pressure: "The rescue pod is cramped, cold, low on air, and broadcasting to anyone close enough to profit from desperation."
-structure: "Trigger at 0 Shuttle Integrity, select one rescuer, pay the rescue cost or risk one leverage attempt, then resume travel in a repaired or replacement shuttle."
+objective: "Secure safety and a paid recovery of the existing hull, or substitute transport after a declared loss."
+pressure: "The disabled hull cannot travel, any rescue pod is cramped and short of air, and nearby contractors know the crew needs help."
+structure: "Establish people and property at risk, agree an explicit route and price, recover or evacuate, then record the patched hull and offline rooms."
 imageUri: "../assets/scenes/lost_shuttle_rescue.png"
 stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
 # Lost Shuttle Rescue
 
-💡 Ejected into space after the shuttle dies, the crew must accept ruinous rescue from whoever answers the pod's distress signal.
+**💡 With their home disabled, the crew must buy rescue, decide what can be recovered, and keep the cost from taking everything.**
 
 ## 💡 Storyteller Overview
 
-- **Adventure stage:** 1 — The First System; 2 — Khepri-Null; 3 — The Deeper Frontier. Triggered fallback in any stage when the shuttle is lost and the crew cannot secure safety.
+- **Adventure stage:** 1 — The First System; 2 — Khepri-Null; 3 — The Deeper Frontier. Triggered fallback when the ship reaches 0 Integrity and the crew cannot secure safety themselves; resume its actual stage after rescue.
 
 <GameCard type="CounterCard" slug="defense" title="Shuttle Integrity" /> <GameCard type="CounterCard" slug="energy" title="Fuel" /> <GameCard type="CounterCard" slug="resources" title="Materials" />
 
-- Trigger this encounter when **Shuttle Integrity** reaches `0/6`, the shuttle cannot be saved, and the crew cannot secure safety themselves.
-- The crew escapes in the shuttle's tiny rescue pod. The pod automatically broadcasts a distress signal on open emergency channels.
-- Choose the rescuer that best fits the current system and hurts the crew in a way the table will remember. Do not present the table as a player-facing menu unless that fits the moment.
-- If the original shuttle can plausibly be recovered, the rescuer repairs it. If not, the rescuer provides an equivalent battered shuttle.
-- Unless the selected price says otherwise, the repaired or replacement shuttle keeps the first-sector maximums: **Fuel** `6/6`, **Shuttle Integrity** `6/6`, and **Materials** `6/6`.
-- Rescue is never free. If the crew refuses the listed price, convert it into a specific debt, tracking risk, faction obligation, or dangerous favor so play continues.
-- **Tow option:** a responder can tow recoverable wreckage or carry the rescue pod to a reachable yard before providing the repaired or replacement shuttle. Include that transport in the selected rescue bargain. This is emergency recovery, not a routine On Vector–Khepri-Null fare or a way to skip the later Spin Drive acquisition. State the drop-off point; rescue does not complete an unresolved regional objective.
+- **0 Integrity means disabled:** engines and installed rooms are offline. The hull remains recoverable unless a separately announced collapse, collision, fire, or spatial loss actually destroys it. A safe dock may let the crew arrange repairs without evacuation or this fallback.
+- **Evacuate only if unsafe:** the starting hull has no spacesuits; only the Synthetic Medic can survive vacuum without protection. Its tiny rescue pod carries the starting crew and handheld belongings, not installed rooms or all cargo. State seats, additional passengers, and the possessions left behind before launch. Any excess passengers need another boat, a suited transfer, or the incoming rescuer; do not erase them offscreen.
+- **Contract:** choose a plausible nearby responder and reveal its route, price, collateral, and services before acceptance. A tow delivers the surviving hull to a reachable berth; towing alone repairs nothing.
+- **Paid basic patch:** the selected contract includes a patch to **1/6 Shuttle Integrity and 1/6 Fuel**, with retained Materials unchanged. Its price is debt, surrendered Assets, or the listed obligation. Vanished cargo is never replaced.
+- **Installed systems:** recovered rooms and contents survive unless a specific damaged section was lost. All rooms remain offline until **1 Materials and one safe hour** recommission them after the patch. A specifically announced destroyed component still needs replacement. A surviving drive can be tested with the patch; a lost drive is not recreated by rescue.
+- **Capacity:** retain earned capacities on a recovered hull. A replacement utility hull has maxima 6/6/6, four sealed rooms, and 2 room PU, but begins at 1 Integrity/1 Fuel, no recovered rooms, and only Materials physically rescued. Reaching 0 alone never awards a replacement.
+- **Progression:** local recovery neither grants interstellar passage nor bypasses Peregrine's Synchronizer. If a later installed drive is lost, use a paid repair/procurement contract at an already reached service point; recovery does not roll back the crew's learned clues or completed objectives.
+- **Cold:** necessary rescue and repairs are meaningful progress, not automatic Freezing. Existing effects need treatment. Warn before avoidable delays of roughly four hours; a further chosen delay causes the ordinary 1 Freezing.
 
 ## Stunt Suggestions
 
@@ -41,34 +42,36 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 - **Powerful Rhetoric** — Convince a rescuer that living exiles are worth more than harvested bodies, bad debts, or silent cargo.
 - **Read Emotions** — Identify what the rescuer wants badly enough to soften the rescue cost.
 - **Forger** — Present false authority, collateral, delivery papers, or medical exemptions before the rescuer verifies them.
-- **Tinkerer** — Make the ruined shuttle, rescue pod, parasite-containment unit, or hearse systems useful enough to reduce the price.
-- **Sense Danger** — Notice the parasitic infestation, tracking beacon, surgical intent, or hostile reputation before the crew commits.
+- **Tinkerer** — Adapt the rescue pod, tow gear, or disabled hull into equipment that can secure people or possessions during the transfer.
+- **Sense Danger** — Recognize a failing tow point, live hull hazard, or concealed tracking device before the crew commits to the dangerous transfer.
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide interior — a coffin-sized emergency rescue pod crammed with exhausted far-future exiles shoulder-to-shoulder, frost spreading over scratched pressure glass, red emergency lamps, failing air gauges, torn restraint webbing, distant wreckage of a decommissioned shuttle outside the viewport, stars vast and merciless beyond, desperate survival atmosphere, original grimdark far-future setting, no readable text, no logos.](../assets/scenes/lost_shuttle_rescue.png)
 
-> _At the last resort, you cram yourself in the rescue pod. It swiftly punches free into silent dark. You are pressed shoulder-to-shoulder in a metal coffin built for hope only by someone who never expected to use it._
-> _A weak beacon begins repeating your position, registry, and emergency status to anyone listening. A small console relentlessly counts down air reserves._
+> _The engines and cabin lights go out together. Your home hangs silent beyond the emergency lamps. The distress console begins repeating your position to anyone listening. An answering voice asks how many people are aboard—and whether you still want the hull._
+
+If evacuation was necessary, frame the same call inside the launched pod: shoulder-to-shoulder seats, a dwindling air readout, the ship still visible unless its loss was already established.
 
 <GameCard type="CounterCard" slug="defense" title="Shuttle Integrity" />
 
 - **Shuttle Integrity** is at `0/6`.
-- The shuttle is lost as a safe vessel. It may be recoverable as wreckage, or it may be gone.
-- The rescue pod has no helm, no weapons, no meaningful cargo space, and no way to choose who answers.
-- The crew has enough air and heat to survive until the first responder arrives. They do not have enough leverage to make the rescue fair.
+- Your hull cannot move. Point out whether it is towable and which sections, if any, face a declared loss.
+- An ejected pod has no helm, weapons, or meaningful cargo space; the crew can choose what terms to accept and keep broadcasting to others.
+- There is enough air and heat for the first offer and a distress alternative. Announce any shorter deadline before a choice, not after refusal.
+- Existing rooms and stored cargo are not aboard a rescue pod. List what each person carried, what remains secured in the hull, and who still needs a seat.
 
 🎭 **What do you say over the open distress channel, and what do you hide before someone finds you?**
 
 ## The Price of Rescue
 
-💡 Select one rescuer. The first responder arrives before another delay-triggered **Freezing** applies.
+💡 Select one nearby responder. All full-rescue prices below cover people, a tow to the named local berth, and the basic 1 Integrity/1 Fuel patch; substitute a stripped utility hull only after a separately established irretrievable loss. State that replacement's availability before accepting the contract. If none is available here, offer paid substitute transport below.
 
-| Rescuer                 | Rescue offered                                                                                                                                        | Full price                                                                                                                                                                                | Reduced price                                                                                                                                                                                       |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Decaying Machinists** | Repair the original shuttle if recoverable; otherwise provide a patched machine-cult shuttle with familiar controls and unsettling surgical fixtures. | Every character gains 2 **Injury** from harvested skin, muscle, or structural grafts. These Injuries cannot heal until the next sector.                                                   | One volunteer takes the worst cutting: that character gains 2 **Injury**, and every other character gains 1 **Injury**. These Injuries still cannot heal until the next sector.                     |
-| **Carl Day**            | Lend an old delivery shuttle covered in Last Stop Exchange advertising decals, price tags, and cheerful distress-frequency slogans.                   | The crew must make Carl's deliveries for a month, keep the decals until the shuttle is returned, and accept that future exiles may resent the advertisement.                              | The crew must keep the decals and complete one specific delivery for Carl before leaving the current sector.                                                                                        |
-| **Void cultists**       | Silently attach the rescue pod to an abandoned shuttle with an empty bio-container unit bolted to the deck.                                           | Every character is infected by void-born parasites and reduces maximum **Injury** by 1 until healed by a specialist.                                                                      | Every character is infected, but only one character reduces maximum **Injury** by 1 until healed by a specialist; the others show symptoms without the reduced maximum unless they delay treatment. |
-| **Doomsayers**          | Hand over a hearse shuttle with cold lockers, devotional hooks, and enough control access to keep moving.                                             | The crew must accept dead bodies from people who recognize the vessel. Each body occupies 1 **Materials** storage space. The Doomsayers track the shuttle and recover it when it is full. | The first body is already aboard and occupies 1 **Materials** storage space; further collections remain an obligation instead of an immediate storage loss.                                         |
+| Rescuer | Full price | Reduced price |
+| --- | --- | --- |
+| **Independent recovery crew** | 4 Materials debt, or two named useful removable Assets plus 2 Materials debt. | 3 Materials debt. |
+| **Carl Day**, only if a tender can actually reach here | Two local deliveries for his nearest trading stop; display his advertising until both are done. Quote each destination and ordinary Fuel leg before acceptance. | One named local delivery and the advertising until completion. |
+| **Decaying Machinists** | One willing volunteer takes 2 Injury from organic or synthetic graft harvesting, plus 2 Materials debt. Declare the procedure first. | No harvesting; 3 Materials debt for useful technical cooperation. |
+| **Doomsayers** | Transport one sealed coffin to the next named reachable mortuary berth and owe 2 Materials. It occupies the common cabin's two emergency passenger places until unloaded. | Transport the same coffin and owe 1 Materials. |
 
 💡 Show one fitting Actor card for the selected responder (for example, `merchant`, `specialist`, or `zealot`), never cards for every mutually exclusive option.
 
@@ -76,35 +79,50 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ### Paying the Price
 
-- **Decaying Machinists:** Organic grafts are taken under sterile, reverent cruelty. For the **Synthetic Medic**, replace skin and muscle harvesting with invasive structural harvesting, sensor-flesh sampling, or synthetic tissue removal.
-- **Carl Day:** The advertising is loud enough to matter. Exiles, refugees, and exploited customers may react with anger, mockery, or demands when they see the shuttle.
-- **Void cultists:** They never explain the empty bio-container unit. The infestation becomes clear only after the crew is already moving again.
-- **Doomsayers:** People who know the hearse may treat the crew as corpse collectors. Refusing bodies risks trouble with the living and leaves the Doomsayers' tracking beacon active.
+- **Debt:** record creditor, amount, and the next agreed sale or paid job. Reserve emergency repairs and one onward Fuel purchase; no creditor silently seizes the only means to continue. If the crew cannot pay now, it must still explicitly accept the debt.
+- **Independent crew:** surrender only the named Assets. Rooms and their contents remain the crew's unless deliberately offered as collateral with their lost function explained.
+- **Carl:** put the decals on the recovered hull; do not replace the crew's home for branding convenience. He supplies delivery cargo and reimburses each delivery's stated Fuel cost on arrival, so the patched ship's first unit can begin work. A failed delivery leaves the delivery debt open; it does not cancel rescue. Carl's exact bargain and independent commercial motive remain real.
+- **Decaying Machinists:** explain Injury and the remaining debt before voluntary harvesting. Normal healing remains possible; do not take grafts from a helpless person as a consequence of declined terms.
+- **Doomsayers:** if those passenger places are occupied, use a fitted cargo room after paying its recommissioning cost, or substitute an additional 2 Materials debt. No surprise infection, hidden passengers, or new mandatory body collections follow. Their funeral customs are separate from the Still Lanterns and grant no concealment.
+
+### Halden's Later Recovery Contract
+
+In Stage 3 only, Halden can offer the same tow/patch if alive and within range. Introduce or return him according to the actor ledger; he is an option, never an automatic sponsor.
+
+<GameCard type="ActorCard" slug="specialist" />
+
+Use **Specialist** for Halden. He asks **3 Materials debt**, passenger identities, and permission to escort the hull to a named local recovery berth. He explicitly wants a later arrival check-in; this does not authorize an unseen forced onward journey. Boarding restraints and orders prioritizing marked survivors over cargo are discoverable before boarding. He fulfills the immediate rescue. His conventional report can expose what he observed or was told; a working Bearer Filter blocks subsequent bearer telemetry, not those observations. If confronted or refused, the independent recovery alternative remains. If defeated earlier, leave him absent; no replacement inherits his private knowledge.
 
 ### One Attempt at Leverage
 
-Paying the full price needs no Outcome Card. If the crew haggles, deceives, threatens, tampers with systems, hides symptoms, or creates leverage, state the stakes and request one Outcome Card for the entire rescue:
+Accepting the full price needs no Outcome Card. If the crew haggles, deceives, threatens, improves the tow, or creates leverage, state the stakes and request one Outcome Card for the rescue offer:
 
 - **Success or Special Action:** pay the reduced price.
 
-- **Partial Success:** pay the listed full price, but choose the least immediately dangerous version; the negotiator gains 1 **Complication** representing tracking, resentment, infection signs, or debt paperwork.
+- **Partial Success:** the reduced price is available with a declared tracking or debt-paperwork Complication; the crew may instead accept the full price or refuse.
 
-- **Fumble:** pay the full price, and the acting character gains 1 **Distress** or an equivalent faction complication.
+- **Fumble:** the full offer remains; the acting character gains 1 Distress or an equivalent declared faction complication. No bargain is signed by the Outcome itself.
 
-💡 Support unexpected solutions, but never erase the rescue cost. Replace payment with equivalent **Injury**, reduced capacity, debt, infection, or hostile faction leverage when that better fits the crew's approach.
+### Refusal, Separation, and a Lost Drive
+
+- **Refuse this contractor:** keep the distress call open. An independent tug offers the full 4-Materials debt instead, with the exact same recovery state. A local crew may instead accept **two four-hour dock shifts** for people-only passage to the nearest named service berth; tow, patch, and Fuel are not included. Record the abandoned hull's position and whether it remains retrievable. The crew chooses before moving.
+- **Recover without a contractor:** if the hull is reachable, secure a line and isolate the failed section, then use the ordinary Materials repair rule. A solo character can work sequentially using a winch; teammates can stabilize people while salvaging possessions. State risks: success secures the hull, partial secures it while losing a named unsecured cargo item, failure fouls the line and leaves the paid rescue available. No free Integrity or Fuel appears.
+- **Every offered term refused:** play the crew's own distress or recovery plan with visible air/hazard warnings and a further reachable offer. Do not impose surgery, ownership, or relocation merely because bargaining failed.
+- **Already earned drive lost:** only after the earlier acquisition milestone, the next reached service berth can arrange a compatible replacement for **4 Materials debt and two four-hour yard shifts**, followed by fitting/testing. A fitted room's separate loss still costs its canonical Materials/time to replace; no second first-room allowance. If this berth lacks parts, **two further four-hour shifts** buy one agreed ride to a named service yard on a carrier, with actual seats/cargo space disclosed. This later paid transport is unavailable as an early bypass. A drive that merely went offline in a surviving hull is restored by its patch/test, not sold twice.
 
 ## ⚖️ Resolution
 
-- **Rescue accepted:** restore travel in the repaired original shuttle or a replacement shuttle. Set **Fuel** to `1/6`, **Shuttle Integrity** to `3/6`, and keep current **Materials** unless the selected rescue changes storage or creates debt.
-- **Original shuttle recoverable:** its scars remain visible. Repairs may explain new noises, patched controls, altered markings, or faction-installed tracking.
-- **Original shuttle unrecoverable:** the replacement shuttle counts as the crew's first-sector shuttle for all travel, repair, and capacity rules.
-- **Every bargain refused:** the rescuer still preserves the crew and a shuttle, then records the full price as debt, ownership, infection, tracking, or a dangerous favor. The campaign cannot dead-end here.
+- **Full rescue accepted:** at the agreed berth set the patched hull to 1 Integrity and 1 Fuel, with retained Materials unchanged. Record the price paid or owed; no free stock replaces lost cargo. If Fuel was already present and saved, retain it above this minimum rather than draining it for the patch.
+- **Original hull recovered:** preserve its identity, installed rooms, usable drive, secured Assets, and earned capacities except specific announced losses. Rooms remain offline until 1 Materials and one safe hour recommission them; the patch alone gives no room benefit.
+- **Original hull irretrievably lost:** name the actual destruction and possessions left aboard. The paid replacement starts at 1 Integrity/1 Fuel, maxima 6/6/6, no fitted rooms or drive, and only rescued Materials/Assets. Use the later drive contract only if the acquisition milestone was already earned.
+- **People-only passage:** the crew arrives as passengers at the agreed local berth, not as owners of a secretly restored ship. Offer its paid recovery/replacement contract and Fuel work before the next departure; record any original hull still awaiting recovery.
+- **Refusal or self-rescue:** record what actually happened, including location and resources. No accepted contract means no fictional debt imposed by the resolution.
 - **Changed state:** the crew can move again, but survival has marked their bodies, reputation, cargo space, or future obligations.
 - Existing **Freezing**, **Injury**, **Distress**, and **Complications** remain until removed normally. Resuming travel prevents further delay-triggered **Freezing**.
 
 ### Where the Crew Can Go Next
 
-- **Resume the current stage** with access to a usable shuttle and the recorded rescue obligation. Establish the actual drop-off location and vessel resources before presenting travel choices; rescue does not automatically skip a regional gate.
+- **Resume the current stage** from the agreed location, with the recorded hull state or paid substitute transport. Present the recovery cost first if people arrived without a ship. Rescue does not complete an unresolved relay crisis or supply an unearned drive.
 - **Stage 1:** [Last Stop Exchange](./last-stop-exchange.md) offers trade; [The Last Passenger](./the-last-passenger.md) and [Wayfarer Nine](./wayfarer-nine.md) offer risky Fuel salvage; [On Vector](./on-vector.md) opens the next region.
 - **Stage 2:** [Patchwork Yard](./patchwork-yard.md) offers repairs and Fuel, while [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) offers emergency reserves. Reassess access to a Spin Drive before returning to [Eleven Minutes](./eleven-minutes-khepri-null.md); the replacement shuttle does not inherit lost upgrades.
 - **Stage 3:** [The Damaged Relay](./the-damaged-relay.md) offers risky Fuel salvage; [Sable Junction](./sable-junction.md) offers supplies and paid work.
