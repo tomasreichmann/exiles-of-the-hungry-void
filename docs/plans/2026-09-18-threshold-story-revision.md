@@ -10,7 +10,7 @@
 
 ## Status and Scope
 
-**Execution status:** T01 shared rules accepted; encounter rewrites and integration continue below. Task checkboxes record verified completion. Application working-copy edits remain outside this plan.
+**Execution status:** T01–T04 accepted; later encounters and integration continue below. Task checkboxes record verified completion. Application working-copy edits remain outside this plan.
 
 **Authority:** the user's selected successor story and existing-ship progression supersede older alternatives. `docs/glossary.md` controls names; `docs/main-story.md` controls hidden causal truth; `docs/recurring-actors.md` controls motives and portrayal. `docs/game-design.md` remains the numerical rules reference and must be reconciled in T01 before encounter workers start. Do not follow an old larger-ship endpoint simply because it remains in an earlier plan.
 
@@ -45,9 +45,9 @@ Checkboxes mark accepted completion, not merely a worker's report. Status values
 | [x] | T02 | Opening, relays, Mark evidence, Mara rescue | T01 | Worker A | done | Four scripts reviewed; public routes/passive snapshots survive skips, Iona exposure and no Mara; synthetic binding and legacy credential consistent. Structural/link/card audit and Stunt-row test passed. |
 | [x] | T03 | Same-ship progression, fallbacks, upgrade recovery | T01 | Worker B | done | Five files reviewed; four-room reward, post-failure drive procurement, debt/refusal choices, surviving possessions, and 1 Integrity/1 Fuel patch are explicit. Solo alternatives retained; links, structures, cards, Stunt rows and whitespace passed. |
 | [x] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | done | Three scripts reviewed; six-hour protected market and separate suppression align; absent/refused actors and downtime work; Carl tracker defeat removes concrete pursuit capabilities. Cards audit (241 current references), links, structure and whitespace passed. |
-| [ ] | T05 | Ashfall and Carillon: agents, arrival queue, captives | T02, T03, T04 | Worker A | waiting | Two new scripts; clue redundancy and safe continuation checks. |
-| [ ] | T06 | Pale Crossing and Threshold: severance, successor, climax | T02, T03, T04 | Worker B | waiting | Two new scripts; all finale branches and agency checks. |
-| [ ] | T07 | Optional salvage and evidence distribution | T02, T03, T04 | Worker C | waiting | Four scripts; no optional-item bottleneck or repetitive mandatory Horror attacks. |
+| [ ] | T05 | Ashfall and Carillon: agents, arrival queue, captives | T02, T03, T04 | Worker A | in progress | Two new scripts; clue redundancy and safe continuation checks. |
+| [ ] | T06 | Pale Crossing and Threshold: severance, successor, climax | T02, T03, T04 | Worker B | in progress | Two new scripts; all finale branches and agency checks. |
+| [ ] | T07 | Optional salvage and evidence distribution | T02, T03, T04 | Worker C | in progress | Four scripts; no optional-item bottleneck or repetitive mandatory Horror attacks. |
 | [ ] | T08 | Full flow, continuity, playtest adapter, one-shot route | T05, T06, T07 | Coordinator | waiting | Links, revelation matrix, recurrence map, timed one-shot. |
 | [ ] | T09 | Integrated review and final corrections | T08 | Coordinator | waiting | Content audits, existing relevant test, read-only visual review, branch walkthrough. |
 
@@ -142,11 +142,11 @@ Run at most three workers plus the coordinator. T01 is serial. T02–T04 may run
 
 Coordinator records T02–T04 outputs before releasing the next batch:
 
-- [ ] Iona's introduction/fallback cannot double-introduce her or presume acceptance.
-- [ ] Rivals' latest state and debt are explicit; no scene presumes their survival.
-- [ ] All ship offers use the same capacities, compartment costs, and 0-Integrity behavior.
-- [ ] Sable's concealment works with a normal marked crew and the defined suppression interval.
-- [ ] Required knowledge remains reachable if every optional archive was skipped.
+- [x] Iona's introduction/fallback cannot double-introduce her or presume acceptance.
+- [x] Rivals' latest state and debt are explicit; no scene presumes their survival.
+- [x] All ship offers use the same capacities, compartment costs, and 0-Integrity behavior.
+- [x] Sable's concealment works with a normal marked crew and the defined suppression interval.
+- [x] Required knowledge remains reachable if every optional archive was skipped.
 
 ## T05 — Agents and the Arrival Queue
 
@@ -242,11 +242,11 @@ Coordinator records T02–T04 outputs before releasing the next batch:
 | 2026-09-18 | T00 | Defined names and story defaults in glossary, main story, and actor reference; reserved playtest initials B/J/K as well as existing C/M/T/V/O. | Parallel authors share one cast and causal explanation. |
 | 2026-09-18 | T00 | Existing workspace includes unrelated UI and ongoing navigation/encounter changes. | Preserve them; no reset, worktree, broad staging, or historical-save rewrite. |
 | 2026-09-18 | T00 | Python 3 document audit passed: four documents, 11 Markdown links, 15 distinct NPC initials, ten task IDs, and 20 exclusively owned worker files; dependencies are acyclic and only T00 is complete. Changed glossary whitespace check passed; new-document whitespace checked separately. | Planning/reference deliverable verified. Encounter audits, numerical-rule checks, and browser review remain pending under T01–T09. |
-
-
 | 2026-09-18 | T01 | Fixed four reclaimable rooms, 2 room PU, 2-Materials first-room allowance; rescue patch 1 Integrity/1 Fuel with paid recommissioning; 24-hour suppression; six-hour 200-person/eight-mark concealment; three maturation states; progress 3/6 and a four-round limited aperture. | Encounter authors share explicit defaults; no unique class, optional witness, relic, or fresh sacrifice is mandatory. |
 | 2026-09-18 | T01 | Compared game rules with main story and glossary; changed-line whitespace passed. Baseline cards audit: 235 references, no missing/ambiguous/invalid references; legacy CSV unmatched rows are pre-existing. | T02–T04 released; no application/dependency edits included. |
 | 2026-09-18 | T08 preparation | Wrote the independent saved-game adapter while encounter batches proceeded; verified against the actual save, including purchases, Mara disclosure, Grey Wake tow, Kellan, and Far Horizon. New document links and whitespace passed. | No historical save changed; full T08 integration remains dependent on T05–T07. |
 | 2026-09-18 | T02 | Four scripts reviewed; public routes/passive snapshots survive skips, Iona exposure and no Mara; synthetic binding and legacy credential consistent. Structural/link/card audit and Stunt-row test passed. | Accepted after coordinator diff review; committed separately. |
 | 2026-09-18 | T04 | Three scripts reviewed; six-hour protected market and separate suppression align; absent/refused actors and downtime work; Carl tracker defeat removes concrete pursuit capabilities. Cards audit (241 current references), links, structure and whitespace passed. | Accepted after coordinator diff review; committed separately. |
 | 2026-09-18 | T03 | Five files reviewed; four-room reward, post-failure drive procurement, debt/refusal choices, surviving possessions, and 1 Integrity/1 Fuel patch are explicit. Solo alternatives retained; links, structures, cards, Stunt rows and whitespace passed. | Accepted after coordinator diff review; committed separately. |
+| 2026-09-18 | Batch gate | T02–T04 accepted: Iona introduction ledger, conditional rivals, four-room costs, 0-resource states and independent clue access agree. Recovery Fuel clarified as a minimum, preserving saved reserves. | Release T05–T07 against these interfaces. |
+| 2026-09-18 | Later geography | Stage 3 contains the frontier system (Sable, Ashfall, Carillon) and inward system (Pale Crossing, Threshold). Sable to Ashfall or direct Carillon is Far 1; Ashfall to Carillon Close 0; Carillon to Pale Spin Far 1; Pale to Threshold Close 0. | Carillon crisis and Pale contact must be resolved or explicitly refused with consequences; public relays remain navigation, never gates. |
