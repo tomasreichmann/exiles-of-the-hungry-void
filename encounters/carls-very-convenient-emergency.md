@@ -374,6 +374,147 @@ The crew chooses the direction.
 
 💡 Present all three equally. Do not imply that the current mystery makes the Explorer path the correct choice.
 
+## Carl’s Surviving Stock
+
+Once the attack is over and Carl has honored the ship-upgrade reward, he opens his surviving stock for optional trade. These thirteen offers are saved for this reunion; do not interrupt the defense with a shopping scene. Ordinary supplies from [Last Stop Exchange](./last-stop-exchange.md) can still be requested if available.
+
+> _“You have seen what happens to merchandise left unattended. Fortunately, I accept payment for taking it somewhere safer.”_
+
+- Carl accepts supplies, information, labor, favors, or debt. State the cost before agreement; these purchases do not replace the promised ship upgrade.
+- Expertise and careful inspection reveal the truths below without an Outcome Card. Request one only for genuine risk, with stakes stated first.
+- **Augmented Veteran:** Automatically identify the military or Imperial purpose and trace risk of the **Imperial quarantine placard**, **Black-box correction wand**, **Spare Imperial thumb**, and **Warranty voider**.
+- **Machinist-Priest Heretic:** Automatically identify a mechanical product’s function, faults, and salvageable parts.
+- **Synthetic Medic:** Automatically appraise the **Reactor canary** and **Pressure-rated coffin**, including one safe improvised use.
+- **Noble Empath:** Surface Thoughts reveals whether Carl believes a claim and what payment he would accept. Wealth covers any three regular items except the **Black-box correction wand**, without tracking money, consuming valuables, creating debt, or drawing an Outcome Card.
+
+### Self-stirring ration spoon _(comedic)_
+
+“Prevents flavor stratification.” The spoon’s handle contains a thumb switch, a tiny motor, and several layers of dried soup. Carl refuses to activate it near his coat and claims this is because the battery should be preserved for the buyer.
+
+🔎 **Storyteller truth**
+
+- Broken regulator: either stops or flings food everywhere. Carl knows.
+- Salvageable motor, battery, and vibration mechanism; useless cutlery.
+
+### Certified pirate detector _(comedic)_
+
+“Flashes when pirates are near. Notice how it hasn’t stopped since you arrived.” The palm-sized device blinks accusingly from a foam-lined case. Its certification label is handwritten, laminated, and signed by Carl himself.
+
+🔎 **Storyteller truth**
+
+- Working short-range transmitter scanner, not a pirate detector.
+- Finds active trackers, hidden beacons, illicit transmitters, and poorly shielded communications.
+- Can expose a broadcast from crew or cargo; substantially overpriced.
+
+### Captain’s emergency moustache _(comedic)_
+
+“Command presence and pressure integrity in one application.” Carl presents a thick black adhesive moustache in a medical foil packet stamped **FACIAL SEAL—UNIVERSAL**. He demonstrates the correct commanding expression but not the application process.
+
+🔎 **Storyteller truth**
+
+- Genuine one-use pressure patch; seals one small suit, hose, shelter, or membrane puncture.
+- Bonds fiercely to hair and skin; need not be worn on the face.
+- Moderately overpriced for the packaging.
+
+### Gravitic spirit level _(comedic)_
+
+“Proves which way down is before gravity changes its mind.” Carl keeps the brass instrument perfectly flat on the counter and taps its glass window whenever the indicator settles. He discourages demonstrations involving rotation.
+
+🔎 **Storyteller truth**
+
+- Indicator fused in place; ignores current gravity, acceleration, and orientation.
+- Useless as a level; bearings and dense calibration metal are salvageable.
+
+### Portable emergency exit _(comedic)_
+
+“Every responsible vessel carries a spare way out.” Carl gestures toward a full-sized pressure hatch leaning against the shelves. Its red **EMERGENCY EXIT** lettering is upside down. Delivery to the crew’s ship costs extra.
+
+🔎 **Storyteller truth**
+
+- Real pressure-rated hatch, cut out with part of a liner’s wall; old blood and finger marks inside.
+- Too heavy for ordinary travel; move and weld it to barricade a passage or patch a large breach.
+- Moderate price: Carl wants the floor space.
+
+### Imperial quarantine placard
+
+“Stops honest people, sensible people, and most government computers.” The folding sign bears a blinking crimson biohazard seal. Carl raises the price the moment anyone asks what contaminated it.
+
+🔎 **Storyteller truth**
+
+- Genuine plague-ship customs transponder; can lock old Imperial doors, deny machine access, or frighten people away.
+- Broadcasts the destroyed vessel’s identity; may attract authorities, scavengers, or interested pursuers.
+- Overpriced, but useful leverage.
+
+### Black-box correction wand
+
+“For captains who prefer their last words to agree with the insurance claim.” Carl keeps the slim black device inside a lead-lined pouch and will not let anyone handle it without naming a serious offer.
+
+🔎 **Storyteller truth**
+
+- Illegal service key: erases the latest **twelve minutes** of ship logs and substitutes a valid maintenance checksum.
+- Hides wrongdoing or presence at a disaster; also destroys potentially useful evidence.
+- Possession is a major Imperial crime. Extremely expensive.
+
+### Reactor canary _(comedic)_
+
+“If it starts singing, leave. If it stops singing, you waited too long.” Inside a dented brass cage, a tiny synthetic bird hangs its head with its beak open. When Carl taps the bars, it produces one faint metallic cough.
+
+🔎 **Storyteller truth**
+
+- Working radiation and atmospheric-toxin detector; voice unit destroyed.
+- Raises its head and silently spreads its wings at dangerous readings.
+- Former mining equipment, marked with crew names and dates; moderately overpriced.
+
+### Pressure-rated coffin
+
+“Sleeps one indefinitely. Wakes one conditionally.” The black mortuary shell is covered in freight labels, devotional seals, and a notice reading **DO NOT CREMATE WHILE PRESSURIZED**. Carl calls it an economy escape pod.
+
+🔎 **Storyteller truth**
+
+- Armored capsule: **six hours of air**, insulation, and a weak distress beacon.
+- Shelters one person from vacuum, freezing, smoke, or radiation.
+- Opens only from outside; refuge or prison. Occupant’s name erased; expensive.
+
+### Spare Imperial thumb _(comedic)_
+
+“One careful owner. Civil servant. Very light duties toward the end.” A flesh-colored synthetic thumb floats inside a specimen tube. Carl rolls the tube across the counter but advises against asking which hand it came from.
+
+🔎 **Storyteller truth**
+
+- Uses a deceased customs inspector’s biometrics to open some old checkpoints and approve routine manifests or inspections.
+- Inspector is listed as missing; every use leaves an investigable trace.
+- Moderately expensive; Carl charges exiles more.
+
+### Auto-confessor
+
+“Listens without judgment. Remembers without mercy.” The tabletop shrine has a padded speaking grille, a coin slot, and a small brass lamp labelled **ABSOLUTION PENDING**. One side has been struck repeatedly with a blunt object.
+
+🔎 **Storyteller truth**
+
+- Records confessions and prints generic advice from incompatible religions.
+- “Erased” memory retains smugglers’, customs officers’, and station workers’ secrets; new users add theirs.
+- Carl keeps copies. His artificial eye stops refocusing if he denies it.
+
+### Legal salvage marker
+
+“Plant it first and the wreck becomes yours. Legally—which is the cheapest kind of yours.” Carl extends the telescoping beacon halfway, discovers it will not retract, and continues the demonstration as though this were intentional.
+
+🔎 **Storyteller truth**
+
+- Recognized temporary salvage claim; discourages casual theft.
+- Still registered to the **Carrion Compact**: sends them coordinates and incurs a substantial recovery fee.
+- Unusually cheap; Carl collects a referral bounty.
+
+### Warranty voider _(comedic)_
+
+“Opens Imperial machinery and invalidates guarantees issued by governments no longer accepting complaints.” The black tool resembles a ceremonial dagger designed by an accountant. Carl insists the correct technical term is “authorized unauthorized access key.”
+
+🔎 **Storyteller truth**
+
+- Useful **Tools** for obsolete Imperial locks, access panels, life support, and regulators; two bits missing.
+- Every opened device logs the former technician’s identity: a military engineer wanted for sabotage.
+- Almost fairly priced.
+
 ## ⚖️ Resolution
 
 - **Market secured:** civilians survive and Carl’s local reputation improves.

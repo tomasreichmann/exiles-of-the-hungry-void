@@ -17,6 +17,7 @@ stages: ["2 — Khepri-Null"]
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 2 — Khepri-Null. Required Stage 2 exit and independent Spin departure into the frontier.
+- **Travel context:** Khepri-Null is still in the starting star system. The crew reached this region with normal engines after On Vector; this encounter tests the Spin Drive earned through the later Patchwork–Peregrine arc and opens the first interstellar departure.
 
 - **Relay:** Khepri-Null, a degraded deep navigation relay already known to interact with the bearer network.
 - **Opportunity:** recent physical interference has forced the hidden bearer system out of sync for roughly **eleven minutes**.
@@ -117,6 +118,8 @@ A clean baseline can include:
 
 If the crew only copies public data, no Outcome Card is needed.
 
+💡 **On Vector certificate:** if the crew recovered the unused maintenance **Key**, consume it to secure the **Clean Relay Snapshot** plus one maintenance diagnostic (relay timing packets or authentication traffic) without an access check or advancing **Bearer Synchronization** for that operation. It works despite quarantine of their old On Vector session. Other actions and meaningful delay advance the Counter normally; it cannot open hidden bearer records or recover a clean baseline after full synchronization.
+
 Request one if they:
 
 - enter restricted routing layers,
@@ -136,6 +139,8 @@ Useful stakes:
 ## Optional Investigation — Who Broke the Sync?
 
 A physical or forensic search can reveal traces of the previous intruder.
+
+💡 **On Vector archive:** a recovered **Bearer Archive Fragment** includes the synchronization bridge's service signature. Match it to identify this relay's corresponding isolation point without another search or Counter advance. This locates the hardware; the sabotage below still needs its normal action and carries its listed consequences.
 
 - shielded access panel opened manually,
 - relay memory forced into local-only mode,

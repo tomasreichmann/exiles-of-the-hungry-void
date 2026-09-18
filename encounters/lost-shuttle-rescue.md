@@ -26,6 +26,7 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 - If the original shuttle can plausibly be recovered, the rescuer repairs it. If not, the rescuer provides an equivalent battered shuttle.
 - Unless the selected price says otherwise, the repaired or replacement shuttle keeps the first-sector maximums: **Fuel** `6/6`, **Shuttle Integrity** `6/6`, and **Materials** `6/6`.
 - Rescue is never free. If the crew refuses the listed price, convert it into a specific debt, tracking risk, faction obligation, or dangerous favor so play continues.
+- **Tow option:** a responder can tow recoverable wreckage or carry the rescue pod to a reachable yard before providing the repaired or replacement shuttle. Include that transport in the selected rescue bargain. This is emergency recovery, not a routine On Vector–Khepri-Null fare or a way to skip the later Spin Drive acquisition. State the drop-off point; rescue does not complete an unresolved regional objective.
 
 ## Stunt Suggestions
 

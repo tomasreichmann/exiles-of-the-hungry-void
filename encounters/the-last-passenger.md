@@ -17,6 +17,7 @@ stages: ["1 — The First System"]
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 1 — The First System. Optional rescue-protocol and salvage detour before On Vector.
+- **Location and travel:** the charted moon-shadow wreck lies in the outer relay cluster. Reaching that cluster from Last Stop Exchange costs 1 Fuel once; travel between this wreck, Wayfarer Nine, and On Vector is Close, 0 Fuel. It can also be visited after the relay before the Khepri-Null crossing.
 
 - **Wreck:** _Hearthlight_, a small civilian transport damaged several days ago. No original crew remain alive aboard.
 - **False survivor:** its distress beacon reports `1 biological occupant` only after a living character boards. The damaged rescue computer counts whoever is currently aboard as the survivor it still needs to evacuate.

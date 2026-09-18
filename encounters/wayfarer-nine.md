@@ -17,6 +17,7 @@ stages: ["1 — The First System"]
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 1 — The First System. Optional technical salvage that improves access to On Vector.
+- **Location and travel:** part of the outer relay cluster, Far, 1 Fuel from Last Stop Exchange. Once here, On Vector and the Hearthlight distress site are Close, 0 Fuel; do not charge again for the same cluster approach.
 
 - **Tender:** _Wayfarer Nine_, an old relay-service vessel drifting without crew near an outer navigation relay.
 - **Why it matters:** its service hardware can authenticate against the relay without using the crew's own identity.

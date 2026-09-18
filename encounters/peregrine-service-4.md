@@ -464,7 +464,7 @@ A companion can ask one concrete question:
 
 ### Where the Crew Can Go Next
 
-- [Patchwork Yard](./patchwork-yard.md) — Return trip included in the job route, 0 additional Fuel. Deliver the Synchronizer, settle the agreed payment, and install/calibrate the Spin Drive. If the component was lost, negotiate an expensive replacement or another way to complete the deal.
+- [Patchwork Yard](./patchwork-yard.md) — Return trip included in the job route, 0 additional Fuel. Deliver the Synchronizer, settle payment, and install/calibrate the Spin Drive. If it was lost, agree a costly recovery, rebuild, or replacement-component job; no instant off-the-shelf substitute. This journey still uses normal propulsion within the starting system.
 - [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Optional local stop after returning to the region, if still unresolved; rescue and reserves compete with failing emergency power.
 - [Eleven Minutes](./eleven-minutes-khepri-null.md) — After installation, test the crew’s independent Spin capability at Khepri-Null. The temporal dataset helps interpretation but is not required.
 

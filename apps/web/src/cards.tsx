@@ -67,5 +67,5 @@ export const createGameCardEditor = (cards: CardRecord[], editable = false) => (
   const roleSlug = textAttribute(mdastNode, "roleSlug");
   const specialSlug = textAttribute(mdastNode, "specialSlug");
   const card = useMemo(() => cards.find((candidate) => candidate.type === type && candidate.slug === slug), [cards, slug, type]);
-  return <span className="game-card-item"><span className="game-card" contentEditable={false}><PackageCard cards={cards} card={card} type={type} slug={slug} title={title} modifierSlug={modifierSlug} roleSlug={roleSlug} specialSlug={specialSlug} /></span>{editable ? <CardProperties mdastNode={mdastNode} descriptor={descriptor} cards={cards} /> : null}</span>;
+  return <span className={`game-card-item${type === "CounterCard" ? " game-card-item--counter" : ""}`}><span className="game-card" contentEditable={false}><PackageCard cards={cards} card={card} type={type} slug={slug} title={title} modifierSlug={modifierSlug} roleSlug={roleSlug} specialSlug={specialSlug} /></span>{editable ? <CardProperties mdastNode={mdastNode} descriptor={descriptor} cards={cards} /> : null}</span>;
 };

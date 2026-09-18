@@ -4,6 +4,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 
 ## Usage Guardrail
 
+- Storyteller-only definitions below now include the approved Threshold story direction. See [main story](main-story.md), [recurring actors](recurring-actors.md), and the [tracked migration plan](plans/2026-09-18-threshold-story-revision.md). Encounter migration is pending; do not treat hidden glossary knowledge as player knowledge. Existing numerical rules remain in `game-design.md` until the plan updates them.
 - Prefer the canonical term listed here over variants found in older reference drafts.
 - Add new terms before or alongside their first use in script text.
 - Keep definitions short and useful for future authors.
@@ -41,6 +42,9 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Smugglers           | Independent criminals, traders, salvagers, and station crews outside formal Imperial control.                                                                                               | Generic group; define local crews as needed.                                                                            |
 | Pirates             | Predatory independent ship crews who seize cargo, strip vessels, impose protection debts, or sell aid at coercive prices.                                                                   | Generic group; define a named crew only when it recurs.                                                                 |
 | Void cultists       | Groups that revere, bargain with, or exploit Void entities and relics.                                                                                                                      | Use lowercase unless naming a specific cult.                                                                            |
+| Carrion Compact | A predatory salvage syndicate whose registered claim markers report their coordinates and incur substantial recovery fees. | Carl receives a referral bounty for selling its markers. |
+| Project Threshold | A compartmentalized Imperial operation to recover the missing designated successor through the Threshold, consuming dispersed marked exiles to open it incrementally. | Directed by Damar Rusk; exploits independent frontier infrastructure rather than occupying it. |
+| Still Lanterns | A secretive group of Void cultists who maintain concealment artefacts for temporary gatherings beyond Imperial protection. | Protect people from the Void Horror; neither its servants nor Imperial agents. Other Void cultists may have different agendas. |
 
 ## Places and Vessels
 
@@ -52,13 +56,18 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | The Penitent's Sorrow | An Imperial prison transport found ruined in a debris field.           | Ship name; italicize in prose when practical. |
 | Cog's Righteous Fury  | A Machinist vessel involved in the siege of Rock Bottom.               | Ship name; italicize in prose when practical. |
 | KH-17                 | An abandoned civilian orbital habitat whose remaining resident was left in a recovery pod. | A rescue, salvage, and Threshold-evidence location. |
-| Khepri-Null Relay     | A degraded deep navigation relay that exposes bearer-network behavior during a rare desynchronization. | Hyphenate `Khepri-Null`; use `Relay` in the full name. |
+| Khepri-Null Relay     | A degraded navigation relay in the outer region of the starting star system; later exposes bearer-network behavior during a rare desynchronization. | Reachable with normal propulsion. The crew's first interstellar Spin departure occurs here after the later drive-acquisition arc. |
 | Patchwork Yard        | An independent orbital shipyard, salvage market, and repair hub.       | Tamsin Korr’s base of operations. |
 | Sable Junction        | An independent station that supports trade, jobs, research, and downtime. | Recurring social hub deeper in the Hungry Void. |
+| Ashfall Depot | An independent service settlement deeper in the Hungry Void, known for fuel, repairs, and salvage trade. | A distant chart landmark; its current approaches and opportunities are later campaign hooks. |
+| Carillon Relay | A distant navigation relay officially listed as offline despite intermittent broadcasts. | A chart landmark and later campaign hook; its approach data needs verification. |
+| Pale Crossing | A relatively stable inward Spin corridor through a region of more dangerous routes. | A distant chart landmark; detailed transit conditions and its research connections are later discoveries. |
 | Spin Cycle            | A traveling laundromat and domestic-utility barge.                     | Low-Tension respite location; italicize as a vessel name when practical. |
 | Hearthlight           | A damaged civilian transport whose rescue system mistakes living boarders for its last passenger. | Ship name; source of an eleven-second anomaly clue. |
 | Peregrine Service 4   | A lost navigation-service cutter containing a Spin Phase Synchronizer and a black-ceramic temporal apparatus. | Ship name; use the numeral `4`. |
 | Wayfarer Nine         | A damaged service tender caught in a relay, with an automated reclamation system. | Ship name; source of relay-access hardware. |
+| Second Chance | The rival exile crew's battered vessel, captained by Nera Holt with Fenn Aster as engineer. | A separate crew with its own survival priorities; not automatically hostile. |
+| Far Horizon | Joren Vale and Bren's vessel in the recorded solo campaign. | Returning playtest contact only after introduction; not secretly the rival marked crew. |
 
 ## Characters and Archetypes
 
@@ -77,19 +86,34 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Tamsin Korr                     | A practical shipwright, salvage evaluator, and job broker at Patchwork Yard.                                | Keep her voice concrete and value-focused; distinct from Carl Day and Veyra Quill. |
 | Veyra Quill                     | An information broker at Sable Junction.                                                                     | Offers costly, partial, and actionable information.                               |
 | Orris Dane                      | A recovery contractor at Sable Junction.                                                                     | Source of economically legible retrieval jobs.                                    |
+| Damar Rusk | The unmarked director of Project Threshold, seeking to restore Imperial influence by recovering the designated successor. | Strategic antagonist; authorizes sacrifices and extraction, but is not the opening executioner. |
+| Elian Sere | The Absolute Sovereign's nephew and designated successor, missing beyond the Threshold. | His authenticated succession claim and personal authority over a strategic reserve make him the project's prize; he has his own political will. |
+| Iona Rell | An unmarked Imperial field handler posing as an independent relief coordinator. | Repeatedly helps marked exiles survive while covertly scheduling them for sacrifice; principal personal antagonist and possible defector. |
+| Halden Pike | An unmarked Imperial recovery agent posing as a salvage escort. | Iona's operational counterpart; retrieves living bearers and evidence. His genuine rescues do not make him safe to trust. |
+| Leda Noll | A Still Lanterns custodian who maintains a Hush Reliquary at temporary gatherings. | Recurring negotiator and protector with limited capacity, guarded knowledge, and obligations to local communities. |
+| Nera Holt | The marked captain of Second Chance, trying to win freedom for her crew through promised service. | Rival, potential ally, and target of the same deception as the protagonists. |
+| Fenn Aster | Second Chance's marked engineer, keeping a private record of inconsistencies in promised bearer treatment. | Loyal to Nera, increasingly doubtful of the handlers; survival is not scripted. |
+| Joren Vale | Far Horizon's captain, who attempted to ambush Scratt before accepting terms to save Bren in the recorded campaign. | Conditional returning contact; gratitude is not automatic loyalty. |
+| Bren | Far Horizon's engineer, saved by Scratt in the recorded campaign. | Conditional returning contact with a personal reason to remember that rescue. |
+| Kellan Ryse | The freezing exile who died in the recorded solo campaign; formerly an Imperial civil engineer convicted of sabotage. | Historical playtest identity; do not resurrect him or require every fresh campaign to reproduce his fate. |
 
 ## Technology, Resources, and Threats
 
 | Term                           | Definition                                                             | Notes                                                                           |
 | ------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
-| Spin Drive                     | The ship system used for faster-than-light jumps between star systems. | Canonical casing. Normalize older `Spin drive` usage when editing touched text. |
+| Spin Drive                     | The ship system used for faster-than-light jumps between star systems; ordinary engines still handle local travel and docking. | First acquired through the later Patchwork Yard / Peregrine Service 4 arc, not at On Vector. |
+| Normal propulsion | Conventional ship engines used for maneuvers and travel within a star system. | Sufficient for Stages 1 and 2, including the On Vector–Khepri-Null crossing; not practical for interstellar travel with the starting shuttle. |
+| Navigation relay | A station that gathers sensor readings and relays communications, hazard corrections, approach vectors, and transit windows. | Public navigation infrastructure, not a jump gate. Some contain a separate hidden bearer-network subsystem. |
+| Current System Star Chart | Carl's surveyed local chart, including relay-cluster points of interest, service annotations, and an index of distant Hungry Void landmarks. | Shows destinations and surveyed routes; live relay updates supply changing hazard conditions. |
+| Relay Access Module | A removable service-credential device recovered from Wayfarer Nine. | Authenticates a maintenance connection at On Vector without exposing the crew's personal identity; can be quarantined. |
+| Bearer Archive Fragment | Copied relay evidence linking marked individuals, compelled routes, and recorded thermal response, with evidence of a previous intrusion. | A Document reward; proves tracking but does not remove the Void Mark or reveal its ultimate purpose. |
 | Spin battery                   | A costly emergency resource that can instantly charge the Spin Drive.  | Lowercase `battery` unless part of a card title.                                |
 | Fuel                           | A tracked shuttle or ship resource spent to travel between significant locations. | The first-sector shuttle starts at 3/6 Fuel. |
 | Shuttle Integrity              | A numeric track representing the first-sector shuttle's hull condition. | The shuttle starts at 5/6; at 0, it is lost and the crew must evacuate. |
 | Materials                      | Abstract useful parts and matter spent to repair the shuttle or support crafting. | The first-sector shuttle starts at 1/6 Materials. |
-| Exile Brand                    | The visible punitive mark placed on a Solarian exile and bound to the bearer's DNA. | In the opening encounter, it conceals a Void Mark and relocates with it if removed. |
-| Void Mark                      | A hidden DNA-bound mark beneath an Exile Brand that compels travel toward a place deep in the Hungry Void and produces supernatural cold when resisted. | The executioner's role and the destination are Storyteller-only campaign mysteries. |
-| Void Horror                    | The main pursuing Void entity and existential threat.                  | Canonical term.                                                                 |
+| Exile Brand | The visible Imperial punitive brand; on selected exiles it conceals a Void Mark and relocates with that hidden mark if removed. | The hidden binding attaches to the continuing person, including a Synthetic Medic, rather than requiring DNA. Not every Imperial exile is a bearer. |
+| Void Mark | A hidden binding to a continuing person that matures during frontier exposure, compels travel toward the Threshold, and attracts the Void Horror. | Also called the void brand informally. Completion of its intended Threshold use consumes the bearer irreversibly; severance before commitment can be earned. Cold and compulsion do not require a relay connection. |
+| Void Horror | A roaming Void predator attracted by active Marks and Threshold disturbances, foreshadowed by creeping frost, warped space, and blackness that swallows light. | Not omniscient: concentration, duration, and exposure matter. Unmarked people can become collateral victims. Concealment is temporary, not invulnerability. |
 | Shadow Horror                  | Older variant or possible in-world epithet for the Void Horror.        | Normalize to `Void Horror` unless intentionally used as a local nickname.       |
 | Void Entities                  | Other entities observed or encountered in the Hungry Void.             | Use when not referring to the main Void Horror.                                 |
 | Void creature                  | Generic term for any creature that lives in or comes from the Void.    | Use when not referring to the specific pursuing Void Horror.                    |
@@ -104,11 +128,14 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Box of stims                   | Surge resource.                                                        | Existing item name.                                                             |
 | Lobotron assembly              | Ship location or machinery referenced by asset names.                  | Define further before using prominently in prose.                               |
 | Biskma                         | Ancient data-reading device referenced in the Rock Bottom scenario.    | Existing relic name.                                                            |
-| Bearer network                 | A hidden system layered over relay navigation that tracks marked exiles, conditions routes, and records thermal response. | It does not itself create the Void Mark’s cold. |
+| Bearer network | A hidden layer over public navigation that tracks marked exiles, estimates maturation, and schedules dispersed arrivals for Project Threshold. | Agents can delay or assist arrivals. It does not create the Mark's cold, see everything, or propel ships. |
 | Bearer Filter Project          | A long-term engineering project enabled by comparing clean and synchronized Khepri-Null relay data. | It can mask or delay bearer traffic, not grant guaranteed immunity. |
 | Meridian Wake                  | A survey mission that investigated spatial and temporal irregularities. | Its data repeatedly records an approximately eleven-second phase offset. |
-| Threshold                      | A classified and incompletely understood research subject connected to viability conditions, living keys, and black-ceramic technology. | Preserve the mystery; do not define it as a single known object prematurely. |
-| Executioner Prime              | An Imperial execution-authority designation recovered in a KH-17 transmission. | May be related to the executioner who applies Exile Brands; do not confirm this without later evidence. |
+| Threshold | A dormant rift into a displaced refuge containing Elian Sere, inaccessible by ordinary Spin travel. Each completed bearer contribution leaves retained opening progress. | Arrivals are staggered; a contribution consumes its bearer. Full opening attracts the Void Horror. Imperial extraction would abandon the frontier to the consequences. |
+| Deep Network Node | The project's hidden coordination and authorization facility serving the Threshold approach. | A reachable operational target, not an all-seeing intelligence or a public navigation relay. |
+| Executioner Prime | A legacy execution-authority credential appearing in older Project Threshold records. | Retain as an archival designation, not a personal name or the field handler's title. Damar Rusk's office controls its use; the branding executioner is a separate role. |
+| Living key | Project terminology for a mature marked person designated for an irreversible Threshold contribution. | Interchangeable bearers, not a prophecy or unique requirement for the player characters. Death elsewhere does not advance the opening. |
+| Hush Reliquary | A rare Still Lanterns artefact that temporarily masks a bounded gathering's living and Mark signatures from the Void Horror. | Requires setup, a trained custodian, and finite charge with slow recovery. Does not conceal ordinary sights or radio traffic, cure Marks, stop an already-present Horror, or hide an active Threshold contribution. |
 | Spin Phase Synchronizer        | A specialist component needed for a major compatible Spin Drive installation or upgrade. | The intact unit is recovered from _Peregrine Service 4_. |
 
 ## Mighty Decks Rules Terms

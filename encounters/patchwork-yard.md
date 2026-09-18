@@ -17,6 +17,7 @@ stages: ["2 — Khepri-Null"]
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 2 — Khepri-Null. Stage 2 repair and upgrade hub; revisitable if later routes reconnect.
+- **Arrival:** this is an outer region of the starting star system, reachable with the shuttle's normal propulsion after On Vector's hazard update. No tow or Spin Drive is needed to reach the yard or Peregrine Service 4.
 
 - **Purpose:** Patchwork Yard is a recurring low-tension hub for repairs, upgrades, trade, gossip, crew scenes, and job offers.
 - **Tone:** improvised but competent. Nothing matches, everything works because someone personally made it work.
@@ -81,6 +82,8 @@ stages: ["2 — Khepri-Null"]
 - **What she offers:** repairs, upgrades, barter, jobs, introductions.
 - **What she complicates:** she prices risk correctly and dislikes being talked into bad deals.
 - **Recurring relationship:** remember previous bargains, favors, failures, and what the crew brought her.
+
+💡 **On Vector incident:** only if its report was transmitted, Tamsin finds the crew's registry on a service warning. She offers a discreet local transponder adjustment for **1 Materials** or one recorded maintenance favor. The crew may decline and keep the exposure. This conceals their berth activity here, not the wider report; it does not block ordinary repairs, Fuel, or the job offer. A report queued on an isolated relay has not reached her.
 
 Example tone:
 
@@ -368,7 +371,7 @@ Each job should state:
 
 <GameCard type="AssetCard" slug="base_key" />
 
-Use this module when a crew without a Spin Drive reaches Patchwork.
+Use this module when a crew without a Spin Drive reaches Patchwork. The first visit opens a recovery project; the drive is not available to buy and install immediately.
 
 ### Tamsin’s Offer
 
@@ -380,17 +383,11 @@ A full compatible Spin package includes:
 - phase synchronizer,
 - installation and calibration.
 
-A straightforward purchase is expensive.
+Tamsin has the ring, controller, and installation capability, but no working compatible **Spin Phase Synchronizer**. She cannot sell a complete drive at any price today. The intact component aboard **Peregrine Service 4** is the established recovery objective.
 
-A useful opening price:
+### Recovery and Installation Deal
 
-**8 Materials equivalent**
-
-This is intentionally beyond what a small crew usually carries.
-
-### Alternative — Favor Deal
-
-Tamsin can reduce the cost through a job.
+Negotiate payment before the crew accepts the recovery job.
 
 Example structure:
 
@@ -403,17 +400,13 @@ In exchange:
 - field calibration,
 - first diagnostic test.
 
-This creates a mini-arc while preserving choice.
+The crew can barter salvage, labor, or debt against the Materials and power-component portion. The Industrial Power Cell from Wayfarer Nine is useful leverage, not a prerequisite. They may repair, explore KH-17, or pursue other local work before accepting; normal engines serve all these destinations.
 
-The crew may instead:
+**Acquisition milestone:** recover the Synchronizer through Peregrine Service 4, return, and install/calibrate the drive. Do not replace that encounter with an upfront cash purchase, easy DIY shortcut, or hired Spin passage. The relay chart and On Vector rewards are information and leverage, not substitutes for the component.
 
-- keep saving,
-- barter other rare salvage,
-- attempt DIY installation,
-- find another shipyard,
-- hire Spin passage and delay owning a drive.
+**If the recovery fails:** at this later milestone, offer a costly continuation: recover and rebuild the damaged unit, make a second salvage attempt under changed conditions, or accept a concrete replacement-component job and debt. Establish its danger, price, and objective before play. Failure changes the route to the drive; it neither grants an instant replacement nor ends the adventure.
 
-💡 Telegraph that the favor is a bigger adventure. Let the crew decide whether they want to commit now.
+💡 Telegraph the commitment. The crew chooses when to undertake it; interstellar destinations remain future options until the drive is earned.
 
 ## Low-Tension Crew Scene
 
@@ -585,7 +578,7 @@ Once the major business is complete:
 
 - [Peregrine Service 4](./peregrine-service-4.md) — Far, 1 Fuel. Accept the Synchronizer recovery job for the negotiated Spin Drive deal; emergency Fuel and research salvage are optional risks.
 - [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel within the region if unresolved. Seek survivors, Fuel, and bearer records before the habitat’s emergency systems fail.
-- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Proceed to Stage 2’s relay test once the Spin Drive is installed and calibrated. Buying or bargaining for an alternative component remains possible if Peregrine was skipped or its Synchronizer lost.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Proceed to Stage 2’s relay test once the drive is installed and calibrated after the Peregrine recovery arc. If recovery failed, complete the costly continuation agreed above first.
 
 💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
 

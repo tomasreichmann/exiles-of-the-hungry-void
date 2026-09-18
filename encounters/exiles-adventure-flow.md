@@ -24,7 +24,7 @@ An **adventure stage** is one of the regions below, not an encounter’s interna
 
 | Stage | Encounters | Exit |
 | --- | --- | --- |
-| **1 — The First System** | [Last Stop Exchange](./last-stop-exchange.md), [The Last Passenger](./the-last-passenger.md), [Wayfarer Nine](./wayfarer-nine.md), [On Vector](./on-vector.md) | Obtain On Vector’s public route and arrange Spin passage or a tow. |
+| **1 — The First System** | [Last Stop Exchange](./last-stop-exchange.md), [The Last Passenger](./the-last-passenger.md), [Wayfarer Nine](./wayfarer-nine.md), [On Vector](./on-vector.md) | Update the purchased chart at On Vector and cross to Khepri-Null under normal propulsion. |
 | **2 — Khepri-Null** | [KH-17](./kh-17-abandoned-habitat.md), [Patchwork Yard](./patchwork-yard.md), [Peregrine Service 4](./peregrine-service-4.md), [Eleven Minutes](./eleven-minutes-khepri-null.md) | Acquire independent Spin capability, resolve Eleven Minutes, and depart. |
 | **3 — The Deeper Frontier** | [The Damaged Relay](./the-damaged-relay.md), conditional [Dead Man’s Cargo](./dead-mans-cargo.md), [Sable Junction](./sable-junction.md) | Use Sable’s information and route choices to launch the next chapter. |
 | **Shared: Stages 2–3** | [Spin Cycle](./spin-cycle-laundry-day.md), [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) | Optional downtime or floating combat; neither automatically completes a stage. |
@@ -36,6 +36,13 @@ The regional flow is the extended campaign route. For the roughly four-hour firs
 ---
 
 # Travel Structure
+
+Stages 1 and 2 are regions of **the same starting star system**. Stage 1 covers the opening trade hub and outer relay cluster; Stage 2 covers the farther-out Khepri-Null region. The first interstellar departure follows the Patchwork–Peregrine Spin Drive acquisition and Eleven Minutes. See [the canonical travel rules](../docs/game-design.md#propulsion-charts-and-navigation-relays).
+
+- **Normal propulsion:** docking, local maneuvering, and travel between locations anywhere in this system, including Peregrine Service 4.
+- **Spin Drive:** faster-than-light travel between star systems. Knowing a distant waypoint does not make it reachable with ordinary engines.
+- **Purchased chart:** surveyed routes, local points of interest, service notes, and distant landmark bearings.
+- **Relay update:** current hazard timings, approach vectors, and traffic conditions overlaid on that chart. Relays are navigation and communications infrastructure, not jump gates. Public updates are free.
 
 ## Close and Far
 
@@ -50,11 +57,13 @@ Use only two travel categories unless an encounter specifically needs something 
 ### **Far**
 - **1 Fuel**
 - enough travel time for **one downtime action per player**
-- normally crosses a system, moves to its outer edge, or follows a significant interplanetary / Spin route
+- normally crosses a substantial part of a system or follows a significant interplanetary route; later Spin journeys can also be Far
 
 A Far trip should feel like a decision, not a tax.
 
 Do **not** charge Fuel for every encounter. Once the crew spends Fuel to reach a new region, several nearby encounters can be Close.
+
+**Opening costs:** Last Stop Exchange → outer relay cluster costs 1 Fuel once. On Vector, Wayfarer Nine, Hearthlight, and the sheltered service berth are Close to one another. On Vector → Khepri-Null costs a separate 1 Fuel; KH-17 and Patchwork are then Close. Both Far legs use normal engines and allow one downtime action per player.
 
 ---
 
@@ -71,14 +80,16 @@ Do **not** reveal every reward number, secret, or twist.
 
 Example:
 
-> **Civilian Distress Signal — Close**  
+> **Civilian Distress Signal — Close once at the relay cluster**
+>
 > A damaged civilian transmitter is still updating. Possible survivors and salvage. The wreck appears unstable.
 >
 > **Outer Navigation Relay — Far, 1 Fuel**  
 > The Void Mark points roughly this way. The relay should contain deeper-route navigation data, but something intermittently blocks its signal.
 >
-> **Industrial Signal — Close**  
-> An old service vessel still has powered machinery. Likely technical salvage and possibly Fuel.
+> **Industrial Signal — Close once at the relay cluster**
+>
+> An old service vessel still has powered machinery. The same 1 Fuel cluster approach reaches it; likely technical salvage and possibly Fuel.
 
 Each option promises something different.
 
@@ -92,13 +103,17 @@ START
   v
 LAST STOP EXCHANGE
   |
-  |-- The Last Passenger -------------------\
-  |                                         |
-  |-- Wayfarer Nine --> On Vector ----------+--> KHEPRI-NULL REGION
-  |                     ^                   |
-  |---------------------|-------------------/
-                        |
-               main route information
+  |  Far: 1 Fuel, normal propulsion
+  v
+OUTER RELAY CLUSTER
+  |-- The Last Passenger (optional) --|
+  |-- Wayfarer Nine (optional) -------|  all Close to one another
+  |                                  |
+  +----------> On Vector <------------+
+                 |  public hazard update; optional intrusion
+                 |  Far: 1 Fuel, normal propulsion
+                 v
+         KHEPRI-NULL REGION (same star system)
 
 KHEPRI-NULL REGION
   |
@@ -159,9 +174,11 @@ The crew begins with an obsolete / purged navigation archive and only one nearby
 
 The chart should open the adventure rather than point to one mandatory next encounter.
 
+It already plots Khepri-Null, KH-17, and Patchwork farther out in this system. Its wider index names Sable Junction, Ashfall Depot, Carillon Relay, and Pale Crossing, with reasons to visit but without current interstellar approach data. Those landmarks reward later Spin capability; the relay updates changing hazards instead of reselling the destinations.
+
 ### Reveal these destinations
 
-#### **The Last Passenger — Close**
+#### **The Last Passenger — Close Within the Relay Cluster**
 **Signal:** civilian distress transmission.
 
 **Player knows:**
@@ -174,7 +191,7 @@ The chart should open the adventure rather than point to one mandatory next enco
 
 **Risk:** damaged vessel and malfunctioning emergency systems.
 
-#### **Wayfarer Nine — Close**
+#### **Wayfarer Nine — Close Within the Relay Cluster**
 **Signal:** derelict service tender / industrial contact.
 
 **Player knows:**
@@ -196,7 +213,7 @@ The chart should open the adventure rather than point to one mandatory next enco
 - its signal is intermittently obstructed,
 - restricted systems may require credentials or technical access.
 
-**Promises:** progress toward the campaign mystery and a route out of the system.
+**Promises:** a safe normal-propulsion crossing into this system's Khepri-Null region, plus optional hidden reserves, service credentials, and personal tracking evidence.
 
 **Risk:** unknown Imperial systems and poor access.
 
@@ -250,9 +267,7 @@ It should help fund later decisions rather than be required.
 - **Last Stop Exchange**, if the crew wants to return to Carl
 
 ### Travel
-Normally **Close** from Last Stop Exchange.
-
-No Fuel cost.
+Far, 1 Fuel from Last Stop Exchange to the outer relay cluster, regardless of which cluster site the crew visits first. Once there, The Last Passenger, Wayfarer Nine, and On Vector are Close, 0 Fuel from one another. Do not charge again for the cluster approach.
 
 ---
 
@@ -260,7 +275,7 @@ No Fuel cost.
 
 **Best position:** immediately before On Vector.
 
-Wayfarer Nine is physically associated with the outer relay approach and provides the **Relay Access Module** needed to penetrate its more restricted systems.
+Wayfarer Nine is physically associated with the outer relay approach. Its **Relay Access Module** opens On Vector's protected service connection without an access check or initial security increase. Other methods remain available; it is an advantage, not a required key.
 
 ### Important principle
 
@@ -294,9 +309,9 @@ Players can approach the relay first or investigate the tender.
 
 **Role:** first major campaign-mystery revelation.
 
-This should be the encounter that closes the first system.
+This closes the opening region, not the star system. Khepri-Null is an outer region of the same system, reachable by the shuttle's normal engines.
 
-It reveals that:
+Public service confirms Khepri-Null's crossing; optional archive recovery reveals that:
 
 - branded exiles are tracked as **bearers**,
 - many bearers are converging deeper into the Hungry Void,
@@ -306,30 +321,22 @@ It reveals that:
 
 The encounter establishes the direction of the next region.
 
-## Leaving the First System
+## Crossing to Khepri-Null
 
-The crew still lacks its own Spin capability.
+On Vector freely overlays current debris and radiation timings on the purchased chart. Take the safe crossing under normal propulsion: Far, 1 Fuel, one downtime action per player. No Spin Drive, tow, or passage bargain is involved. The hidden bearer investigation is optional and cannot revoke this route.
 
-Do not turn this into another mandatory 30-minute encounter unless desired.
+The optional intrusion uses one shared four-step Relay Security audit. Operations consume the window; successes preserve their gains before threshold consequences. Its prizes are a concealed reserve of 2 Fuel and 1 Materials, a one-use Khepri-Null maintenance certificate, and the Bearer Archive Fragment with personal evidence and a useful synchronization-bridge signature. Follow the encounter for exact operation costs and exposure consequences.
 
-Allow a short transition such as:
-
-- purchasing passage / tow from an independent vessel,
-- contacting Carl through his beacon,
-- paying with valuables,
-- owing a future favor,
-- bargaining with a passing ship.
-
-The price should matter, but the campaign should move forward.
+Keep towing as emergency recovery in Lost Shuttle Rescue. Do not make routine hired transport a substitute for the later drive-acquisition encounter.
 
 ## End of Stage 1 — Where the Crew Can Go Next
 
-After [On Vector](./on-vector.md), arrange Spin passage or a tow and disclose its price. On arrival in Khepri-Null, offer both:
+After [On Vector](./on-vector.md), spend 1 Fuel on the normal-propulsion crossing and grant one downtime action per player. On arrival in Khepri-Null, offer both:
 
 - [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel. Rescue, emergency Fuel, and records compete with failing habitat systems.
 - [Patchwork Yard](./patchwork-yard.md) — Close, 0 Fuel. Buy Fuel, repair, and negotiate independent Spin capability; hardware costs salvage or favors.
 
-If the crew needs Fuel before passage, [Wayfarer Nine](./wayfarer-nine.md) remains a possible local source while its tender is accessible. At 0 Fuel trigger [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another way to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume the route after the fallback. Optional salvage and restricted bearer records are not required to leave Stage 1.
+Before crossing, the concealed reserve is available if its manifest was recovered. [Wayfarer Nine](./wayfarer-nine.md) and [The Last Passenger](./the-last-passenger.md) remain possible local Fuel sources while accessible. At 0 Fuel trigger [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume afterward. Restricted records and salvage are not prerequisites for Stage 2.
 
 ---
 
@@ -409,11 +416,11 @@ Patchwork should make several possibilities visible:
 - ship specialization,
 - expensive Spin Drive hardware.
 
-The intended route to an affordable Spin Drive is:
+The first Spin Drive is earned through this later recovery-and-installation arc:
 
 **Patchwork Yard → Peregrine Service 4 → Patchwork Yard**
 
-Tamsin needs the **Spin Phase Synchronizer** from Peregrine and other payment / components.
+Tamsin has no working compatible **Spin Phase Synchronizer** in stock. Recover it from Peregrine and negotiate the other payment / components. Cash, charts, and bargaining cannot replace the recovery with an immediate installation.
 
 If the crew recovered the **Industrial Power Cell** from Wayfarer Nine, that earlier choice now pays off.
 
@@ -442,7 +449,7 @@ The reward is not merely more Fuel.
 
 It unlocks:
 - the crew's own **Spin Drive**,
-- access to later regions without hiring transport,
+- independent access to other star systems,
 - the first strong temporal-anomaly evidence,
 - additional salvage if they take the risk.
 
@@ -469,7 +476,7 @@ Tamsin installs and calibrates the Spin Drive.
 
 This is the major progression milestone of the first half of the campaign:
 
-> The crew no longer needs someone else's ship to decide where it can go.
+> The distant landmarks on the chart become places the crew can actually reach.
 
 Patchwork can remain available as a recurring upgrade hub later if routes reconnect.
 
@@ -534,7 +541,7 @@ The Storyteller can simply ask:
 
 ## End of Stage 2 — Where the Crew Can Go Next
 
-After installing a Spin Drive through [Patchwork Yard](./patchwork-yard.md) and resolving [Eleven Minutes](./eleven-minutes-khepri-null.md), use the completed departure to open Stage 3. If the Synchronizer was lost or its job skipped, let the crew negotiate an expensive alternative at Patchwork; do not close the route permanently.
+After installing a Spin Drive through [Patchwork Yard](./patchwork-yard.md) and resolving [Eleven Minutes](./eleven-minutes-khepri-null.md), the first interstellar departure opens Stage 3. If the Synchronizer recovery fails, agree a costly recovery, rebuild, or replacement-component job at that later milestone. Do not hand out an instant substitute or permanently close the route.
 
 - [Spin Cycle](./spin-cycle-laundry-day.md) — Optional Close passing contact, 0 Fuel, for safe recovery and one personal project before the next decision.
 - [The Damaged Relay](./the-damaged-relay.md) — Close in the new region, 0 Fuel; seek Fuel and maintenance salvage before structural collapse.
@@ -829,7 +836,7 @@ For a Storyteller who wants a strong version of the adventure while still preser
 2. Choose **The Last Passenger** or **Wayfarer Nine**
 3. Optional second local encounter
 4. **On Vector**
-5. travel / tow toward Khepri-Null
+5. normal-propulsion crossing to the Khepri-Null outer region of the same system
 6. choose **KH-17** or **Patchwork Yard**
 7. visit the other if desired
 8. **Peregrine Service 4**

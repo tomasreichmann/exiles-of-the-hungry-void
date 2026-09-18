@@ -22,10 +22,12 @@ stages: ["1 — The First System"]
 - The nearby **Last Stop Exchange** is their only known source of an up-to-date system chart.
 - Station keeper **Carl Day** makes his living exploiting exiles, refugees, escaped criminals, and anyone else with nowhere safe to bargain.
 - Last Stop Exchange has a working Spin Drive concealed inside its oldest modules. Carl moves the entire shop between systems when customers, creditors, or authorities become inconvenient. Keep this as quiet foreshadowing; the crew need not confirm it today.
+- That drive is built into the station's structure and power plant, not portable stock or a compatible shuttle upgrade. Discovering it does not unlock an early purchase or installation; the crew's own drive belongs to the later Patchwork–Peregrine recovery arc.
 - The visible **Exile Brand** on each character conceals a **Void Mark** placed by the executioner who branded them.
 - The Void Mark compels its bearer toward one specific place deep in the Hungry Void. It creates a subtle directional tug and punishes meaningful delay or travel away from that bearing with supernatural cold.
 - Both marks are bound to the bearer's DNA. Cutting, burning, replacing skin, or amputating the marked hand causes them to reappear somewhere else visible on the body.
 - The mark reacts to overall progress and prolonged delay, not movement between rooms. Do not use it to dictate a character's choices.
+- If the crew ignores the bundled exile, use **If the Crew Ignores the Frozen Exile** as they return to the shuttle. His final, misguided attack brings the warning to them even if they bought or copied the chart.
 
 <GameCard type="EffectCard" slug="freezing" /> - Telegraph the cold before applying consequences. Meaningful delay or travel against the Mark's pull causes each marked character to gain 1 **Freezing** after a clear warning. At the end of each round, a character with 2 or more **Freezing** gains 1 **Distress**. At 4 **Distress**, the character is freezing to death, becomes helpless, and needs immediate help. Resuming meaningful progress stops additional delay-triggered **Freezing** but does not automatically remove existing Effects.
 - Keep the executioner's role and the destination secret. This encounter reveals only the compulsion, the cold, and the failure of removal.
@@ -74,15 +76,15 @@ stages: ["1 — The First System"]
 - No weapons or defensive systems.
 - No Spin Drive for inter-system travel.
 
-<GameCard type="CounterCard" slug="energy" title="Fuel" />
+<CardRow>
+  <GameCard type="CounterCard" slug="energy" title="Fuel" />
+  <GameCard type="CounterCard" slug="defense" title="Shuttle Integrity" />
+  <GameCard type="CounterCard" slug="resources" title="Materials" />
+</CardRow>
 
 - **Fuel** — **3/6**. Spend **Fuel** to travel between significant locations.
 
-<GameCard type="CounterCard" slug="defense" title="Shuttle Integrity" />
-
 - **Shuttle Integrity** — **5/6**. Damage reduces Integrity; at 0, the shuttle cannot be saved and the crew must evacuate.
-
-<GameCard type="CounterCard" slug="resources" title="Materials" />
 
 - **Materials** — **1/6**. Useful parts and matter for shuttle repair and later crafting.
 - To repair the shuttle, spend an action and draw an Outcome Card. For each point of Outcome Effect, spend up to 1 **Materials** to restore 1 **Shuttle Integrity**, to a maximum of 6.
@@ -92,7 +94,7 @@ stages: ["1 — The First System"]
 - The navigation archive is obsolete and deliberately purged.
 - Sensors show one nearby structure broadcasting a trade beacon under an unrecognized registry. Everything else is unresolved noise.
 - **Void-seer:** Sense that the Exile Brand conceals something more. Every crew member's mark pulls toward the same distant destination somewhere in the Hungry Void.
-- **Synthetic Medic:** A biological scan confirms that the brand is genetically bound, cannot be permanently removed, and will relocate to another visible part of the body if damaged, excised, or amputated.
+- **Synthetic Medic:** A scan locates the unnatural cold beneath each brand. It is not an ordinary burn complication; its cause remains unclear.
 - **Machinist-Priest Heretic:** Inspection of the navigation system confirms that its chart data was deliberately and irreversibly purged. The system recommends obtaining current local charts from a trader or navigation service.
 - **Augmented Veteran:** Knowledge of Imperial decommissioning procedure confirms that the archive was securely purged rather than corrupted and cannot be restored from the shuttle.
 
@@ -107,8 +109,6 @@ stages: ["1 — The First System"]
 > _Inside, shelves sag beneath tools, ration packs, sealed boxes, and devices of uncertain purpose. Behind the counter stands an old man in a patched pressure coat. One lens of his spectacles continually refocuses with a soft click. A slow vibration rises through the deck, too deep and regular for life support. The only other patron is slumped in a chair near the wall, completely covered by a stained thermal blanket._
 
 ### Carl Day
-
-<GameCard type="ActorCard" slug="merchant" />
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper standing behind the scarred counter of a cramped trade station, deeply lined face with grounded human realism, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand resting possessively on an old data slate, shelves of dubious gadgets receding into shadow behind him, warm amber practical light against cold blue starlight and faint atmospheric haze, worn leather, weathered fabric, scorched alloy and exposed cabling, restrained desaturated palette with brass and amber accents, original grimdark far-future character design, isolated readable silhouette, no text, no logos.](../assets/characters/carl_day.png)
 
@@ -138,40 +138,95 @@ stages: ["1 — The First System"]
 - Reduce it by 1, once, if the crew makes Carl laugh, reveals profitable information, or offers a favor he actually values.
 - At maximum, Carl says, “Shop's closed to people who confuse need with authority,” locks the counter shutters, and withdraws into the station's private module.
 
-- If the crew simply waits for him, the cold inside every Exile Brand deepens. Each exile gains 1 **Distress**, and Carl does not return while they remain passive.
+- If the crew simply waits for him, warn them that the cold beneath every Exile Brand is deepening. If they continue a meaningful delay after that warning, each marked exile gains **1 Freezing**. Do not penalize ordinary discussion or a new approach; Carl does not return while they remain passive.
+- At the end of each round, a character with **2 or more Freezing** gains **1 Distress**. At **4 Distress**, they are freezing to death, helpless, and need immediate help. Meaningful progress prevents further delay-triggered Freezing but does not remove existing Freezing or Distress.
 - The crew can still leave, take the bundled patron away, find leverage, copy or steal the chart, or force entry. Those actions may carry consequences, but the encounter never stalls.
 
 ## Carl's Essential Merchandise
 
-<GameCard type="AssetCard" slug="base_tools" /> <GameCard type="AssetCard" slug="base_resources" modifierSlug="base_insulating" /> <GameCard type="AssetCard" slug="base_package" /> <GameCard type="AssetCard" slug="base_healing" />
+<CardRow>
+  <GameCard type="AssetCard" slug="base_tools" />
+  <GameCard type="AssetCard" slug="base_resources" modifierSlug="base_insulating" />
+  <GameCard type="AssetCard" slug="base_package" />
+  <GameCard type="AssetCard" slug="base_healing" />
+</CardRow>
 
 Carl encourages the crew to browse, then treats every question as proof that they desperately need the item. Plausible expertise or close inspection reveals an item's truth without an Outcome Card. Request one only when the method adds genuine risk, such as covert tampering or theft.
 
 <GameCard type="EffectCard" slug="freezing" />
 
-| #   | Offer                                         | Carl’s claim and asking posture                                                                                                                                                                                                                                                   | 🔎 Storyteller truth                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| --- | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Current-system star chart**                 | “Updated this morning. Without it, you’ll die somewhere too boring to name.” Carl displays the chart on a cracked navigation slate but keeps one thumb over the transfer control. It is his most expensive item—priced far beyond what penniless exiles should reasonably afford. | Genuine, current, and essential. It maps the safest known local routes, recent debris fields, unreliable refueling points, and three places worth investigating. Several handwritten corrections appear to have been added within the last few days. The information is accurate; the price is severely inflated because Carl knows the crew needs it more than he needs to sell it.                                                                                                                                            |
-| 2   | **Thermal casualty cocoon**                   | “Hospital grade. Warm a corpse back to complaining.” Carl slaps the vacuum-packed bundle and points to an intact medical seal, carefully avoiding the stitched repairs visible along its underside. He insists it has never been used.                                            | A genuine insulating medical cocoon, patched several times but still reliable. Faded writing inside records the names and temperatures of previous occupants; not all entries include a recovery time. As a one-use Asset, discard it to remove up to 2 **Freezing** from one character. Overpriced, especially given its condition.                                                                                                                                                          |
-| 3   | **Rapid hull sealant**                        | “The leak waits for nobody.” Carl places the cartridge within easy reach and names a surprisingly reasonable price, then waits for the crew to assume everything else must be equally fair.                                                                                       | Genuine one-use insulating repair compound suitable for sealing a breached suit, pipe, pressure door, or small hull rupture. The cartridge is close to expiration and has begun separating, but vigorous mixing will make it effective for one repair. The price is fair; Carl keeps it that way as proof that he is an honest merchant.                                                                                                                                                                                        |
-| 4   | **Compact repair roll**                       | “Everything a shipwright needs, assuming the shipwright deserves the name.” The stained canvas roll opens to reveal neatly arranged tools, each held beneath an elastic loop. Carl closes it quickly if anyone begins counting the empty loops.                                   | A useful general-purpose tool kit containing cutters, drivers, a current tester, soldering clamps, and several improvised adapters. Specialized sockets, diagnostic leads, and the original power calibrator are missing. It functions as useful Tools for ordinary mechanical work, but not for complex diagnostics unless the crew supplies the missing components. Overpriced as a complete specialist kit.                                                                                                                  |
-| 5   | **‘Three-day’ ration concentrate**            | “Three days of complete nutrition in one brick. Flavor sold separately.” Carl turns the sealed wrapper so its bold nutritional claims face outward and its microscopic serving instructions face the shelf. He offers a discount for buying an entire crate.                      | Safe, nutritionally complete, and almost impossible to enjoy. The advertised duration assumes one undersized laboratory subject remaining motionless in a controlled environment. One brick provides only one realistic crew-day of food for one active person. The crate contains mixed production batches, including several flavors that differ only in color. Overpriced.                                                                                                                                                   |
-| 6   | **Vacuum whistle** _(comedic)_                | “The only distress signal that never runs out of charge.” Carl demonstrates it inside the station, producing a shriek loud enough to wake machinery in the next compartment. He waits for the ringing in everyone’s ears to stop before naming the price.                         | A robust ordinary whistle machined from pressure-resistant alloy. It works perfectly wherever there is enough atmosphere to carry sound and is entirely useless in vacuum. It could still signal through corridors, pipes, ventilation shafts, caves, or smoke when electronic communications fail. Junk for its advertised purpose, though not completely without practical value.                                                                                                                                             |
-| 7   | **Self-stirring ration spoon** _(comedic)_    | “Prevents flavor stratification.” The spoon’s handle contains a thumb switch, a tiny motor, and several layers of dried soup. Carl refuses to activate it near his coat and claims this is because the battery should be preserved for the buyer.                                 | The spoon’s damaged speed regulator has only two functioning states: motionless and violently centrifugal. When activated in food, it flings most of the meal across the surrounding compartment. A technically minded character could salvage its small motor, battery, or vibration mechanism, but as cutlery it is junk. Carl knows exactly what it does.                                                                                                                                                                    |
-| 8   | **Certified pirate detector** _(comedic)_     | “Flashes when pirates are near. Notice how it hasn’t stopped since you arrived.” The palm-sized device blinks accusingly from a foam-lined case. Its certification label is handwritten, laminated, and signed by Carl himself.                                                   | A functional short-range transmitter scanner disguised beneath a ridiculous sales label. It reacts to active trackers, hidden beacons, illicit ship-to-ship transmitters, and poorly shielded communications equipment—not to pirates specifically. It may reveal that the crew, their cargo, or someone aboard their ship is broadcasting a signal. Useful and potentially important, but substantially overpriced.                                                                                                            |
-| 9   | **Captain’s emergency moustache** _(comedic)_ | “Command presence and pressure integrity in one application.” Carl presents a thick black adhesive moustache in a medical foil packet stamped **FACIAL SEAL—UNIVERSAL**. He demonstrates the correct commanding expression but not the application process.                       | An absurdly shaped but genuine one-use pressure patch made from flexible suit-seal material. It can close one small puncture in a suit, hose, inflatable shelter, or pressure membrane. The adhesive bonds aggressively to hair and skin, but placement on the face is entirely optional. Moderately overpriced because Carl considers morale-enhancing packaging a premium feature.                                                                                                                                            |
-| 10  | **Gravitic spirit level** _(comedic)_         | “Proves which way down is before gravity changes its mind.” Carl keeps the brass instrument perfectly flat on the counter and taps its glass window whenever the indicator settles. He discourages demonstrations involving rotation.                                             | A once-precise maintenance instrument whose weighted indicator has fused in place after years aboard the station. It always points toward what was the deck during its last calibration, regardless of gravity, acceleration, or orientation. Useless as a level anywhere else. Its casing contains finely machined bearings and a small quantity of dense calibration metal that could be repurposed. Junk, though handsome junk.                                                                                              |
-|     |
-| 11  | **Portable emergency exit** _(comedic)_       | “Every responsible vessel carries a spare way out.” Carl gestures toward a full-sized pressure hatch leaning against the shelves. Its red **EMERGENCY EXIT** lettering is upside down. Delivery to the crew’s ship costs extra.                                                   | A genuine pressure-rated hatch cut from a passenger liner, complete with a section of jagged corridor wall. Finger marks and old blood remain around the interior release. It is far too heavy for ordinary travel but could barricade a passage or patch a large hull breach if the crew can move and weld it into position. Carl’s price is moderate because he badly wants the floor space.                                                                                                                                  |
-| 12  | **Imperial quarantine placard**               | “Stops honest people, sensible people, and most government computers.” The folding sign bears a blinking crimson biohazard seal. Carl raises the price the moment anyone asks what contaminated it.                                                                               | The placard contains a genuine customs transponder recovered from a plague ship. Old Imperial doors may lock themselves, service machines may refuse entry, and frightened inhabitants may clear an area when it is activated. It also broadcasts the identity of the destroyed plague vessel, potentially attracting medical authorities, scavengers, or people searching for what was aboard. Overpriced, but powerful leverage.                                                                                              |
-| 13  | **Black-box correction wand**                 | “For captains who prefer their last words to agree with the insurance claim.” Carl keeps the slim black device inside a lead-lined pouch and will not let anyone handle it without naming a serious offer.                                                                        | An illegal flight-recorder service key. Once used, it erases the most recent twelve minutes of a ship’s official logs and replaces them with a valid maintenance checksum. It could conceal smuggling, sabotage, an unauthorized jump, or the crew’s presence at a disaster—but it could also destroy evidence they later need. Possession alone is a major Imperial crime. Extremely expensive.                                                                                                                                |
-| 14  | **Reactor canary** _(comedic)_                | “If it starts singing, leave. If it stops singing, you waited too long.” Inside a dented brass cage, a tiny synthetic bird hangs its head with its beak open. When Carl taps the bars, it produces one faint metallic cough.                                                      | A genuine radiation and atmospheric-toxin detector formerly used by asteroid miners. Its voice unit is destroyed, but it raises its head and silently opens its wings when dangerous levels are detected. Names and dates scratched into the cage record crews who apparently trusted it with their lives. Useful for examining reactors, sealed compartments, alien air, or suspicious cargo. Moderately overpriced.                                                                                                           |
-| 15  | **Pressure-rated coffin**                     | “Sleeps one indefinitely. Wakes one conditionally.” The black mortuary shell is covered in freight labels, devotional seals, and a notice reading **DO NOT CREMATE WHILE PRESSURIZED**. Carl calls it an economy escape pod.                                                      | The coffin is an armored mortuary capsule with six hours of emergency air, thermal insulation, and a weak distress beacon. It can protect one person from vacuum, freezing, smoke, or radiation. Its tamper-proof mechanism opens only from the outside, making it either a refuge or a very secure prison. The original occupant’s name has been scratched from every label. Expensive.                                                                                                                                        |
-| 16  | **Spare Imperial thumb** _(comedic)_          | “One careful owner. Civil servant. Very light duties toward the end.” A flesh-colored synthetic thumb floats inside a specimen tube. Carl rolls the tube across the counter but advises against asking which hand it came from.                                                   | The prosthetic thumb retains the biometric identity of a deceased Imperial customs inspector. It can open some legacy checkpoints, authorize low-level cargo manifests, and approve routine inspections. The inspector’s identity is officially listed as missing rather than dead, so every successful use leaves a trace that someone may investigate. Moderately expensive, especially after Carl sees anyone wearing an Exile Brand.                                                                                        |
-| 17  | **Auto-confessor**                            | “Listens without judgment. Remembers without mercy.” The tabletop shrine has a padded speaking grille, a coin slot, and a small brass lamp labelled **ABSOLUTION PENDING**. One side has been struck repeatedly with a blunt object.                                              | The machine records confessions and prints generic spiritual guidance assembled from several incompatible religions. Its supposedly erased memory contains fragments from smugglers, former customs officers, station workers, and perhaps the patron beneath the thermal blanket. Anyone who uses it adds their own confession to the archive. Carl has copied the existing recordings and is selling the machine, not his copies. His artificial eye stops refocusing if he claims otherwise.                                 |
-| 18  | **Legal salvage marker**                      | “Plant it first and the wreck becomes yours. Legally—which is the cheapest kind of yours.” Carl extends the telescoping beacon halfway, discovers it will not retract, and continues the demonstration as though this were intentional.                                           | A genuine claim marker recognized by most local scavengers and independent stations. Activating it can establish a temporary claim over a derelict, cargo field, or abandoned module and may discourage casual theft. Its registration still belongs to the Carrion Compact, a predatory salvage syndicate that automatically receives the coordinates and charges a substantial recovery fee. Carl offers an unusually low price because he receives a referral bounty.                                                        |
-| 19  | **Warranty voider** _(comedic)_               | “Opens Imperial machinery and invalidates guarantees issued by governments no longer accepting complaints.” The black tool resembles a ceremonial dagger designed by an accountant. Carl insists the correct technical term is “authorized unauthorized access key.”              | A genuine proprietary service key used on obsolete Imperial access panels, life-support housings, cargo locks, and power regulators. Two specialist bits are missing, but it still counts as useful Tools when working on old Imperial technology. Every device it opens records the identity of its former technician—a military engineer wanted for sabotage. Carl’s price is almost fair, which he uses as evidence that the buyer has misunderstood its importance.                                                         |
-| 20  | **Ship’s cat detector** _(comedic)_           | “Finds cats, stowaways, warm bearings, cold corpses, and people pretending not to listen.” Carl demonstrates the palm-sized scanner on a heating conduit. He pointedly refuses to sweep it toward the bundled patron.                                                             | A functional thermal-gradient scanner originally issued to station maintenance crews after small animals repeatedly nested inside warm machinery. It can locate overheating cables, recently operated equipment, warm bodies behind thin walls, and living creatures concealed in cold compartments. One quadrant of its display is dead, creating a narrow blind spot. Overpriced, but immediately useful—and a careful buyer may notice that it reacts whenever it is accidentally angled toward the stained thermal blanket. |
+💡 Lead with the chart and let the crew choose which supplies to inspect. These seven offers are the opening stock; Carl’s other curiosities appear after [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md).
+
+### Current-system star chart
+
+“Updated this morning. Without it, you’ll die somewhere too boring to name.” Carl displays the chart on a cracked navigation slate but keeps one thumb over the transfer control. It is his most expensive item—priced far beyond what penniless exiles should reasonably afford.
+
+🔎 **Storyteller truth**
+
+- Surveyed approaches to the outer relay cluster, nearby wrecks and a sheltered service berth; recent handwritten debris corrections.
+- Khepri-Null, KH-17, and Patchwork Yard are already plotted farther out in this same system. A wider index includes major landmarks deeper in the Hungry Void.
+- Coordinates and service notes are useful; current hazard timings need a relay update. Carl overcharges for a real navigation asset, not a single beacon address.
+- Severely inflated price: Carl knows the crew needs it.
+
+### Thermal casualty cocoon
+
+“Hospital grade. Warm a corpse back to complaining.” Carl slaps the vacuum-packed bundle and points to an intact medical seal, carefully avoiding the stitched repairs visible along its underside. He insists it has never been used.
+
+🔎 **Storyteller truth**
+
+- Reliable insulating cocoon; patched seams and old patient records expose prior use.
+- One use: discard to remove up to **2 Freezing** from one character.
+- Overpriced for its condition.
+
+### Rapid hull sealant
+
+“The leak waits for nobody.” Carl places the cartridge within easy reach and names a surprisingly reasonable price, then waits for the crew to assume everything else must be equally fair.
+
+🔎 **Storyteller truth**
+
+- One-use insulating compound for a suit, pipe, pressure door, or small hull breach.
+- Nearly expired and separating; mix vigorously before use.
+- Fair price, intended to make Carl’s other prices look honest.
+
+### Compact repair roll
+
+“Everything a shipwright needs, assuming the shipwright deserves the name.” The stained canvas roll opens to reveal neatly arranged tools, each held beneath an elastic loop. Carl closes it quickly if anyone begins counting the empty loops.
+
+🔎 **Storyteller truth**
+
+- Useful **Tools** for ordinary mechanical work.
+- Missing specialist sockets, diagnostic leads, and power calibrator; complex diagnostics need replacements.
+- Overpriced as a complete specialist kit.
+
+### ‘Three-day’ ration concentrate
+
+“Three days of complete nutrition in one brick. Flavor sold separately.” Carl turns the sealed wrapper so its bold nutritional claims face outward and its microscopic serving instructions face the shelf. He offers a discount for buying an entire crate.
+
+🔎 **Storyteller truth**
+
+- Safe food; one brick feeds **one active person for one day**.
+- “Three days” assumes an undersized, motionless laboratory subject.
+- Overpriced; batch “flavors” differ only in color.
+
+### Vacuum whistle _(comedic)_
+
+“The only distress signal that never runs out of charge.” Carl demonstrates it inside the station, producing a shriek loud enough to wake machinery in the next compartment. He waits for the ringing in everyone’s ears to stop before naming the price.
+
+🔎 **Storyteller truth**
+
+- Ordinary whistle: works in atmosphere, never in vacuum.
+- Useful for signaling through corridors, pipes, smoke, or caves.
+- Junk for its advertised purpose.
+
+### Ship’s cat detector _(comedic)_
+
+“Finds cats, stowaways, warm bearings, cold corpses, and people pretending not to listen.” Carl demonstrates the palm-sized scanner on a heating conduit. He pointedly refuses to sweep it toward the bundled patron.
+
+🔎 **Storyteller truth**
+
+- Working thermal scanner: finds warm bodies behind thin walls, hot cables, recently used equipment, and concealed creatures.
+- Dead display quadrant creates a blind spot; overpriced.
+- Reacts toward the blanket-covered patron, revealing life beneath the cold.
 
 ### Appraisal and Bargaining
 
@@ -186,11 +241,10 @@ Carl encourages the crew to browse, then treats every question as proof that the
 - **Crimson Witch / Crimson Warlock:** Blood Sense immediately reveals that the bundled patron is alive despite the lack of visible breath and unnatural cold.
 - **Machinist-Priest Heretic — Appraisal:** Inspect a mechanical product to learn its real function and condition without an Outcome Card. Covert tampering remains risky.
 - **Machinist-Priest Heretic — Station Network:** Speak with the station's maintenance network to discover the dormant Spin Drive and enable an attempt to copy the chart through the data bus without stealing the physical slate. Use the existing chart-theft stakes.
-- **Augmented Veteran:** Automatically identify the true Imperial or military purpose and trace risk of the **Imperial quarantine placard**, **Black-box correction wand**, **Spare Imperial thumb**, and **Warranty voider**.
 - **Noble Empath — Surface Thoughts:** Read Carl's immediate thoughts to learn whether he believes one sales claim and what compensation he would actually accept.
-- **Noble Empath — Wealth:** Abstract wealth covers either the star chart alone or any three regular merchandise items except the **Black-box correction wand**. Treat the selection as free equipment: do not track money, consume valuables, create debt, or request an Outcome Card.
+- **Noble Empath — Wealth:** Abstract wealth covers either the star chart alone or any three regular merchandise items. Treat the selection as free equipment: do not track money, consume valuables, create debt, or request an Outcome Card.
 - **Void-seer:** Recognize the station's spatial scar as evidence of a recent Spin Drive jump and confirm that Last Stop Exchange arrived from another system and can leave again.
-- **Synthetic Medic:** Automatically appraise the **Thermal casualty cocoon**, **‘Three-day’ ration concentrate**, **Reactor canary**, and **Ship's cat detector**, including one safe improvised use for the inspected item.
+- **Synthetic Medic:** Automatically appraise the **Thermal casualty cocoon**, **‘Three-day’ ration concentrate**, and **Ship’s cat detector**, including one safe improvised use for the inspected item.
 
 ## “Take Out the Trash”
 
@@ -206,6 +260,29 @@ If the crew cannot or will not meet the chart's price, Carl nods toward the blan
 
 📅 **When anyone moves the patron:** he gasps, throws off the blanket, and tries to run. If nobody catches, blocks, or calms him, his numbed legs fail and he strikes the nearest wall before collapsing.
 
+### 📅 If the Crew Ignores the Frozen Exile
+
+**Trigger:** The crew finishes its business and heads back to the shuttle without approaching or helping the patron. Use this instead of his attempt to flee when moved; never run both.
+
+- While their attention is elsewhere, he slips from the chair and drags himself along the wall toward the docking airlock. The blanket lies empty; a broken trail of frost and scuff marks leads away. If someone watches him or follows the trail, let them intercept him before the attack.
+- If unopposed, he waits just inside the station-side airlock, still pressurized and connected to the shuttle. His remaining strength is enough for one desperate lunge, not a sustained fight.
+
+> _The chair is empty. At the airlock, something scrapes behind the inner hatch. The frozen man staggers into your path, a jagged strip of chair metal clenched in his remaining hand. His empty sleeve swings clear of a fresh brand above the stump._
+>
+> _“You saw me. Walked past. Think you're different? Let me teach you what that mark means.”_
+
+🎭 **He lunges for the nearest exile. Who stops him, protects someone else, or tries to reach him through the panic?**
+
+💡 He wants them frightened enough to listen. In his delirium, hurting someone feels like the last useful lesson he can leave behind. This is his desperate judgment, not the Storyteller's verdict on the crew.
+
+- The **Augmented Veteran** can catch and restrain him effortlessly. A clear advantage, safe separation, or a convincing appeal may also stop him without an Outcome Card. Honor precautions the crew already took.
+- If the response carries genuine risk, state the stakes before requesting an Outcome Card: **Success** stops the attack without harm; **Partial Success** stops it, but he tears a strap or sleeve, leaving one accessible carried item on the airlock floor; **Failure / Fumble** lets the strip catch one character for **1 Injury** before he collapses. No result cycles the airlock or ejects anyone into space.
+- Whether stopped, evaded, or successful, the lunge spends his last strength. He drops the metal and collapses, exposing the stump and relocated brand. Continue with **The Freezing Exile**, starting **Frost Claim** at `0/3`; the attack itself does not advance it. Apply the existing advance if the crew frightens or injures him. Lethal force can kill him before he answers; do not preserve him against their actions.
+- If they refuse questions or comfort, he spends his final breath on: “I stopped. Turned back. Cut it off. It came back. Follow the pull.” Frost reaches his throat and he dies. If they listen, use the normal questions and medical-aid rules instead. Examining his body still permits the Medic's confirmation.
+- If intercepted before the airlock, he brandishes the metal but can be calmed or restrained there. Use the same collapse and revelation; do not relocate him past the crew to force an ambush.
+
+💡 Finding him in the airlock does not grant the chart automatically. If Carl's clean-chair bargain was accepted, he honors it once the patron is off the station; otherwise the crew keeps whichever chart outcome they earned.
+
 ![Cinematic full-body digital painting, 2:3 character concept — a gaunt human exile collapsed on a metal chair of a shabby trade station, unconscious, one arm amputated at the elbow, a stark branded mark (marking him an exile of the Solarian Empire) visible above the amputation line, the sealed stump and shoulder covered in spreading white frost, ice crystals webbing across torn prison clothing and pale skin, cold blue-white Void light against weak amber station lamps, tragic urgent mood, original grimdark far-future setting, no gore, no readable text, no logos, limit details in background.](../assets/characters/freezing_exile.png)
 
 ### The Freezing Exile
@@ -215,20 +292,14 @@ If the crew cannot or will not meet the chart's price, Carl nods toward the blan
 - The right arm ends at the elbow. A fresh Exile Brand has reappeared above the amputation line.
 - The sealed stump is healed enough that the amputation itself is not killing him.
 - Frost covers the stump and shoulder and spreads visibly with every breath.
-- He is terrified of being held still, but too weak to escape.
+- After his attempted flight or final lunge, he is terrified of being held still but too weak to escape or attack again.
 
 <GameCard type="CounterCard" slug="danger" title="Frost Claim" />
 
 🃏 Begin a hidden **Frost Claim** at `0/3`.
 
 - Calming him, supporting his weight, or restraining him without cruelty makes questions possible.
-
-<GameCard type="CounterCard" slug="danger" title="Frost Claim" />
-
 - If the crew frightens or injures him, advance **Frost Claim** once before he answers.
-
-<GameCard type="CounterCard" slug="danger" title="Frost Claim" />
-
 - Each substantive answer advances **Frost Claim** by 1.
 - Effective medical aid cannot reverse the terminal Void damage, but it grants one additional answer after `3/3` or makes one answer lucid and complete.
 - Telegraph the limit: his words slow, his breath crystallizes, and the frost reaches his neck as the Counter advances.
@@ -238,10 +309,9 @@ If the crew cannot or will not meet the chart's price, Carl nods toward the blan
 
 Effortless actions and automatic confirmations do not require an Outcome Card.
 
-- **Synthetic Medic:** Delay the exile's death long enough for one additional question. This is the existing medical bonus answer and cannot stack with another medical intervention.
+- **Synthetic Medic — Amputation reveal:** Once the missing arm and relocated brand are visible, examine the healed stump and compare the crew’s brands. Confirm that the brand is genetically bound: cutting, burning, replacing skin, or amputating it cannot remove it permanently; it returns on another visible part of the body. The frost comes from beneath the scar, not from the amputation. This confirmation does not advance **Frost Claim**.
+- **Synthetic Medic — Final questions:** Delay the exile’s death long enough for one additional question. This is the existing medical bonus answer and cannot stack with another medical intervention.
 - **Augmented Veteran:** Effortlessly catch and restrain the exile, preventing the collision and resulting harm.
-
-<GameCard type="CounterCard" slug="danger" title="Frost Claim" />
 
 - **Void-seer:** Confirm that the Void signature beneath the dying exile's brand matches the signature beneath the crew's brands. This observation does not advance **Frost Claim**.
 
@@ -269,17 +339,45 @@ Use his answers in any order that matches the questions.
 
 ## The Updated Chart
 
-Carl transfers the chart once the patron is off his station, even if the crew gives the body a respectful place aboard the shuttle. If the crew obtained the chart another way, use the same information.
+If the crew accepted Carl's clean-chair bargain, he transfers the chart once the patron is off his station, even if they give the body a respectful place aboard the shuttle. If the crew obtained the chart another way, use the same information.
 
 <GameCard type="AssetCard" slug="base_document" />
 
-🏺 **Current System Star Chart** — Reveals safe local routes, identifies major artificial signals, and allows the shuttle to travel between known points of interest without risking navigation through sensor noise.
+🏺 **Current System Star Chart** — Gain a **Document** containing surveyed routes, navigation fixes, service notes, and a wider index of the Hungry Void. Keep it as the crew's map; later updates add to it.
 
-The chart reveals three immediate destinations:
+### The Outer Relay Cluster — Within Reach Now
 
-- **Resource opportunity:** Wayfarer Nine, a derelict relay-service tender, still broadcasts inventory telemetry. It may hold Fuel, relay-access hardware, or repair materials; autonomous machinery remains active.
-- **Distress signal:** A damaged civilian transmission repeats from the shadow of a moon. Its timestamp updates, but nobody answers a hail.
-- **Route deeper:** An old navigation relay near the system's outer boundary contains the route data needed to continue toward the Hungry Void. Something intermittently blocks its signal.
+Travel from Last Stop Exchange to this cluster is **Far, 1 Fuel**, with one downtime action per player. Once there, movement between these sites is **Close, 0 Fuel**. Choose the first stop freely; do not charge separately for approaching the relay and its neighboring wrecks.
+
+| Chart entry | Likely opportunity | Known danger or limitation |
+| --- | --- | --- |
+| [Outer navigation relay](./on-vector.md) | Free hazard updates for the Khepri-Null crossing, traffic bulletins, and service information. | Old Solarian security protects private records; public navigation needs no intrusion. |
+| [Wayfarer Nine](./wayfarer-nine.md) | Tender tangled beside the relay; telemetry suggests Fuel, repair stock, and service credentials. | Automated reclamation machinery remains active. |
+| [Hearthlight](./the-last-passenger.md) | Civilian distress signal in a nearby moon's shadow; emergency stores and a possible rescue. | Updating timestamp, no answer to hails; damaged rescue equipment. |
+| Sheltered service berth | Unpowered docking frame on the relay's sheltered side; park and repair using carried Materials. | No shop, free supplies, or external life support. Run as a brief location, not another encounter. |
+
+### Farther Out — Still in This Star System
+
+- **Khepri-Null Relay:** navigation station at the system's outer traffic boundary. Normal engines reach its region after the nearer relay supplies current debris and radiation crossing data.
+- [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md): civilian habitat near Khepri-Null with emergency reserves; occupancy and power status need a current check.
+- [Patchwork Yard](./patchwork-yard.md): repair and fuel hub in the same outer region. Ordinary engines suffice to reach it; specialist upgrades require parts and work.
+
+### Deeper Hungry Void — Future Choices
+
+These bearings and destination notes retain their value later. Reaching these other star systems requires a **Spin Drive**, then current local approach data.
+
+| Landmark | Reason to visit | Information still needed |
+| --- | --- | --- |
+| Sable Junction | Independent trade, repairs, information brokers, and work. | Current berth conditions, prices, and arrival vectors. |
+| Ashfall Depot | Fuel, repairs, and salvage trade on a deeper traffic route. | Present stock and control of the approaches. |
+| Carillon Relay | Old route junction that could reveal further destinations. | Listed offline; intermittent broadcasts need investigation. |
+| Pale Crossing | Mapped inward Spin corridor through difficult territory. | Current transit windows and support along the way. |
+
+💡 Ashfall, Carillon, and Pale Crossing are future campaign hooks, not additional authored encounters. Later contacts sell current access, opportunities, and secrets rather than these same names again.
+
+> _Carl taps the nearby symbols, then drags the display outward until whole routes become scratches. “This tells you what's out there. The relay tells you which bits are trying to kill you today. Your engines will get you to Khepri-Null. Beyond this system, you'll need a Spin Drive—and no, that isn't included.”_
+
+**Navigation relays** collect sensor readings and traffic reports, relay messages, and broadcast safe vectors and hazard windows. They do not move ships. Today's relay update overlays the chart's surveyed routes.
 
 The subtle tug beneath every Exile Brand points toward the outer relay.
 
@@ -298,15 +396,15 @@ Before the crew leaves, Carl adds Last Stop Exchange's retail beacon to the char
 - **Chart stolen or copied:** The crew can navigate, but Carl may recognize the theft, sell evidence, or demand repayment later.
 - **Patron treated with dignity:** The crew begins its life together by choosing solidarity with another exile when no reward requires it.
 - **Patron discarded:** Carl approves; the crew still carries the knowledge of what the marks will do to them.
+- **Patron ignored:** His airlock attack or an earlier interception exposes the relocated brand. Record whether the crew answered his violence with protection, restraint, comfort, or lethal force; Carl judges only whether they cleared his station.
 - **Crew departs without the chart:** They may attempt to explore unresolved sensor contacts, but state the navigation risk before requesting an Outcome Card. The outer relay or another information source can still provide the chart later; the campaign cannot dead-end.
 - **Changed state:** The crew has met under pressure, secured or identified a route forward, and learned that exile was not the Empire's final sentence.
 
+- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.
+
 ### Where the Crew Can Go Next
 
-- [The Last Passenger](./the-last-passenger.md) — Close, 0 Fuel. Answer a civilian distress signal; emergency reserves may contain Fuel, but damaged evacuation systems make boarding dangerous.
-- [Wayfarer Nine](./wayfarer-nine.md) — Close, 0 Fuel from the opening hub. Recover technical salvage and Fuel under active reclamation machinery; relay credentials can help at On Vector.
-- [On Vector](./on-vector.md) — Far, 1 Fuel from the opening hub. Obtain the route out of Stage 1; restricted relay systems carry security risks. Neither salvage detour is required.
+- **Outer relay cluster:** Far, 1 Fuel from Last Stop Exchange; one downtime action per player. Choose [On Vector](./on-vector.md) for the safe onward crossing, [Wayfarer Nine](./wayfarer-nine.md) for technical salvage and Fuel, or [The Last Passenger](./the-last-passenger.md) for rescue and emergency stores. All are Close, 0 Fuel from one another after arrival.
+- **Khepri-Null region:** already visible on the purchased chart. Refresh its crossing data at On Vector before the separate Far leg under normal propulsion; no Spin Drive or tow is needed.
 
-💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
-
-- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.
+💡 Disclose the Fuel cost before departure and do not charge twice for a leg already paid.
