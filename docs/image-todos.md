@@ -7,9 +7,13 @@ Character portraits should normally be 2:3, full body, with visible feet and a c
 | Missing target | Prompt and usage |
 | --- | --- |
 | [ ] `assets/characters/bren.png` | [spin-cycle-laundry-day](../encounters/spin-cycle-laundry-day.md) |
+| [ ] `assets/characters/carillon_escort.png` | [carillon-relay](../encounters/carillon-relay.md) |
+| [ ] `assets/characters/carillon_technician.png` | [carillon-relay](../encounters/carillon-relay.md) |
+| [ ] `assets/characters/damar_rusk.png` | [carillon-relay](../encounters/carillon-relay.md) |
 | [ ] `assets/characters/fenn_aster.png` | [patchwork-yard](../encounters/patchwork-yard.md) |
+| [ ] `assets/characters/galen_marr.png` | [carillon-relay](../encounters/carillon-relay.md) |
 | [ ] `assets/characters/grey_wake_captain.png` | [spin-cycle-laundry-day](../encounters/spin-cycle-laundry-day.md) |
-| [ ] `assets/characters/halden_pike.png` | [fuel-for-the-freezing](../encounters/fuel-for-the-freezing.md), [lost-shuttle-rescue](../encounters/lost-shuttle-rescue.md) |
+| [ ] `assets/characters/halden_pike.png` | [ashfall-depot](../encounters/ashfall-depot.md), [carillon-relay](../encounters/carillon-relay.md), [fuel-for-the-freezing](../encounters/fuel-for-the-freezing.md), [lost-shuttle-rescue](../encounters/lost-shuttle-rescue.md) |
 | [ ] `assets/characters/iona_rell.png` | [last-stop-exchange](../encounters/last-stop-exchange.md), [patchwork-yard](../encounters/patchwork-yard.md) |
 | [ ] `assets/characters/joren_vale.png` | [spin-cycle-laundry-day](../encounters/spin-cycle-laundry-day.md) |
 | [ ] `assets/characters/leda_noll.png` | [sable-junction](../encounters/sable-junction.md) |
@@ -20,3 +24,5 @@ Character portraits should normally be 2:3, full body, with visible feet and a c
 | [ ] `assets/characters/relief_ration_trader.png` | [example-small](../encounters/example-small.md) |
 | [ ] `assets/characters/smuggler_survivor.png` | [example-large](../encounters/example-large.md) |
 | [ ] `assets/characters/veyra_quill.png` | [sable-junction](../encounters/sable-junction.md) |
+| [ ] `assets/scenes/ashfall_depot.png` | [ashfall-depot](../encounters/ashfall-depot.md) |
+| [ ] `assets/scenes/carillon_relay.png` | [carillon-relay](../encounters/carillon-relay.md) |

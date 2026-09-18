@@ -101,6 +101,7 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Joren Vale | Far Horizon's captain, who attempted to ambush Scratt before accepting terms to save Bren in the recorded campaign. | Conditional returning contact; gratitude is not automatic loyalty. |
 | Bren | Far Horizon's engineer, saved by Scratt in the recorded campaign. | Conditional returning contact with a personal reason to remember that rescue. |
 | Kellan Ryse | The freezing exile who died in the recorded solo campaign; formerly an Imperial civil engineer convicted of sabotage. | Historical playtest identity; do not resurrect him or require every fresh campaign to reproduce his fate. |
+| Galen Marr | A marked courier held for transfer at Carillon when no established rival is actually captive. | Wants his fellow passengers accounted for; a person who can be rescued with his own priorities, never the sole bearer of a required clue. |
 | Scratt Davis | The Hemomancer player character in the recorded solo campaign. | A played protagonist, not an NPC to introduce into other campaigns. Preserve player agency and the saved state. |
 
 ## Technology, Resources, and Threats
