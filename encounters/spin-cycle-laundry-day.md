@@ -12,7 +12,7 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 # Spin Cycle
 
-💡 Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home.
+**💡 Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home.**
 
 ## 💡 Storyteller Overview
 
@@ -24,9 +24,12 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 - **Tone:** funny, warm, practical, and slightly absurd. This is a place where people who routinely survive decompression argue seriously about throw pillows.
 - **No hidden crisis:** the encounter works best if nothing attacks. Let safety itself feel unusual.
 - **Downtime timer:** the laundry takes long enough for each exile to complete **one meaningful downtime action** while waiting.
+- **Mark pressure:** the standard four-hour service stop counts as one useful downtime action, not a deliberate abandoned journey. Necessary repairs, treatment, or a documented legitimate arrival hold are also exempt. Warn before a further avoidable four-hour delay; do not punish someone for using the offered rest.
+- **No assumed protection:** the barge normally has no Hush Reliquary. One to four ordinary traveling bearers do not automatically attract the Horror. If Leda has explicitly arranged cover here, carry forward its actual prepared area, attendance allowance, charge, and closing time; never invent permanent cover aboard a leisure vessel.
 - **Customization:** offer several cheap ship-interior changes with small narrow benefits or purely narrative value.
 - **Recurring cast:** reuse only NPCs already established in this campaign. Grey Wake’s captain, Joren Vale, and Bren are useful options if the crew has met them; otherwise, use unnamed regulars rather than inventing a history.
 - **Relationship play:** give each recurring NPC one thing that changed since the last meeting.
+- **Existing home:** customize the common cabin or an already reclaimed compartment. The four sealed rooms, installed systems, 2 PU room supply, and resource maximums remain as recorded; decorations do not reclaim space or install a workshop, infirmary, or passenger life support.
 - **Character prompts:** ask specific questions that let the exiles define backstory, taste, habits, or future plans. Never answer for them.
 - **Exit:** once the laundry is done, one customization is chosen, and the crew completes one downtime action or conversation, end the scene unless they want to linger.
 
@@ -65,6 +68,8 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 The service is **close** and costs no meaningful Fuel.
 
 Basic laundry, bedding sterilization, and ordinary cleaning are cheap enough to wave away unless the campaign is intentionally desperate.
+
+The next convoy leaves in **four hours**. The crew can leave sooner; collection staff return finished items through the docking tube. At arrival, name any pending repair, contact, or promise the crew actually has, and let them choose whether to spend this stop on it.
 
 🎭 **What does the crew actually bring over, and what has everyone been pretending does not need washing?**
 
@@ -194,7 +199,7 @@ It also offers several colors with names like:
 
 Place **Laundry Cycle** at `0/4`.
 
-Advance it by 1 after each substantial downtime activity or social beat.
+Advance it by 1 after each substantial downtime activity or social beat, representing about an hour of the four-hour stop. Parallel actions share that time; do not run out the clock before every exile gets the promised action.
 
 | Cycle | What is happening |
 | --- | --- |
@@ -211,6 +216,8 @@ Advance it by 1 after each substantial downtime activity or social beat.
 <GameCard type="ActorCard" slug="commander" /> <GameCard type="ActorCard" slug="specialist" />
 
 Use whichever established NPCs fit campaign continuity. Two is usually enough.
+
+Check the actor ledger first: introduced is not the same as alive, healed, friendly, or currently reachable. A dead, captive, estranged, or distant contact does not appear merely to fill the scene. If nobody fits, an unnamed laundry regular asks to borrow a clamp and offers to help mount the crew's chosen furnishing in return; accepting, declining, or talking is sufficient. No prior friendship or hidden allegiance is implied.
 
 ### Grey Wake Captain — If Previously Met
 
@@ -229,21 +236,21 @@ Their laundry consists almost entirely of identical dark utility overalls.
 Possible conversation:
 
 - deeper route rumors,
-- whether owning a Spin Drive feels different from hiring one,
+- what restored independent travel feels like, if the crew has achieved it,
 - what kind of ship the crew is turning theirs into,
 - whether the crew plans to keep going deeper indefinitely.
 
 ### Joren Vale and Bren — If Previously Met
 
-If Joren and Bren have appeared before, _Far Horizon_ is docked at another clamp.
+Use this beat only if Joren and Bren were introduced, survived, and can plausibly meet here. They and _Far Horizon_ remain separate from Nera, Fenn, and _Second Chance_; do not add Marks or Imperial orders to their history.
 
-Bren is mobile again, though still recovering.
+If Bren's recovery has reached this point, he is mobile again, though still recovering. Otherwise let him send a brief message from treatment or omit him; do not heal him offscreen to deliver the scene.
 
 Joren is carrying a laundry sack big enough to conceal a body and looks deeply offended by the existence of fabric softener.
 
 What changed:
 
-- Bren survived and has returned to light engineering work.
+- Bren has returned to whatever work his recorded condition permits.
 - Joren’s crew is embarrassed but less desperate.
 - Their ship still bears obvious repair patches.
 
@@ -257,11 +264,24 @@ Joren can acknowledge the previous betrayal without turning the whole scene into
 
 💡 The purpose is continuity, not another conflict.
 
+### One Pending Promise
+
+Choose one, using only established relationships; a delayed message can replace a physical cameo.
+
+- **Tamsin, if already a partner:** she has found fittings for the crew's next sealed room. The crew can inspect measurements now and choose a later job or purchase; a workshop, infirmary, cargo hold, or passenger room still costs **2 Materials and four hours**, one of four compartments, and **1 PU** while powered. Science or weapons support remains **3 Materials and six hours**. Accepting a quote reserves no free parts; declining simply leaves that room sealed.
+- **Mara, only if rescued and still a willing companion/contact:** a traffic reply offers news of KH-17 evacuees at the next support stop. She asks whether the crew will carry a reply or make a detour, with its travel cost stated before agreement. She may pursue it independently if they refuse. Her Hemomancy knowledge and any disclosure stay as actually played.
+- **Leda, only after meeting her:** she asks whether a shipment of cooling parts can travel on the crew's already chosen route. State the delivery and return terms. Agreeing may protect her next gathering; it grants no unannounced Hush coverage here.
+- **No established contact:** choose where to fit the new furnishing and what the crew hopes to reclaim next. The unnamed regular offers ordinary installation advice without delivering conspiracy clues.
+
+Record one answer or promise. Refusing it leaves the laundry, customization, and departure available.
+
 ## Ship Customization
 
 The crew can make **one major cosmetic / utility change** cheaply during this stop.
 
 Additional minor decorations are free if they do not create mechanical benefits.
+
+Place each change in the habitable space the ship actually has. An unreclaimed compartment is unsafe; buying a couch or tool rack does not open it. Cosmetic fittings need no extra room power, but they cannot enlarge Fuel or Materials capacity. A workshop wall supports handheld equipment work, not the installed workshop's safe project bench or hull-repair benefit.
 
 ### Option A — Proper Galley Corner
 
@@ -307,7 +327,7 @@ Additional minor decorations are free if they do not create mechanical benefits.
 
 ### Option D — Bunk Personalization
 
-The crew stops sleeping in anonymous military compartments.
+The crew personalizes the bunks or sleeping places they actually use, whether in the common cabin or installed passenger berths.
 
 Possible changes:
 
@@ -433,6 +453,8 @@ Use the Low Tension recovery rules normally.
 - recover Distress,
 - remove Effects that no longer make sense.
 
+Existing Mark cold requires treatment: suitable shelter and ten minutes of practical warming/stabilization remove **1 Freezing**, with no Materials charge. Clean bedding or a filter does not silently erase Freezing; recover Distress separately.
+
 ### Work on a Project
 
 Examples:
@@ -444,6 +466,14 @@ Examples:
 - modify a weapon,
 - maintain a companion drone,
 - organize navigation data.
+
+**Suppression, only if learned:** confirm a service bench and a four-hour work slot with the owner before beginning. The barge can lend that bench, but does not supply missing research. A personal scan plus clean/synchronized relay snapshots, **2 Materials**, and **four hours** build the reusable suppressor. An existing unit needs **ten minutes and 1 Materials** to cover up to **four scanned people for 24 hours**; record expiry. Missing snapshots can be obtained at Sable's public bench through its four-hour maintenance job. No particular ship room is required for the station-bench option.
+
+<GameCard type="AssetCard" slug="base_tools" />
+
+🏺 **Tools** — A completed reusable Mark suppressor; record its scanned users and any paid activation separately. One downtime action does not waive build time, missing inputs, or the activation cost.
+
+Keep the benefits separate: **Bearer Filter** masks network handshakes; **suppression** prevents new Mark cold; a prepared **Hush Reliquary** hides signatures from the Horror. None supplies the other benefits. Confirm any active suppression's remaining time before extending a stay; a signed legitimate hold still works when network handshakes are filtered.
 
 If the task is routine and the crew has what they need, it can simply advance.
 
@@ -603,6 +633,8 @@ Possible outcomes:
 - Injury / Distress recover normally,
 - one recurring relationship deepens,
 - one small route or rumor hook becomes available.
+
+Record the actual room or cabin space furnished, the project's remaining cost/time, any suppression expiry, and one accepted or declined promise. If no known face appeared, the crew's own decision about home is enough. Departing early or declining every conversation adds no debt or invented grievance.
 
 ### The Departure
 

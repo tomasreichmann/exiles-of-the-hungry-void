@@ -4,7 +4,7 @@ prompt: "Get legitimate papers, decent food, useful work, and better information
 size: L
 duration: "45–90 minutes, modular"
 objective: "Use Sable Junction as a recurring hub for registration, trade, jobs, information, occult leads, culture, supplies, and downtime."
-pressure: "Sable itself is relatively safe; pressure comes from limited time, competing opportunities, scarce Materials, job economics, and the fact that valuable information attracts attention."
+pressure: "The protected market closes after six hours; pressure comes from its announced departure window, competing opportunities, scarce Materials, and the attention valuable information attracts."
 structure: "Modular low-tension hub with one optional high-tension black-box recovery job, several social locations, a registration sequence, job board, information broker, occult shop, shrine, music bar, and grocery market."
 imageUri: "../assets/scenes/sable_junction.png"
 stages: ["3 — The Deeper Frontier"]
@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Sable Junction
 
-💡 Get legitimate papers, decent food, useful work, and better information at one of the Hungry Void’s busiest independent stations—then decide how much trouble you are willing to invite back aboard.
+**💡 Get legitimate papers, decent food, useful work, and better information at one of the Hungry Void’s busiest independent stations—then decide how much trouble you are willing to invite back aboard.**
 
 ## 💡 Storyteller Overview
 
@@ -21,6 +21,9 @@ stages: ["3 — The Deeper Frontier"]
 - **Role in campaign:** Sable Junction is a recurring independent hub. It should feel larger, more civilized, and more culturally alive than a salvage yard.
 - **Tone:** practical frontier station with enough stability for bureaucracy, restaurants, music, religion, commerce, and gossip.
 - **Safety:** this is primarily Low Tension. Do not invent a crisis merely because the crew is in one place for a while.
+- **Protected gathering:** a temporary festival occupies a 200-metre-radius market annex, not the whole station. Leda Noll's prepared Hush Reliquary covers 200 people, including eight marked guests; reserve four of those places for the player crew. Show protection working before explaining its mechanism.
+- **Pressure and rest:** necessary resupply, repairs, treatment, one downtime action, and a documented legitimate arrival hold do not cause Mark cold. Warn before a further avoidable four-hour delay. Concealment alone never suppresses the Mark; the public research bench below supplies a separate, optional route to 24-hour suppression.
+- **Cast:** introduce Leda here. Choose one independent contact's business and at most one established rival or agent return. Nobody's presence, survival, loyalty, or knowledge is guaranteed.
 - **Crew agency:** surface 3–5 obvious interests at a time, but let the crew wander, ask questions, pursue rumors, or ignore everything.
 - **Registration:** independent station authority can issue legitimate local registry papers for a mixed exile/non-exile crew if the ship passes inspection and no active crime is attached to it.
 - **Jobs:** use broad economics. A **far** job should usually pay enough to justify 1 Fuel of travel. If the crew explicitly evaluates jobs by cost, let poor offers be obviously poor.
@@ -62,9 +65,88 @@ Obvious station opportunities:
 - **Shrine Walk** — local frontier religion and memorial practices.
 - **Blue Static** — music bar and social scene.
 - **Grocery Market** — actual food, ship stores, household supplies.
+- **Festival annex** — music, communal food, and a screened gathering with a posted closing bell; the crew's marked places are already reserved.
+- **Public research bench** — binding scans, cold treatment, and practical suppression research; no purchase from a broker is required.
 - **Nearby Recovery Job** — black-box retrieval within station comm range.
 
 🎭 **What does the crew care about first?**
+
+## The Protected Market
+
+Use this as a short social situation, not a mandatory tour of Sable. On a first visit, the market has just opened for **six hours**; on a return, state the actual time remaining before docking. The ordinary station services remain available outside the annex without promising permanent concealment.
+
+### Leda Noll
+
+<GameCard type="ActorCard" slug="specialist" />
+
+- **Role:** market custodian and Still Lanterns keeper; the latter is initially private.
+- **Recognize:** maintenance satchel, frequent checks of boundary lamps, a warm welcome with exact limits.
+- **Want:** keep communities meeting without selling their protection to a government or merchant.
+- **Knowledge:** practical Horror signs and concealment, not the Threshold's prize or a cure for Marks.
+
+> _A custodian checks four empty places on her slate and lifts the entry cord._
+>
+> _“Leda Noll. We keep four places open for a visiting crew; yours are included. You're welcome until the third bell. If you need longer, tell me before the second.”_
+
+Before entry, Leda explains:
+
+- Stay within the lit **200-metre-radius boundary** for the advertised cover. It admits **200 people, including eight marked people**; biological and synthetic visitors count alike. The party's one to four places are included, with the others booked separately.
+- The **second bell** rings with **two hours remaining**; lamps pale at the same time. The **third bell** closes the event. Leave the gathering by closing, or arrange transport elsewhere before then.
+- Ask before bringing more people. Each begun block of four marked guests beyond eight drains an extra hour of charge per hour; attendance above 200 requires a smaller event or a separate site. Explain the shortened closing time before admitting anyone.
+- A late arrival is told the remaining window. Declining entry or leaving early carries no penalty, debt, cold, or surprise attack.
+
+### A Boundary That Works
+
+📅 **Once, after the crew has settled:** beyond the annex's observation glass, a familiar patch of darkness bends a distant beacon. Exterior frost stops along the line of steady market lamps. Leda quietly checks something behind a screened cooling cabinet; inside, the meal and music continue.
+
+🔎 Watching establishes a maintained boundary without identifying the device. The passing distortion does not acquire this gathering. Do not start Horror Approach, inflict Freezing, or force an overload from this sign. A normal crew can enjoy the event and leave safely.
+
+🎭 **Do you ask how the boundary works, offer help, or keep the evening for yourselves?**
+
+### Two Ways Into the Secret
+
+- **Follow the maintenance:** grocery deliveries or a freely visible invoice show repeated cooling-material purchases despite the annex's comfortable temperature. Ask the delivery workers, trace the lines, or offer repairs; they direct the crew to Leda. A maintenance shift reveals the stored-charge apparatus and its operating procedure.
+- **Compare the boundary:** check the frost edge, talk with returning stallholders, or observe Leda screening an extra marked arrival. Ordinary instruments show cover following the prepared anchors rather than the station hull. Presenting that observation privately wins a candid discussion with Leda. No special class or successful intrusion is required.
+
+Leda names the **Still Lanterns** and **Hush Reliquary** in that private conversation. They protect gatherings; no sacrifice powers the unit. She explains the limits before negotiating access. She will not claim that a festival lamp cures the Mark or defeats a creature already inside.
+
+**The bargain:** contribute **1 Materials** to the next recharge or perform **one four-hour maintenance shift** under her supervision; keep the method and next site private. The shift teaches the operating procedure; a Materials donor can learn it by also attending the one-hour setup demonstration. Both earn a named promise of reserved places at the next announced event, within its capacity. Record the promise and who learned the procedure. First-visit admission does not depend on accepting this bargain; refusal leaves ordinary trade and departure open, but earns no future reservation or custody of the unit.
+
+### Operating Limits — Reveal Before Access or Theft
+
+- **Setup:** trained keeper or taught crew; **one uncovered hour** to anchor the unit. Default full charge **6**, consuming **1 per operating hour** for a six-hour event at normal capacity.
+- **Recovery:** **1 Materials**, a keeper, and **twelve inactive cooling hours** restore all six charge. There is no recharge while operating. Shutdown and packing take **thirty minutes**.
+- **No stacking:** overlapping or adjacent units cannot extend the window or attendance limit. Swapping units still needs one uncovered setup hour; separate sites need their own unit and capacity.
+- **Benefit:** hides living and Mark signatures from the Horror within the prepared area. It does not hide ships from eyes or radio, mask network handshakes, cure cold, repel an already-present Horror, or hide an active Threshold contribution or full opening.
+- **If stolen:** the remaining charge is real, but procedure, setup, and maintenance are still required. Leda cancels the next protected event and asks for the unit back; record the displaced visitors and damaged trust. No automatic curse or newly invented Imperial immunity follows.
+
+Before closing, Leda disperses visitors in small scheduled groups. Extending an exposed mass gathering after repeated warnings can start Horror Approach under the shared rules; ordinary party departure does not. Offer dispersal, a smaller event, or a separately prepared site before anyone accepts extra attendance.
+
+### Return With a Changed Relationship
+
+On a later visit, Leda needs **1 Materials of cooling parts** or the same four-hour shift before the next event can open. A trusted crew may transport the packed unit on an already planned leg; agree a destination, delivery time, and return of the unit before loading. Transport is not permission to operate it or occupy unlimited places. If the crew declines, the event is postponed and she seeks another carrier; nobody is punished for refusing.
+
+Choose one optional return only when its actors are introduced, alive, and reachable:
+
+- **Nera and/or Fenn:** _Second Chance_ has two booked marked places within the eight. Nera asks to share the crew's next convoy plan; Fenn privately requests an independent check of a receipt promising “release” after bearer recovery. Comparing it with another actual record exposes incompatible treatment descriptions, not the full sacrifice. Share evidence and earn their agreed warning or tool loan; refuse and they keep their own route. Preserve any earlier grievance, absence, death, or split between them.
+- **Iona:** only if alive, in contact, and not already exposed or rejected, she offers to secure an ordinary replacement part at its stated trade cost while asking for a slower departure. The public slot board separately shows another bearer vessel scheduled earlier. Her signed hold really prevents delay-triggered cold; it does not prove her purpose benign. Refusal leaves the crew's normal route available. If exposed, use only the confrontation or remote message their current relationship permits; if dead, absent, or refused, omit her.
+
+Neither the rivals nor Iona learns the reliquary's mechanism merely by attending. Record any disclosure the crew chooses; Imperial interest starts from actual information, not an assumed leak.
+
+### Public Bench: Time Without the Cold
+
+This service is independent of Leda, Quill, Mara, and the festival. A bench attendant demonstrates that a scanned person's binding persists even when the visible Brand or a synthetic body panel is removed. The apparatus compares that scan with clean and synchronized relay snapshots; it does not require biological DNA.
+
+- **Have both snapshots:** use the crew's Eleven Minutes data. **Missing them:** one **four-hour maintenance shift** earns independently collected equivalents. This is a separate job from reliquary maintenance; one shift does not pay both bargains.
+- **Build:** a personal binding scan, both snapshots, **four hours**, and **2 Materials** produce a reusable suppressor at the service bench. Medicine, engineering, or following the documented steps works; a solo character can do them sequentially.
+- **Activate or renew:** **ten minutes and 1 Materials**, covering **up to four scanned people for 24 hours**. Record the expiry before departure. It prevents new Mark-triggered Freezing; it does not erase existing effects or conceal any signal.
+- **Treat existing cold:** shelter and ten minutes of practical warming/stabilization remove **1 Freezing**, without a Materials cost; Distress recovery is separate.
+
+<GameCard type="AssetCard" slug="base_tools" />
+
+🏺 **Tools** — Record the completed reusable Mark suppressor, its scanned users, and its current activation expiry. Construction alone does not pay the activation cost.
+
+Bench work and necessary treatment count as meaningful progress even if they extend beyond festival closing. The bench has shelter but no permanent Hush cover; the ordinary working party does not automatically acquire a Horror trail. Optional shopping is never required to earn suppression or follow the route. If the crew wants to remain idle longer, state the Mark's warning and offer renewal, a real signed hold if they already have one, or departure.
 
 ---
 
@@ -201,6 +283,8 @@ This optional job is designed to fit inside the Sable visit.
 - **Want:** the recorder intact before the anomaly shifts again.
 - **What he offers:** Fuel, Materials, technical access, contract reputation.
 - **What he complicates:** he prices risk conservatively until challenged.
+- **Independent business:** Orris earns a recovery fee from the wreck's insurer after paying the crew; the recorder matters for an ordinary liability dispute. He is not secretly directing bearer recoveries.
+- **Return:** if earlier work succeeded, he offers the crew first refusal on a similar job. If they concealed an anomaly hazard from his workers, he requests the readings and clear safety terms before employing them again; sharing evidence repairs professional trust.
 
 Opening offer:
 
@@ -374,6 +458,16 @@ The crew can negotiate:
 - exclusivity.
 
 Better privacy may reduce payment or require leverage.
+
+Write the agreed terms down. Quill honors source anonymity, embargoes, and buyer restrictions even when a later buyer offers more. A sanitized sale can alert someone that evidence exists without revealing who supplied it.
+
+### A Buyer Pushes Back — Return or First Deal
+
+Quill wants influence against Imperial encroachment as well as profit. If she previously bought sanitized findings, an independent buyer now offers distribution to other stations and asks permission to include one corroborating detail. She shows the exact proposed extract before agreement; it contains no promised-private names, vessel identifiers, or raw bearer signatures. If this is a first meeting, make the same choice part of the first deal rather than inventing a prior sale.
+
+- **Authorize the extract:** independent crews get a useful warning; Quill owes the crew one later authentication of related data without an additional fee. Interested agents may seek the public evidence, but do not gain the anonymous source's location.
+- **Keep it restricted:** she observes the existing agreement. The crew retains privacy and forgoes that additional favor; the original payment stands.
+- **Decline all brokerage:** local Fuel jobs, public navigation, and the suppression bench remain available. Quill neither retaliates nor secretly sells information she was not given.
 
 ### Navigation Intelligence
 
@@ -787,6 +881,9 @@ Before departure, summarize only what materially changed:
 - rumors,
 - relationships,
 - project progress,
+- Leda's reservation or transport promise, people taught the procedure, and any disclosure of the secret,
+- remaining Hush window and suppression expiry, recorded separately,
+- the actual surviving rivals' location, promises, and doubts,
 - next route options.
 
 Then present the next leg in broad terms.
@@ -826,7 +923,10 @@ A substantial Sable visit may grant:
 - new job leads
 - occult clues
 - recurring relationship with Quill, Orris Dane, or other locals
+- Leda's protected visit, optional maintenance trust, and a usable suppression procedure
 - improved ship stores / household customization
+
+Leaving before the festival, refusing Leda, skipping every archive, or arriving without Mara does not close the onward routes. Rejected or dead Iona stays rejected or dead; use the public bench and local services. If rivals never arrived, omit their beat. Unaccepted contracts remain unaccepted; record only the promises and knowledge earned in this visit.
 
 💡 Sable should feel like a place worth returning to, not a checklist the crew must clear in one visit.
 

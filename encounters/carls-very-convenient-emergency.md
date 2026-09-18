@@ -13,20 +13,21 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 # Carl’s Very Convenient Emergency
 
-💡 Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval.
+**💡 Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval.**
 
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Floating encounter after the first system, usually in Stage 3; preferably after acquiring a Spin Drive.
 
-- **Recurring NPC:** Carl Day has somehow moved his entire trading station deeper into the Hungry Void and almost directly onto the crew’s route.
+- **Recurring NPC:** Carl Day deliberately moved his trading station to follow profitable traffic. Use him only if alive and operating the station; if he was never met, his beacon introduces a trader offering payment for a defense. If he died or lost the station earlier, omit this optional encounter rather than restoring him.
 - **Attackers:** small black-ceramic **Execution Hounds** and one larger **Execution Stalker**. They are autonomous Imperial-derived constructs: non-sentient, purpose-built, and safe to treat as disposable enemies.
-- **Real purpose:** the Hounds are trackers first. They search for bearer signatures, navigation data, and biological confirmation. They attack anyone who obstructs them.
+- **Real purpose:** the Hounds are trackers first. They search for bearer signatures, navigation data, and personal-continuity confirmation, including synthetic bearers. They attack anyone who obstructs them. Their target tags are tracking Complications, not newly inflicted Void Marks.
 - **Easy combat:** Hounds have Toughness 1; the Stalker has Toughness 2. The challenge comes from simultaneous objectives, movement, and pressure rather than durable enemies.
 - **Three fronts:** civilians trapped around Carl’s market, the docked crew ship, and the navigation core.
 - **Escalation:** **Station Overrun** advances each round while the attack remains active and on major failures.
 - **Mystery:** the constructs are built from the same family of smooth black ceramic seen around Threshold-related technology.
-- **Twist:** Carl recently installed a salvaged Spin-routing device. It carried a dormant bearer-network trace and caused his station to jump without permission.
+- **Cause:** Carl bought a salvaged Spin-routing device and knowingly selected this commercial route. Its old network beacon exposed the hardware's location. Halden Pike's finite recovery order sent the constructs to retrieve it and investigate any bearers they found; it did not control Carl's decision to move.
+- **Continuity:** if Halden has already been defeated, this is a previously signed deployment with no live operator or replacement agent. If the crew destroyed this specific team or canceled its order earlier, omit the attack. Iona's presence or survival is not required.
 - **Reward:** Carl owes the crew one major ship upgrade. Offer combat, trade, or exploration directions so the crew decides what kind of ship they are building.
 - **Open solutions:** direct combat, doors, traps, decompression, maintenance routes, hacked station systems, baiting the trackers with false signatures, splitting the crew, or any plausible plan can work.
 
@@ -58,7 +59,7 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 ![Cinematic digital painting, 3:2 wide interior shot — a battered independent trading station corridor under emergency amber lighting, market shutters half-closed, scattered crates and overturned stalls, several small sleek black quadruped tracking robots moving through smoke while civilians shelter behind improvised barricades, a heavier elongated black-ceramic tracker visible farther down the corridor heading toward a secure control section, grounded realistic far-future industrial style, moderate detail density, no readable text, no logos.](../assets/scenes/carls_very_convenient_emergency.png)
 
-> _Carl’s station should be several systems behind you. Instead it hangs directly ahead, Spin coils still radiating heat._
+> _Carl's station has moved from the position on the chart. Now it hangs directly ahead, drive coils still radiating heat._
 >
 > _His face appears on comms. “Before you say anything: yes, I moved. We can discuss that after you remove the black things dismantling my station.”_
 
@@ -67,6 +68,8 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 - Internal sensors show multiple small moving machines and several living civilians.
 - One heavier contact is moving steadily toward the navigation core.
 - The station’s Spin Drive is cooling and cannot jump again immediately.
+
+For a Stage 2 placement, Carl moved within the starting system; for Stage 3 he followed interstellar trade. Neither placement gives the crew an early Spin Drive or free passage. If this is a first meeting, Carl identifies himself and his payment offer over comms. The crew can pass by, relay the distress call, help remotely, or board; announce the dock danger before they attach their own ship.
 
 🎭 **Where do you enter, and what do you want secured first?**
 
@@ -122,7 +125,7 @@ Do not advance it for quick tactical movement or routine actions.
 
 - **Bite / impact:** 1 **Injury** in melee.
 
-- **Target mark:** instead of attacking, place a **Tracked** **Complication** on a visible character, ship system, or fleeing civilian. The next construct pursuing that target knows its route automatically.
+- **Target tag:** instead of attacking, place a **Tracked** **Complication** on a visible character, ship system, or fleeing civilian. Nearby constructs share that observed route over their local mesh. Breaking line of sight and jamming the mesh, removing an attached beacon, or destroying its observing units ends the corresponding live track; it does not create omniscient knowledge of later travel.
 - **Behavior:** avoid fair fights, scan first, move toward route data or bearer signatures, attack only when blocked.
 
 💡 A normal armed Success usually destroys one Hound outright. Partial Success can disable one at a cost. Keep them quick and satisfying to defeat.
@@ -133,7 +136,7 @@ Do not advance it for quick tactical movement or routine actions.
 - **2–3 players:** 3 Hounds.
 - **4 players:** 4 Hounds.
 
-Do not flood the table. Reinforce only when the fight becomes too static or an Overrun threshold calls for it.
+These are the deployment's totals, plus one Stalker. In solo play, declare the one reserve at the start and bring it in only if needed; other groups have no hidden reinforcements. Redistribute surviving Hounds between fronts when a threshold calls for it. Destroyed constructs stay destroyed.
 
 ## Front A — Market Ring
 
@@ -285,7 +288,7 @@ Let completed victories stand. If three Hounds were already destroyed, they stay
 
 ### Command Package
 
-A mostly intact sensor core can be recovered from the Stalker or a cleanly disabled Hound.
+A mostly intact sensor core can be recovered from the Stalker or a cleanly disabled Hound. If all cores self-wipe, Carl's navigation firewall retains the incoming order header and acknowledgment; it identifies the sender and destination below, though not every directive. Ordinary examination after the fight needs no Outcome Card.
 
 <GameCard type="AssetCard" slug="base_document" />
 
@@ -299,21 +302,23 @@ Its surviving directives include:
 - `RECOVER VECTOR HISTORY`
 - `RETURN IF POSSIBLE`
 
-💡 The important reveal is that the constructs are **not instructed to immediately kill viable bearers**.
+The signed header names **Project Threshold recovery / Halden Pike**, gives the routing unit's serial number, and orders return to the recovery berth at **Ashfall Depot**. Its timestamp predates the attack. A route entry supplies an actionable onward lead without requiring another archive or Mara's presence. If Halden was already defeated, keep the old timestamp and disabled reply address; no new commander inherits his private knowledge.
+
+💡 The important reveal is that the constructs preserve viable people for a specific recovery operation. “Preserve until confirmation” promises nothing about survival afterward. The package does not yet explain commitment or Elian. These machines are project equipment, not the Horror or Hush Reliquaries.
 
 ### The Routing Device
 
 Once the fight is over—or if the crew investigates during it—Carl’s station move can be explained.
 
 - Carl bought an obsolete Spin-routing unit cheaply from a distressed scavenger.
-- He installed it to improve his station’s jump range.
-- During activation it selected a route on its own and jumped the entire station deeper into the Hungry Void.
-- The unit contains old bearer-network routing residue.
-- The constructs appear to have followed that trace.
+- He installed it to improve his station's route planning, then chose a busier trade stop and authorized the move himself. It needs his existing drive; it is not an instant propulsion upgrade for the crew.
+- On activation, an old bearer-network maintenance beacon transmitted the unit's serial number and position.
+- The constructs followed that hardware trace under Halden's recovery order. A working crew Bearer Filter was not bypassed to arrange this attack.
+- Disconnecting the beacon ends further hardware reports; recovering its memory preserves the route fragment without keeping a live transmitter aboard.
 
-Carl insists he did not knowingly buy Imperial execution hardware.
+Carl did not knowingly buy project recovery hardware and is not a longstanding Imperial agent. His invoice and deliberate route selection support that account; his ignorance does not excuse ignoring an unfamiliar transmitter warning.
 
-Whether that is true is not mechanically predetermined.
+He wants to keep the useful navigation unit. The crew can isolate it, demand he scrap its transmitter before they accept docking again, or leave him to pay someone else. Record his agreement. If they cite an earlier exact promise he made, he honors it; saving merchandise or buying additional stock cannot become a new condition of the earned upgrade.
 
 ## 📅 Transmission at `4/4`
 
@@ -326,7 +331,7 @@ If the Stalker is active, it transmits:
 - any bearer signature it successfully identified,
 - the routing device’s network fingerprint.
 
-If the Stalker has been destroyed, a surviving Hound attempts a weaker emergency burst instead.
+If the Stalker has been destroyed, a surviving Hound attempts a weaker emergency burst instead, containing only observations its mesh actually retained. If all senders are destroyed or the uplink is isolated, no burst occurs; reaching `4/4` cannot invent one.
 
 The crew can still interrupt the transmission with a meaningful action.
 
@@ -337,6 +342,15 @@ The crew can still interrupt the transmission with a meaningful action.
 - **Fumble:** the transmission completes; the crew may destroy the sender afterward, but someone deeper in the network now has a fresh trace.
 
 💡 This is a strong campaign consequence, not an instant punishment. Use it to justify a future recurring hunter, changed relay behavior, or a later ambush.
+
+### What Defeating the Trackers Changes
+
+- **No useful burst:** Halden loses this finite tracker team and gains no current bearer location or outbound route from the attack. After disconnecting the routing beacon and removing physical tags, the crew's next leg is untracked by this operation. Another pursuit requires a new observable source or actual encounter.
+- **Corrupted or general burst only:** an active operator learns the station's location, not a secretly recovered identity or chosen exit vector. Feeding false data sends this order's follow-up to the stated false bearing until new evidence corrects it.
+- **Useful burst:** the surviving operator gets only the listed observations, at this time. Show the crew which signatures and route files escaped. Later changed plans and a working filter can make that trace stale; no endless live location follows.
+- **No operator:** a dead or captured Halden cannot act on a burst. An already established project receiver may retain it, but must have a real means of sending help; no automatic substitute hunter or immediate reinforcements.
+
+A **Bearer Filter** genuinely blocks passive network handshakes. A camera or physical tag at close range can still identify what it sees; disclose that distinction when a tracker scans. Suppression prevents cold, and Hush cover hides signatures from the Horror; neither makes the crew invisible to these machines.
 
 ## After the Fight — Carl’s Debt
 
@@ -349,6 +363,8 @@ When immediate danger ends, Carl finally has to address the fact that the crew j
 He can offer **one major ship upgrade** from station stock and salvage.
 
 The crew chooses the direction.
+
+Carl pays the parts and ordinary fitting labor from his salvage share, with **four safe hours** at the station after the defense. These established external equipment rewards retain their benefits without consuming a newly invented compartment or room PU; they do not reclaim a sealed room, increase Fuel/Materials maximums, or grant a Spin Drive. Newly fitted powered rooms follow the four-compartment and initial **2 PU** limits separately. If the crew must depart now, take the secured equipment and Carl's owed fitting service to a later reachable berth; it confers no installed benefit until fitted. Necessary installation does not trigger Mark delay cold.
 
 ### Raider Path — Light Coil Turret
 
@@ -520,11 +536,13 @@ Once the attack is over and Carl has honored the ship-upgrade reward, he opens h
 - **Market secured:** civilians survive and Carl’s local reputation improves.
 - **Dock secured:** crew ship avoids persistent damage.
 - **Navigation Core secured:** no useful route data leave the station.
-- **Stalker destroyed or captured:** recover the construct **Document** and its command directives.
+- **Stalker destroyed or captured:** recover any surviving construct **Document** and directives, or the cached order header if its core wiped. Record Halden's actual status and the recovery lead.
 - **Transmission completed:** establish that the hidden network now has a fresh trace; use this in a later encounter rather than immediately spawning more enemies.
 - **Carl survives:** he becomes an explicitly recurring mobile trader contact.
-- **Station survives:** Carl’s station can plausibly appear again deeper along the route because the salvaged routing device is still capable of unexpected jumps.
+- **Station survives:** Carl can choose a later profitable rendezvous using his own drive. Record whether he removed the beacon and kept his promise; future movement is commercial agency, not an involuntary project summons.
 - **Upgrade reward:** choose exactly one major ship-development path unless the crew negotiates or pays for additional work.
+- **Crew leaves or refuses:** they keep their own route and any intervention already accomplished, but earn no defense upgrade for ignoring the call. Telegraph the station's worsening situation over comms; do not kill Carl or civilians automatically to punish refusal. Partial aid can earn a separately stated lesser bargain.
+- **Pursuit weakened:** record surviving machines, removed tags, disconnected beacon, and the exact data transmitted. Do not restore a defeated team at the next stop.
 
 ### Continuing Hook
 

@@ -44,7 +44,7 @@ Checkboxes mark accepted completion, not merely a worker's report. Status values
 | [x] | T01 | Canonical rules, repository agreements, capacity and pressure contracts | T00 | Coordinator | done | Four-room/2-PU hull; explicit recovery, suppression, concealment, maturation, and commitment defaults; story reconciliation and changed-line whitespace passed. |
 | [x] | T02 | Opening, relays, Mark evidence, Mara rescue | T01 | Worker A | done | Four scripts reviewed; public routes/passive snapshots survive skips, Iona exposure and no Mara; synthetic binding and legacy credential consistent. Structural/link/card audit and Stunt-row test passed. |
 | [ ] | T03 | Same-ship progression, fallbacks, upgrade recovery | T01 | Worker B | in progress | Five scripts; 0 Fuel, 0 Integrity, and drive failure walkthrough. |
-| [ ] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | in progress | Three scripts; initial visit, return, concealment limits, refusal outcomes. |
+| [x] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | done | Three scripts reviewed; six-hour protected market and separate suppression align; absent/refused actors and downtime work; Carl tracker defeat removes concrete pursuit capabilities. Cards audit (241 current references), links, structure and whitespace passed. |
 | [ ] | T05 | Ashfall and Carillon: agents, arrival queue, captives | T02, T03, T04 | Worker A | waiting | Two new scripts; clue redundancy and safe continuation checks. |
 | [ ] | T06 | Pale Crossing and Threshold: severance, successor, climax | T02, T03, T04 | Worker B | waiting | Two new scripts; all finale branches and agency checks. |
 | [ ] | T07 | Optional salvage and evidence distribution | T02, T03, T04 | Worker C | waiting | Four scripts; no optional-item bottleneck or repetitive mandatory Horror attacks. |
@@ -129,12 +129,12 @@ Run at most three workers plus the coordinator. T01 is serial. T02–T04 may run
 
 **Exclusive files:** `encounters/sable-junction.md`, `encounters/spin-cycle-laundry-day.md`, `encounters/carls-very-convenient-emergency.md`.
 
-- [ ] At Sable, add a compact protected market/festival situation and Leda's introduction. Reveal functioning protection before its mechanism. State departure window and marked-guest allowance; the ordinary party can attend safely.
-- [ ] Provide two discoverable avenues into the Still Lanterns' secret and a concrete maintenance/trust bargain. A boundary sighting demonstrates protection without making the first visit an unavoidable overload or massacre.
-- [ ] Use one existing contact's independent agenda and one conditional rival/agent return. Quill honors source anonymity; Orris has ordinary recovery economics; no mass retroactive spy reveal.
-- [ ] At Spin Cycle, connect personal downtime to ship restoration and a pending relationship. Only introduced faces recur; give a safe replacement beat when none are known. Concealment and suppression availability must be established, not assumed aboard every leisure vessel.
-- [ ] In Carl's emergency, preserve the three fronts and current specialization rewards. Give tracker activity a concrete project order or recoverable link to Halden; defeating it weakens pursuit. Carl's station movement remains his own commercial choice.
-- [ ] Check both first-visit and return versions, no rescued Mara, early exposure/death of Iona, rival absence, refusal of Leda's bargain, and party departure before the event. Record consequences instead of forcing participation.
+- [x] At Sable, add a compact protected market/festival situation and Leda's introduction. Reveal functioning protection before its mechanism. State departure window and marked-guest allowance; the ordinary party can attend safely.
+- [x] Provide two discoverable avenues into the Still Lanterns' secret and a concrete maintenance/trust bargain. A boundary sighting demonstrates protection without making the first visit an unavoidable overload or massacre.
+- [x] Use one existing contact's independent agenda and one conditional rival/agent return. Quill honors source anonymity; Orris has ordinary recovery economics; no mass retroactive spy reveal.
+- [x] At Spin Cycle, connect personal downtime to ship restoration and a pending relationship. Only introduced faces recur; give a safe replacement beat when none are known. Concealment and suppression availability must be established, not assumed aboard every leisure vessel.
+- [x] In Carl's emergency, preserve the three fronts and current specialization rewards. Give tracker activity a concrete project order or recoverable link to Halden; defeating it weakens pursuit. Carl's station movement remains his own commercial choice.
+- [x] Check both first-visit and return versions, no rescued Mara, early exposure/death of Iona, rival absence, refusal of Leda's bargain, and party departure before the event. Record consequences instead of forcing participation.
 
 **Acceptance:** downtime is actually usable; one clear cultist relationship develops; helpful protection has visible limits; at least two existing relationships can change through ordinary choices.
 
@@ -248,3 +248,4 @@ Coordinator records T02–T04 outputs before releasing the next batch:
 | 2026-09-18 | T01 | Compared game rules with main story and glossary; changed-line whitespace passed. Baseline cards audit: 235 references, no missing/ambiguous/invalid references; legacy CSV unmatched rows are pre-existing. | T02–T04 released; no application/dependency edits included. |
 | 2026-09-18 | T08 preparation | Wrote the independent saved-game adapter while encounter batches proceeded; verified against the actual save, including purchases, Mara disclosure, Grey Wake tow, Kellan, and Far Horizon. New document links and whitespace passed. | No historical save changed; full T08 integration remains dependent on T05–T07. |
 | 2026-09-18 | T02 | Four scripts reviewed; public routes/passive snapshots survive skips, Iona exposure and no Mara; synthetic binding and legacy credential consistent. Structural/link/card audit and Stunt-row test passed. | Accepted after coordinator diff review; committed separately. |
+| 2026-09-18 | T04 | Three scripts reviewed; six-hour protected market and separate suppression align; absent/refused actors and downtime work; Carl tracker defeat removes concrete pursuit capabilities. Cards audit (241 current references), links, structure and whitespace passed. | Accepted after coordinator diff review; committed separately. |
