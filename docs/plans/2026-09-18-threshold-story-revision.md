@@ -47,7 +47,7 @@ Checkboxes mark accepted completion, not merely a worker's report. Status values
 | [x] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | done | Three scripts reviewed; six-hour protected market and separate suppression align; absent/refused actors and downtime work; Carl tracker defeat removes concrete pursuit capabilities. Cards audit (241 current references), links, structure and whitespace passed. |
 | [ ] | T05 | Ashfall and Carillon: agents, arrival queue, captives | T02, T03, T04 | Worker A | in progress | Two new scripts; clue redundancy and safe continuation checks. |
 | [ ] | T06 | Pale Crossing and Threshold: severance, successor, climax | T02, T03, T04 | Worker B | in progress | Two new scripts; all finale branches and agency checks. |
-| [ ] | T07 | Optional salvage and evidence distribution | T02, T03, T04 | Worker C | in progress | Four scripts; no optional-item bottleneck or repetitive mandatory Horror attacks. |
+| [x] | T07 | Optional salvage and evidence distribution | T02, T03, T04 | Worker C | done | Four optional scripts reviewed; container dependency and rewards preserved, one optional Horror omen, refuge evidence corroborative, access hardware useful, synthetic/solo and 0-resource exits checked. Catalog, Stunt-row, link/structure and whitespace checks passed. |
 | [ ] | T08 | Full flow, continuity, playtest adapter, one-shot route | T05, T06, T07 | Coordinator | waiting | Links, revelation matrix, recurrence map, timed one-shot. |
 | [ ] | T09 | Integrated review and final corrections | T08 | Coordinator | waiting | Content audits, existing relevant test, read-only visual review, branch walkthrough. |
 
@@ -179,11 +179,11 @@ Coordinator records T02–T04 outputs before releasing the next batch:
 
 **Exclusive files:** `encounters/the-damaged-relay.md`, `encounters/dead-mans-cargo.md`, `encounters/the-last-passenger.md`, `encounters/wayfarer-nine.md`.
 
-- [ ] Preserve each encounter's existing resource/salvage decision and usable rewards. Keep the security-container dependency between Damaged Relay and Dead Man's Cargo.
-- [ ] Make Meridian Wake evidence concern the inaccessible refuge and repeatable phase signature. Early fragments need not identify Elian; later comparison must explain them rather than add a second mystery.
-- [ ] Place at most two optional Horror sensory beats across these four scenes using the story reference's frost, distortion, and light-swallowing darkness. Clearly distinguish external signs, Mark cold, and temporal apparatus effects.
-- [ ] Offer corroboration of concentrated-delivery failure or interval scheduling without placing a unique essential answer behind optional salvage. Existing access hardware and reference-unit benefits remain real.
-- [ ] Reconcile ship damage, capacity, rewards, and fallback text with T01. Check the scenes after skips, partial recovery, and already-known revelations so evidence can become leverage rather than redundant exposition.
+- [x] Preserve each encounter's existing resource/salvage decision and usable rewards. Keep the security-container dependency between Damaged Relay and Dead Man's Cargo.
+- [x] Make Meridian Wake evidence concern the inaccessible refuge and repeatable phase signature. Early fragments need not identify Elian; later comparison must explain them rather than add a second mystery.
+- [x] Place at most two optional Horror sensory beats across these four scenes using the story reference's frost, distortion, and light-swallowing darkness. Clearly distinguish external signs, Mark cold, and temporal apparatus effects.
+- [x] Offer corroboration of concentrated-delivery failure or interval scheduling without placing a unique essential answer behind optional salvage. Existing access hardware and reference-unit benefits remain real.
+- [x] Reconcile ship damage, capacity, rewards, and fallback text with T01. Check the scenes after skips, partial recovery, and already-known revelations so evidence can become leverage rather than redundant exposition.
 
 **Acceptance:** optional exploration improves understanding and options without becoming compulsory or filling every scene with the same omen.
 
@@ -250,3 +250,4 @@ Coordinator records T02–T04 outputs before releasing the next batch:
 | 2026-09-18 | T03 | Five files reviewed; four-room reward, post-failure drive procurement, debt/refusal choices, surviving possessions, and 1 Integrity/1 Fuel patch are explicit. Solo alternatives retained; links, structures, cards, Stunt rows and whitespace passed. | Accepted after coordinator diff review; committed separately. |
 | 2026-09-18 | Batch gate | T02–T04 accepted: Iona introduction ledger, conditional rivals, four-room costs, 0-resource states and independent clue access agree. Recovery Fuel clarified as a minimum, preserving saved reserves. | Release T05–T07 against these interfaces. |
 | 2026-09-18 | Later geography | Stage 3 contains the frontier system (Sable, Ashfall, Carillon) and inward system (Pale Crossing, Threshold). Sable to Ashfall or direct Carillon is Far 1; Ashfall to Carillon Close 0; Carillon to Pale Spin Far 1; Pale to Threshold Close 0. | Carillon crisis and Pale contact must be resolved or explicitly refused with consequences; public relays remain navigation, never gates. |
+| 2026-09-18 | T07 | Four optional scripts reviewed; container dependency and rewards preserved, one optional Horror omen, refuge evidence corroborative, access hardware useful, synthetic/solo and 0-resource exits checked. Catalog, Stunt-row, link/structure and whitespace checks passed. | Accepted after coordinator diff review; committed separately. |

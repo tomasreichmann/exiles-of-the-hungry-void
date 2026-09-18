@@ -12,15 +12,16 @@ stages: ["3 — The Deeper Frontier"]
 
 # Dead Man’s Cargo
 
-💡 Crack open a sealed security container recovered from the relay debris field, survive the security beacon hidden inside it, and extract the Survey Data Core before an automated recovery swarm arrives.
+**💡 Crack open a sealed security container recovered from the relay debris field, survive the security beacon hidden inside it, and extract the Survey Data Core before an automated recovery swarm arrives.**
 
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 3 — The Deeper Frontier. Conditional frontier follow-up to the relay’s recovered container; playable aboard ship whenever opened.
 
 - **Setup:** the crew recovered a sealed security container from the debris field around the damaged relay.
+- **Conditional entry:** no recovered container means no encounter. It can remain sealed, be left behind, or be sold. If opened before leaving the damaged relay, retain that site's structural state; moving the container does not reset another active hazard.
 - **Contents:** a hardened **Survey Data Core**, specialist field-analysis hardware, and small pieces of valuable technical salvage.
-- **Origin:** the container belonged to a Meridian Wake survey mission studying unusual temporal / spatial phenomena.
+- **Origin:** the container belonged to Meridian Wake, whose measurements sampled the displaced refuge through the Threshold. The repeatable eleven-second phase offset is evidence of that connection, not another lost star system or a usable ordinary Spin route into the refuge.
 - **Security:** opening, powering, probing, drilling, or electronically attacking the container can trip an internal recovery beacon.
 - **Threat:** the beacon does not summon one enemy. It wakes a distant automated **recovery fleet** made of fast security drones designed to reclaim the container and erase unauthorized access.
 - **Multi-stage process:** the beacon must be dealt with through several distinct steps:
@@ -34,6 +35,8 @@ stages: ["3 — The Deeper Frontier"]
 - **Open solutions:** hack, isolate, cut, shield, jam, physically remove the transmitter, vent the container, put it in an airlock, throw it away, use a drone, spoof authorized recovery, or flee.
 - **Reward:** the Survey Data Core opens the **Meridian Wake** investigation thread and gives valuable navigation / anomaly data.
 - **Recurring threat:** the first arrival of recovery drones should be visible and physical. Let the crew watch them enter sensor range and begin coordinated approach patterns.
+- **Threat boundary:** these are finite survey-recovery machines responding to a physical beacon. They are neither the Void Horror nor a surprise bearer scan. No separate Horror omen occurs here. A working Bearer Filter still blocks bearer handshakes; it cannot suppress an unrelated transmitter the crew leaves active.
+- **Ship state:** the container can occupy a cleared common-cabin space or an installed hold. Identify its actual location before cutting or venting; do not assume an unreclaimed compartment is usable. At 0 Integrity the surviving hull and rooms are disabled, not automatically destroyed.
 
 ## Stunt Suggestions
 
@@ -41,7 +44,7 @@ stages: ["3 — The Deeper Frontier"]
   <GameCard type="StuntCard" slug="safecracker" />
   <GameCard type="StuntCard" slug="tinkerer" />
   <GameCard type="StuntCard" slug="senseDanger" />
-  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="historian" />
 </CardRow>
 
 - **Safecracker** — Defeat the container’s physical actuator locks without damaging the core.
@@ -56,7 +59,7 @@ stages: ["3 — The Deeper Frontier"]
 
 
 
-- **Linguist** — Decode Meridian Wake metadata or reconstruct the first useful Survey Data Core records.
+- **Historian** — Reconstruct Meridian Wake's earlier survey and the cancellation of a concentrated arrival trial from its dated records.
 
 💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
 ## Introduction
@@ -81,6 +84,8 @@ The container has:
 
 🎭 **Do you scan it, attack the electronics, open the service hatch, cut into the shell, move it somewhere safer first, or leave it sealed?**
 
+A solo exile can hold the hatch with a brace, trace the transmitter, and release its locks in sequence. A maintenance drone or teammate makes simultaneous tasks easier, but neither is necessary. Merely carrying a sealed, unpowered container does not start the recovery call; a passive scan reveals its transmitter before the first active intrusion.
+
 ## **Recovery Fleet**
 
 <GameCard type="CounterCard" slug="distance" title="Recovery Fleet" />
@@ -91,9 +96,11 @@ Place it at `0/6` only when the container successfully transmits enough of its s
 
 Once active:
 
-- advance it by 1 after each major action,
+- advance it by 1 after each shared major operation, or each full combat round once turn-based play begins,
 - advance it by 1 on a consequential delay,
 - advance it by 1 on a Fumble when pursuit time is an appropriate cost.
+
+Resolve one ordinary advance per operation or round. A Fumble's stated time cost replaces it; explicit extra progress is announced before the risk. Helpers do not each spend another clock step. Shielding the beacon after acknowledgment stops new location updates but does not instantly recall drones already sent to the last-known position.
 
 | Fleet | Threat state |
 | --- | --- |
@@ -132,6 +139,8 @@ Advance **Security Beacon** when:
 
 💡 This gives the crew time to realize what is happening before the drones arrive.
 
+Use one stated advance for an operation, not another for every applicable trigger. Announce the outward signal at `2/4` and allow the next action to interrupt it before authentication at `3/4`. Complete physical shielding or a severed transmitter prevents any external call even if internal tamper flags rise; only an actual transmitted acknowledgment starts Recovery Fleet. A disabled authentication core stays disabled. Restoring a connection or removing shielding reopens the risk and must be stated first.
+
 ## Stage 1 — Find the Trap
 
 A passive scan can reveal:
@@ -162,6 +171,8 @@ If the crew recognizes this before **Security Beacon 2/4**, they can prepare iso
 
 Good planning can prevent **Security Beacon** advancement without needing an Outcome Card.
 
+Explain which path is isolated: disconnecting ship comms blocks a wired route, while the container's own transmitter needs shielding, jamming, or physical disconnection. Do not secretly treat a described complete shield as ineffective merely to start the chase. Ordinary preparation does not grant Hush concealment or suppression of Mark cold.
+
 ## Stage 2 — Electronic Attack
 
 If the crew attacks the electronics, the container fights back through authentication rather than weapons.
@@ -179,6 +190,8 @@ Possible approaches:
 - brute-force the challenge,
 - force diagnostic mode,
 - cut authentication hardware physically.
+
+A recovered Relay Access Module is a genuine maintenance credential, but belongs to public relay service rather than Meridian Wake's recovery fleet. It can open the compatible service diagnostic interface to locate the transmitter without a risky probe; it does not silently become valid ownership or cancellation authority. Without it, a passive scan and physical cable tracing provide that information normally.
 
 🃏 If risky:
 
@@ -301,7 +314,9 @@ Use two types.
 - **Behavior:** stays farther out, marks ship systems, predicts escape vectors.
 - Destroying or jamming it can slow the **Recovery Fleet** Counter by 1.
 
-💡 Scale actual drone numbers to the group. Most drones are off-screen pressure rather than individual Actors.
+The dispatched group contains **six Recovery Drones and one Recovery Controller**. Track disabled, destroyed, captured, or diverted units; there are no hidden reinforcements. In solo play, at most two ordinary drones directly contest actions at once; the others tow, guard approach lanes, or wait for cargo. Larger crews can face more simultaneous fronts without adding units. Most drones are objective pressure rather than individual attacks every round.
+
+Destroying the Controller applies its listed one-step slowdown once and ends coordinated prediction and fresh authentication. Surviving drones can still complete a local grab or pursue a visible target, but they cannot learn a new concealed route or summon an identical replacement Controller. Removing or fooling the beacon then makes breaking contact a practical escape, not an endless recurring swarm.
 
 ## Stage 5 — Open the Container
 
@@ -320,6 +335,8 @@ Recover:
 
 🏺 **Tools** — Gain **Survey Field Tools** suitable for advanced sensor and anomaly work.
 
+These supply the calibration couplings and isolated interface needed to read the core safely or compare compatible phase instruments at a service bench. They are useful equipment even without the data, but contain no complete suppression procedure, live refuge reference, or automatic severance knowledge.
+
 ### Second Layer — Technical Salvage
 
 Several compact modules are valuable but nonessential.
@@ -327,6 +344,8 @@ Several compact modules are valuable but nonessential.
 <GameCard type="AssetCard" slug="base_resources" />
 
 🏺 **Resources** — Gain **1 Material** equivalent if the crew takes the time to strip the container.
+
+Add it up to the actual Materials maximum, initially 6, or retain its **Resources** representation for later trade; do not count both. The field tools and isolated core are handheld salvage. Keeping them does not require a cargo room or enlarge ordinary storage capacity.
 
 💡 If the recovery fleet is inbound, this is the “greed” reward.
 
@@ -375,8 +394,12 @@ Routine metadata reveals:
 - project vessel / mission name: **Meridian Wake**,
 - surveys of spatial and temporal irregularities,
 - recurring measurements around an approximately **11-second phase offset**,
-- several locations marked as unstable,
+- several surveyed positions where the same brief phase signature was detectable,
 - classified references to **Threshold Aperture** testing.
+
+The uncorrupted comparison notes describe repeated observations of one displaced, inhabited refuge. Ordinary Spin survey passes reached the surrounding region but never the refuge itself; brief aperture samples showed the same damaged compartments each time. The different map points are listening positions around one connection, not separate lost systems or additional prizes. Early excerpts need not identify Elian; a later authenticated live contact can establish whose refuge these measurements sampled.
+
+A dated operations appendix records a canceled concentration trial: several bearer crews held together, exterior frost reports, lost support craft, and subsequent instructions to separate `ARRIVAL SLOT` times. It corroborates KH-17 or later queues without proving that the survey crew understood the fatal use of a bearer. It contains no current captive deadline and does not advance Threshold progress because the protagonists spent time opening a box.
 
 A deeper reconstruction can reveal one striking log:
 
@@ -386,7 +409,7 @@ Another:
 
 > _Physical samples exposed to a high-intensity field returned with inconsistent time stamps and altered structural stress._
 
-💡 Do not explain the phenomenon fully. This is the beginning of the Meridian Wake research thread.
+💡 Give the readable comparison and scheduling notes without a special decoder or named witness. Deeper protected records may sharpen the account, but their loss never removes the only explanation. If the crew already knows the refuge's identity or the lethal queue, these dated independent records become evidence for skeptical crews or Quill's negotiated trade, not a demand to replay discovery.
 
 ### Decode the Core
 
@@ -396,7 +419,11 @@ Another:
 - **Partial Success:** recover it, but one secondary archive is corrupted or the work takes enough time for **Recovery Fleet +1**.
 - **Fumble:** protected sector locks down or corrupts one optional record; the core itself remains valuable.
 
-💡 Successful textual reconstruction can fulfill **Linguist**.
+💡 Reconstructing the historical survey or canceled trial can fulfill **Historian**. Matching this archive's phase interval with an already recovered Peregrine dataset or Hearthlight log is routine comparison, not another risky investigation.
+
+### A Useful Archive, Not a Live Key
+
+Keep the raw timing tables and field-test procedure if recovered. At a later instrument showing the same eleven-second signature, the crew can immediately recognize and select the matching diagnostic sequence instead of repeating the initial identification work. Survey Field Tools provide its physical calibration interface; other suitable station tools work too. The archive is stale: current live reference measurements, stabilization work, materials, transport seats, and their risks still matter. Pale Crossing has independent on-site sources for every essential rescue and severance input.
 
 ## 📅 Fleet Escalation
 
@@ -481,6 +508,8 @@ A successful spoof can make the fleet believe the container remains intact.
 
 This can reduce **Recovery Fleet** by 1–2 or provide a clean escape depending on the plan.
 
+For a proposed escape, state success, partial, and failure before an Outcome Card: success breaks contact with the stated salvage; partial breaks contact but loses the agreed decoy or causes a named equipment Complication; failure leaves the current intercept active and a different route or bargain available. If the beacon is isolated and the ship can simply leave unobserved, no roll is needed. A Far escape leg costs the usual 1 Fuel once; using local cover or ejecting the box does not secretly charge a Spin jump. At 0 Fuel offer the resource fallback or a local defense/decoy; lack of propulsion does not compel surrender of every possession.
+
 ## Fumbles and Catastrophes
 
 Good Fumble consequences:
@@ -514,6 +543,8 @@ A Catastrophe should combine several layers:
 
 Do not casually destroy the Survey Data Core if it was already successfully recovered.
 
+Warn before a cutting drone threatens an occupied compartment, installed room, or secured cargo. Ordinary damage may disable the hull at 0 Integrity; actual destruction needs a separately announced hazard and response. The paid rescue fallback can recover a surviving home with its secured contents, patch to 1 Integrity and at least 1 Fuel while preserving saved reserves, and charge 1 Materials plus one safe hour to recommission retained rooms. Pod evacuation carries its actual seats and handheld belongings, not the whole hold. Required rescue and repair work cause no new delay cold.
+
 ## Optional Capture — Recovery Drone
 
 If a drone is disabled cleanly rather than destroyed:
@@ -545,15 +576,17 @@ Possible outcomes:
 - **Empty container used as decoy:** the physical container is lost, but the core remains safe.
 - **Core abandoned:** the fleet recovers it and the opportunity is lost unless the crew later intercepts the shipment.
 
+Record the actual transmissions, remaining machines, recovered items, and whether the core is isolated. If no authenticated call escaped, no fleet was dispatched. If the crew surrendered only the container, its recovery directive gives the machines no reason to continue pursuing unrelated cargo. A destroyed Controller stays destroyed. No ongoing telemetry survives merely because a threat appeared once.
+
 ### Continuing Hook
 
 Once safe, the Survey Data Core can support a dedicated investigation scene or downtime project.
 
 The first clean result is simple:
 
-**Meridian Wake repeatedly measured an approximately eleven-second discrepancy between where objects were and where sensors claimed they were going to be.**
+**Meridian Wake's repeatable eleven-second phase discrepancy links these surveys to one displaced refuge accessible through the Threshold. Ordinary Spin cannot enter it.**
 
-That pattern should recur later.
+Later live contact can authenticate the inhabitant and match the archived compartments. If the core was never recovered, Peregrine supplies the repeatable signature and Pale Crossing supplies the live refuge evidence; Carillon's observable queue explains the schedule. Skipping or losing this optional archive costs preparation and trade leverage, not essential answers or a viable ending.
 
 💡 End when the crew is safely away with or without the Data Core. Do not immediately dump every Meridian Wake revelation in the same scene.
 

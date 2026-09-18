@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # The Damaged Relay
 
-💡 Board a half-dead navigation relay, recover what you can before its orbit deteriorates, and decide whether a broken maintenance drone is scrap, a tool, or the newest member of the crew.
+**💡 Board a half-dead navigation relay, recover what you can before its orbit deteriorates, and decide whether a broken maintenance drone is scrap, a tool, or the newest member of the crew.**
 
 ## 💡 Storyteller Overview
 
@@ -27,6 +27,8 @@ stages: ["3 — The Deeper Frontier"]
 - **Future hook:** debris outside includes one sealed security container whose internal systems are still active. Do not force the crew to investigate it here; it can become a separate encounter.
 - **Customization:** if the drone is restored, explicitly invite the crew to name it, paint it, define its voice/chimes, and decide what sort of work it is optimized for.
 - **No mandatory combat:** this is a technical/environmental encounter. Danger comes from machinery, vacuum, debris, and greedy choices.
+- **Evidence and pacing:** optional service records corroborate dispersed gatherings and the container's Meridian Wake provenance. One optional external Horror sighting below is the only such beat across this salvage route; the structural countdown is ordinary machinery, not Horror Approach or Mark cold.
+- **Capacity and home:** recover Fuel and Materials only up to actual capacity, initially 6 each. Small tools and a compact utility drone fit existing habitable storage; sealed compartments remain unsafe. At 0 Integrity the crew's hull and rooms are disabled, with paid recovery if it survives; separate destruction must be warned before it occurs.
 
 ## Stunt Suggestions
 
@@ -72,6 +74,8 @@ Scans reveal:
 
 🎭 **What do you investigate first: the fuel reserve, the service locker, the clanking machinery, or the debris outside?**
 
+The surviving service lock opens onto a pressurized deck. Personal EVA requires acquired protection except for the Synthetic Medic; the ship began with no spacesuits. A solo exile can use the deck winch, restore one drone function, or rig a tether sequentially. Neither a rescued companion nor a cargo-room purchase is required to reach the useful salvage.
+
 ## **Relay Stability**
 
 <GameCard type="CounterCard" slug="danger" title="Relay Stability" />
@@ -94,9 +98,20 @@ Reduce it by 1:
 
 💡 This Counter should make greed interesting. Do not reduce it for every room crossed.
 
+One completed objective costs one step. A Fumble's stated Stability loss replaces that action's ordinary loss; a Partial Success's chosen extra loss is additional and must be announced. Reading the public service buffer while inspecting a nearby terminal is not another major salvage objective.
+
 ## Service Deck
 
 The lower service deck holds the relay’s most useful intact systems.
+
+### Service Buffer — What Used This Berth
+
+🔎 Ordinary inspection reveals two surviving maintenance entries; copy them with a handheld recorder if desired:
+
+- An older booking combines several marked crews at one prolonged holding stop. Its closure report cites exterior frost, broken traffic contact, and missing support ships; later bookings limit each arrival group and leave intervals between them. These are independent aftermath records, not proof that every lost ship met the same fate.
+- A Meridian Wake survey container was lodged here pending collection. Its cargo description says “phase comparison archive / no live reference.” The hull locator points to the sealed object outside; the description promises data and field tools, not a drive or a route through the Threshold.
+
+These records can corroborate KH-17's failed mass delivery or later arrival schedules. If already known, their independent dates support a warning or negotiated information sale. Reading them is optional and their loss removes no onward route, suppression procedure, or final rescue prerequisite.
 
 ### Emergency Locker
 
@@ -215,13 +230,17 @@ Useful stakes:
 - **Partial Success:** restored, but choose one temporary limitation, reduced battery life, noisy movement, or need for a later proper casing repair.
 - **Fumble:** rebuild is incomplete and one important component becomes unavailable until replaced; the drone is not destroyed unless the crew knowingly risks that.
 
-💡 Restoring or meaningfully repurposing it can fulfill **Tinkerer**.
+💡 Modifying the drone to serve a new purpose can fulfill **Tinkerer**.
+
+A straightforward repair to its original specification is useful but does not itself meet Tinkerer's requirement; a modification for a new purpose does. A full restoration can wait for a safe berth after extraction. State any missing replacement part before promising a working drone, and record its actual limitation if the hydraulic pump remains removed.
 
 ### Persistent Drone Asset
 
 <GameCard type="AssetCard" slug="base_tools" />
 
 🏺 **Permanent Tools** — A repaired utility drone can perform routine maintenance, carry tools, inspect hazardous spaces, and assist with appropriate technical tasks.
+
+Its autonomy is local and practical: a solo operator can send it to hold a line or use a service control while working elsewhere. It is not a substitute marked person, does not generate Fuel or Materials, and grants no unlisted room or power capacity. Losing the drone later removes its actual functions, not the crew's ability to continue by other methods.
 
 For more specialized builds, the Storyteller may instead represent the drone with another fitting Permanent Asset base.
 
@@ -232,6 +251,7 @@ For more specialized builds, the Storyteller may instead represent the drone wit
 The relay’s emergency fuel cylinder remains intact behind a damaged service panel.
 
 - Worth **2 Fuel**.
+- Transfer up to the existing tank's capacity; the recovered reserve does not enlarge it. Secure any untransferred cylinder in an actual usable hold or leave it cached at its real location.
 - Too heavy for easy manual extraction.
 - The release mechanism has failed.
 - The simplest available heavy hydraulic tool is the maintenance drone’s pump.
@@ -284,6 +304,14 @@ Possible fiction:
 💡 Make this the “greedy but dependable” option.
 
 ## Exterior Debris Field
+
+### One Optional External Sighting
+
+Use once, only if the crew pauses to scan the wider field; omit it if another recent omen already served the same purpose.
+
+> _Your searchlight passes between two drifting panels. The beam vanishes halfway across the gap. A star behind the empty space bends sideways, then returns as the darkness moves on._
+
+🔎 The relay's frame continues rotating at its measured rate; that movement cannot explain the distant loss of light. This is a fleeting external Void Horror sign, separate from failing attitude control, the crew's Mark cold, and any eleven-second apparatus. It does not identify the crew or acquire a sustained trail: no Freezing, automatic Horror Approach, or compulsory attack. The docking route remains open; the crew can leave, cut the searchlight, or return to salvage under the existing structural pressure.
 
 At **Relay Stability 2/4** or whenever an exile goes outside:
 
@@ -339,6 +367,8 @@ Among the debris is a compact reinforced container.
 
 A drone or magnetic retrieval system can bring it aboard.
 
+Without one, a tether from the service winch can move it through the pressure lock. It fits one cleared, restrained space in the common cabin for transport; state which loose cargo or emergency passenger space must be moved before loading. A powered cargo hold makes this easier but is not compulsory. Its battery stays isolated from the ship; merely carrying it sealed causes no external transmission.
+
 ### Important
 
 Do **not** require the crew to open it in this encounter.
@@ -350,6 +380,8 @@ If recovered intact:
 🏺 **Hidden Package** — Gain **Sealed Security Container**.
 
 Its contents and defenses belong to a separate follow-up encounter.
+
+Record whether it was recovered, left at known coordinates, sold, opened, or lost. Begin [Dead Man's Cargo](./dead-mans-cargo.md) only when the crew actually has the container and chooses to tamper with it. If they choose to open it here, carry forward the current Relay Stability and offer towing it clear first; beginning a new script does not reset the collapsing station.
 
 💡 Ending this salvage scene with a mysterious physical reward creates a stronger hook than immediately explaining everything.
 
@@ -414,6 +446,8 @@ Good package:
 
 If the drone has already been successfully repaired, avoid casually destroying it as Catastrophe bookkeeping. Threaten it in a way that gives the crew a meaningful choice or possibility of rescue.
 
+Before threatening the docked ship, name the endangered section, secured possessions, and safe release. At 0 Integrity the surviving utility hull remains towable unless another announced hazard removes it; evacuation carries actual pod seats and handheld belongings only. The paid recovery fallback restores 1 Integrity and at least 1 Fuel, preserving saved reserves; retained rooms need 1 Materials and one safe hour to recommission. Neither numeric depletion nor a Catastrophe silently replaces the ship or restores its cargo.
+
 ## Optional Low-Tension Beat — First Boot
 
 If the drone is repaired and the crew has a safe moment before departure:
@@ -446,6 +480,8 @@ Possible rewards:
 - **Sealed Security Container**,
 - additional minor technical salvage if the crew earned it.
 
+Keep the awards actually secured, including any remaining Fuel capacity, Materials count, and drone parts or limitations. If using a **Resources** Asset as repair stock or trading it for Materials, agree that conversion and remove the spent Asset; do not count the same components twice. Necessary recovery work and repairs do not trigger Mark delay cold.
+
 ### If the Drone Is Kept
 
 Record:
@@ -463,6 +499,10 @@ This should persist across future encounters.
 Gain the agreed salvage and remove it from future play.
 
 Both are valid choices.
+
+### If Evidence or the Container Is Skipped
+
+The local Fuel, tools, and drone remain worthwhile rewards. KH-17 and later project traffic independently show concentrated-delivery failure and staggered arrivals; Peregrine and later live observations establish the phase signature. The sealed container is the entry requirement for its own optional follow-up, never for Sable, Carillon, or Pale Crossing. Familiar evidence becomes corroboration or trade leverage, not an obligatory repeat investigation.
 
 ### Continuing Hook
 
