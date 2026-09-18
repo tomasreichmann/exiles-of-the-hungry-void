@@ -11,6 +11,17 @@ for (const mode of ["Run", "Edit"]) {
     await page.goto("/?document=lost-shuttle-rescue");
     if (mode === "Edit") await page.getByRole("button", { name: "Edit" }).click();
 
+    const row = page.locator(".card-row").first();
+    await expect(row.locator(".game-card-item")).toHaveCount(stunts.length);
+    const positions = await row.locator(".game-card-item").evaluateAll((items) =>
+      items.slice(0, 2).map((item) => ({
+        left: Math.round(item.getBoundingClientRect().left),
+        top: Math.round(item.getBoundingClientRect().top),
+      })),
+    );
+    expect(positions[0]?.top).toBe(positions[1]?.top);
+    expect(positions[1]?.left).toBeGreaterThan(positions[0]?.left ?? 0);
+
     for (const slug of stunts) {
       const image = page.locator(`img[src="/mighty-decks/generated/png/en/stunt/${slug}/full/1024.png"]`);
       await expect(image).toHaveCount(1);

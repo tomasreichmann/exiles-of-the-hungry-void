@@ -30,7 +30,13 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="powerfulRhetoric" /> <GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="forger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="flex" />
+<CardRow>
+  <GameCard type="StuntCard" slug="powerfulRhetoric" />
+  <GameCard type="StuntCard" slug="readEmotions" />
+  <GameCard type="StuntCard" slug="forger" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="flex" />
+</CardRow>
 
 - **Powerful Rhetoric** — Make the case that living future customers are worth more than frozen corpses.
 - **Read Emotions** — Expose what the rescuer truly needs and identify the reduced price.

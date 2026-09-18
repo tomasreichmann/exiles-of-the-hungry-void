@@ -32,7 +32,12 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="stagedAccident" /> <GameCard type="StuntCard" slug="penetration" />
+<CardRow>
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="stagedAccident" />
+  <GameCard type="StuntCard" slug="penetration" />
+</CardRow>
 
 - **Sense Danger** — Identify that the constructs are tracking rather than simply attacking, and predict which objective they will move toward next.
 

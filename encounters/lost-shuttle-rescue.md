@@ -29,7 +29,13 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="powerfulRhetoric" /> <GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="forger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" />
+<CardRow>
+  <GameCard type="StuntCard" slug="powerfulRhetoric" />
+  <GameCard type="StuntCard" slug="readEmotions" />
+  <GameCard type="StuntCard" slug="forger" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+</CardRow>
 
 - **Powerful Rhetoric** — Convince a rescuer that living exiles are worth more than harvested bodies, bad debts, or silent cargo.
 - **Read Emotions** — Identify what the rescuer wants badly enough to soften the rescue cost.

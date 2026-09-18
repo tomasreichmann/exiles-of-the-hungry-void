@@ -32,7 +32,12 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="academic" /> <GameCard type="StuntCard" slug="weaponMaintenance" /> <GameCard type="StuntCard" slug="historian" />
+<CardRow>
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="academic" />
+  <GameCard type="StuntCard" slug="weaponMaintenance" />
+  <GameCard type="StuntCard" slug="historian" />
+</CardRow>
 
 - **Tinkerer** — Build a useful ship fixture or modify a device for a new purpose using second-hand parts.
 

@@ -54,7 +54,10 @@
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="<stunt-key>" /> <GameCard type="StuntCard" slug="<another-stunt-key>" />
+<CardRow>
+  <GameCard type="StuntCard" slug="<stunt-key>" />
+  <GameCard type="StuntCard" slug="<another-stunt-key>" />
+</CardRow>
 
 - **Stunt Name:** Opportunity to fulfill it.
 

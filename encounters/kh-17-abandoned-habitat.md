@@ -32,7 +32,12 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="linguist" />
+<CardRow>
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="survivor" />
+  <GameCard type="StuntCard" slug="safecracker" />
+  <GameCard type="StuntCard" slug="linguist" />
+</CardRow>
 
 - **Tinkerer** — Repurpose the maintenance skiff, cargo tram, recovery pod, or station machinery to solve the rescue.
 

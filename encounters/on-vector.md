@@ -31,7 +31,12 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" />
+<CardRow>
+  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="safecracker" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+</CardRow>
 
 - **Linguist** — Decode a restricted route table, service archive, or bearer-network record.
 

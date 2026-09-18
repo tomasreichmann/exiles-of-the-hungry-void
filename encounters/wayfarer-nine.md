@@ -30,7 +30,12 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" />
+<CardRow>
+  <GameCard type="StuntCard" slug="safecracker" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="linguist" />
+</CardRow>
 
 - **Safecracker** — Defeat the locked Service Control cabinet or the fuel cradle after hard lockdown.
 

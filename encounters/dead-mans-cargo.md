@@ -37,7 +37,12 @@ stages: ["3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" />
+<CardRow>
+  <GameCard type="StuntCard" slug="safecracker" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="linguist" />
+</CardRow>
 
 - **Safecracker** — Defeat the container’s physical actuator locks without damaging the core.
 

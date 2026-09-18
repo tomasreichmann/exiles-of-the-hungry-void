@@ -32,7 +32,12 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="inventor" />
+<CardRow>
+  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="inventor" />
+</CardRow>
 
 - **Linguist** — Decode the difference between ordinary navigation data and the hidden bearer-routing layer.
 

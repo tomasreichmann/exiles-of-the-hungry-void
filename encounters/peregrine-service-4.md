@@ -32,7 +32,12 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="genusLoci" /> <GameCard type="StuntCard" slug="volatileMastery" />
+<CardRow>
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="genusLoci" />
+  <GameCard type="StuntCard" slug="volatileMastery" />
+</CardRow>
 
 - **Sense Danger** — Identify that the external contact is matching the crew’s movement before it closes dangerously.
 

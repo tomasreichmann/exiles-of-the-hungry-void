@@ -29,7 +29,15 @@ stages: ["Examples"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="smash" /> <GameCard type="StuntCard" slug="penetration" /> <GameCard type="StuntCard" slug="animalFriend" /> <GameCard type="StuntCard" slug="animalTrainer" />
+<CardRow>
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="survivor" />
+  <GameCard type="StuntCard" slug="smash" />
+  <GameCard type="StuntCard" slug="penetration" />
+  <GameCard type="StuntCard" slug="animalFriend" />
+  <GameCard type="StuntCard" slug="animalTrainer" />
+</CardRow>
 
 - **Sense Danger** — Identify the creatures before wave one.
 

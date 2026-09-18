@@ -23,7 +23,13 @@ stages: ["Examples"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="safecracker" />
+<CardRow>
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="survivor" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="safecracker" />
+</CardRow>
 
 - **Tinkerer** — Improvise a stabilization or pumping solution.
 

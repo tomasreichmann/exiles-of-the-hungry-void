@@ -31,7 +31,12 @@ stages: ["2 — Khepri-Null"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="weaponMaintenance" /> <GameCard type="StuntCard" slug="academic" /> <GameCard type="StuntCard" slug="powerfulRhetoric" />
+<CardRow>
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="weaponMaintenance" />
+  <GameCard type="StuntCard" slug="academic" />
+  <GameCard type="StuntCard" slug="powerfulRhetoric" />
+</CardRow>
 
 - **Tinkerer** — Help repurpose a major ship component into an unconventional but functional upgrade.
 

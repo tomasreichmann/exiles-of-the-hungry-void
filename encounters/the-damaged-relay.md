@@ -30,7 +30,12 @@ stages: ["3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="survivor" /> <GameCard type="StuntCard" slug="inventor" />
+<CardRow>
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="safecracker" />
+  <GameCard type="StuntCard" slug="survivor" />
+  <GameCard type="StuntCard" slug="inventor" />
+</CardRow>
 
 - **Tinkerer** — Repair or repurpose the maintenance drone for a new role.
 

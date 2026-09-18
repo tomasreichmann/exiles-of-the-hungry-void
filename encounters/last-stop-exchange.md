@@ -32,7 +32,13 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" /> <GameCard type="StuntCard" slug="safecracker" />
+<CardRow>
+  <GameCard type="StuntCard" slug="readEmotions" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="safecracker" />
+</CardRow>
 
 - **Read Emotions** — Expose one of Carl's knowingly false claims.
 

@@ -25,7 +25,11 @@ stages: ["Examples"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="readEmotions" /> <GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="linguist" />
+<CardRow>
+  <GameCard type="StuntCard" slug="readEmotions" />
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="linguist" />
+</CardRow>
 
 - **Read Emotions** — Expose the trader's knowingly false salvage story.
 

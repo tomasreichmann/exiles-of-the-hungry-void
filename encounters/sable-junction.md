@@ -33,7 +33,10 @@ stages: ["3 — The Deeper Frontier"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="historian" /> <GameCard type="StuntCard" slug="genusLoci" />
+<CardRow>
+  <GameCard type="StuntCard" slug="historian" />
+  <GameCard type="StuntCard" slug="genusLoci" />
+</CardRow>
 
 - **Historian** — Identify the origin of one frontier rite and uncover a useful connection to an older migration or exile tradition.
 

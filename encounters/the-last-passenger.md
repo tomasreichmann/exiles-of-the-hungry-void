@@ -28,7 +28,12 @@ stages: ["1 — The First System"]
 
 ## Stunt Suggestions
 
-<GameCard type="StuntCard" slug="senseDanger" /> <GameCard type="StuntCard" slug="tinkerer" /> <GameCard type="StuntCard" slug="safecracker" /> <GameCard type="StuntCard" slug="linguist" />
+<CardRow>
+  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="tinkerer" />
+  <GameCard type="StuntCard" slug="safecracker" />
+  <GameCard type="StuntCard" slug="linguist" />
+</CardRow>
 
 - **Sense Danger** — Realize the evacuation system is reacting to the crew's own biosignature before it traps them.
 
