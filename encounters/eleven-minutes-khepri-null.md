@@ -12,7 +12,7 @@ stages: ["2 — Khepri-Null"]
 
 # Eleven Minutes
 
-💡 Use Khepri-Null Relay during a rare bearer-network desynchronization, compare what changes when the hidden system comes back online, and jump before the relay locks onto you.
+**💡 Use Khepri-Null Relay during a rare bearer-network desynchronization, compare what changes when the hidden system comes back online, and jump before the relay locks onto you.**
 
 ## 💡 Storyteller Overview
 
@@ -21,9 +21,10 @@ stages: ["2 — Khepri-Null"]
 
 - **Relay:** Khepri-Null, a degraded deep navigation relay already known to interact with the bearer network.
 - **Opportunity:** recent physical interference has forced the hidden bearer system out of sync for roughly **eleven minutes**.
+- **Keep two timings separate:** eleven minutes is the practical recovery time of a sabotaged synchronization bridge. The approximately eleven-second phase offset in Peregrine or Meridian Wake evidence is a separate repeatable spatial anomaly. Neither implies every distortion is a Horror attack.
 - **Primary goal:** obtain a clean navigation snapshot while the bearer layer is offline, then obtain a second snapshot after synchronization returns.
 - **Why compare them:** differences between the two datasets can reveal exactly what the bearer layer adds or alters.
-- **Potential reward:** enough technical evidence to begin a **Bearer Filter / Shield Project** aboard the crew’s ship.
+- **Potential reward:** enough technical evidence to begin the **Bearer Filter Project**, plus a separate lead toward temporary Mark suppression. The filter disrupts network tracking; it neither cures cold nor hides a ship from the Horror.
 - **Pressure:** the desynchronization window is closing. Deep access or failed actions may accelerate recovery.
 - **Second phase:** once the bearer network comes back online, the relay immediately becomes more intrusive and may recognize a branded character.
 - **Final beat:** the crew must choose how long to remain after synchronization and then make a Spin departure before security and vector conditioning fully engage.
@@ -59,14 +60,14 @@ stages: ["2 — Khepri-Null"]
 
 ![Cinematic digital painting, 3:2 wide exterior — Khepri-Null Relay, a tall spindle-shaped navigation station with broken antenna spars and intermittent blue-white maintenance lights, hanging over a sparse debris field under a dim orange star, a small spacecraft holding position nearby while faint sensor distortions ripple around the relay, grounded realistic far-future industrial design, lower detail density, no readable text, no logos.](../assets/scenes/khepri_null.png)
 
-> _Khepri-Null looks exactly as unhealthy as the last time you saw it._
+> _Khepri-Null's broken spars flash with unhealthy maintenance light._
 >
 > _But one thing is different: the hidden bearer channel is silent._
 
 - Public navigation systems remain active.
 - Bearer-network synchronization is currently absent.
 - The relay still knows ordinary traffic, routes, hazards, and service history.
-- Deep routing tables are readable without the usual biobound overlay.
+- Deep routing tables are readable without the usual personal-binding overlay.
 - The desynchronization is temporary.
 
 🎭 **Do you immediately capture the clean data, investigate what caused the outage, physically isolate the bearer subsystem, or prepare for the moment it comes back?**
@@ -93,6 +94,8 @@ Advance it:
 | `4/4` | Active vector conditioning and security response. The relay tries to preserve the bearer state, lock access, and keep a valid route record. |
 
 💡 This Counter is not literal minutes. It represents the closing opportunity.
+
+Advance once per listed objective or declared consequential interval; a Fumble's stated increase replaces the ordinary objective increase rather than stacking with it. A Partial Success's optional +1 is explicitly extra. Public baseline copying is routine and does not advance the counter. Waiting deliberately for resynchronization moves it to `3/4`; explain the new exposure before the crew waits, and allow a prepared passive recorder to capture the return immediately.
 
 ## Phase 1 — Clean Baseline
 
@@ -181,25 +184,28 @@ The bearer layer may add:
 - route priority,
 - `ON VECTOR / DEVIATING / LOST`,
 - thermal-response flags,
-- forbidden rescue diversions,
+- instructions rejecting rescue diversions under project policy,
 - route corrections not present in ordinary navigation,
-- destination-integrity checks.
+- destination-integrity checks,
+- `FRESH / EXPOSED / MATURE` exposure estimates and staggered `ARRIVAL SLOT` entries,
+- signed `HOLD FOR EXPOSURE` instructions separating small bearer crews instead of assembling a convoy.
 
-A branded character may appear as an active record.
+A branded character may appear as an active record, biological or synthetic. A valid hold is legitimate progress and generates no delay cold, even if a later filter blocks live reporting. Keep a copied signed slot as proof; it is neither a public travel permit nor a guarantee of survival after arrival.
 
 ### The Comparison
 
-The crew can now compare the two snapshots.
+The crew can now copy the synchronized public feed and compare it with the baseline. **Passive capture requires no intrusion or Outcome Card**: prepared recording secures the second snapshot before the counter advances for another deep objective. Hidden handshakes leave observable timing differences in this feed; restricted access adds identity and operator details, not the only usable dataset.
 
 Possible conclusions:
 
 1. **Navigation and bearer routing are separable.**
 2. **The bearer layer is additive rather than fundamental to the relay’s normal navigation function.**
-3. **Thermal-response instructions are referenced, but not generated locally.**
+3. **The system records thermal response; the cold persists while its handshake is offline.**
 4. **Bearer records alter which routes are considered acceptable, not which routes physically exist.**
-5. **A filter or shield might be able to suppress, delay, or falsify bearer-network traffic without blinding normal navigation.**
+5. **A filter can mask or falsify bearer-network handshakes without blinding normal navigation.**
+6. **Arrival is scheduled by exposure category.** The network preserves bearers until their slot; these records do not promise that they survive what follows.
 
-This is enough to justify a long-term engineering project.
+This is enough to justify practical countermeasures. The public navigation plot remains usable if the crew rejects every bearer instruction.
 
 <GameCard type="AssetCard" slug="base_document" modifierSlug="base_hidden" />
 
@@ -221,14 +227,23 @@ Progress can later be gained through:
 - consulting a suitable expert,
 - testing prototypes against live relays.
 
-At `6/6`, the project should enable a new capability such as:
+At `6/6`, choose the filter's working mode:
 
-- temporarily masking bearer traffic,
-- delaying synchronization,
-- filtering route conditioning from ordinary nav data,
-- creating a short safe window for deceptive routing.
+- masking the crew's bearer handshakes during ordinary relay use,
+- substituting a stale or false route report while preserving public hazard data.
 
-💡 Do not promise complete immunity from the bearer system unless later fiction earns it.
+💡 Agree the working mode when completing the project and honor it. Agents receive no fresh bearer location from a successfully filtered handshake; they must use last-known information, physical observation, compromised equipment, or conventional transmissions. Existing reports remain, and a direct on-site binding scan can reveal the bearer. Warn about that scan before it defeats the filter. Network isolation does not remove Mark cold, stop maturation, or conceal the crew from the Horror.
+
+### A Separate Lead — Relief From the Cold
+
+A personal diagnostic scan compared with both snapshots shows a persistent binding beneath the changing network traffic. It works equally on a Synthetic Medic and a biological exile; a blood sample alone is insufficient. The comparison identifies a repeatable damping procedure worth testing at a stable service bench. It does not grant immediate immunity during this escape.
+
+- **Later construction:** four hours and **2 Materials** at a service bench produce a reusable suppressor after the scan and comparison. Medicine, engineering, or careful use of documented bench procedures works; a lone exile can complete the steps sequentially.
+- **Activation:** ten minutes and **1 Materials** cover up to four scanned people for **24 hours**, preventing new Mark-triggered Freezing. Write down the expiry; renewal costs the same. Existing Freezing and Distress still need treatment, and neither tracking nor Horror detection is masked.
+- **Without either snapshot:** Sable's public research bench supplies independently collected clean and synchronized equivalents for one four-hour maintenance shift. That is additional to construction and activation. The bench's procedure also supplies the personal scan; neither Mara nor a particular archetype is needed.
+- **Stronger freedom later:** this is suppression of cold, not severance. The later Pale Crossing investigation supplies the missing live reference and interruption procedure through its own sources.
+
+**If capture fails or the crew leaves early:** retain every sound fragment and the observation that public navigation continued during the outage. Sable can replace missing data at the stated price. Carillon's visible arrival queue later establishes scheduling and purpose without these archives; do not confiscate public routes because the technical project was declined.
 
 ## The Relay Notices You
 
@@ -240,7 +255,7 @@ At **Bearer Synchronization 3/4**, the station may identify a branded character.
 >
 > _VECTOR: VALIDATING._
 
-If no exile is branded, use a nearby bearer record or equivalent campaign-relevant identification instead.
+Changing or concealing a visible Brand does not remove its personal binding. If the campaign's crew is already severed, use a nearby bearer record; do not invent a new Mark to preserve this beat.
 
 ### At `4/4`
 
@@ -285,6 +300,8 @@ The crew eventually needs to leave.
 
 If they have a functioning Spin Drive, this is the first strong opportunity to test it under real pressure.
 
+**Price and preparation:** the first interstellar departure is **Far, 1 Fuel**, with one downtime action per player. State and reserve that Fuel before the operation. Patchwork's nearby fuel service is **Close, 0 Fuel** if the ship can still move; at 0 Fuel use the stated fallback. An early visit without a working Spin Drive can gather data and retreat locally to Patchwork, Close and free, but cannot leave the system. Burned private access never closes public navigation or creates an invisible gate.
+
 ### Prepare the Jump
 
 A normal safe jump with time and valid navigation does not need an Outcome Card.
@@ -304,6 +321,8 @@ Request one if:
 - **Fumble:** jump still may occur if fiction supports it, but at serious cost: ship damage, route uncertainty, separated external equipment, or arrival into immediate danger.
 
 💡 This should feel like a meaningful test of the ship’s new capability, not a random chance to destroy the vessel.
+
+If the jump cannot occur, release the clamps or use the announced rescue fallback and return to a reachable local berth with the captured data. At 0 Integrity the surviving hull is disabled and needs paid recovery; it is not automatically lost. Reaching the public departure lane later remains possible with valid charts and a repaired drive.
 
 ## Chaos Opportunities
 
@@ -341,30 +360,24 @@ Good Catastrophe package:
 
 Do not erase the comparison dataset if it was already successfully captured.
 
-## Optional Recurring Threat Foreshadowing
+## Conditional Contact — A Report Has a Recipient
 
-If the campaign needs a visible external threat, use this once:
+If Iona was introduced and remains in contact, the returning network queues a request for an updated headcount and arrival estimate using her relief service address. Replying, lying, refusing, or tracing the request is a choice. She learns only a report actually transmitted; isolation or a working filter prevents fresh bearer telemetry. If she was exposed, use her last issued request only if it predates that exposure. If she is dead or absent, leave an impersonal project receipt instead, without a substitute inheriting her knowledge.
 
-📅 **Trigger:** shortly after synchronization returns.
-
-A distant sensor contact appears at the edge of relay range.
-
-- too small for a warship,
-- no normal arrival signature,
-- heading is consistent with the same route the bearer network just validated,
-- it does not engage before the crew leaves.
-
-💡 This can foreshadow Execution Hounds, a hunter ship, another bearer, or a recurring antagonist later. Do not explain it here.
+This is human surveillance, not a new Horror appearance. Do not add a compulsory pursuit fight to the departure.
 
 ## ⚖️ Resolution
 
 - **Clean Relay Snapshot recovered:** retain **Document**.
 - **Bearer Differential Dataset recovered:** retain **Hidden Document**.
 - **Bearer Filter Project established:** place **Construction** Counter at `0/6`.
+- **Suppression lead:** record personal scan available or needed, usable snapshots, and Sable's alternative. No cold immunity is active until construction and activation are paid.
+- **Scheduling evidence:** record maturation categories, separated slots, and any copied legitimate hold. On Vector's archive and Mara's testimony were not prerequisites.
 - **Previous intruder evidence recovered:** gain one lead toward whoever created the desynchronization.
 - **Temporary sabotage succeeds:** future local testing may be easier.
 - **Relay reaches `4/4`:** a fresh network trace may exist and current service access may be burned.
 - **Spin departure succeeds:** confirm the ship can reliably perform independent Spin travel.
+- **Maturation:** an exposed bearer becomes mature after a further day and this frontier-interference Spin crossing; prior exile travel can satisfy elapsed time. If not yet due, record the crossing and retain exposed status. Maturity plateaus and adds no extra cold or signal merely for reaching it.
 
 ### Low-Tension Fallout
 
@@ -393,6 +406,7 @@ A useful NPC prompt:
 - [The Damaged Relay](./the-damaged-relay.md) — Close within the new frontier region, 0 Fuel. Recover Fuel, maintenance hardware, or a utility drone before the structure collapses.
 - [Sable Junction](./sable-junction.md) — Far, 1 Fuel for the onward trip. Find registration, supplies, jobs, and information buyers; valuable data may attract attention.
 - [Carl’s Very Convenient Emergency](./carls-very-convenient-emergency.md) — Far, 1 Fuel if Carl’s emergency beacon is active. Risk combat to help a recurring trader and gain a major ship-specialization upgrade.
+- **Local retreat instead of Spin:** [Patchwork Yard](./patchwork-yard.md), Close, 0 Fuel while still in Khepri-Null. Repair, refuel, or finish the drive project; captured data survives the retreat.
 
 💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
 

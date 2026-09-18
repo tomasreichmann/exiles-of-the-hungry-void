@@ -20,6 +20,7 @@ stages: ["1 — The First System"]
 - **Public purpose:** collect hazard measurements, relay messages, and issue safe approach vectors. The purchased chart shows destinations; this station supplies changing conditions along the next leg.
 - **Run it:** give the public update freely; reveal the protected index; choose prizes and a method; resolve a few crew operations against **Relay Security**; withdraw.
 - **Hidden truth:** a separate bearer network tracks marked people. It records the Void Mark's cold but does not create it. Someone interrupted its synchronization for eleven minutes.
+- **What the archive adds:** exposure categories and staggered arrivals, not a gate-opening key. Biological and synthetic bearers have the same kind of personal record. Skipping the archive leaves every public route intact.
 - **Temptation:** concealed fuel reserves, useful maintenance credentials, and a personal tracking record. Show the prizes before commitment.
 - **Boundary:** hacking is optional. No result removes the public crossing data. No usable Spin Drive or hired transit is offered here; that capability belongs to the later Patchwork–Peregrine arc.
 
@@ -51,6 +52,10 @@ stages: ["1 — The First System"]
 - Khepri-Null, KH-17, and Patchwork Yard remain where Carl's chart put them. New overlays show crossing conditions and service bulletins.
 - Nearby are the charted service berth, damaged tender, and moon-shadow distress signal. Nobody answers from the relay itself.
 - A protected index briefly lists **reserve stores**, **service certificates**, and **bearer records**. Reading these headings does not start the audit.
+
+> _Far beyond the relay, a freighter's running lights bend into a shallow curve. A pilot cuts off an ordinary cargo report: “Keep the clear side. Same as last time.” The lights straighten as the freighter changes course._
+
+🔎 A public traffic replay identifies its safe detour. Asking over the open channel gets a brief answer: distortion sometimes precedes disappearances; do not hold a crowd of ships beside it. This is local caution, not a full explanation. Observing or using the detour costs no Fuel beyond the stated leg, adds no **Freezing**, and starts no compulsory pursuit. One to four marked exiles can travel together safely under the normal rules.
 
 🎭 **Do you take the update and move on, check the nearby opportunities, or find out why this station knows your mark?**
 
@@ -84,7 +89,7 @@ The relay measures moving debris, radiation fronts, and unstable sensor conditio
 | Sheltered service berth | Close, 0 Fuel | Repair using carried Materials; no supplies or life support outside the shuttle. |
 | [KH-17](./kh-17-abandoned-habitat.md) or [Patchwork Yard](./patchwork-yard.md) | One Far crossing, 1 Fuel; then Close | Habitat rescue and reserves, or reliable trade and repair; visit in either order. |
 
-Ordinary queries and route choices do not raise security. Warn of the Void Mark's cold only for consequential delay; continued delay after warning gives each marked exile 1 **Freezing**. At 2 or more Freezing, gain 1 **Distress** at each round's end; 4 Distress leaves a character helpless and freezing to death. Productive exploration is not automatically delay.
+Ordinary queries and route choices do not raise security. Warn before abandoning a travel objective or roughly four hours of avoidable delay; choosing to continue that delay gives each marked exile 1 **Freezing** once. At 2 or more Freezing, gain 1 **Distress** at each round's end; 4 Distress leaves a character helpless and freezing to death. Necessary rescue, repairs, one travel downtime action, and a declared arrival hold count as progress. Ten minutes of sheltered warming or engineering stabilization removes 1 Freezing; Distress recovery is separate.
 
 ## The Temptation — Choose What to Steal
 
@@ -189,9 +194,11 @@ It remains valid if On Vector quarantines this session: it is a separate issued 
 
 > _An outline rotates on the cabinet's screen. It marks the brand's exact position on one of your bodies. No one has given the machine a name. Under “arrival,” it lists the time you docked._
 
-Give all three findings; ask which the crew examines first:
+Give all findings in one recovered fragment; ask which the crew examines first:
 
-- **Personal record:** a live identifier matches an exile despite borrowed credentials. Other bearers converge farther inward. Moving the brand or changing ships does not hide the person.
+- **Personal record:** a live identifier matches an exile despite borrowed credentials, including a Synthetic Medic. It follows the continuing person across Brand relocation, not a genome. Ordinary ship transponders and the hidden bearer handshake are distinct; filtering the latter can later hinder tracking.
+- **Dispersed arrival schedule:** several small crews have different `ARRIVAL SLOT` entries. Status categories read `FRESH / EXPOSED / MATURE`, with `HOLD FOR EXPOSURE` beside an early arrival and `DO NOT CONSOLIDATE COHORTS` beside a cancelled convoy. Maturity plateaus; these are preparation and scheduling records, not scores earned by injury or killing. Why the project needs them remains unproved.
+- **A comparison, if Iona was met:** her relief form uses these same categories. Its cached relief-routing authorization shows her service submitting bearer-status reports. This supports an investigation of her motive; it does not reveal every helper as an agent. If she was never met, it is evidence of a reporting service, not a retroactive introduction.
 - **A limit worth knowing:** an old isolation test recorded thermal response while the relay was disconnected. Destroying it cannot cure the cold. The system monitors and conditions travel; the compulsion's source remains unknown.
 - **A useful precedent:** an intruder disconnected a physical synchronization bridge for **eleven minutes**, then departed toward Khepri-Null. The file includes its service signature. At Eleven Minutes, that signature identifies the corresponding isolation point without another search; intervening still carries that encounter's costs and risks.
 
@@ -199,13 +206,15 @@ Give all three findings; ask which the crew examines first:
 
 💡 Let players choose their reactions. Copying is not deleting: erasing the local record costs another operation and leaves copies elsewhere. Say this before someone risks the final audit step for it.
 
+💡 **Knowledge after a skip or failure:** Eleven Minutes exposes the scheduling layer through passive comparison; KH-17's optional records show the cancelled convoy's consequences. Later Ashfall recovery orders and Carillon's live queue establish dispersal and the purpose of arrival even if both early archives were missed. No named witness, Iona's survival, or recovered module is an indispensable decoder.
+
 ## Withdrawal — Leave With What You Won
 
 - **Before 4/4:** disconnect and leave through the pressure collar. No departure roll merely for stopping; specific unresolved hazards still matter.
 - **Abort after a bad start:** close the connection before declaring another operation. A Fumble does not itself force another attempt, and taking only the free route is always a valid outcome.
 - **At 4/4:** remote intruders lose access and can depart. Physical boarders face the shutter; keep an exit viable and resolve one shared withdrawal action if it was not secured.
 - **Prepared exit:** an established wedge or equivalent precaution gets the crew through before closure without a roll. Do not invent a new lock to cancel preparation.
-- **Withdrawal stakes:** Success gets everyone and carried prizes out; Partial Success adds 1 equipment **Complication**; Fumble still gets everyone out but costs 1 **Shuttle Integrity** from an emergency release, or one explicitly chosen uncarried Asset. State the applicable cost first. At 0 Integrity use the evacuation fallback.
+- **Withdrawal stakes:** Success gets everyone and carried prizes out; Partial Success adds 1 equipment **Complication**; Fumble still gets everyone out but costs 1 **Shuttle Integrity** from an emergency release, or one explicitly chosen uncarried Asset. State the applicable cost first. At 0 Integrity the hull is disabled, not automatically destroyed; use a safe local berth if available or the rescue-and-tow fallback.
 - **Sent incident:** the report identifies the connection and outward heading. At Patchwork, Tamsin warns that the old registry is flagged. Concealing it costs 1 Materials or a recorded maintenance favor. This buys discretion at her yard, not deletion of the wider report. Further pursuit is a later hook, not immediate extra combat.
 - **Isolated transmitter:** queued local evidence is a future vulnerability; do not apply the sent-report consequence yet.
 
@@ -216,7 +225,7 @@ Record only what happened:
 - **Navigation:** chart updated; normal-propulsion crossing available regardless of intrusion success.
 - **Stores:** manifest copied; finite 2 Fuel and 1 Materials collected or still cached.
 - **Certificate:** one-use Khepri-Null credential held or not.
-- **Archive:** personal tracking evidence and synchronization-bridge signature recovered or not.
+- **Archive:** personal tracking, maturation categories, dispersed arrival slots, any Iona reporting link, and synchronization-bridge signature recovered or not.
 - **Security:** final value, burned methods, and incident sent / queued locally / neither. Preserve prizes.
 - **Crew:** damage, promises, and disagreements the players choose to carry forward.
 
@@ -225,6 +234,8 @@ Record only what happened:
 🎭 **What do you tell one another once the station can no longer hear you?**
 
 Progress prevents further delay-triggered Freezing; it does not remove existing Freezing or Distress. End after the destination choice. Spin remains a later earned capability.
+
+**Maturation handoff:** once a bearer has spent a day in the frontier, the disturbed On Vector–Khepri-Null crossing changes **fresh** to **exposed**. Record it once, allowing prior exile travel to satisfy the day. This grants no new power or mandatory cold; do not delay departure just to complete a clock.
 
 ### Where the Crew Can Go Next
 

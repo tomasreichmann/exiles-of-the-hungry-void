@@ -12,7 +12,7 @@ stages: ["2 — Khepri-Null"]
 
 # The Last Controller
 
-💡 Explore the abandoned KH-17 habitat, rescue its final living resident, and choose what to recover before the station’s failing emergency grid goes dark.
+**💡 Explore the abandoned KH-17 habitat, rescue its final living resident, and choose what to recover before the station’s failing emergency grid goes dark.**
 
 ## 💡 Storyteller Overview
 
@@ -25,8 +25,10 @@ stages: ["2 — Khepri-Null"]
 - **Pressure:** the habitat’s emergency grid is failing. The crew can rescue Mara, salvage useful equipment, investigate the evacuation, or spend resources restoring power—but they should not be able to do everything for free.
 - **Important choice:** the maintenance skiff’s reserve can be kept as **1 Fuel** or burned through its generator to restore station power. It cannot do both.
 - **Evacuation truth:** KH-17 was not destroyed in a single disaster. Traffic dried up, ships disappeared, Imperial support stopped, and the remaining population eventually evacuated.
+- **Earlier mass delivery:** public traffic records tie a prolonged cluster of many exile transports to external frost reports and ships disappearing together. This was an earlier staging failure, not a direct attack on the habitat or a plot to abandon Mara. A normal crew of one to four marked people is not that concentration.
 - **Hidden transmission:** traffic control intercepted an Imperial Execution Authority message stating that bearers are converging deeper in the Void and that “the door requires living keys.”
 - **Deeper prize:** a damaged encrypted packet can be physically removed from the archive. It contains fragments concerning `KEY VIABILITY / THRESHOLD CONDITION`.
+- **Authorization:** `EXECUTIONER PRIME` is an archival execution-authority credential, not a named individual or proof that the branding executioner directs the network. The records authorize keeping bearers alive until arrival; they make no promise about life afterward.
 - **Future NPC:** if rescued, Mara can become a recurring navigation, communications, and transponder specialist. Do not decide that she joins permanently; give the crew and Mara room to establish that relationship later.
 - **No fixed solution:** the pod can be moved with station machinery, the maintenance skiff, exterior EVA transfer, partial disassembly, improvised rigging, or another plausible method.
 
@@ -131,6 +133,7 @@ Completing one may make another easier or harder.
 - Fits KH-17’s service corridors and cargo access, but several powered doors and one cargo rail lie between Module C and a compatible ship berth.
 - Disconnecting it carelessly threatens Mara’s condition.
 - Its internal reserve is limited.
+- The crew's common cabin can carry Mara as one of its two emergency extra passengers for one Far leg. Lash the pod in cleared cabin space for the short transfer to Patchwork; it does not reopen a sealed room or supply permanent passenger berths. State which loose cargo must move before loading, preserving the pod's established medical benefit if retained.
 
 Possible rescue approaches:
 
@@ -236,25 +239,42 @@ If the skiff is used outside while KH-17 begins tumbling, state clear collision 
 
 🔎 None of this proves a single dramatic attack. The station died by abandonment.
 
+### The Ships That Arrived Together
+
+The same public buffer preserves an older safety incident. Ordinary reading costs no Outcome Card; an intact copy takes one substantial powered objective under **Emergency Power**. Give the essential observation even if the crew only has time to read the display.
+
+- A convoy collected many marked exile crews and support ships at a nearby holding point for most of a day. It was far larger and more exposed than the protagonists' shuttle.
+- Successive reports describe frost outside heated windows, displaced running lights, and blackness swallowing a search beam. The logs then lose several ships together; one departing tug carries the last warning.
+- Later traffic changes from convoy arrivals to separated small crews with individual holds. Civilian notices prohibit another large assembly beside that disturbance.
+- Habitat decline continued afterward: ordinary supply cancellations, evacuation arguments, and Mara's transport problem remain documented separately.
+
+**What can be concluded:** concentration and time increased the danger, and the later schedule responds to that failure. The logs do not identify the project's final purpose, establish an always-active trail to its destination, or prove that every missing ship met the same fate. Mara can recognize the traffic sequence if rescued; the records are intelligible without her, any particular class, or a biological scanner.
+
+🎭 **Do you copy the warning, compare it with the arrival schedule, or use the remaining power to get someone out?**
+
 ### The Imperial Transmission
 
-A protected traffic buffer contains an intercepted message from the Imperial Execution Authority.
+A protected traffic buffer contains an intercepted message from the Imperial Execution Authority, with its original archival signature. Compare that signature with the public Imperial certificate header stored in the same console to authenticate the authorization without trusting a witness. This requires no separate roll once the transmission is recovered.
 
 Recovering it may require decoding, archive reconstruction, or physical removal of the storage module.
 
 A successful reconstruction reveals:
 
-- `KHEPRI-NULL GATEWAY: OPERATIONAL`
+- `KHEPRI-NULL ROUTING NODE: OPERATIONAL`
 - `ATTRITION WITHIN ACCEPTABLE PARAMETERS`
 - `BEARERS CONTINUE CONVERGING`
+- `MASS DELIVERY: SUSPENDED / DISPERSED ARRIVALS AUTHORIZED`
+- `LIVE BEARER VIABILITY: MAINTAIN UNTIL ASSIGNED ARRIVAL`
 - `RECOVERY OF FAILED BEARERS: NOT REQUIRED`
 - `DESTINATION INTEGRITY: CONFIRMED`
 - `DO NOT INTERFERE WITH VECTOR CONDITIONING`
 - `ORIGIN: DEEP NETWORK NODE`
-- `AUTHORITY: EXECUTIONER PRIME`
+- `ARCHIVAL AUTHORIZATION CREDENTIAL: EXECUTIONER PRIME`
 - `THE DOOR REQUIRES LIVING KEYS`
 
-💡 Do not explain these lines for the crew. Let them interpret what “bearers,” “vector conditioning,” and “living keys” might mean.
+💡 Let the crew interpret “bearers,” “vector conditioning,” and “living keys,” but answer what the records actually establish. This office deliberately schedules living people and accepts losses. The legacy credential authenticates an office's order, not the identity of its current holder; it is not a master key for current systems. Public navigation stays operational independently of that authorization.
+
+**Important limit:** “alive until arrival” is not “survives the procedure.” The file omits the completion outcome. Do not have Mara or a successful decode promise a cure, release, or safe final service that this record never states.
 
 💡 Recovering this clue through text analysis can fulfill **Linguist**.
 
@@ -273,8 +293,12 @@ Visible metadata:
 Only fragments survive without further work:
 
 - `...viable keys must arrive living...`
+- `...mature state retained during assigned hold...`
+- `...completion disposition: separate authorization...`
 
-💡 Do not require the packet to be decrypted here. Taking it preserves a future investigation thread.
+💡 Further analysis confirms that viability follows a continuing person, biological or synthetic; detached blood, a corpse, or a copied memory is not another key. It can corroborate the scheduled holds and sharpen questions about completion. Do not require this optional packet for the later sacrifice revelation, successor authentication, or severance procedure.
+
+**Independent later sources:** Eleven Minutes shows exposure categories and staggered arrivals without archive intrusion. Ashfall's recovery orders and Carillon's live queue expose the same live-arrival policy; Carillon also demonstrates the lethal commitment before a captive is consumed. Sable's research bench replaces missed binding data. Mara's death, refusal, or absence cannot close those sources.
 
 ### Archive Risk
 
@@ -351,6 +375,8 @@ She can provide:
 - help reading transponder and route records,
 - a grounded NPC perspective on what the crew has discovered.
 
+She remembers the evacuation and wants to locate the other evacuees once stable. If shown the earlier convoy log, she can connect its dates to later traffic restrictions; she did not witness the final destination, know Iona's allegiance, or learn what the living keys do. Tell the crew which assertions are a log entry, her memory, or her inference. Rescue buys a relationship to develop, not compulsory loyalty or a complete conspiracy briefing.
+
 Do not immediately turn her into a fully capable adventuring companion. She needs recovery.
 
 A useful first conversation prompt:
@@ -377,13 +403,15 @@ A useful first conversation prompt:
 - **EVA equipment recovered:** retain **Insulating Light Armor**.
 - **Maintenance equipment recovered:** retain **Tools** and **Insulating Resources**.
 - **Imperial transmission recovered:** learn that the bearer routes converge and that “the door requires living keys.”
+- **Convoy incident examined:** record the concentration warning and later dispersed schedule; preserve an observation separately from a full copied log.
+- **Authorization verified:** retain proof of a signed living-arrival policy and the legacy Executioner Prime credential. Do not record the project's completion outcome as known unless learned elsewhere.
 - **Encrypted packet recovered:** retain the **Hidden Document** for later analysis.
 - **Power reaches `0/4`:** KH-17 is left tumbling and fully dark unless the crew deliberately spends additional resources to stabilize it.
 
 ### Continuing Threads
 
 - Mara knows traffic, transponders, navigation bureaucracy, and how local ships disappeared before KH-17 emptied.
-- The Imperial transmission introduces **Executioner Prime**, **Deep Network Node**, and **living keys** without explaining them.
+- The Imperial transmission names **Deep Network Node** and **living keys**, and authenticates an older order through the **Executioner Prime** credential. Later current orders can identify the office's living director; this archive does not name the branding executioner as that person.
 - The encrypted packet can later reveal more about Threshold viability.
 - If the crew left valuable salvage behind, KH-17 remains a possible return location—but future salvagers may reach it first.
 

@@ -42,7 +42,7 @@ Checkboxes mark accepted completion, not merely a worker's report. Status values
 | --- | --- | --- | --- | --- | --- | --- |
 | [x] | T00 | Glossary, story truth, recurring actors, executable plan | — | Planning coordinator | done | New docs and glossary reviewed; Markdown links, named-NPC initials, task graph, and changed-line whitespace checked. |
 | [x] | T01 | Canonical rules, repository agreements, capacity and pressure contracts | T00 | Coordinator | done | Four-room/2-PU hull; explicit recovery, suppression, concealment, maturation, and commitment defaults; story reconciliation and changed-line whitespace passed. |
-| [ ] | T02 | Opening, relays, Mark evidence, Mara rescue | T01 | Worker A | in progress | Four scripts; ordinary route and optional-clue walkthrough. |
+| [x] | T02 | Opening, relays, Mark evidence, Mara rescue | T01 | Worker A | done | Four scripts reviewed; public routes/passive snapshots survive skips, Iona exposure and no Mara; synthetic binding and legacy credential consistent. Structural/link/card audit and Stunt-row test passed. |
 | [ ] | T03 | Same-ship progression, fallbacks, upgrade recovery | T01 | Worker B | in progress | Five scripts; 0 Fuel, 0 Integrity, and drive failure walkthrough. |
 | [ ] | T04 | Recurring social cast, protected gathering, Carl's encounter | T01 | Worker C | in progress | Three scripts; initial visit, return, concealment limits, refusal outcomes. |
 | [ ] | T05 | Ashfall and Carillon: agents, arrival queue, captives | T02, T03, T04 | Worker A | waiting | Two new scripts; clue redundancy and safe continuation checks. |
@@ -102,13 +102,13 @@ Run at most three workers plus the coordinator. T01 is serial. T02–T04 may run
 
 **Exclusive files:** `encounters/last-stop-exchange.md`, `encounters/on-vector.md`, `encounters/eleven-minutes-khepri-null.md`, `encounters/kh-17-abandoned-habitat.md`.
 
-- [ ] Read T01's rules and preserve the current chart/relay/propulsion edits. In Last Stop, describe the existing hull's sealed compartments and keep immediate survival simple.
-- [ ] Replace universal DNA claims with persistent personal continuity, including Synthetic Medic examination. Skin removal still fails; do not reveal full consumption immediately.
-- [ ] Add the restrained external-frost sign and Iona's real service or rescue offer. Refusal cannot block chart acquisition or public passage. Give two investigable signs of her unusual knowledge without announcing her allegiance.
-- [ ] At On Vector, preserve free public navigation and the optional archive operation. Evidence adds bearer dispersal, maturation categories, or staggered arrival slots rather than redefining relays as gates.
-- [ ] At Eleven Minutes, preserve the two-snapshot objective and real filter benefit. Separate eleven-minute outage from eleven-second anomaly. Give a lead to later pressure suppression, not premature complete immunity.
-- [ ] At KH-17, retain Mara's abandonment and optional rescue; add failed mass-delivery evidence and archival authorization. Use Executioner Prime only as the legacy credential. Distinguish keeping a bearer alive until arrival from promising survival afterward.
-- [ ] Check every branch with no Mara, no optional archive, Iona refused/exposed, failed intrusion, and a Synthetic Medic protagonist. Give at least one later alternate source for each essential clue.
+- [x] Read T01's rules and preserve the current chart/relay/propulsion edits. In Last Stop, describe the existing hull's sealed compartments and keep immediate survival simple.
+- [x] Replace universal DNA claims with persistent personal continuity, including Synthetic Medic examination. Skin removal still fails; do not reveal full consumption immediately.
+- [x] Add the restrained external-frost sign and Iona's real service or rescue offer. Refusal cannot block chart acquisition or public passage. Give two investigable signs of her unusual knowledge without announcing her allegiance.
+- [x] At On Vector, preserve free public navigation and the optional archive operation. Evidence adds bearer dispersal, maturation categories, or staggered arrival slots rather than redefining relays as gates.
+- [x] At Eleven Minutes, preserve the two-snapshot objective and real filter benefit. Separate eleven-minute outage from eleven-second anomaly. Give a lead to later pressure suppression, not premature complete immunity.
+- [x] At KH-17, retain Mara's abandonment and optional rescue; add failed mass-delivery evidence and archival authorization. Use Executioner Prime only as the legacy credential. Distinguish keeping a bearer alive until arrival from promising survival afterward.
+- [x] Check every branch with no Mara, no optional archive, Iona refused/exposed, failed intrusion, and a Synthetic Medic protagonist. Give at least one later alternate source for each essential clue.
 
 **Acceptance:** horror is perceptible but no early forced boss fight; public travel remains possible; clues narrow the question; the handler helps materially without becoming mandatory.
 
@@ -247,3 +247,4 @@ Coordinator records T02–T04 outputs before releasing the next batch:
 | 2026-09-18 | T01 | Fixed four reclaimable rooms, 2 room PU, 2-Materials first-room allowance; rescue patch 1 Integrity/1 Fuel with paid recommissioning; 24-hour suppression; six-hour 200-person/eight-mark concealment; three maturation states; progress 3/6 and a four-round limited aperture. | Encounter authors share explicit defaults; no unique class, optional witness, relic, or fresh sacrifice is mandatory. |
 | 2026-09-18 | T01 | Compared game rules with main story and glossary; changed-line whitespace passed. Baseline cards audit: 235 references, no missing/ambiguous/invalid references; legacy CSV unmatched rows are pre-existing. | T02–T04 released; no application/dependency edits included. |
 | 2026-09-18 | T08 preparation | Wrote the independent saved-game adapter while encounter batches proceeded; verified against the actual save, including purchases, Mara disclosure, Grey Wake tow, Kellan, and Far Horizon. New document links and whitespace passed. | No historical save changed; full T08 integration remains dependent on T05–T07. |
+| 2026-09-18 | T02 | Four scripts reviewed; public routes/passive snapshots survive skips, Iona exposure and no Mara; synthetic binding and legacy credential consistent. Structural/link/card audit and Stunt-row test passed. | Accepted after coordinator diff review; committed separately. |

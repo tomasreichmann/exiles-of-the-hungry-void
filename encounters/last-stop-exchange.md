@@ -12,24 +12,29 @@ stages: ["1 — The First System"]
 
 # Last Stop Exchange
 
-💡 Secure an up-to-date system chart from a predatory station keeper and discover what is hidden beneath the crew's Exile Brands.
+**💡 Secure an up-to-date system chart from a predatory station keeper and discover what is hidden beneath the crew's Exile Brands.**
 
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 1 — The First System. Required opening and first navigation hub.
 
-- The Solarian Empire has discarded the exiles in a decommissioned shuttle and erased its useful navigation data.
+- The Solarian Empire has discarded the exiles in a stripped utility hull and erased its useful navigation data. Its current shuttle configuration hides four sealed compartments the crew can later reclaim.
 - The nearby **Last Stop Exchange** is their only known source of an up-to-date system chart.
 - Station keeper **Carl Day** makes his living exploiting exiles, refugees, escaped criminals, and anyone else with nowhere safe to bargain.
 - Last Stop Exchange has a working Spin Drive concealed inside its oldest modules. Carl moves the entire shop between systems when customers, creditors, or authorities become inconvenient. Keep this as quiet foreshadowing; the crew need not confirm it today.
 - That drive is built into the station's structure and power plant, not portable stock or a compatible shuttle upgrade. Discovering it does not unlock an early purchase or installation; the crew's own drive belongs to the later Patchwork–Peregrine recovery arc.
 - The visible **Exile Brand** on each character conceals a **Void Mark** placed by the executioner who branded them.
 - The Void Mark compels its bearer toward one specific place deep in the Hungry Void. It creates a subtle directional tug and punishes meaningful delay or travel away from that bearing with supernatural cold.
-- Both marks are bound to the bearer's DNA. Cutting, burning, replacing skin, or amputating the marked hand causes them to reappear somewhere else visible on the body.
-- The mark reacts to overall progress and prolonged delay, not movement between rooms. Do not use it to dictate a character's choices.
+- The hidden binding attaches to the continuing person, biological or synthetic. Cutting skin or replacing a chassis panel makes the visible Brand reappear elsewhere; removing tissue, copying memories, or changing bodies does not remove or duplicate the binding.
+- The Mark reacts to overall progress and prolonged delay, not movement between rooms. Warn before an abandoned travel objective or roughly four hours of avoidable delay; apply cold only if the crew knowingly continues that delay. Necessary repairs, rescue, and obtaining supplies count as progress.
+- **Iona Rell:** introduce the relief coordinator through an actual fuel delivery below if the crew stays to talk. Privately she is a handler preserving bearers for later scheduled arrival; Carl is independent. Log whether she was introduced and what was accepted. If this meeting is skipped, Patchwork can introduce her there, without invented prior friendship.
+- **External danger:** use one brief frost sign on approach. It is distinct from the Mark's cold and causes no Effect or mandatory combat.
 - If the crew ignores the bundled exile, use **If the Crew Ignores the Frozen Exile** as they return to the shuttle. His final, misguided attack brings the warning to them even if they bought or copied the chart.
 
-<GameCard type="EffectCard" slug="freezing" /> - Telegraph the cold before applying consequences. Meaningful delay or travel against the Mark's pull causes each marked character to gain 1 **Freezing** after a clear warning. At the end of each round, a character with 2 or more **Freezing** gains 1 **Distress**. At 4 **Distress**, the character is freezing to death, becomes helpless, and needs immediate help. Resuming meaningful progress stops additional delay-triggered **Freezing** but does not automatically remove existing Effects.
+<GameCard type="EffectCard" slug="freezing" />
+
+- Telegraph the cold before applying consequences. Meaningful delay or travel against the Mark's pull causes each marked character to gain 1 **Freezing** after a clear warning. At the end of each round, a character with 2 or more **Freezing** gains 1 **Distress**. At 4 **Distress**, the character is freezing to death, becomes helpless, and needs immediate help. Resuming meaningful progress stops additional delay-triggered **Freezing** but does not automatically remove existing Effects.
+- Ten minutes of warming or suitable engineering stabilization in shelter removes 1 **Freezing** without Materials or a required class. Distress recovers separately. The frozen patron's existing fatal damage is particular to him, not proof that ordinary Mark cold cannot be treated.
 - Keep the executioner's role and the destination secret. This encounter reveals only the compulsion, the cold, and the failure of removal.
 
 ## Stunt Suggestions
@@ -63,7 +68,7 @@ stages: ["1 — The First System"]
 
 ![Cinematic digital painting, 3:2 wide interior — a cramped independent trade station assembled inside a decommissioned customs checkpoint, crooked shelves crowded with dubious survival gadgets, ration tins, patched tools, dangling cables, handwritten price tags without readable text, a scarred counter beneath weak amber lamps, frost gathering subtly around one blanket-covered patron slumped in a chair, an elderly smuggler watching newly arrived exiles from behind the counter, cold stars visible through scratched docking-port glass, weathered industrial metal, desperate darkly comic frontier atmosphere, original grimdark far-future setting, no logos.](../assets/scenes/last_stop_exchange_interior.png)
 
-> _The executioner presses a white-hot seal into the back of your right hand. The pain is brief, precise, and strangely cold at its center. When the iron lifts, the Exile Brand remains in your flesh._
+> _The executioner presses a white-hot seal into the back of your right hand. The pain is brief, precise, and strangely cold at its center. When the iron lifts, the Exile Brand remains in skin or casing._
 >
 > _An officer shoves you through a narrow hatch with several other prisoners. “The Empire has finished with you.” The hatch slams, clamps release, and a battered shuttle drifts out of the Imperial vessel's bay. A moment later, the larger ship folds into light and is gone._
 
@@ -75,6 +80,7 @@ stages: ["1 — The First System"]
 
 - No weapons or defensive systems.
 - No Spin Drive for inter-system travel.
+- Working cockpit, engine space, and cramped common cabin; four sealed compartments sit behind numbered pressure doors. Their fittings were stripped and their seals are unsafe. This can become the crew's home room by room; opening a door alone adds no capacity.
 
 <CardRow>
   <GameCard type="CounterCard" slug="energy" title="Fuel" />
@@ -84,17 +90,18 @@ stages: ["1 — The First System"]
 
 - **Fuel** — **3/6**. Spend **Fuel** to travel between significant locations.
 
-- **Shuttle Integrity** — **5/6**. Damage reduces Integrity; at 0, the shuttle cannot be saved and the crew must evacuate.
+- **Shuttle Integrity** — **5/6**. Damage reduces Integrity; at 0, engines and installed systems go offline. Evacuate if unsafe and arrange recovery of the surviving hull. Destruction requires a separate announced hazard and a chance to act.
 
 - **Materials** — **1/6**. Useful parts and matter for shuttle repair and later crafting.
 - To repair the shuttle, spend an action and draw an Outcome Card. For each point of Outcome Effect, spend up to 1 **Materials** to restore 1 **Shuttle Integrity**, to a maximum of 6.
-- The shuttle carries no spacesuits, only a tiny rescue pod where the crew can cram shoulder-to-shoulder and be ejected helplessly into space if **Shuttle Integrity** fails. Only the Synthetic Medic can survive exposure to space without protection; if the shuttle is lost, the crew must crash somewhere survivable, trust the pod's weak beacon, or be rescued.
+- The shuttle carries no spacesuits. Its tiny rescue pod holds the starting crew and handheld belongings, not installed rooms or all cargo; state what must be left before ejection. Only the Synthetic Medic can survive vacuum without protection. The pod's beacon can bring a costly rescue and tow; see [Lost Shuttle Rescue](./lost-shuttle-rescue.md).
+- The common cabin supports one to four crew and at most two additional evacuees for one Far leg. Future rooms share four available compartments and 2 room Power Units; initial Fuel, Integrity, and Materials maximums stay 6.
 - Food and recycled water for the crew for a couple of days.
 - Short-range sensors and local engines are operational.
 - The navigation archive is obsolete and deliberately purged.
 - Sensors show one nearby structure broadcasting a trade beacon under an unrecognized registry. Everything else is unresolved noise.
 - **Void-seer:** Sense that the Exile Brand conceals something more. Every crew member's mark pulls toward the same distant destination somewhere in the Hungry Void.
-- **Synthetic Medic:** A scan locates the unnatural cold beneath each brand. It is not an ordinary burn complication; its cause remains unclear.
+- **Synthetic Medic:** A scan locates the same persistent personal pattern beneath organic skin and synthetic casing, including the Medic's own chassis. It is not an ordinary burn or hardware fault. A basic diagnostic comparison also works for a crew without a Medic; no blood sample is needed.
 - **Machinist-Priest Heretic:** Inspection of the navigation system confirms that its chart data was deliberately and irreversibly purged. The system recommends obtaining current local charts from a trader or navigation service.
 - **Augmented Veteran:** Knowledge of Imperial decommissioning procedure confirms that the archive was securely purged rather than corrupted and cannot be restored from the shuttle.
 
@@ -104,9 +111,13 @@ stages: ["1 — The First System"]
 
 ## Last Stop Exchange
 
+> _Frost threads across the outside of the warm viewport. For a moment its branches lean toward a patch of starless dark. Then they melt, leaving the cabin's temperature unchanged._
+
+🔎 Ordinary diagnostics distinguish the external frost from cold spreading out of a Brand. A scan, observation, or cautious approach needs no roll; the dark patch is gone before it can be fixed in the chart. This sign alone adds no **Freezing** and starts no Horror Approach counter. Let the crew continue docking, observe from safety, or alter its approach.
+
 > _The trade beacon belongs to a sleepy customs station with half its modules dark. Its registry identifies a commercial operator your shuttle does not recognize. As you align for docking, the sensors briefly outline a massive ring buried beneath cargo pods and patched armor—then dismiss it as obsolete machinery. A docking tube unfolds after your hail, accompanied by a dry voice: “Berthing is free. Breathing while berthed is included. Everything after that costs.”_
 
-> _Inside, shelves sag beneath tools, ration packs, sealed boxes, and devices of uncertain purpose. Behind the counter stands an old man in a patched pressure coat. One lens of his spectacles continually refocuses with a soft click. A slow vibration rises through the deck, too deep and regular for life support. The only other patron is slumped in a chair near the wall, completely covered by a stained thermal blanket._
+> _Inside, shelves sag beneath tools, ration packs, sealed boxes, and devices of uncertain purpose. Behind the counter stands an old man in a patched pressure coat. One lens of his spectacles continually refocuses with a soft click. A slow vibration rises through the deck, too deep and regular for life support. A patron is slumped in a chair near the wall, completely covered by a stained thermal blanket. At the dock, a woman in a practical flight coat checks a fuel canister against a folded supply list._
 
 ### Carl Day
 
@@ -126,6 +137,22 @@ stages: ["1 — The First System"]
 🔎 A ship engineer or navigator can recognize the deck vibration, excessive power shielding, or buried exterior ring as signs of a dormant Spin Drive. Carl neither confirms nor convincingly denies it.
 
 🎭 **What do you tell Carl you need, and how do you decide whether anything on his shelves is worth its price?**
+
+### Iona Rell — A Useful Delivery
+
+<GameCard type="ActorCard" slug="specialist" />
+
+> _The woman checks the shuttle's coupling before naming herself. “Iona Rell. Relief deliveries. I can get you through this stretch. Tell me exactly who is aboard.”_
+
+- **Immediate offer:** Iona transfers **1 Fuel**, to the vessel's maximum, in exchange for the crew's declared headcount and intended destination. She asks them to send a safe-arrival check-in at the outer relay. State these terms first; accepting creates that promise, not a debt or a compulsory escort. Record what they actually disclose. The fuel works and has no tracker hidden in it.
+- **Practical help:** she sets out a warming pack and a diagnostic lead. Ten minutes removes 1 **Freezing** from one patient using the ordinary treatment rule; biological or synthetic patients can use it. She also identifies the sheltered service berth on Carl's display. She cannot reverse the frozen patron's already fatal damage.
+- **Her route:** she is delivering supplies onward to Patchwork. She can offer a later rendezvous, not a lift or a working Spin Drive. Carl complains about lost sales; neither controls the other's bargains.
+- **First investigable slip:** before being told the crew's bearing, she checks a handwritten Khepri-Null arrival estimate. Asked how she knew, she says it is the usual relief route. Comparing her exact bearing with the shuttle's private one reveals more knowledge than that answer explains.
+- **Second investigable sign:** her relief form has `FRESH / EXPOSED / MATURE` columns next to each anonymous passenger entry. She calls them exposure assessments. Careful inspection preserves the form or its labels without a roll; the same categories appear in On Vector's optional archive and later arrival records.
+- **Refusal or a false report:** she accepts their departure and logs only what she knows. Carl's chart deal and free relay service remain available. Her supplies do not replenish; accepting under a false identity can spoil a later relationship if discovered, not secretly remove the Fuel.
+- **Exposure or confrontation:** let evidence work. Her slate links the forms to bearer-status reports and timed inward arrivals; it proves concealed reporting, not the entire final mechanism. She first offers to stop reporting in exchange for silence. If questioning, capture, or another credible approach obtains her private knowledge, use [her actual knowledge](../docs/recurring-actors.md#iona-rell--help-with-a-destination); do not protect a planned reveal. She can flee, defect, be detained, or die through play. No remote punishment or replacement agent inherits her private knowledge.
+
+💡 If the crew misses this conversation, record **Iona not introduced** and use the Patchwork fallback. If they met and refused or exposed her, a later appearance is a changed return. An absent or dead Iona never blocks travel; public charts and later project evidence remain independent.
 
 ## Counter — **Carl's Patience**
 
@@ -309,7 +336,7 @@ If the crew cannot or will not meet the chart's price, Carl nods toward the blan
 
 Effortless actions and automatic confirmations do not require an Outcome Card.
 
-- **Synthetic Medic — Amputation reveal:** Once the missing arm and relocated brand are visible, examine the healed stump and compare the crew’s brands. Confirm that the brand is genetically bound: cutting, burning, replacing skin, or amputating it cannot remove it permanently; it returns on another visible part of the body. The frost comes from beneath the scar, not from the amputation. This confirmation does not advance **Frost Claim**.
+- **Synthetic Medic — Amputation reveal:** Compare the healed stump, relocated Brand, and a crew member's binding scan. The same pattern persists in the person after the original marked tissue is gone; on a synthetic bearer it crosses replaceable chassis components. Removing the visible mark cannot end it. The frost comes from the binding, not the amputation. Ordinary diagnostics or Void expertise can establish this without the Medic, and examination does not advance **Frost Claim**.
 - **Synthetic Medic — Final questions:** Delay the exile’s death long enough for one additional question. This is the existing medical bonus answer and cannot stack with another medical intervention.
 - **Augmented Veteran:** Effortlessly catch and restrain the exile, preventing the collision and resulting harm.
 
@@ -335,7 +362,8 @@ Use his answers in any order that matches the questions.
 - Any superficial attempt reveals that the cold originates below the visible scar.
 - Serious removal is beyond the safe scope of this scene. Evidence from the dead exile makes the likely consequence clear before a character commits.
 
-- If a character proceeds despite the warning, the Exile Brand and hidden Void Mark reappear together on another visible part of their body. The attempt may cause **Injury** appropriate to the method but never removes the compulsion.
+- If a character proceeds despite the warning, the Exile Brand relocates on skin or casing while the personal binding persists. The attempt may cause **Injury** appropriate to the method but never removes the compulsion. A removed sample has only a trace; copying tissue or memories does not create another bearer.
+- This establishes failure of physical removal, not the impossibility of later researched relief. The clean and synchronized data at [Eleven Minutes](./eleven-minutes-khepri-null.md) and [Sable's](./sable-junction.md) independent research bench provide later paths to understanding the binding even if nobody examined this exile.
 
 ## The Updated Chart
 
@@ -397,6 +425,8 @@ Before the crew leaves, Carl adds Last Stop Exchange's retail beacon to the char
 - **Patron treated with dignity:** The crew begins its life together by choosing solidarity with another exile when no reward requires it.
 - **Patron discarded:** Carl approves; the crew still carries the knowledge of what the marks will do to them.
 - **Patron ignored:** His airlock attack or an earlier interception exposes the relocated brand. Record whether the crew answered his violence with protection, restraint, comfort, or lethal force; Carl judges only whether they cleared his station.
+- **Iona:** record introduced or unseen; accepted, refused, exposed, detained, missing, or dead; Fuel received, facts disclosed, and any promised check-in. Her material help remains real if her motive is later exposed.
+- **Clues:** record personal binding confirmed, external frost observed, and either of Iona's two discrepancies noticed. None is required to obtain the chart or public passage.
 - **Crew departs without the chart:** They may attempt to explore unresolved sensor contacts, but state the navigation risk before requesting an Outcome Card. The outer relay or another information source can still provide the chart later; the campaign cannot dead-end.
 - **Changed state:** The crew has met under pressure, secured or identified a route forward, and learned that exile was not the Empire's final sentence.
 
