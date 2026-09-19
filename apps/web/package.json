@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@mdxeditor/editor": "^3.52.4",
-    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#98598c99463000e51f752e911261a0520a19dd27",
+    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#0b20fe99913c99c95ec8cb51872582dc2547775a",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },

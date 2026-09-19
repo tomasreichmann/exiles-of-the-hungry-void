@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@mighty-decks/components':
-        specifier: git+https://github.com/tomasreichmann/mighty-decks-components.git#98598c99463000e51f752e911261a0520a19dd27
-        version: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/98598c99463000e51f752e911261a0520a19dd27(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: git+https://github.com/tomasreichmann/mighty-decks-components.git#0b20fe99913c99c95ec8cb51872582dc2547775a
+        version: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/0b20fe99913c99c95ec8cb51872582dc2547775a(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     devDependencies:
       csv-parse:
         specifier: 5.6.0
@@ -47,8 +47,8 @@ importers:
         specifier: ^3.52.4
         version: 3.55.0(@codemirror/language@6.12.4)(@lezer/highlight@1.2.3)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(yjs@13.6.32)
       '@mighty-decks/components':
-        specifier: git+https://github.com/tomasreichmann/mighty-decks-components.git#98598c99463000e51f752e911261a0520a19dd27
-        version: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/98598c99463000e51f752e911261a0520a19dd27(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        specifier: git+https://github.com/tomasreichmann/mighty-decks-components.git#0b20fe99913c99c95ec8cb51872582dc2547775a
+        version: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/0b20fe99913c99c95ec8cb51872582dc2547775a(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -969,6 +969,15 @@ packages:
     peerDependencies:
       react: '>= 18 || >= 19'
       react-dom: '>= 18 || >= 19'
+
+  '@mighty-decks/components@https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/0b20fe99913c99c95ec8cb51872582dc2547775a':
+    resolution: {tarball: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/0b20fe99913c99c95ec8cb51872582dc2547775a}
+    version: 0.1.5
+    engines: {node: '>=22.14.0 <23'}
+    hasBin: true
+    peerDependencies:
+      react: ^18.0.0
+      react-dom: ^18.0.0
 
   '@mighty-decks/components@https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/98598c99463000e51f752e911261a0520a19dd27':
     resolution: {tarball: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/98598c99463000e51f752e911261a0520a19dd27}
@@ -3617,6 +3626,12 @@ snapshots:
     dependencies:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
+
+  '@mighty-decks/components@https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/0b20fe99913c99c95ec8cb51872582dc2547775a(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+    dependencies:
+      react: 18.3.1
+      react-dom: 18.3.1(react@18.3.1)
+      zod: 3.25.76
 
   '@mighty-decks/components@https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/98598c99463000e51f752e911261a0520a19dd27(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
