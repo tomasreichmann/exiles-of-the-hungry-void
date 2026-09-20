@@ -1,360 +1,175 @@
 ---
 title: "Wayfarer Nine"
-prompt: "Board a tumbling service tender tangled in an outer navigation relay, steal its credentials and reserves, and get out before the ship's reclamation machinery decides you are part of the salvage."
+prompt: "Two salvage crews claim the same tender: one paid for the wreck, the other never got paid for keeping it alive. Settle their dispute before the hired tug arrives to collect."
 size: M
-duration: "25–35 minutes"
-objective: "Recover useful relay-access hardware and choose what else to salvage before the tender becomes too dangerous to stay aboard."
-pressure: "Wayfarer Nine is slowly breaking apart while an automated reclamation system wakes section by section and begins securing anything it considers loose property."
-structure: "Nonlinear salvage-heist across a damaged service tender with competing loot, an escalating reclamation counter, and several ways to escape or turn the machinery to the crew's advantage."
+duration: "20–30 minutes; 10–15 with a direct bargain"
+objective: "Secure Fuel or relay-access hardware by negotiating a share in a contested salvage claim."
+pressure: "A hired tug is approaching; its collection window puts the workers' claim and the buyer's investment at risk."
+structure: "Social dispute with inspectable claims, practical leverage, competing offers, and a negotiable collection deadline."
 imageUri: "../assets/scenes/wayfarer_nine.png"
 stages: ["1 — The First System"]
 ---
 
 # Wayfarer Nine
 
-**💡 Board a tumbling service tender tangled in an outer navigation relay, steal its credentials and reserves, and get out before the ship's reclamation machinery decides you are part of the salvage.**
+**💡 Two salvage crews claim the same tender: one paid for the wreck, the other never got paid for keeping it alive. Settle their dispute before the hired tug arrives to collect.**
 
 ## 💡 Storyteller Overview
 
-- **Adventure stage:** 1 — The First System. Optional technical salvage that improves access to On Vector.
-- **Location and travel:** part of the outer relay cluster, Far, 1 Fuel from Last Stop Exchange. Once here, On Vector and the Hearthlight distress site are Close, 0 Fuel; do not charge again for the same cluster approach.
-
-- **Tender:** _Wayfarer Nine_, an old relay-service vessel drifting without crew near an outer navigation relay.
-- **Why it matters:** its service hardware can authenticate against the relay without using the crew's own identity.
-- **Primary prize:** an intact **Relay Access Module** in Service Control.
-- **Secondary prizes:** one usable fuel reserve, an industrial power cell, maintenance tools, and minor Materials.
-- **Threat:** the tender's damaged reclamation system still believes it is performing an automated salvage cycle. It secures loose cargo, seals compartments, and dispatches maintenance machinery to recover "misplaced equipment."
-- **No villain:** the machinery is dangerous because it is following obsolete orders, not because it hates intruders.
-- **Escalation:** the more systems the crew powers, bypasses, or strips, the more of the reclamation network wakes.
-- **Agency:** the crew can work quietly, race the system, spoof service credentials, disable machinery, use exterior EVA routes, deliberately sacrifice low-value salvage, or leave early.
-- **Foreshadowing:** the tender's service log contains one unexplained entry showing that the nearby relay briefly classified the vessel as `BIOBOUND SUPPORT / NO BEARER PRESENT`. Do not explain the term yet.
-- **Evidence boundary:** this old service label says what the relay recorded, not how Marks bind. Its dated dispatch revisions corroborate staggered arrivals; later public comparison and live queues supply the same answer if this wreck is skipped. No Horror appearance belongs in this scene.
-- **Resources and losses:** add recovered Fuel and Materials only up to the current capacity, initially 6 each. At 0 Shuttle Integrity the crew's hull is disabled, not destroyed; announce any threatened section or cargo before a further loss, then use the paid recovery fallback if needed. Necessary salvage for onward Fuel or repair does not itself trigger Mark cold.
+- **Adventure stage:** 1 — The First System. Optional negotiation and resupply in the outer relay cluster. The pleasure is turning a bitter standoff into a deal the crew helped make possible.
+- **Travel:** Far, **1 Fuel** from Last Stop Exchange, paid once. Wayfarer Nine, Hearthlight, On Vector, and the sheltered service berth are mutually Close, **0 Fuel**.
+- **Truth:** the tender's former operator abandoned it and its unpaid workers. Petra Voss bought the operator's salvage title with her crew's savings. Rolan Beck and three former workers returned to recover their wages in equipment. Both claims are genuine; Petra did not incur the old wage debt, but her purchase did not settle it.
+- **Present position:** Petra and two salvagers control the forward lock, cargo cradle, a portable winch, and the loading robot's external power pack. Rolan's group controls the aft service board and the manual release for the valuable cable drums. Neither can recover the drums intact without the other's equipment or a workable substitute.
+- **Deadline:** Petra's hired tug will collect the drums in forty minutes. The tug has capacity and a contract to take the drums and Petra's equipment, not the whole tender. It will not assault occupants. Its cutter can sever the locked mountings, ruining their resale value but still recovering scrap.
+- **Offers:** Petra offers **1 Fuel** for access to the release; Rolan offers the **Relay Access Module** for securing his group's share. Both will honor a settlement they explicitly accept. A joint deal can earn both offers.
+- **Stable location:** the derelict rolls gently within its snagged relay boom; temporary moorings keep the locks usable. Docking and internal travel are routine. Machinery works when operated; there is no hidden reclamation attack or compulsory hull-collapse finale.
+- **Short version:** hear both offers, inspect the cargo and wage claim, negotiate a division, then show who receives what. The tug can remain a radio voice.
 
 ## Stunt Suggestions
 
 <CardRow>
-  <GameCard type="StuntCard" slug="safecracker" />
-  <GameCard type="StuntCard" slug="tinkerer" />
-  <GameCard type="StuntCard" slug="trapper" />
-  <GameCard type="StuntCard" slug="linguist" />
+  <GameCard type="StuntCard" slug="powerfulRhetoric" />
+  <GameCard type="StuntCard" slug="guideEmotions" />
+  <GameCard type="StuntCard" slug="crowdControl" />
 </CardRow>
 
-- **Safecracker** — Defeat the locked Service Control cabinet or the fuel cradle after hard lockdown.
+- **Powerful Rhetoric:** make a speech to the assembled claimants proposing terms or arguing for one claim.
+- **Guide Emotions:** if a claimant threatens to attack you during a contested removal, talk them down. Ordinary bargaining alone does not fulfill this requirement; do not force a confrontation to offer the Stunt.
+- **Crowd Control:** sway the gathered workers and salvagers to obey your directions, such as clearing the transfer lane or carrying out a jointly agreed loading plan. One spokesperson's consent is not enough.
 
+💡 An exile gains at most one offered Stunt this scene by fulfilling its printed requirement. In solo play, speeches and directing the assembled crews remain separate available opportunities even if nobody threatens violence.
 
-
-- **Tinkerer** — Repurpose maintenance machinery, cargo handling, or damaged ship systems for an unintended salvage or escape use.
-
-
-
-- **Trapper** — Build a tether or cargo-clamp trap and capture the active reclamation machine without being caught by it.
-
-
-
-- **Linguist** — Reconstruct the corrupted service log and identify the unexplained `BIOBOUND SUPPORT` classification.
-
-💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — an old battered relay-service tender tumbling slowly beside a tall spindle-shaped navigation relay, one bent antenna boom scraping across the tender's scarred hull, loose service panels and cable bundles drifting around it, a few amber maintenance lights flickering inside otherwise dark compartments, cold blue-black deep space, grounded industrial far-future design, realistic moderate detail density, no readable text, no logos.](../assets/scenes/wayfarer_nine.png)
 
-> _The navigation relay should be the easy part. The problem is the dead service tender rolling across its signal path: old hull, no life signs, several compartments still powered. A maintenance transponder on its flank is broadcasting valid relay-service credentials._
+> _Two voices answer your hail from opposite ends of the battered tender. “Salvage in progress. Paid work available,” says the first. “Ask whose wages bought that cargo,” cuts in the second. Between them, a tug beacon counts down to collection._
 
-- No living crew detected.
-- The tender is tumbling slowly but predictably.
-- One docking collar is damaged; an exterior service hatch is still usable.
-- Scans show powered equipment in **Service Control**, a pressurized **Fuel Reserve Bay**, and a heavy industrial battery in **Maintenance**.
-- The nearby relay continues broadcasting normally whenever the tender rolls clear of its beam.
+- Petra invites you to the forward lock and offers **1 Fuel** for getting the cable drums released.
+- Rolan answers on an open channel: help secure the workers' share and the **Relay Access Module** is yours. It grants useful maintenance access at On Vector.
+- Both will meet in the pressurized cargo gallery, where an idle loading robot stands between their chalked claim lines. Two small launches provide their own crews' transport; nobody needs evacuation aboard your shuttle.
+- The tug's arrival estimate is **forty minutes**. Both parties can show their claims, equipment, and proposed payment before you accept work.
 
-🎭 **Do you board for the credentials, go after the reserves, investigate the tender first, or leave it alone and approach the relay directly?**
+🎭 **Who do you hear out first, and what would you need to know before taking a side?**
 
-## **Reclamation Cycle**
+## The Claimants
 
-<GameCard type="CounterCard" slug="danger" title="Reclamation Cycle" />
+### Petra Voss — Paid in Full
 
-🃏 If the crew boards or remotely powers tender systems, place **Reclamation Cycle** face up at `0/4`.
+![Cinematic painterly character portrait, 2:3 vertical — Petra Voss, a weathered middle-aged salvage captain with tightly braided dark hair and a guarded, attentive expression, standing full-body with both boots visible and an unobstructed silhouette. She wears a patched slate-blue pressure-suit underlayer beneath a heavy civilian work coat and carries a compact contract slate at her hip. One open hand indicates readiness to negotiate; practical independent worker, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted blue accents, warm cargo-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/petra_voss.png)
 
-Advance it when:
+- **Voice:** clipped prices and exact promises. “I paid someone. Apparently that is where my mistake began.”
+- **Wants:** enough intact cargo to repay her crew's investment and tug hire. Her two salvagers fear another empty-handed return.
+- **Leverage:** authentic sale receipt, winch, cargo cradle, tug contract, and **2 Fuel** in portable canisters. Both canisters are available for bargaining; her launch's return reserve is separate.
+- **Opening position:** the sale grants her everything aboard. She offers 1 Fuel for release access, with no automatic promise of peaceful methods; clarify the job's terms.
+- **Acceptable settlement:** three of the four intact cable drums cover her costs. She will cede the fourth and the loose service equipment if shown that cooperation preserves their value. She can add her second Fuel for an additional real concession or useful service.
+- **Under threat:** blocks removal of the drums, calls witnesses, and warns before drawing a weapon. She will abandon cargo rather than die for it. She remembers coercion even if the bargain remains profitable.
 
-- a major system is powered, stripped, or bypassed,
-- a consequential delay occurs,
-- a risky failure gives the automation time or attention,
-- the crew carries exposed salvage through monitored compartments.
+### Rolan Beck — Work Already Done
 
-Do not advance it for routine movement or quick inspection.
+![Cinematic painterly character portrait, 2:3 vertical — Rolan Beck, a lean older relay-maintenance worker with a shaved head, gray stubble and a stubborn, exhausted expression, standing full-body with both boots visible and an unobstructed silhouette. He wears patched rust-red work overalls, an old safety harness and battered gloves; one hand holds a broad manual release handle resting safely beside his leg. A spool of repair wire hangs from his belt. Skilled civilian worker and elected spokesperson, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted rust accents, warm service-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/rolan_beck.png)
 
-| Cycle | Tender behavior |
-| --- | --- |
-| `0/4` | Ship appears dormant except for local emergency systems. |
-| `1/4` | Cargo clamps, service arms, and compartment sensors begin waking. |
-| `2/4` | The system starts reclaiming loose tools and sealing stripped compartments. |
-| `3/4` | Maintenance machinery actively intercepts carried salvage and unauthorized occupants. |
-| `4/4` | Emergency reclamation seal: cargo bay vents, external clamps retract, and all remaining unsecured loot becomes difficult to extract before the tender tears free of the relay structure. |
+- **Voice:** names people before numbers. “Four of us kept her running. Four of us go home with something.”
+- **Wants:** a tangible wage share for all four workers and acknowledgment that they have a claim. He cannot sell out the others for a private reward.
+- **Leverage:** manual release handle, cargo knowledge, the Relay Access Module, and a wage ledger supported by ordinary shift records. The workers can load intact drums safely.
+- **Opening position:** half the cable drums. He offers the module if the crew secures an agreed worker share and sees it delivered.
+- **Acceptable settlement:** one intact drum plus the loading robot, loose industrial power cell, and repair stock covers the group's immediate needs. A comparable, clearly valued exchange can substitute; empty promises cannot.
+- **Under threat:** will stand in the loading lane and warn that nobody moves the cargo over him. If the crew presses through, he may threaten them with his heavy release handle; telegraph this before an attack. He accepts protection, a concrete guarantee, or a face-saving withdrawal. The workers retreat to their launch if violence turns lethal.
 
-💡 Telegraph every escalation. The first sign should be something small and mechanical: a tool floating away is suddenly caught by a wall clamp; a service arm quietly folds toward an open cabinet; a bulkhead closes behind salvaged equipment.
-
-## Tender Layout
-
-The tender has four meaningful areas. They can be approached in any order.
-
-1. **Docking Collar / Exterior Spine**
-2. **Service Control**
-3. **Maintenance Bay**
-4. **Fuel Reserve / Cargo Bay**
-
-### 1. Docking Collar / Exterior Spine
-
-- Damaged collar can accept a careful hard dock.
-- A secured collar provides a pressurized route for any solo exile. The starting ship has no spacesuits; personal EVA requires acquired protection, except for the Synthetic Medic. A winch or the tender's service hoist can handle heavy salvage sequentially without a second crewmate.
-- Exterior handholds lead to a maintenance hatch if the crew prefers EVA access.
-- Bent antenna boom intermittently strikes the tender during its tumble.
-- A failed docking attempt should not simply deny access; it should create a ship or equipment cost.
-
-🃏 **Example risky docking stakes:**
-
-- **Success:** secure connection, no additional attention.
-- **Partial Success:** dock safely; choose a strained clamp, noisy impact, or advance **Reclamation Cycle**.
-
-- **Fumble:** access remains possible, but the crew ship takes a persistent docking or maneuvering **Complication**, or an exile crossing externally takes 1 **Injury** from the moving structure.
-
-🔎 **Early warning:** a loose maintenance wrench drifting near the hull is suddenly snatched by an automated magnetic arm and locked into a rack.
-
-💡 Inspection reveals the arm's approach and clamp range before it threatens a boarder. Those moving parts can become a trap if the crew deliberately repurposes them.
-
-## Service Control — The Primary Prize
-
-> _The control room is dark except for one service rack glowing on backup power. A palm-sized authorization module sits behind a transparent security panel while the relay outside flashes through the windows every few seconds._
-
-### Relay Access Module
-
-- Stores valid maintenance credentials for the nearby relay.
-- Can authenticate as a service device without exposing the crew's personal identity.
-- Cabinet is sealed by service authorization and a mechanical fallback lock.
-- The module itself is rugged and removable without damaging it once the cabinet is open.
-
-<GameCard type="AssetCard" slug="base_key" />
-
-🏺 **Key** — Treat the recovered Relay Access Module as a **Key** for relay-service systems until its credentials are revoked, quarantined, or replaced.
-
-At [On Vector](./on-vector.md), its first authorized connection opens the service targets with **no Outcome Card and no Relay Security increase**; later operations still use that encounter's audit. It masks personal identity in service logs until a trace is captured, not the hidden bearer handshake or an on-site scan. This is useful access hardware, not a Bearer Filter, Mark suppressor, Hush Reliquary, Spin component, or requirement for free public navigation. Recovered hardware is not retroactively invalidated to force another intrusion.
-
-Possible approaches:
-
-- spoof service authorization,
-- manually defeat the lock,
-- remove the entire rack,
-- cut power and open the mechanical fallback,
-- use an exterior service bus,
-- convince the tender it is performing scheduled maintenance.
-
-🃏 Request an Outcome Card only when the chosen bypass has meaningful risk.
-
-Useful stakes:
-
-- **Success:** recover the module cleanly.
-- **Partial Success:** recover it, but advance **Reclamation Cycle**, leave an access trace, or damage the cabinet/interface.
-- **Fumble:** the current bypass fails and the cabinet enters hard lockdown, or the reclamation system immediately dispatches machinery to retrieve the module once removed.
-
-💡 Defeating the lock after hard lockdown can fulfill **Safecracker**.
-
-### Service Log
-
-🔎 A partial maintenance log records:
-
-- repeated relay calibration work,
-- several automated tender runs with no crew aboard,
-- one unusual relay handshake: `BIOBOUND SUPPORT / NO BEARER PRESENT`,
-- no explanation of what a "bearer" is,
-- the log entry was generated by the relay, not by the tender.
-
-Two ordinary dispatch revisions are readable beside the corrupted entry: an older order sends several support tenders to one combined arrival window; a later one cancels that rendezvous and assigns separate `ARRIVAL SLOT` times with `DO NOT CONSOLIDATE COHORTS`. They show changed scheduling without revealing why or what happens after arrival. A synthetic-person support entry carries the same old `BIOBOUND` label; its wording is a legacy service category, not proof that the binding requires DNA.
-
-Copying these readable lines during the same inspection adds no extra salvage objective. Reconstructing damaged text is optional. If the crew already knows the scheduling policy, the independent dates can corroborate it for a skeptical contact; otherwise record a question for On Vector or Eleven Minutes. No route depends on obtaining this log.
-
-💡 Reconstructing the damaged entry can fulfill **Linguist**.
-
-## Maintenance Bay — Useful Machinery
+## The Robot Between Them
 
 ![Painterly realistic full-body machine portrait, 2:3 vertical — an industrial reclamation machine from an old relay-service tender, heavy articulated hydraulic frame on magnetic feet, one powerful manipulator arm and a compact sensor head, battered yellow-gray safety panels, exposed hoses and a large removable power-cell housing, utilitarian civilian maintenance design, arm held ready to collect loose tools, complete machine from sensor head to feet with every limb visible, clear silhouette suitable for a paper miniature, restrained amber and cool blue lighting, minimal neutral background, no loose cargo obscuring the machine, no readable text, no logos.](../assets/characters/reclamation_machine.png)
 
-- One articulated maintenance machine remains powered.
-- Industrial hydraulic system, magnetic feet, heavy manipulator arm.
-- It is still physically capable despite corrupted task logic.
-- The machine treats detached tools, batteries, and service modules as property to return to assigned storage.
+- **Job:** the tender's reclamation machine now serves as a loading robot. Its broad manipulator can lift an intact cable drum while its magnetic feet anchor to the deck. Rolan's crew maintained it; Petra brought the external power pack that runs it. Neither contribution alone makes it ready for the job.
+- **Behavior:** it repeats simple commands, waits for a clear lane, and sets down its load when told to stop. It has no secret hostile routine. Its scarred panels bear the workers' old repair patches; they insist it is serviceable, not scrap.
+- **Practical leverage:** Rolan knows the arm's slipping wrist needs a two-stage lift. Petra's winch can steady that wrist while the robot unloads the cradle. A joint demonstration proves the intact recovery is feasible. Inspection, machine communication, or a cautious unloaded test also reveals the fault; Rolan is not the only route to understanding it.
+- **Other methods:** repair or brace the wrist, provide another power source, or bypass the robot with the winch and manual handling. Explain load limits and slipping metal before a risky lift. Safe work does not require an Outcome Card merely because a robot is involved.
+- **Place in the bargain:** Rolan asks to keep the robot with the workers; Petra is willing if her three drums leave intact. Her external pack returns to her. The workers can tow the unpowered robot locally on their launch's cargo hitch and power it at a berth. The loose Industrial Power Cell is a separate trade item, not consumed by the agreed loading operation.
+- **If contested:** cutting the robot up destroys a useful worker asset; taking it creates a separate ownership dispute. It is too bulky for ordinary shuttle storage. Promise delivery or arrange a tow if the exiles negotiate for it; it never becomes an automatic combat companion.
 
-### Industrial Power Cell
+💡 A good settlement can end with the robot lifting while both crews guide its arm. If someone orders it through the occupied lane, it stops and requests clearance; any violent override is a deliberate, telegraphed action by a person.
+
+## What Can Change the Deal
+
+The forward lock and aft lock open onto the shared cargo gallery. The service board is beside the aft lock; the external drum cradle can be operated from inside. Both crews retain a clear route back to their launches. No spacesuit is required for the prepared approaches.
+
+| Feature or evidence | What it establishes | How the crew can use it |
+| --- | --- | --- |
+| Four cable drums in a tensioned cradle | Intact drums are worth far more than cut scrap. Petra's invoice shows three intact drums cover her costs. | Inspect or demonstrate the release geometry; make cooperation worth more than winning by force. |
+| Rolan's manual release and Petra's portable winch | The release must be unloaded before it turns; forcing it shears the winding collars. | Combine their equipment, build a substitute, or accept the announced reduction in value. The solution is practical, not password-gated. |
+| Sale receipt, wage ledger, shift records | Petra paid for salvage; the operator left four workers unpaid. No document cancels the other grievance. | Verify ordinary records freely. A sound argument can use both truths; no compulsory forgery reveal decides the dispute. |
+| Public tug channel | The tug obeys Petra's collection contract; an amended manifest can allocate cargo to the workers' launch. | Invite the tug to witness delivery terms, ask for a changed collection, or negotiate a hold. |
+| Loose service equipment | A power cell and repair stock are valuable to Rolan's group; the module is more useful to the exiles. | Exchange unlike goods to preserve each side's essentials. Show inventories before bargaining. |
+
+🔎 Give the cooperation advantage through **any** of three routes: inspection of the cradle, Rolan's explanation with the maintenance diagram, or the tug operator's intact-versus-scrap estimate. Do not gate the encounter behind one technical check.
+
+### Bargains Worth Trying
+
+- **Joint recovery:** Petra keeps three intact drums; the workers receive one drum, their loading robot, the power cell, and repair stock; Petra retains her external power pack. The exiles receive Petra's offered 1 Fuel and Rolan's module after the deliveries. This is a viable baseline, not the only acceptable agreement. Each side wants assurance that the other will perform: simultaneous loading, witnessed terms, or staged handovers can supply it.
+- **Support Petra:** negotiate worker access, offer them another payment, substitute a release mechanism, or forcibly clear the cradle. She pays the agreed 1 Fuel when access is secured. If the workers receive nothing, they retain their grievance and any possessions not actually taken; the module does not become an automatic reward.
+- **Support the workers:** persuade Petra to revise the split, buy out part of her investment, or prevent collection while seeking another buyer. The module is paid when the workers receive an accepted share. Obstructing the tug alone does not pay wages; the crew needs a plan to realize the cargo's value.
+- **Limited paid work:** if the crew wants Fuel without settling ownership, Petra will pay **1 Fuel** for fitting her portable winch to the vacant forward mounting and testing it safely. Rolan permits this if it neither releases the disputed drums nor restricts his launch. It takes one work interval and uses Petra's tools. This payment replaces, rather than stacks with, Petra's original 1-Fuel offer.
+- **Other terms:** trade crew Assets, secure a witnessed later payment, surrender part of the exiles' reward, or walk away. Establish values and consent before any transfer. A promise creates an obligation with a named creditor and due point; it is not free money.
+
+### Make the Crew's Skills Matter
+
+- **Machinist-Priest + negotiator:** establish the cost of cutting the mountings, then turn that fact into an offer. Machine communication can reveal load states; it does not transfer ownership.
+- **Veteran + Void-seer:** control a demonstration load together, showing that the equipment can move intact. Their protection lets a more fragile crewmate inspect the release safely; temporary gravity manipulation does not permanently stabilize the whole wreck.
+- **Empath + technical specialist:** identify what a claimant fears losing, then substantiate a guarantee with equipment, witnesses, or an achievable loading plan. Feelings provide leverage, not automatic agreement.
+- **Synthetic Medic or Hemomancer:** with the workers' consent, assess fatigue or old work injuries to challenge an unsafe loading demand; secure rest, powered handling, or another operator as part of the bargain. Medical care is useful consideration, but does not automatically erase unpaid wages. Use normal ability costs and limits.
+- **Solo:** both parties explain their equipment and operate it under an accepted plan. One exile can inspect, bargain, and witness sequentially. No particular specialist or numerical bonus is required.
+
+💡 Safe inspection and ordinary loading under an agreed plan simply work. Request an Outcome Card when a specific demand meets resistance, a deception could be exposed, or a physical intervention risks injury or cargo damage. State the benefit and risk first. Failure changes terms, trust, or available time; it does not compel a character to sign or start a fight.
+
+## 📅 The Tug Is Coming
+
+<GameCard type="CounterCard" slug="time" title="Tug Arrival" />
+
+**Tug Arrival — 0/4.** Each interval represents roughly ten minutes: a substantial inspection, loading setup, lengthy round of negotiation, or deliberate delay. Everyone can contribute during an interval; advance once afterward. Do not advance for individual speeches, quick questions, routine movement, or separately for each character. A failed attempt uses its interval, not an extra tick.
+
+| Threshold | Visible development; each occurs once |
+| --- | --- |
+| **1/4** | The tug requests a preliminary manifest. Petra states which drums she intends to load; Rolan publicly disputes it. |
+| **2/4** | The tug asks whether to prepare the winch or cutter. It explains the scrap loss before anyone commits to cutting. Both crews ask the exiles for proposed terms. |
+| **3/4** | Arrival in ten minutes. Rolan gathers his workers in the loading lane if no agreement protects their share. Petra warns that her paid collection window is closing. This is a chance to address the assembled group. |
+| **4/4** | The tug arrives and requests a clear lane and final manifest. Agreed collection proceeds. Without agreement, it waits one final interval while the parties choose a hold, withdrawal, or contested removal. It never fires on the workers. |
+
+- **Stop the dispute early:** once terms and a credible handover are agreed, stop advancing the Counter and summarize loading and payment. Do not add a betrayal or mechanical emergency to prolong success.
+- **Buy a hold:** before the final interval ends, the tug accepts **1 Fuel** or **1 Materials** for twenty extra minutes, supplied by a willing party. One hold only; its next job limits further delay. Keep the Counter at its current value and track the two extra intervals in prose. Changing the cargo split may persuade Petra to pay from her remaining canister.
+- **Unresolved at departure:** the tug takes only accessible, uncontested cargo. Petra can authorize cutting after the lane is cleared; workers can withdraw or maintain their blockade. A maintained blockade makes the tug leave empty and wastes Petra's hire; it does not trigger automatic combat. The drums remain with whoever physically controls them, with the ownership dispute unresolved.
+- **Violence:** neither side is seeking a battle. Warn before a threatened blow or dangerous winch movement. If the exiles withdraw, let them leave by an unblocked lock. A scuffle can end in retreat, surrender, or resumed talks; killing produces witnesses and lasting enemies rather than a clean title.
+
+## The Goods and the Promises
+
+Keep a single ledger of the finite inventory and actual transfers. The cable drums are bulky trade cargo for the tug or workers' launch; the starting shuttle cannot casually pocket them.
+
+- **Fuel:** Petra has **2 transferable Fuel** total, separate from her launch's reserve. Standard payment is 1; the second requires an additional bargain. Any Fuel she spends on the tug hold reduces what remains available. Cap the starting shuttle at 6 Fuel.
+
+<GameCard type="AssetCard" slug="base_key" />
+
+- **Relay Access Module — Key:** Rolan's offered payment, transferable when his agreed share is delivered. At [On Vector](./on-vector.md), its first authorized connection opens service targets with **no Outcome Card and no Relay Security increase**; later operations use that encounter's audit. It masks personal identity in service logs until a trace is captured, not the hidden bearer handshake or an on-site scan. It is optional access hardware; public navigation remains free without it.
 
 <GameCard type="AssetCard" slug="base_surge" />
-
-🏺 **Surge** — A dense industrial power cell. Consume or trade it for a strong burst of power, or use it as valuable technical salvage.
-
-It can power one isolated maintenance operation when the ship supply is cut, or serve as the valuable component offered in a bargain. It is not the missing Spin Phase Synchronizer and Tamsin does not require it for the restored-drive/first-room contract.
-
-The power cell is mounted inside the maintenance machine.
-
-Possible approaches:
-
-- shut the machine down and remove it,
-- order the machine to eject its own power cell under a maintenance routine,
-- immobilize the arm and strip it,
-- use the machine to help with another salvage objective,
-- leave the machine intact and take lesser parts instead.
-
-💡 Repurposing the machine to help recover fuel, open a route, or move cargo can fulfill **Tinkerer**.
-
-### If the Machine Becomes Hostile
-
-Treat it as environmental machinery unless a tactical fight becomes useful.
-
-At `3/4`, it may:
-
-- pin a character against a bulkhead,
-- grab carried salvage,
-- block an exit,
-- drag equipment back toward storage.
-
-<GameCard type="EffectCard" slug="stuck" />
-
-- A successful grab can inflict 1 **Stuck**.
-- A crushing or high-speed strike can threaten 1 **Injury**.
-
-The crew may evade, disable, trap, deceive, dismantle, or destroy it.
-
-## Fuel Reserve / Cargo Bay — The Greedy Choice
-
-The aft bay contains one intact emergency propellant cylinder in a crash cradle.
-
-- Worth **2 Fuel** if extracted intact.
-- Heavier and more awkward than it first appears.
-- Cradle release is partially mechanical and partially tied to reclamation control.
-- The bay has a damaged exterior cargo hatch that can be used for direct extraction.
-- At high **Reclamation Cycle**, cargo clamps begin locking down everything in the bay.
-
-### Fuel Extraction
-
-The crew can:
-
-- release the cradle normally,
-- bypass or cut the restraint system,
-- use the maintenance machine as a lifting rig,
-- depressurize the bay and pull the cylinder through the exterior hatch,
-- detach the entire cradle,
-- abandon the fuel and leave with smaller salvage.
-
-🃏 Default stakes when the method is risky:
-
-- **Success:** recover the cylinder intact; gain **2 Fuel**.
-- **Partial Success:** recover it, but choose meaningful delay, damaged equipment, a leaking transfer connection, or immediate escalation.
-
-- **Fumble:** the current method fails and the cylinder becomes dangerous: cradle jam, slow leak, loose cylinder, collapsing route, or direct intervention by reclamation machinery.
-
-💡 A Fumble here should create a problem the crew must actively solve. Do not make it merely "try again."
-
-### Minor Materials
-
-If the crew searches the remaining cargo racks or strips nonessential machinery:
-
 <GameCard type="AssetCard" slug="base_resources" />
 
-🏺 **Resources** — Gain a small cache of repair stock or spare parts if time and carrying capacity allow.
-
-Record **1 Materials** if taken as repair stock, or keep the corresponding **Resources** Asset instead; do not count the same parts twice. The stock is finite. Fuel transfers straight to the tank, while the small access module and carried tools fit ordinary storage; none requires a reclaimed cargo room.
-
-💡 Keep this secondary. The major decision should be whether the crew spends time and risk on the fuel after securing the relay module.
-
-## 📅 Reclamation Escalation
-
-### `1/4` — The Ship Notices
-
-> _A magnetic clamp snaps shut on a loose service tool. Then another. Somewhere deeper in the tender, an old motor begins to turn._
-
-- Sensors activate compartment by compartment.
-- Removed equipment is flagged as misplaced property.
-- No direct threat yet.
-
-### `2/4` — Property Recovery
-
-> _A service arm unfolds from the ceiling and reaches past you—not for you, but for the equipment in your hands._
-
-- Doors begin sealing behind stripped compartments.
-- Loose Assets left unattended may be reclaimed.
-- Clever crews can deliberately feed the system decoy salvage or use its movement to open routes.
-
-### `3/4` — Unauthorized Occupant
-
-> _The calm maintenance chime changes pitch. The next arm does not reach for the tool. It reaches for your wrist._
-
-- The system now classifies living intruders as obstacles to safe reclamation.
-- Use turn-based play if several threats or moving objectives are active.
-- Machinery pressures rather than merely attacks: pin, separate, disarm, block exits, drag cargo away.
-
-### `4/4` — Emergency Seal
-
-> _The tender shudders against the relay structure. Cargo doors unlock to vacuum while internal clamps slam shut around anything still attached to the deck._
-
-The crew has time for one final meaningful objective before extraction becomes dangerous.
-
-Possible final goals:
-
-- escape with carried salvage,
-- secure the fuel,
-- recover a trapped Asset or ally,
-- release the crew ship’s docking clamp,
-- disable the reclamation network,
-- intentionally tear the tender free and use the separation to escape.
-
-🃏 **Harsh default stakes for staying:**
-
-- **Success:** complete the final objective and escape.
-- **Partial Success:** escape with the objective, but lose another uncarried reward or take a persistent ship/equipment consequence.
-- **Fumble:** escape under violent conditions; abandon all unsecured salvage and suffer meaningful Injury, equipment loss, or ship damage.
-
-💡 This is a good place for a Catastrophe to change the whole scene: the tender tears loose, a corridor depressurizes, the crew ship is yanked sideways, or the fuel cylinder becomes a free-floating hazard. Let prior successes stand, but make the escape genuinely costly.
-
-Before a violent separation, state the safe release and which secured cargo or ship section remains at risk. A surviving hull retains its installed rooms and secured possessions; evacuation carries actual pod seats and handheld belongings, not the whole hold. A contracted tow alone repairs nothing: the paid fallback patches to 1 Integrity and at least 1 Fuel, preserving saved reserves, while rooms need 1 Materials and one safe hour to recommission.
-
-## Optional Twist — Someone Else Wants the Tender
-
-Use only if the encounter needs another layer or the crew has neutralized the reclamation system very efficiently.
-
-📅 **Trigger:** after the crew secures at least two major prizes with **Reclamation Cycle** still at `1/4` or lower.
-
-A distant salvage beacon appears on sensors: another independent ship is approaching the tender.
-
-- They have not yet claimed it.
-- They can be negotiated with, raced, deceived, or ignored.
-- They may prefer the fuel, the maintenance machine, or the relay module depending on what the crew already took.
-- Do not force combat. The purpose is to create a new tradeoff, not invalidate careful play.
-
-💡 If an established recurring trader or scavenger fits the campaign, reuse them here instead of inventing a disposable rival.
+- **Industrial Power Cell — Surge:** one loose cell; powers one isolated industrial operation, then is depleted, or serves as valuable barter. It belongs in the workers' baseline settlement. The exiles may negotiate for it by replacing its value. It remains useful at Patchwork Yard and is not a required Spin component.
+- **Repair stock — Resources:** a finite **1 Materials**, also part of the baseline worker settlement. If acquired, record Materials or keep the Resources Asset, never both. Starting Materials capacity remains 6.
+- **Records:** ordinary service records can be copied with access to the aft board. Older dispatch revisions combine support arrivals; later ones separate arrival slots with `DO NOT CONSOLIDATE COHORTS`. An unexplained legacy relay label reads `BIOBOUND SUPPORT / NO BEARER PRESENT`. These are optional scheduling corroboration, not an explanation of the Mark or evidence that it requires DNA. On Vector and Eleven Minutes supply alternatives. Neither claimant knows Project Threshold's purpose.
 
 ## ⚖️ Resolution
 
-- **Relay Access Module recovered:** gain **Key** representing valid relay-service credentials.
-- **Fuel cylinder recovered:** gain **2 Fuel**.
-- **Industrial Power Cell recovered:** gain **Surge** or equivalent valuable technical salvage.
-- **Minor parts recovered:** gain **Resources** if the crew spent time stripping them.
-- **Service log copied/reconstructed:** record the unexplained service label and the dispatch revisions actually recovered. Already-known scheduling becomes independent corroboration, not a second revelation gate.
-- **Reclamation system repurposed:** the crew may retain one temporary practical advantage for approaching the nearby relay, such as a clean service handshake, repaired docking clamp, or one-use maintenance assistance.
+- **Joint settlement delivered:** record each allocation and the exiles' agreed payment. Petra will consider hiring them again; Rolan will introduce them to other maintenance workers. Neither is automatically a loyal follower or a source of unlimited supplies.
+- **One side favored:** record who was paid, displaced, threatened, or left with worthless scrap. An aggrieved claimant can later refuse work or challenge the crew's reputation with what they actually witnessed.
+- **Limited work or withdrawal:** keep earned Fuel, agreed obligations, and information actually obtained. The dispute may remain; update it from the tug's actions if time passes. The crew can continue without settling it.
+- **An unpaid promise:** write down who owes whom, what is due, and where or when delivery is expected. A later encounter can offer a chance to honor or renegotiate it.
+- **Continuity:** retain previously acquired hardware and actual played events. This prepared version does not revoke an earlier run's Power Cell, module, or successful salvage. Necessary bargaining for resupply and paid work count as progress, not avoidable Mark delay.
 
-### What This Encounter Changes
-
-- The crew can now approach the nearby relay with legitimate service hardware rather than only their own ship identity.
-- If they took multiple rewards, the tender is visibly more damaged and stripped when they leave.
-- If they triggered a hard reclamation response, the crew ship or equipment may carry a persistent **Complication** into the relay encounter.
-- The meaning of `BIOBOUND SUPPORT` remains unresolved.
-
-If the tender or a reward is skipped, public navigation at On Vector still works; its own optional archive and Eleven Minutes provide other scheduling evidence. Losing the module changes intrusion options, not the route. Keep Fuel, the cell, or copied records already secured when the crew abandons another prize.
-
-💡 End once the crew escapes the tender or deliberately abandons further salvage. The nearby navigation relay should become the next meaningful decision, not an automatic continuation of the same scene.
+💡 End when the deal is delivered, one side gains effective control, or the exiles leave with the consequences understood. Give a successful settlement one quiet beat: the two crews guiding the robot's arm beneath the first drum together while someone finally puts the wage ledger away.
 
 ### Where the Crew Can Go Next
 
-- [On Vector](./on-vector.md) — Close, 0 Fuel once at the tender/relay approach. Use recovered credentials if available; the public route forward does not require them.
-- [The Last Passenger](./the-last-passenger.md) — If still unresolved, follow the civilian distress lead for emergency supplies and the sensor anomaly; weigh the backtrack against delay.
-- [Last Stop Exchange](./last-stop-exchange.md) — Trade salvage or secure supplies if Carl’s local beacon is still active. Keep the Industrial Power Cell if the crew wants leverage for a later ship upgrade.
-
-💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
-
-- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.
+- [On Vector](./on-vector.md) — Close, **0 Fuel**; free crossing data and optional service access using the module. The onward Far leg toward Khepri-Null costs **1 Fuel**.
+- [The Last Passenger](./the-last-passenger.md) — Close, **0 Fuel**, if still unresolved; a trapped civilian needs rescue and her ship holds a finite emergency reserve.
+- **Sheltered service berth** — Close, **0 Fuel**; public docking and an agreed place to deliver cargo, settle promises, or arrange ordinary paid repairs.
+- [Last Stop Exchange](./last-stop-exchange.md) — Far, **1 Fuel**, if Carl's beacon remains in this system; trade goods or secure supplies. Charge each actual leg once.
+- **Resource fallback:** at 0 Fuel without an available transfer or other way forward, use [Fuel for the Freezing](./fuel-for-the-freezing.md). At 0 Shuttle Integrity, secure evacuation if needed and use [Lost Shuttle Rescue](./lost-shuttle-rescue.md); the existing hull and rooms are disabled, not automatically destroyed. Paid recovery patches to 1 Integrity and at least 1 Fuel while preserving saved reserves; surviving rooms need 1 Materials and one safe hour to recommission.

@@ -1,5 +1,7 @@
 # Void-seer
 
+<img src="../../assets/characters/void_seer_female.png" alt="Void-seer portrait — void seer female" width="160" height="240" /> <img src="../../assets/characters/void_seer_male.png" alt="Void-seer portrait — void seer male" width="160" height="240" />
+
 ## Concept
 
 A Void-seer who looked into the Void until it looked back. They are hunted, but still drawn to the mysteries of the Void.

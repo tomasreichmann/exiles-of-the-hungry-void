@@ -18,8 +18,8 @@ Use this with the [adventure flow](../encounters/exiles-adventure-flow.md) for t
 | --- | --- | --- |
 | [Last Stop](../encounters/last-stop-exchange.md) | Chart and survival; Iona's aid separate from Carl's bargain. | Binding/frost clues, Iona's actual introduction and disclosures; outer-cluster Far leg 1 Fuel. |
 | [On Vector](../encounters/on-vector.md) | Free update; optional archive/stores/credential intrusion. | Report sent or blocked, finite stores, slots, certificate; Khepri Far leg 1 Fuel, normal engines. |
-| [Last Passenger](../encounters/the-last-passenger.md) | Competing optional salvage under evacuation pressure. | Actual resources/tools and eleven-second observation; no indispensable witness. |
-| [Wayfarer Nine](../encounters/wayfarer-nine.md) | Access hardware versus extra Fuel risk. | Optional Access Module and Power Cell retain real benefits. |
+| [Last Passenger](../encounters/the-last-passenger.md) | Take over a trapped passenger's control of a wreck; rescue her and preserve its emergency Fuel. | Una's condition/location and promises, reserve burned or recovered, Tools, wreck stability, and optional eleven-second observation; no indispensable witness. |
+| [Wayfarer Nine](../encounters/wayfarer-nine.md) | Broker a salvage settlement, support a claimant, or accept limited paid work. | Petra/Rolan trust and obligations, cargo and robot ownership, Fuel and optional Access Module; previously earned Power Cell benefits remain. |
 | [KH-17](../encounters/kh-17-abandoned-habitat.md) | Rescue Mara, take Fuel, or preserve records as power fails. | Mara's actual state, pod/cargo, convoy failure, credential, optional packet. |
 | [Patchwork](../encounters/patchwork-yard.md) | Project and berth relationship; return after recovery. | Rival favor/grievance, Iona only if unseen, precise deal, rooms/PU. |
 | [Peregrine](../encounters/peregrine-service-4.md) | Synchronizer first; optional salvage/apparatus. Far 1 includes return. | Unit intact/lost, procurement alternative, retained salvage and explicit losses. |

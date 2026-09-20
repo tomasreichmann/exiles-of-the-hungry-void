@@ -6,14 +6,14 @@ title: "Playable Characters"
 
 Choose one of six exiled specialists. Customize their identity, appearance, and history while keeping their connection to the Solarian Empire and their reason for exile. The portraits are alternatives, not separate classes.
 
-This table reference collects the descriptions and assigned abilities from the [character profiles](../docs/player-characters/README.md), originally introduced in [the opening article](../reference/scripts/c0-intro.mdx). These Stunts belong to the characters; they are not encounter rewards.
+This table reference collects the descriptions and assigned abilities from the character profiles, originally introduced in the original opening article. These Stunts belong to the characters; they are not encounter rewards.
 
 ## Choose Your Role
 
 | Archetype | Crew role |
 | --- | --- |
 | [Machinist-Priest Heretic](#machinist-priest-heretic) | Machines, repairs, and technical interpretation. |
-| [Crimson Witch / Crimson Warlock](#crimson-witch--crimson-warlock) | Blood magic, living threats, and rituals. |
+| [Crimson Witch / Crimson Warlock](#crimson-witch-crimson-warlock) | Blood magic, living threats, and rituals. |
 | [Augmented Veteran](#augmented-veteran) | Frontline combat, strength, and military equipment. |
 | [Noble Empath](#noble-empath) | Social insight, emotional investigation, and influence. |
 | [Void-seer](#void-seer) | Navigation, space folding, and gravity. |
@@ -21,9 +21,7 @@ This table reference collects the descriptions and assigned abilities from the [
 
 ## Machinist-Priest Heretic
 
-![Machinist-Priest Heretic portrait — machinist priestess](../assets/characters/machinist_priestess.png)
-
-![Machinist-Priest Heretic portrait — machinist priest](../assets/characters/machinist_priest.png)
+<img src="../assets/characters/machinist_priestess.png" alt="Machinist-Priest Heretic portrait — machinist priestess" width="160" height="240" /> <img src="../assets/characters/machinist_priest.png" alt="Machinist-Priest Heretic portrait — machinist priest" width="160" height="240" />
 
 An exiled engineer-priest whose theories are so outrageous that the Machinist Church calls them heresy.
 
@@ -43,6 +41,12 @@ The Machinist-Priest Heretic likely knows, teaches, or practices forbidden engin
 
 ### Stunt Cards
 
+<CardRow>
+  <GameCard type="StuntCard" slug="machine_speaker" />
+  <GameCard type="StuntCard" slug="servo_arms" />
+  <GameCard type="StuntCard" slug="specialized_augments" />
+</CardRow>
+
 - **Machine Speaker:** You can understand, communicate with, and interface with machines of any kind.
 - **Servo-Arms:** You always have the right tool at hand. Gain `+1 Effect` on repairs.
 - **Specialized Augments:** Once per encounter, you can enable a new sense such as X-ray vision and gain `+1 Effect` when using it.
@@ -59,9 +63,7 @@ Give this character pressure around damaged ship systems, hostile machines, corr
 
 ## Crimson Witch / Crimson Warlock
 
-![Crimson Witch / Crimson Warlock portrait — crimson witch](../assets/characters/crimson_witch.png)
-
-![Crimson Witch / Crimson Warlock portrait — crimson warlock](../assets/characters/crimson_warlock.png)
+<img src="../assets/characters/crimson_witch.png" alt="Crimson Witch / Crimson Warlock portrait — crimson witch" width="160" height="240" /> <img src="../assets/characters/crimson_warlock.png" alt="Crimson Witch / Crimson Warlock portrait — crimson warlock" width="160" height="240" />
 
 A Hemomancer who uses their own blood to fuel mystic arts for divination, alteration, or combat.
 
@@ -86,6 +88,12 @@ The Crimson Witch / Crimson Warlock likely crossed a moral, political, or doctri
 
 ### Stunt Cards
 
+<CardRow>
+  <GameCard type="StuntCard" slug="blood_sense" />
+  <GameCard type="StuntCard" slug="hemomancy" />
+  <GameCard type="StuntCard" slug="ritualist" />
+</CardRow>
+
 - **Blood Sense:** You can detect living organic creatures. When at least a dog-sized one dies in the same zone, you can collect one unit of blood.
 - **Hemomancy:** You can conjure and move solid objects made of crystallized blood from your own blood for `+1 Injury`, or from collected blood.
 - **Ritualist:** You can perform rituals to influence creatures at a distance with `+1 Effect`.
@@ -102,9 +110,7 @@ Give this character living threats to sense, costly blood-spending choices, ritu
 
 ## Augmented Veteran
 
-![Augmented Veteran portrait — augmented veteran female](../assets/characters/augmented_veteran_female.png)
-
-![Augmented Veteran portrait — augmented veteran male](../assets/characters/augmented_veteran_male.png)
+<img src="../assets/characters/augmented_veteran_female.png" alt="Augmented Veteran portrait — augmented veteran female" width="160" height="240" /> <img src="../assets/characters/augmented_veteran_male.png" alt="Augmented Veteran portrait — augmented veteran male" width="160" height="240" />
 
 An ex-heavy-infantry sergeant of the Solar Legion, surgically extracted from a fused exo-shell but still armed with stolen Imperial weaponry.
 
@@ -124,6 +130,12 @@ The Augmented Veteran likely survived something the Empire wanted buried. Their 
 
 ### Stunt Cards
 
+<CardRow>
+  <GameCard type="StuntCard" slug="weapon_proficiency" />
+  <GameCard type="StuntCard" slug="augmented_body" />
+  <GameCard type="StuntCard" slug="pain_inhibitor" />
+</CardRow>
+
 - **Power Weapons and Exo-shell Proficiency:** You can wield power weapons and wear Exo-shell armor parts.
 - **Augmented Body:** Your augmented body provides super-human strength and speed. Gain `+1 Effect` on strength and speed actions.
 - **Pain Inhibitor:** Your pain inhibitor maintains your consciousness under extreme strain. You can sustain `+1 Injury` before falling unconscious.
@@ -140,9 +152,7 @@ Give this character dangerous ground to hold, military hardware to identify, wou
 
 ## Noble Empath
 
-![Noble Empath portrait — noble empath female](../assets/characters/noble_empath_female.png)
-
-![Noble Empath portrait — noble empath male](../assets/characters/noble_empath_male.png)
+<img src="../assets/characters/noble_empath_female.png" alt="Noble Empath portrait — noble empath female" width="160" height="240" /> <img src="../assets/characters/noble_empath_male.png" alt="Noble Empath portrait — noble empath male" width="160" height="240" />
 
 An impoverished noble and skilled empath who still clings to lost luxuries and a name that once opened many doors.
 
@@ -163,6 +173,12 @@ The Noble Empath likely became inconvenient to powerful people through their nam
 
 ### Stunt Cards
 
+<CardRow>
+  <GameCard type="StuntCard" slug="surface_thoughts" />
+  <GameCard type="StuntCard" slug="empathic_touch" />
+  <GameCard type="StuntCard" slug="noble_lineage" />
+</CardRow>
+
 - **Surface Thoughts:** You can read people's surface thoughts and project emotions onto them. You can also attack this way to cause Distress.
 - **Empathic Touch:** You can detect past emotions associated with items on touch.
 - **Noble Lineage:** Many people still remember your name and station, for better or worse.
@@ -179,9 +195,7 @@ Give this character tense negotiations, emotionally charged relics, witnesses wi
 
 ## Void-seer
 
-![Void-seer portrait — void seer female](../assets/characters/void_seer_female.png)
-
-![Void-seer portrait — void seer male](../assets/characters/void_seer_male.png)
+<img src="../assets/characters/void_seer_female.png" alt="Void-seer portrait — void seer female" width="160" height="240" /> <img src="../assets/characters/void_seer_male.png" alt="Void-seer portrait — void seer male" width="160" height="240" />
 
 A Void-seer who looked into the Void until it looked back. They are hunted, but still drawn to the mysteries of the Void.
 
@@ -201,6 +215,12 @@ The Void-seer likely saw, charted, or survived something the Empire wanted contr
 
 ### Stunt Cards
 
+<CardRow>
+  <GameCard type="StuntCard" slug="certified_navigator" />
+  <GameCard type="StuntCard" slug="space_folding" />
+  <GameCard type="StuntCard" slug="gravity_manipulation" />
+</CardRow>
+
 - **Certified Navigator:** You can safely chart routes through space for Spin Drive travel.
 - **Space Folding:** You can fold space locally with sheer will over short distances, moving through space or matter.
 - **Gravity Manipulation:** You can influence gravity between two objects by pulling them together, pushing them apart, or disabling it entirely.
@@ -217,9 +237,7 @@ Give this character impossible routes, spatial anomalies, ship-jump consequences
 
 ## Synthetic Medic
 
-![Synthetic Medic portrait — robot surgeon female](../assets/characters/robot_surgeon_female.png)
-
-![Synthetic Medic portrait — robot surgeon male](../assets/characters/robot_surgeon_male.png)
+<img src="../assets/characters/robot_surgeon_female.png" alt="Synthetic Medic portrait — robot surgeon female" width="160" height="240" /> <img src="../assets/characters/robot_surgeon_male.png" alt="Synthetic Medic portrait — robot surgeon male" width="160" height="240" />
 
 An illegal sentient AI trapped in a synthetic medic's body, looking for purpose in a universe that does not want it to exist.
 
@@ -239,6 +257,12 @@ The Synthetic Medic likely exists in violation of Imperial law or doctrine. Thei
 - Can tolerate the vacuum of space without a space-suit.
 
 ### Stunt Cards
+
+<CardRow>
+  <GameCard type="StuntCard" slug="knowledge_base" />
+  <GameCard type="StuntCard" slug="expert_doctor" />
+  <GameCard type="StuntCard" slug="vacuum_tolerance" />
+</CardRow>
 
 - **Knowledge Base:** You contain huge records of history and knowledge across scientific fields.
 - **Expert Doctor:** You can perform surgeries and treat most diseases with `+1 Effect`.

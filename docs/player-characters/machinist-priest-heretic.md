@@ -1,5 +1,7 @@
 # Machinist-Priest Heretic
 
+<img src="../../assets/characters/machinist_priestess.png" alt="Machinist-Priest Heretic portrait — machinist priestess" width="160" height="240" /> <img src="../../assets/characters/machinist_priest.png" alt="Machinist-Priest Heretic portrait — machinist priest" width="160" height="240" />
+
 ## Concept
 
 An exiled engineer-priest whose theories are so outrageous that the Machinist Church calls them heresy.

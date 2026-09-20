@@ -378,7 +378,7 @@ Travel from Last Stop Exchange to this cluster is **Far, 1 Fuel**, with one down
 | Chart entry | Likely opportunity | Known danger or limitation |
 | --- | --- | --- |
 | [Outer navigation relay](./on-vector.md) | Free hazard updates for the Khepri-Null crossing, traffic bulletins, and service information. | Old Solarian security protects private records; public navigation needs no intrusion. |
-| [Wayfarer Nine](./wayfarer-nine.md) | Tender tangled beside the relay; telemetry suggests Fuel, repair stock, and service credentials. | Automated reclamation machinery remains active. |
+| [Wayfarer Nine](./wayfarer-nine.md) | Tender beside the relay; competing claimants advertise Fuel and service credentials for help. | Salvage buyer and unpaid workers dispute the cargo; a hired tug is approaching. |
 | [Hearthlight](./the-last-passenger.md) | Civilian distress signal in a nearby moon's shadow; emergency stores and a possible rescue. | Updating timestamp, no answer to hails; damaged rescue equipment. |
 | Sheltered service berth | Unpowered docking frame on the relay's sheltered side; park and repair using carried Materials. | No shop, free supplies, or external life support. Run as a brief location, not another encounter. |
 
@@ -432,7 +432,7 @@ Before the crew leaves, Carl adds Last Stop Exchange's retail beacon to the char
 
 ### Where the Crew Can Go Next
 
-- **Outer relay cluster:** Far, 1 Fuel from Last Stop Exchange; one downtime action per player. Choose [On Vector](./on-vector.md) for the safe onward crossing, [Wayfarer Nine](./wayfarer-nine.md) for technical salvage and Fuel, or [The Last Passenger](./the-last-passenger.md) for rescue and emergency stores. All are Close, 0 Fuel from one another after arrival.
+- **Outer relay cluster:** Far, 1 Fuel from Last Stop Exchange; one downtime action per player. Choose [On Vector](./on-vector.md) for the safe onward crossing, [Wayfarer Nine](./wayfarer-nine.md) for a salvage dispute and paid Fuel work, or [The Last Passenger](./the-last-passenger.md) for rescue and emergency stores. All are Close, 0 Fuel from one another after arrival.
 - **Khepri-Null region:** already visible on the purchased chart. Refresh its crossing data at On Vector before the separate Far leg under normal propulsion; no Spin Drive or tow is needed.
 
 💡 Disclose the Fuel cost before departure and do not charge twice for a leg already paid.

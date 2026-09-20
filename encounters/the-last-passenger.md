@@ -1,305 +1,154 @@
 ---
 title: "The Last Passenger"
-prompt: "Board the silent civilian wreck Hearthlight, decide what is worth recovering, and escape before its damaged rescue system decides to evacuate you by force."
+prompt: "A trapped passenger is hand-flying a wreck to keep its docking lock steady; take over her impossible job, cut her free, and get everyone home before the ship tears loose."
 size: M
-duration: "20–30 minutes"
-objective: "Recover useful supplies or answers from Hearthlight and leave safely."
-pressure: "The wreck still has valuable emergency reserves, but its automated evacuation protocol becomes more aggressive the longer a person remains aboard."
-structure: "Open salvage-and-investigation encounter with a rising evacuation countdown, several competing objectives, and a non-hostile system that becomes physically dangerous while trying to save the crew."
+duration: "20–30 minutes; 10–15 with the direct rescue"
+objective: "Free the last passenger from the emergency helm and recover what the crew can safely carry."
+pressure: "A stuck maneuvering thruster fights every correction; the passenger is losing strength and the docking collar is bending."
+structure: "Rescue playground: establish contact, replace the passenger's control of the wreck, and extract her; stabilization can also preserve the emergency Fuel."
 imageUri: "../assets/scenes/the_last_passenger.png"
 stages: ["1 — The First System"]
 ---
 
 # The Last Passenger
 
-**💡 Board the silent civilian wreck Hearthlight, decide what is worth recovering, and escape before its damaged rescue system decides to evacuate you by force.**
+**💡 A trapped passenger is hand-flying a wreck to keep its docking lock steady; take over her impossible job, cut her free, and get everyone home before the ship tears loose.**
 
 ## 💡 Storyteller Overview
 
-- **Adventure stage:** 1 — The First System. Optional rescue-protocol and salvage detour before On Vector.
-- **Location and travel:** the charted moon-shadow wreck lies in the outer relay cluster. Reaching that cluster from Last Stop Exchange costs 1 Fuel once; travel between this wreck, Wayfarer Nine, and On Vector is Close, 0 Fuel. It can also be visited after the relay before the Khepri-Null crossing.
-
-- **Wreck:** _Hearthlight_, a small civilian transport damaged several days ago. No original crew remain alive aboard.
-- **False survivor:** its distress beacon reports an incomplete evacuation with no current life signs until someone boards. Then the damaged rescue computer counts the first boarder, biological or synthetic, as the occupant it still needs to evacuate. Ordinary occupancy sensors and emergency transponders cause this; no secret bearer scan is involved.
-- **Threat with a purpose:** the ship is not malicious. Every escalating action is an attempt to get the detected occupant into an emergency pod and clear the wreck.
-- **Pressure:** every substantial investigation or salvage objective gives the rescue protocol more time to escalate unless the crew freezes, deceives, or disables it.
-- **Best salvage:** an intact emergency propulsion reserve worth **2 Fuel** sits in Engineering, but its cradle is behind the same safety network controlling evacuation.
-- **Mystery thread:** the final navigation buffer contains a brief impossible sensor event: _Hearthlight_ detected its own distress transmission approximately eleven seconds before it actually transmitted it. This is unexplained here; preserve it as foreshadowing.
-- **Cause and limits:** the pre-echo is a repeatable Threshold phase signature, later comparable with Peregrine and Meridian Wake records. It does not mean the transport entered a lost system, that its rescue computer serves the project, or that a Horror attack must occur. Keep this scene free of a separate Horror omen.
-- **Resources and harm:** preserve the current hull and resource maxima, initially 6 Fuel/Integrity/Materials. Reaching 0 Integrity disables it and its rooms; only a separately announced hazard can destroy it. Necessary rescue, useful resupply, and repairs do not cause delay cold; existing Freezing still needs ordinary treatment.
-- **Agency:** the crew can leave immediately, salvage quickly, investigate the discrepancy, trick the rescue system, disable it, repurpose it, use exterior access, or invent another approach. Do not require them to follow the ship's intended evacuation route.
+- **Adventure stage:** 1 — The First System. Optional civilian rescue in the outer relay cluster, before the crossing toward Khepri-Null. The pleasure is pulling off a difficult rescue together and bringing someone into the cabin alive.
+- **Travel:** Last Stop Exchange to this cluster is Far, 1 Fuel once. Hearthlight, Wayfarer Nine, On Vector, and the sheltered service berth are mutually Close, 0 Fuel. The starting shuttle's ordinary engines suffice.
+- **Truth:** a collision damaged the civilian transport *Hearthlight* and jammed one maneuvering thruster open. Una Pell, a freight-rig operator traveling as a passenger, plugged her forearm augments into its emergency helm and countersteered while the others launched. A falling brace crushed the socket around her arm. Everyone else escaped; she has been alone for six hours.
+- **Present resistance:** Una can still pulse the opposing thruster, keeping the lock steady enough for docking. Each correction pulls on her injured arm. The rescue computer supplies honest warnings, diagrams, and a service procedure; it cannot repair a ruptured physical cutoff or release the crushed socket.
+- **Objectives connect:** relieve the load, free Una, and move her through the lock. A good plan may solve several problems together. Engineering holds a finite reserve worth **2 Fuel**, also available to buy rescue time.
+- **Short version:** establish contact, let Una explain the local mechanical cutoff, resolve the crew's rescue plan, then cut to the reunited cabin.
 
 ## Stunt Suggestions
 
 <CardRow>
-  <GameCard type="StuntCard" slug="senseDanger" />
+  <GameCard type="StuntCard" slug="flex" />
+  <GameCard type="StuntCard" slug="rallyingCall" />
+  <GameCard type="StuntCard" slug="academic" />
   <GameCard type="StuntCard" slug="tinkerer" />
-  <GameCard type="StuntCard" slug="historian" />
-  <GameCard type="StuntCard" slug="linguist" />
 </CardRow>
 
-- **Sense Danger** — Detect that the evacuation system is targeting the boarder through occupancy sensors before its doors or machinery trap them.
+- **Flex:** impress Una by physically holding the buckling frame steady while someone frees her arm.
+- **Rallying Call:** give an ally a Boost as they face the transfer or a dangerous repair.
+- **Academic:** teach an ally a new skill, such as operating the manual thruster cutoff or controlling bleeding during an extraction, and let them put it into practice.
+- **Tinkerer:** turn the cargo winch into a steering actuator or convert the helm frame into an extraction sled.
 
+💡 An exile gains at most one offered Stunt this scene, by fulfilling its printed requirement.
 
-
-- **Tinkerer** — Repurpose a rescue or maintenance system to perform salvage or create a safe route.
-
-
-
-- **Historian** — Reconstruct the transport's evacuation from its last log and abandoned passenger effects, establishing what happened to the people whose property remains.
-
-
-
-- **Linguist** — Reconstruct the corrupted navigation buffer and identify the impossible timestamp.
-
-💡 In solo play, offer at least two of these opportunities and remember that an exile can gain at most one offered Stunt during this scene.
 ## Introduction
 
 ![Cinematic digital painting, 3:2 wide shot — a small battered civilian transport drifting powerless in the shadow of a cratered moon, one docking light blinking weakly along a scarred hull, a repeating emergency beacon implied by a pulsing antenna, several escape-pod sockets standing empty, cold blue starlight with dim amber emergency lamps, lonely salvage-rescue mood, weathered grounded far-future industrial design, no readable text, no logos.](../assets/scenes/the_last_passenger.png)
 
-> _A civilian transport drifts in the moon's shadow, scarred but largely intact. Its distress beacon updates every few seconds. Your sensors find no living body aboard, yet the ship insists evacuation is incomplete._
+> _The transport's docking light sweeps across your cockpit, stops, then shudders backward. A woman's voice breaks through the distress loop: “I can hold the lock still. When you get here, please tell me you brought a cutter.” Behind her, a machine calmly repeats: “Manual pilot release unsafe.”_
 
-- No response to hails.
-- No detectable living crew.
-- Emergency power, atmosphere, and one docking lock remain functional.
-- Scans suggest useful reserves in Engineering and intact personal cargo forward.
+- One open docking lock; empty escape-pod sockets; a brief counterthruster flare with every correction.
+- Una answers hails. She says her arm is trapped in the emergency helm, the other passengers escaped, and there is emergency Fuel aboard.
+- The ship transmits its layout and the bent collar's load warning freely. Docking is feasible while she holds position; maintaining a hard connection will become dangerous if her control fails.
+- A protected interior route remains pressurized. The starting shuttle has no spacesuits; respirators do not make exterior work safe. The Synthetic Medic can work in vacuum, or the crew can acquire suitable gear elsewhere.
 
-🎭 **Do you board, investigate remotely, or leave the wreck alone?**
+🎭 **How do you approach the wreck, and what do you need Una to hold steady?**
 
-## **Evacuation Protocol**
+## Una Pell — Someone Who Stayed
 
-<GameCard type="CounterCard" slug="time" title="Evacuation Protocol" />
+![Cinematic painterly character portrait, 2:3 vertical — Una Pell, a middle-aged civilian freight-rig operator with close-cropped gray hair and a tired, wry expression, shown full-body and centered with both boots visible and an unobstructed silhouette. She wears patched ochre work coveralls, a plain passenger ticket tied to her belt, and worn industrial forearm augments; her left arm rests in a simple bloodstained sling. Her right hand holds a battered insulated drinking flask. Upright, stubborn posture; practical civilian rather than soldier or mystic. Clearly hand-painted digital illustration with visible brush strokes, broad matte value shapes, restrained detail, dark desaturated charcoal and dirty steel palette with muted ochre, warm cabin light and a subtle cool edge light. Minimal quiet ship-cabin background, grounded original far-future technology, no glossy rendering, no readable text, no logos.](../assets/characters/una_pell.png)
 
-🃏 If a biological or synthetic character boards, place **Evacuation Protocol** face up at `1/4`. A remotely operated utility drone alone is equipment, not a passenger; remote salvage remains a legitimate way to avoid the initial occupancy trigger.
+💡 **Storyteller:** the portrait shows her after extraction. In the scene, her left forearm is still caught in the helm socket.
 
-- Advance after each substantial salvage or investigation objective completed aboard.
-- Advance for consequential delay or a risky failure when time or system attention is an appropriate cost.
-- Cleverly freezing, deceiving, or isolating the rescue computer can prevent or reduce an advance.
-- The Counter measures escalation, not arbitrary time. Do not advance it for quick conversation or routine movement.
+- **Voice and want:** dry humor, increasingly short breaths. “I'm a passenger. I would like to resume being one.” Wants rescue and confirmation that her evacuation worked.
+- **Useful knowledge:** operates heavy equipment, knows the emergency helm's manual cutoff procedure, and can coach anyone over comms.
+- **Fear and leverage:** another would-be rescuer previously hailed, heard the job, and left. She understates her pain because she fears being judged too expensive to save. A concrete plan and someone staying beside her earn cooperation.
+- **Under stress:** reaches for the controls when the deck lurches, even during treatment. Explain how control has been replaced and she will let go. An Empath can identify the fear or help her trust another person's timing.
+- **Limits:** she accepts losing the damaged prosthetic forearm if warned and offered that route. She refuses to donate blood for convenience. Threats make her guarded; she asks to be delivered to a public berth afterward.
 
-| Protocol | Ship behavior |
+## The Rescue Playground
+
+The lock connects to a passenger gallery, then the emergency helm. A hatch beside the helm leads to Engineering; a narrow service trunk connects Engineering to the exterior thruster cutoff. These are adjacent Zones if position matters. Una, the socket, and the manual control are all in the helm Zone.
+
+| Feature | Useful possibilities | Visible risk |
+| --- | --- | --- |
+| Docking lock and gallery | Pressure-safe route; handrails and cargo winch can move a stretcher or brace a load. | Twisted collar transmits torque to the shuttle; yellow load lamps turn red before separation. |
+| Emergency helm | Open service panel, crushed arm socket, removable seat frame, first-aid pack. Preserve the arm, release the prosthetic at its service joint, or move frame and passenger together. | A taut control cable runs through the crushed brace; cutting blindly releases the opposing thruster control. |
+| Engineering | Manual pawl holds the current correction; labeled cutoff cable stops the stuck thruster. Tools and reserve hose are within reach. | Cable housing is distorted. Forcing it under load risks a snap; restrain the linkage or take its load first. |
+| Service trunk | Direct access to the stuck thruster's physical isolation valve. A tiny spatial opening or suitable remote tool can reach it from Engineering. | Outer section is vacuum; a sparking power lead crosses its mouth. Isolate it before a synthetic body touches it. |
+| Reserve cradle | Metered **2 Fuel** reserve; portable transfer hose. Feed counterthrust or disconnect and transfer to the shuttle. | Removing it while Una is relying on it eliminates the option to buy more time. |
+
+🔎 **Give the central diagnosis freely through any of three routes:** Una's account over radio; the emergency schematic beside the lock; or inspection of the thrust pulses and exposed linkage. All reveal that stopping the stuck thruster removes the need for continuous countersteering.
+
+### Plans Worth Trying
+
+- **Stabilize and operate:** latch the manual pawl to relieve Una, then free or bypass the jammed cutoff cable. Once the stuck thruster is shut, Una can coast the wreck to a safe attitude before disconnecting. Treat and release her in stable conditions; save the unspent reserve.
+- **Make the crew ship the brace:** use its engines and a winch/tether to oppose rotation while a boarder releases Una. Fast, but the crew stakes their own hull and must coordinate release; announce any threatened Integrity loss before committing. Once everyone is aboard, release the tether and let the wreck spin away. This does not permanently stabilize the wreck.
+- **Take the frame with her:** latch the pawl, detach the seat and socket as one load, then winch them through the pressurized gallery. Saves the patient without delicate work under load; leaves the definitive arm release for a safe berth. The frame fits through the lock and can be lashed across the common cabin for the local trip, blocking normal cabin use until unloaded.
+- **Other solutions:** remote machinery, crystallized-blood braces, gravity control, a local space fold, or a sacrificial replacement actuator can alter these problems. Honor what an ability actually does. Stopping the faulty thruster ends the pressure even if it happens immediately.
+
+**Solo rescue:** Una coaches the protagonist to latch the pawl, use the supplied winch to unload the cutoff cable, and close the stuck thruster's valve. Each can be done sequentially from pressurized spaces. Then release the forearm's labeled service coupling with the first-aid pack, or move her with the seat frame. This route fits within three work intervals if it succeeds. Safe, feasible steps simply work.
+
+### Let the Crew Be Extraordinary
+
+| Character | A moment that matters | What a teammate makes possible |
+| --- | --- | --- |
+| Machinist-Priest Heretic | Interface with the helm to match the thruster cycle, use servo-arms to take over the linkage, or bypass the cutoff. | The Veteran unloads the frame while the Machinist preserves the socket and arm. An Empath handles Una's fear while the Machinist handles the machine. |
+| Crimson Witch / Crimson Warlock | Blood Sense locates Una through the gallery before boarding; crystallized blood can form a fitted brace around the awkward linkage. Pay the normal Blood unit or Injury cost. | In the same Zone, the Synthetic Medic gains the established +1 Effect when healing the bleeding Una. The Witch's brace leaves both of the Medic's hands free. |
+| Augmented Veteran | Hold the bent brace clear, carry Una and her seat, or secure a recoiling winch before it reaches a frail crewmate. | The Machinist controls the heavy machinery; the Veteran supplies force. Protecting the Empath lets them stay beside Una through the transfer. |
+| Noble Empath | Read the fear behind Una's insistence that she is fine; coordinate a release she trusts. Touching the helm reveals the determination and terror of the evacuation. | With the Machinist and Una in the same Zone, their established synergy can read her augment's overload record: which motion is pulling on the injured socket. The Veteran handles the physical load. |
+| Void-seer | Counter the seat's apparent weight, steady a swinging stretcher, or fold through the jammed service access. Gravity manipulation needs a clear target and duration, not permanent control of the whole ship. | Open a tiny rift up to one Zone away for the Machinist's appendage to close the inaccessible physical valve. Keep the working side protected from vacuum. |
+| Synthetic Medic | Diagnose trapped tissue versus prosthetic damage, control bleeding, and separate the arm safely; or reach the exterior valve without a suit. | A Machinist isolates the live lead that threatens the Medic's electrical weakness. A Hemomancer improves treatment while another character holds the patient still. |
+
+💡 Use existing character bonuses and [synergies](../docs/player-characters/synergies.md). Teamwork's extra payoff is often simultaneous treatment, stabilization, and salvage.
+
+## 📅 Losing the Hold
+
+<GameCard type="CounterCard" slug="danger" title="Losing the Hold" />
+
+**Losing the Hold — 0/4.** Begin when the crew reaches the wreck. One work interval is a substantial attempt at rescue, stabilization, or optional salvage, with everyone able to contribute. Advance once afterward while the stuck thruster remains uncontrolled. Never advance separately per character, for questions, ordinary movement, or quick conversation. A failure can cause that interval's advance, not a second advance on top of it.
+
+| Threshold | Warning and consequence; each happens once |
 | --- | --- |
-| `1/4` | Calm guidance activates: _Occupant detected. Evacuation incomplete._ |
-| `2/4` | Bulkheads begin closing behind the occupant; lights mark the shortest path to the emergency pod. |
-| `3/4` | Nonessential compartments begin venting and maintenance machinery attempts a compulsory escort. |
-| `4/4` | Emergency launch sequence begins. One final meaningful action remains before the ship seals salvage areas and launches the pod or forces immediate escape. |
+| **1/4** | Una misses a correction; tools slide across the gallery. She asks someone to take the controls. |
+| **2/4** | The collar bends with an audible crack. Its load lamps turn red. Further work at the hard dock risks the shuttle; announce that at 3/4 it must release or lose 1 Shuttle Integrity. |
+| **3/4** | Resolve that announced choice. If it releases, pressure doors seal before the collar parts; boarders retain air. Una's strength fails: she remains conscious but cannot countersteer. The crew can still use the pawl, restore manual control, or stop the stuck thruster. |
+| **4/4** | The wreck spins beyond safe docking alignment. Announce one final coordinated rescue/escape attempt before separation; everyone can contribute. Unsecured salvage slides out of reach. A ship bracing the wreck must release after this attempt. |
 
-💡 Telegraph each escalation before it causes harm. The system's calm, relentlessly helpful voice should become recognizable and slightly absurd: _“Property recovery is not required for survival. Please proceed.”_
+- **Buy time:** burn **1 of the reserve's 2 Fuel** for one powered counterthrust interval; skip that interval's advance. This can be done twice, consuming actual salvage. It does not repair the fault or reverse a threshold. Explain the price before burning it.
+- **Take over:** a secured pawl or replacement pilot restores countersteering after Una weakens and permits the normal work cadence. It alone does not stop the rising load indefinitely. A replacement pilot needs their own release plan.
+- **End the pressure:** isolate the stuck thruster and settle the wreck, or establish another durable stabilization method. Stop the Counter and routine risk checks, then finish the rescue and recovery.
+- **At separation:** someone left inside remains in the sealed, pressurized wreck with a working beacon; a renewed approach requires stabilizing it remotely or negotiating a local recovery tow. If nobody intervenes afterward, Una's untreated bleeding will become fatal within hours; announce that medical deadline when leaving her behind.
 
-## Stage 1 — Boarding and the First Contradiction
+🃏 Before risky actions, state the benefit and specific risk: a slipping load injures someone, the arm requires later repair, a tool is lost, or the current plan fails. Announce the possibility of losing Una's arm before a method endangers it.
 
-### Boarding Options
+## Optional Recovery
 
-- **Docking lock:** fastest access; the wreck is slowly tumbling but the collar still answers.
-- **EVA/exterior access:** slower but avoids committing the crew ship to the damaged collar.
-- **Protection and solo access:** the starting ship has no spacesuits; personal EVA requires suitable gear unless the Synthetic Medic undertakes it. The pressure lock works for an ordinary solo boarder. Engineering's service winch lets one person move the reserve in sequence; no named companion, heavy-lifting archetype, or drone is mandatory.
-- **Remote inspection:** drones, sensors, cameras, or transmitted diagnostics can reveal basic layout and power state before anyone boards.
-
-🃏 Request an Outcome Card only if the chosen boarding method is genuinely risky.
-
-**Example docking stakes:**
-
-- **Success:** stable connection and clean access.
-- **Partial Success:** board safely, but choose a strained docking clamp, noisy impact, or immediate protocol attention.
-
-- **Fumble:** access is still possible, but the wreck's motion damages the docking setup or throws an exile hard enough for 1 **Injury**; alternatively attach a persistent **Complication** to the crew ship if that better fits the approach.
-
-### Inside the Lock
-
-> _The inner hatch opens on warm emergency light. A pleasant synthetic voice speaks immediately: “Occupant confirmed. Please remain calm. Evacuation route prepared.”_
-
-- The stated occupant count changed only after a character crossed the lock. For a Synthetic Medic, the display reports an emergency transponder and occupied mass despite its biological sensor reading zero.
-- A wall display points toward the emergency pod.
-- The ship does not identify the occupant by name.
-- The route branches toward **Bridge / Cabins** and **Engineering / Reserve Bay**.
-
-🔎 **Careful observation:** the occupancy sensor nearest the lock is aimed inward. The rescue computer is counting the boarder; changing or hiding a Mark has no effect on these ordinary sensors.
-
-💡 Discovering this before `2/4` can fulfill **Sense Danger**.
-
-🎭 **Do you follow the rescue route, investigate the forward section, head for Engineering, or interfere with the protocol first?**
-
-## Stage 2 — Competing Objectives
-
-The crew does not have time to do everything safely unless they neutralize the protocol. Present the following as simultaneous opportunities, not a required order.
-
-### Bridge — What Happened?
-
-- Flight controls dead; navigation buffer partially intact.
-- Crew evacuated after a cascading power failure and collision alarm.
-- The last ordinary log confirms every registered passenger reached an escape pod.
-- The distress beacon remained active because the evacuation computer never received a final `ship clear` handshake.
-- A dated local traffic advisory canceled a grouped relief rendezvous after external frost reports and missing support vessels; _Hearthlight_ diverted ordinary evacuees to separate stops. This corroborates a failed concentration, not a project allegiance or proof that the transport's own accident was caused by the Horror.
-
-<GameCard type="AssetCard" slug="base_document" />
-
-🏺 **Document** — Recover a copy of the final navigation and evacuation logs.
-
-🔎 **Deep reconstruction:** one damaged sensor packet records _Hearthlight's own distress carrier_ approximately **eleven seconds before the ship transmitted it**.
-
-- The surviving timing checksum agrees with the original transmitter log. A careful comparison confirms an approximately eleven-second pre-echo; no mandatory risky decoding roll is needed for that basic finding.
-- It does not identify an occupant of the displaced refuge or show an ordinary Spin route into it. Those conclusions require later evidence.
-- If the crew already has Peregrine or Meridian Wake readings, matching the interval is routine corroboration. The source and evacuation records make the copy useful evidence for another crew or an information buyer; do not demand the same mystery be solved again.
-
-💡 Recovering this clue through text/log analysis can fulfill **Linguist**.
-
-### Cabins and Personal Cargo — What Was Left Behind?
-
-- Evacuation was hurried but orderly.
-- Several bags and small valuables remain because passengers prioritized escape.
-- One sealed effects case belongs to a family that clearly expected to return for it.
-- The Storyteller may use photographs, toys, messages, or ordinary personal items to humanize the wreck without forcing a moral conclusion.
-
-<GameCard type="AssetCard" slug="base_valuables" />
-
-🏺 **Valuables** — Gain **Valuables** if the crew chooses to take the most easily traded personal property.
-
-💡 This is intentionally a character choice. Do not assume the crew takes, returns, or ignores personal belongings.
-
-### Utility Locker — Useful, Not Precious
-
-- Emergency cutting tool.
-- Pressure patches, tether hardware, respirators, lamps.
-- No special security once the correct compartment is found.
+Resolve these quickly once pressure ends. Supplies are finite, including on return visits.
 
 <GameCard type="AssetCard" slug="base_tools" />
 
-🏺 **Tools** — Gain **Tools**, representing a compact bundle of useful emergency equipment.
+- 🏺 **Tools:** the cutter, first-aid supplies, hose, and compact winch fittings can travel with the crew.
+- 🏺 **Fuel:** transfer the unspent reserve, at most **2 Fuel**, to the crew ship. Each unit burned on counterthrust reduces this reward by 1. Keep the starting tank maximum of 6.
 
-### Engineering — Emergency Propulsion Reserve
+<GameCard type="AssetCard" slug="base_document" />
 
-> _A squat reserve cell sits locked into a crash cradle behind the engine room bulkhead. Its charge is healthy. The same safety network controlling the evacuation protocol also controls the release bolts._
-
-- Worth **2 Fuel** if recovered intact.
-- Transfer it to the existing tank up to its actual capacity, initially 6. An untransferred reserve remains finite salvage, not permission to exceed capacity or occupy an unreclaimed compartment.
-- Too heavy for casual hand-carrying without equipment, leverage, or help.
-- Removing it normally requires release authorization, mechanical bypass, or exterior extraction.
-- Cutting it free carelessly risks damaging the cell.
-
-🎭 **How do you get the reserve out without letting the rescue system control the situation?**
-
-Possible approaches include:
-
-- authenticate or deceive the safety computer,
-- mechanically defeat the cradle,
-- repurpose maintenance machinery,
-- depressurize and extract it through an exterior panel,
-- cut the cradle rather than the cell,
-- convince the system the reserve is medically necessary for evacuation,
-- abandon it and take safer salvage.
-
-### Risky Reserve Recovery
-
-State stakes according to the actual plan.
-
-A useful default:
-
-- **Success:** reserve recovered intact; gain **2 Fuel**.
-- **Partial Success:** reserve recovered, but choose meaningful delay, damaged equipment, a ship **Complication**, or protocol escalation.
-
-- **Fumble:** the current method fails or becomes immediately dangerous. The cradle may jam, the cell may start leaking, a bulkhead may trap the character, or the protocol may advance and physically intervene. Do not turn this into a cosmetic inconvenience.
-
-💡 A successful modification that turns rescue machinery into a salvage tool can fulfill **Tinkerer**. Other standard Stunts can still be earned when their actual requirements are met.
-
-## 📅 The Ship Tries to Save You
-
-Use these events when the **Evacuation Protocol** reaches the corresponding level.
-
-### `2/4` — Helpful Lockdown
-
-> _A bulkhead seals behind you with a soft hydraulic thump. “Incorrect route. Emergency pod access is forward.”_
-
-- The system is now clearly reacting to the boarder's position.
-- Doors toward optional salvage begin requiring manual bypass.
-- Following the marked route remains safe and easy.
-- Going elsewhere is possible, but the ship will keep trying to redirect the occupant.
-
-### `3/4` — Compulsory Escort
-
-> _Airflow reverses. Somewhere ahead, machinery unfolds from the ceiling. “Mobility assistance dispatched. Please do not resist evacuation.”_
-
-- Maintenance arms, cargo tugs, or articulated service machinery begin blocking routes and pushing loose objects toward the pod corridor.
-- Nonessential compartments vent after clear alarms.
-- Treat the machinery as an environmental threat unless direct combat becomes useful.
-- It can be evaded, disabled, deceived, trapped behind doors, or repurposed.
-
-🃏 If the system directly threatens a character, state the incoming consequence and allow Defense when appropriate.
-
-Examples:
-
-<GameCard type="EffectCard" slug="stuck" />
-
-- pinned by an arm: 1 **Stuck**,
-- struck by moving machinery: 1 **Injury**,
-- decompression catches unsecured equipment: lose or damage an exposed Asset.
-
-### `4/4` — Mandatory Launch
-
-> _“Evacuation window closing. All remaining objectives are nonessential.” The emergency pod clamps release with a heavy metallic crack._
-
-The crew has time for **one final meaningful action** before the wreck transitions into a sealed emergency state.
-
-Possible goals:
-
-- escape back to their ship,
-- enter or commandeer the emergency pod,
-- finish one piece of salvage,
-- recover a trapped companion or Asset,
-- override the protocol,
-- force an exterior exit.
-
-🃏 State exact stakes based on the chosen escape.
-
-A harsh default if the crew stays for one last objective:
-
-- **Success:** complete it and escape with carried rewards.
-- **Partial Success:** escape, but abandon one optional reward or take a persistent ship/equipment consequence.
-- **Fumble:** escape under force; lose uncarried salvage and suffer 1 **Injury**, damaged equipment, or separation from the preferred exit route.
-
-💡 Do not kill a competent character for following the encounter premise. The danger should hurt, strand, damage, or cost them something.
-
-## Optional — Defeating the Protocol
-
-The rescue system can be neutralized before `4/4`, but there is no single correct method.
-
-Possible results of a successful plan:
-
-- **Freeze it:** Counter stops advancing, but locked doors remain in their current state.
-- **Deceive it:** system believes the ship is empty; Counter returns to `0/4`.
-- **Reprogram it:** maintenance systems assist with one salvage objective before shutting down.
-- **Cut power:** protocol ends, but lighting, atmosphere, and powered release systems also fail.
-- **Follow it:** the civilian emergency pod has four seats and carries handheld belongings. Ride it out, then arrange an actual pickup or recover the crew's ship if still reachable. Name any extra people, secured cargo, or installed rooms left aboard before launch; the pod cannot carry them invisibly. The transport's alarms give a chance to choose another exit if everyone will not fit.
-
-A Fumble while attacking the protocol should create a serious escalation: advance directly to the next threshold, seal a useful route, vent a section, or damage a tool/interface being used.
-
-Announce any threat to the crew's docked hull and its release route before damage or separation. At 0 Integrity a recoverable hull keeps surviving rooms and secured possessions, offline pending repair. Lost Shuttle Rescue can arrange a paid tow/patch to 1 Integrity and at least 1 Fuel, retaining saved reserves; room recommissioning then costs 1 Materials and one safe hour. Destruction needs its own announced hazard, not a rescue-computer verdict.
+- 🏺 **Document:** copy the helm's evacuation and navigation buffer. Ordinary comparison of its intact checksum and transmitter log confirms that it received its own distress carrier approximately **eleven seconds before transmission**. Una heard nothing unusual and cannot explain it. This is a repeatable Threshold phase signature, later comparable with Peregrine and Meridian Wake records.
+- The same buffer confirms the other passengers' successful pod launches and contains a traffic advisory canceling a grouped relief rendezvous after external frost reports and missing support vessels. The intact records can be read directly.
+- Personal bags remain in the gallery, with forwarding labels from the evacuation. Returning them with Una can begin a relationship with the dispersed passengers; taking them is a visible choice she remembers.
 
 ## ⚖️ Resolution
 
-- **Emergency reserve recovered:** gain **2 Fuel**.
-- **Utility locker recovered:** retain **Tools**.
-- **Personal cargo taken:** retain **Valuables**.
-- **Bridge archive copied:** retain **Document**, its repeatable eleven-second pre-echo, and the traffic advisory if copied. Corroboration is available without Mara or any project contact.
-- **Protocol neutralized:** the wreck remains accessible for later mundane salvage, but no additional major reward is available without turning this encounter into routine stripping.
-- **Forced evacuation:** all uncarried optional salvage is lost when the wreck seals itself into sterile emergency drift.
+- **Una rescued:** she asks for delivery to the sheltered public service berth near On Vector, Close, **0 Fuel**, where other evacuees can arrange care and onward passage. One passenger fits within the starting cabin's two emergency extra places; account for any already occupied places. If full, arrange a receiving launch from the berth before transfer. The seat frame, if retained, must be unloaded there.
+- **An earned relationship:** Una can introduce the crew to the passengers she helped evacuate. She offers to spend a future safe-berth work shift helping with heavy fittings if they meet again; projects retain their usual Materials and installation time costs. Her first request after treatment is a call to find out where the others landed.
+- **Stabilized wreck:** retain recovered Tools, unspent Fuel, and any copied Document. Its main engines and Spin systems are ruined.
+- **Rescue deferred or refused:** record Una's location, treatment, deadline, and any rescue message sent in play. A warning to local traffic gives other rescuers a chance to intervene.
+- **Carry forward:** passenger and arm condition, promises, reserve spent/recovered, Tools, archive, hull damage, and whether the wreck is stable. Necessary rescue, useful resupply, and repairs do not trigger delay cold. Existing Freezing still needs normal treatment.
 
-### What the Crew Can Learn
-
-- There was no hidden original survivor aboard.
-- The rescue system honestly believed the boarding character was the person who still needed saving.
-- The crew of _Hearthlight_ appears to have evacuated successfully before the wreck was abandoned.
-- The impossible pre-echo in the navigation log remains unexplained.
-
-If the crew skips the bridge, loses the copy, or leaves without any salvage, On Vector still offers public navigation, KH-17 has independent concentration evidence, and Peregrine/Eleven Minutes provide later observations. Meridian Wake data is optional corroboration, not the only route to the Threshold truth. No failed rescue roll invents an original survivor who must be abandoned.
-
-💡 End once the crew escapes or decisively neutralizes the protocol and chooses what to keep. Do not extend the scene into exhaustive salvage accounting.
+💡 End when the crew secures Una and decides where to deliver her, establishes a stable recovery, or leaves with the consequences understood. Give the cabin reunion a brief moment: a rescued stranger asking for a drink while these exiles discover they can do something difficult together. Let the players decide how they respond.
 
 ### Where the Crew Can Go Next
 
-- [Wayfarer Nine](./wayfarer-nine.md) — Investigate the other resource lead for Fuel and relay-access hardware; active industrial machinery threatens boarding crews.
-- [On Vector](./on-vector.md) — Follow the outer-relay route to leave Stage 1; the public navigation package remains available without Wayfarer Nine’s credentials.
-- [Last Stop Exchange](./last-stop-exchange.md) — Return to trade recovered valuables or negotiate supplies while Carl’s beacon remains in this system.
-
-💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
-
-- **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.
+- **Sheltered service berth** — Close, **0 Fuel** within the cluster; public docking, patient handoff, and ordinary paid repairs.
+- [On Vector](./on-vector.md) — Close, **0 Fuel**; free current crossing data. The onward Far leg to Khepri-Null costs **1 Fuel**.
+- [Wayfarer Nine](./wayfarer-nine.md) — Close, **0 Fuel**; Fuel and optional relay-access hardware offered by competing salvage claimants; negotiate before their hired tug arrives.
+- [Last Stop Exchange](./last-stop-exchange.md) — Far, **1 Fuel** back to trade or obtain supplies, if Carl's station remains in this system. Charge each actual leg once.
+- **Resource fallback:** at **0 Fuel** without usable salvage or another means to continue, use [Fuel for the Freezing](./fuel-for-the-freezing.md). At **0 Shuttle Integrity**, the current hull and rooms are disabled, not destroyed; secure evacuation and use [Lost Shuttle Rescue](./lost-shuttle-rescue.md) if needed. A tow/patch restores 1 Integrity and at least 1 Fuel for the agreed debt or assets; saved stores remain. Recommission surviving rooms with 1 Materials and one safe hour. Destruction requires a separately announced hazard and a chance to respond.

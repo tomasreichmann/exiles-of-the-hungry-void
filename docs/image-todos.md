@@ -4,7 +4,23 @@ Track missing image targets and their complete generation prompts here. Keep tar
 
 ## Pending Images
 
-No pending images.
+### Una Pell
+
+- Target: `assets/characters/una_pell.png`.
+- Source: [The Last Passenger](../encounters/the-last-passenger.md#una-pell--someone-who-stayed).
+- Prompt: Cinematic painterly character portrait, 2:3 vertical — Una Pell, a middle-aged civilian freight-rig operator with close-cropped gray hair and a tired, wry expression, shown full-body and centered with both boots visible and an unobstructed silhouette. She wears patched ochre work coveralls, a plain passenger ticket tied to her belt, and worn industrial forearm augments; her left arm rests in a simple bloodstained sling. Her right hand holds a battered insulated drinking flask. Upright, stubborn posture; practical civilian rather than soldier or mystic. Clearly hand-painted digital illustration with visible brush strokes, broad matte value shapes, restrained detail, dark desaturated charcoal and dirty steel palette with muted ochre, warm cabin light and a subtle cool edge light. Minimal quiet ship-cabin background, grounded original far-future technology, no glossy rendering, no readable text, no logos.
+
+### Petra Voss
+
+- Target: `assets/characters/petra_voss.png`.
+- Source: [Wayfarer Nine](../encounters/wayfarer-nine.md#petra-voss--paid-in-full).
+- Prompt: Cinematic painterly character portrait, 2:3 vertical — Petra Voss, a weathered middle-aged salvage captain with tightly braided dark hair and a guarded, attentive expression, standing full-body with both boots visible and an unobstructed silhouette. She wears a patched slate-blue pressure-suit underlayer beneath a heavy civilian work coat and carries a compact contract slate at her hip. One open hand indicates readiness to negotiate; practical independent worker, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted blue accents, warm cargo-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.
+
+### Rolan Beck
+
+- Target: `assets/characters/rolan_beck.png`.
+- Source: [Wayfarer Nine](../encounters/wayfarer-nine.md#rolan-beck--work-already-done).
+- Prompt: Cinematic painterly character portrait, 2:3 vertical — Rolan Beck, a lean older relay-maintenance worker with a shaved head, gray stubble and a stubborn, exhausted expression, standing full-body with both boots visible and an unobstructed silhouette. He wears patched rust-red work overalls, an old safety harness and battered gloves; one hand holds a broad manual release handle resting safely beside his leg. A spool of repair wire hangs from his belt. Skilled civilian worker and elected spokesperson, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted rust accents, warm service-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.
 
 ## Character Template
 

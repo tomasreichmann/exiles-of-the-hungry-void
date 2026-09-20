@@ -1,5 +1,7 @@
 # Noble Empath
 
+<img src="../../assets/characters/noble_empath_female.png" alt="Noble Empath portrait — noble empath female" width="160" height="240" /> <img src="../../assets/characters/noble_empath_male.png" alt="Noble Empath portrait — noble empath male" width="160" height="240" />
+
 ## Concept
 
 An impoverished noble and skilled empath who still clings to lost luxuries and a name that once opened many doors.

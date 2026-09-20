@@ -1,5 +1,7 @@
 # Crimson Witch / Crimson Warlock
 
+<img src="../../assets/characters/crimson_witch.png" alt="Crimson Witch / Crimson Warlock portrait — crimson witch" width="160" height="240" /> <img src="../../assets/characters/crimson_warlock.png" alt="Crimson Witch / Crimson Warlock portrait — crimson warlock" width="160" height="240" />
+
 ## Concept
 
 A Hemomancer who uses their own blood to fuel mystic arts for divination, alteration, or combat.

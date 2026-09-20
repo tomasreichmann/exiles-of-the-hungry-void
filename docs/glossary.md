@@ -63,9 +63,9 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Carillon Relay | A distant navigation relay officially listed as offline despite intermittent broadcasts. | A chart landmark and later campaign hook; its approach data needs verification. |
 | Pale Crossing | A relatively stable inward Spin corridor through a region of more dangerous routes. | A distant chart landmark; detailed transit conditions and its research connections are later discoveries. |
 | Spin Cycle            | A traveling laundromat and domestic-utility barge.                     | Low-Tension respite location; italicize as a vessel name when practical. |
-| Hearthlight           | A damaged civilian transport whose rescue system mistakes living boarders for its last passenger. | Ship name; source of an eleven-second anomaly clue. |
+| Hearthlight           | A damaged civilian transport whose last passenger is trapped at its emergency helm, countersteering against a stuck thruster after helping everyone else evacuate. | Ship name; optional rescue, Fuel, and eleven-second anomaly clue. |
 | Peregrine Service 4   | A lost navigation-service cutter containing a Spin Phase Synchronizer and a black-ceramic temporal apparatus. | Ship name; use the numeral `4`. |
-| Wayfarer Nine         | A damaged service tender caught in a relay, with an automated reclamation system. | Ship name; source of relay-access hardware. |
+| Wayfarer Nine         | A damaged service tender beside a relay, contested by its salvage buyer and unpaid former workers. | Ship name; disputed salvage offers Fuel and optional relay-access hardware. |
 | Second Chance | The rival exile crew's battered vessel, captained by Nera Holt with Fenn Aster as engineer. | A separate crew with its own survival priorities; not automatically hostile. |
 | Far Horizon | Joren Vale and Bren's vessel in the recorded solo campaign. | Returning playtest contact only after introduction; not secretly the rival marked crew. |
 | Blue Ronin | Scratt Davis's original exile vessel, registered as an independent former Imperial military corvette in the recorded campaign. | Preserve its identity, ownership, and installed equipment when applying the utility-hull progression through the continuation adapter. |
@@ -103,6 +103,9 @@ This glossary is the canonical reference for named terms in **Exiles of the Hung
 | Kellan Ryse | The freezing exile who died in the recorded solo campaign; formerly an Imperial civil engineer convicted of sabotage. | Historical playtest identity; do not resurrect him or require every fresh campaign to reproduce his fate. |
 | Galen Marr | A marked courier held for transfer at Carillon when no established rival is actually captive. | Wants his fellow passengers accounted for; a person who can be rescued with his own priorities, never the sole bearer of a required clue. |
 | Scratt Davis | The Hemomancer player character in the recorded solo campaign. | A played protagonist, not an NPC to introduce into other campaigns. Preserve player agency and the saved state. |
+| Una Pell | An unmarked civilian freight-rig operator trapped at Hearthlight's emergency helm after holding the ship steady for its evacuation. | Optional rescue contact; wants treatment and reunion with the other passengers. |
+| Petra Voss | An independent salvage captain who bought Wayfarer Nine's salvage title with her crew's savings. | Wants to recover her investment; can negotiate a share with its unpaid workers. |
+| Rolan Beck | Wayfarer Nine's former maintenance worker and spokesperson for four unpaid workers reclaiming wages in salvage. | Controls the cargo release and Relay Access Module; seeks a collective settlement, including their loading robot. |
 
 ## Technology, Resources, and Threats
 

@@ -56,8 +56,8 @@ For floating encounters quote their actual position. Spin Cycle is a Close passi
 
 | Encounter | Distinct decision and benefit | If skipped |
 | --- | --- | --- |
-| [The Last Passenger](./the-last-passenger.md) | Prioritize salvage aboard Hearthlight: emergency equipment, valuables, Fuel/Materials, and a repeatable eleven-second observation. | Lose those resources and evidence, not the onward route. |
-| [Wayfarer Nine](./wayfarer-nine.md) | Technical access and Fuel versus machinery risk; recover a useful Relay Access Module or Industrial Power Cell. | Manual/other access remains possible at the relay. |
+| [The Last Passenger](./the-last-passenger.md) | Relieve Una at Hearthlight's emergency helm, free her, and preserve unspent emergency Fuel; optional Tools and eleven-second observation. | Una remains in danger unless other aid reaches her; miss the contact, supplies, and evidence, not the onward route. |
+| [Wayfarer Nine](./wayfarer-nine.md) | Negotiate between a salvage buyer and unpaid workers before tug collection; earn Fuel or a Relay Access Module. | Manual/other access remains possible at the relay. |
 | [On Vector](./on-vector.md) | Public navigation first; optional intrusion uses one shared four-step security window. Stores, certificate, and Bearer Archive Fragment are separate possible gains. | Skipping the private intrusion loses leverage, not public crossing data. |
 
 On Vector's hidden reserve contains **2 Fuel and 1 Materials** if recovered. Cluster salvage and the sheltered service berth provide alternatives; at 0 Fuel make [Fuel for the Freezing](./fuel-for-the-freezing.md) available. The Khepri crossing costs its own 1 Fuel and needs no Spin Drive.

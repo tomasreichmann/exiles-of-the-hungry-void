@@ -1,5 +1,7 @@
 # Synthetic Medic
 
+<img src="../../assets/characters/robot_surgeon_female.png" alt="Synthetic Medic portrait — robot surgeon female" width="160" height="240" /> <img src="../../assets/characters/robot_surgeon_male.png" alt="Synthetic Medic portrait — robot surgeon male" width="160" height="240" />
+
 ## Concept
 
 An illegal sentient AI trapped in a synthetic medic's body, looking for purpose in a universe that does not want it to exist.

@@ -1,5 +1,7 @@
 # Augmented Veteran
 
+<img src="../../assets/characters/augmented_veteran_female.png" alt="Augmented Veteran portrait — augmented veteran female" width="160" height="240" /> <img src="../../assets/characters/augmented_veteran_male.png" alt="Augmented Veteran portrait — augmented veteran male" width="160" height="240" />
+
 ## Concept
 
 An ex-heavy-infantry sergeant of the Solar Legion, surgically extracted from a fused exo-shell but still armed with stolen Imperial weaponry.
