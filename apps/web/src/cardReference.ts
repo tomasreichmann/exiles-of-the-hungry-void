@@ -15,6 +15,7 @@ const familiesByLegacyType: Record<string, string[]> = {
   ActorCard: ["actor-base", "actor-role", "actor-special"],
   AssetCard: ["asset-base", "asset-modifier"],
   CounterCard: ["counter"],
+  LocationCard: ["location"],
 };
 
 const imagePath = (card: CatalogCard): string =>

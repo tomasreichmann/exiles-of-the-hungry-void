@@ -14,7 +14,7 @@
     "test:e2e": "pnpm --filter @exiles/web test:e2e"
   },
   "dependencies": {
-    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#0b20fe99913c99c95ec8cb51872582dc2547775a"
+    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#82fec13afbea3062e672debdf8f1f42a1827217b"
   },
   "devDependencies": {
     "csv-parse": "5.6.0"

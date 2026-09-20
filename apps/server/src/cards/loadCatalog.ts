@@ -14,6 +14,7 @@ const legacyTypeByFamily: Record<string, CardType> = {
   "asset-base": "AssetCard",
   "asset-modifier": "AssetCard",
   counter: "CounterCard",
+  location: "LocationCard",
 };
 
 const toRecord = (card: (typeof cardCatalog)[number]): CardRecord => ({

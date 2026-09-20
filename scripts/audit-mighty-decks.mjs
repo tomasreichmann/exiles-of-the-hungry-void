@@ -21,6 +21,7 @@ const familyByType = {
   ActorCard: ["actor-base", "actor-role", "actor-special"],
   AssetCard: ["asset-base", "asset-modifier"],
   CounterCard: ["counter"],
+  LocationCard: ["location"],
 };
 
 const ignoredDirectories = new Set(["node_modules", ".git", "dist", "test-results", "playwright-report"]);

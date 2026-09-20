@@ -1,6 +1,8 @@
 # Synthetic Medic
 
-<img src="../../assets/characters/robot_surgeon_female.png" alt="Synthetic Medic portrait — robot surgeon female" width="160" height="240" /> <img src="../../assets/characters/robot_surgeon_male.png" alt="Synthetic Medic portrait — robot surgeon male" width="160" height="240" />
+<img height="469" width="313" alt="Synthetic Medic portrait — robot surgeon female" src="../../assets/characters/robot_surgeon_female.png" />
+
+<img height="469" width="313" alt="Synthetic Medic portrait — robot surgeon male" src="../../assets/characters/robot_surgeon_male.png" />
 
 ## Concept
 
@@ -14,16 +16,16 @@ The Synthetic Medic likely exists in violation of Imperial law or doctrine. Thei
 
 ## Core Abilities
 
-- Contains extensive records of history and knowledge across scientific fields.
-- Performs surgeries and treats most diseases.
-- Does not breathe.
-- Can tolerate the vacuum of space without a space-suit.
+* Contains extensive records of history and knowledge across scientific fields.
+* Performs surgeries and treats most diseases.
+* Does not breathe.
+* Can tolerate the vacuum of space without a space-suit.
 
 ## Stunt Cards
 
-- **Knowledge Base:** You contain huge records of history and knowledge across scientific fields.
-- **Expert Doctor:** You can perform surgeries and treat most diseases with `+1 Effect`.
-- **Vacuum Tolerance:** You do not breathe and can tolerate the vacuum of space without a space-suit.
+* **Knowledge Base:** You contain huge records of history and knowledge across scientific fields.
+* **Expert Doctor:** You can perform surgeries and treat most diseases with `+1 Effect`.
+* **Vacuum Tolerance:** You do not breathe and can tolerate the vacuum of space without a space-suit.
 
 ## Weakness
 
@@ -39,7 +41,7 @@ The Synthetic Medic is the crew's doctor, science archive, and vacuum-capable re
 
 ## Notes
 
-- Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
-- Reference character images:
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/robot_surgeon_female.png`
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/robot_surgeon_male.png`
+* Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
+* Reference character images:
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/robot_surgeon_female.png`
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/robot_surgeon_male.png`

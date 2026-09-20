@@ -13,7 +13,7 @@
   "dependencies": {
     "@lexical/react": "0.35.0",
     "@mdxeditor/editor": "^3.52.4",
-    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#0b20fe99913c99c95ec8cb51872582dc2547775a",
+    "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#82fec13afbea3062e672debdf8f1f42a1827217b",
     "lexical": "0.35.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"

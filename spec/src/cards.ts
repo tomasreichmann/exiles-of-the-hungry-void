@@ -7,6 +7,7 @@ export const cardTypeSchema = z.enum([
   "ActorCard",
   "CounterCard",
   "AssetCard",
+  "LocationCard",
 ]);
 
 export const cardRecordSchema = z.object({

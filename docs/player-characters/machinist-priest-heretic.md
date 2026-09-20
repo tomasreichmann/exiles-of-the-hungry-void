@@ -1,6 +1,8 @@
 # Machinist-Priest Heretic
 
-<img src="../../assets/characters/machinist_priestess.png" alt="Machinist-Priest Heretic portrait — machinist priestess" width="160" height="240" /> <img src="../../assets/characters/machinist_priest.png" alt="Machinist-Priest Heretic portrait — machinist priest" width="160" height="240" />
+<img height="469" width="313" alt="Machinist-Priest Heretic portrait — machinist priestess" src="../../assets/characters/machinist_priestess.png" />
+
+<img height="469" width="313" alt="Machinist-Priest Heretic portrait — machinist priest" src="../../assets/characters/machinist_priest.png" />
 
 ## Concept
 
@@ -14,15 +16,15 @@ The Machinist-Priest Heretic likely knows, teaches, or practices forbidden engin
 
 ## Core Abilities
 
-- Understands, communicates with, and interfaces with machines of any kind.
-- Possesses servo-arms specialized for sacred engineering.
-- Uses many augments that replace inferior human flesh and provide special senses.
+* Understands, communicates with, and interfaces with machines of any kind.
+* Possesses servo-arms specialized for sacred engineering.
+* Uses many augments that replace inferior human flesh and provide special senses.
 
 ## Stunt Cards
 
-- **Machine Speaker:** You can understand, communicate with, and interface with machines of any kind.
-- **Servo-Arms:** You always have the right tool at hand. Gain `+1 Effect` on repairs.
-- **Specialized Augments:** Once per encounter, you can enable a new sense such as X-ray vision and gain `+1 Effect` when using it.
+* **Machine Speaker:** You can understand, communicate with, and interface with machines of any kind.
+* **Servo-Arms:** You always have the right tool at hand. Gain `+1 Effect` on repairs.
+* **Specialized Augments:** Once per encounter, you can enable a new sense such as X-ray vision and gain `+1 Effect` when using it.
 
 ## Weakness
 
@@ -38,7 +40,7 @@ The Machinist-Priest Heretic is the crew's technical interpreter, ship repair sp
 
 ## Notes
 
-- Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
-- Reference character images:
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/machinist_priestess.png`
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/machinist_priest.png`
+* Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
+* Reference character images:
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/machinist_priestess.png`
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/machinist_priest.png`

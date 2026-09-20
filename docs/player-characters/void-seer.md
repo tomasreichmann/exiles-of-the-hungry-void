@@ -1,6 +1,8 @@
 # Void-seer
 
-<img src="../../assets/characters/void_seer_female.png" alt="Void-seer portrait — void seer female" width="160" height="240" /> <img src="../../assets/characters/void_seer_male.png" alt="Void-seer portrait — void seer male" width="160" height="240" />
+<img height="469" width="313" alt="Void-seer portrait — void seer female" src="../../assets/characters/void_seer_female.png" />
+
+<img height="469" width="313" alt="Void-seer portrait — void seer male" src="../../assets/characters/void_seer_male.png" />
 
 ## Concept
 
@@ -14,15 +16,15 @@ The Void-seer likely saw, charted, or survived something the Empire wanted contr
 
 ## Core Abilities
 
-- Safely charts routes through space for Spin Drive travel.
-- Folds space locally with sheer will, moving short distances through space or matter.
-- Produces or mitigates gravity between two objects.
+* Safely charts routes through space for Spin Drive travel.
+* Folds space locally with sheer will, moving short distances through space or matter.
+* Produces or mitigates gravity between two objects.
 
 ## Stunt Cards
 
-- **Certified Navigator:** You can safely chart routes through space for Spin Drive travel.
-- **Space Folding:** You can fold space locally with sheer will over short distances, moving through space or matter.
-- **Gravity Manipulation:** You can influence gravity between two objects by pulling them together, pushing them apart, or disabling it entirely.
+* **Certified Navigator:** You can safely chart routes through space for Spin Drive travel.
+* **Space Folding:** You can fold space locally with sheer will over short distances, moving through space or matter.
+* **Gravity Manipulation:** You can influence gravity between two objects by pulling them together, pushing them apart, or disabling it entirely.
 
 ## Weakness
 
@@ -38,7 +40,7 @@ The Void-seer is the crew's navigator, spatial problem-solver, and anomaly inter
 
 ## Notes
 
-- Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
-- Reference character images:
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/void_seer_female.png`
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/void_seer_male.png`
+* Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
+* Reference character images:
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/void_seer_female.png`
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/void_seer_male.png`

@@ -63,7 +63,7 @@ test("serves the package card catalog", async () => {
   const response = await app.inject({ method: "GET", url: "/api/cards" });
 
   assert.equal(response.statusCode, 200);
-  assert.equal(response.json().contentVersion, "2026-09-16");
+  assert.equal(response.json().contentVersion, "2026-09-18");
   assert.equal(response.json().cards[0].id, "outcome:special-action");
   await app.close();
 });

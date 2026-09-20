@@ -1,6 +1,8 @@
 # Noble Empath
 
-<img src="../../assets/characters/noble_empath_female.png" alt="Noble Empath portrait — noble empath female" width="160" height="240" /> <img src="../../assets/characters/noble_empath_male.png" alt="Noble Empath portrait — noble empath male" width="160" height="240" />
+<img height="469" width="313" alt="Noble Empath portrait — noble empath female" src="../../assets/characters/noble_empath_female.png" />
+
+<img height="469" width="313" alt="Noble Empath portrait — noble empath male" src="../../assets/characters/noble_empath_male.png" />
 
 ## Concept
 
@@ -14,16 +16,16 @@ The Noble Empath likely became inconvenient to powerful people through their nam
 
 ## Core Abilities
 
-- Reads people's surface thoughts.
-- Projects emotions onto people.
-- Detects past emotions associated with touched items.
-- Has a name and station many people still remember, for better or worse.
+* Reads people's surface thoughts.
+* Projects emotions onto people.
+* Detects past emotions associated with touched items.
+* Has a name and station many people still remember, for better or worse.
 
 ## Stunt Cards
 
-- **Surface Thoughts:** You can read people's surface thoughts and project emotions onto them. You can also attack this way to cause Distress.
-- **Empathic Touch:** You can detect past emotions associated with items on touch.
-- **Noble Lineage:** Many people still remember your name and station, for better or worse.
+* **Surface Thoughts:** You can read people's surface thoughts and project emotions onto them. You can also attack this way to cause Distress.
+* **Empathic Touch:** You can detect past emotions associated with items on touch.
+* **Noble Lineage:** Many people still remember your name and station, for better or worse.
 
 ## Weakness
 
@@ -39,7 +41,7 @@ The Noble Empath is the crew's social reader, emotional investigator, and levera
 
 ## Notes
 
-- Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
-- Reference character images:
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/noble_empath_female.png`
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/noble_empath_male.png`
+* Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
+* Reference character images:
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/noble_empath_female.png`
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/noble_empath_male.png`

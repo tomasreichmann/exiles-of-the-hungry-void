@@ -1,6 +1,8 @@
 # Augmented Veteran
 
-<img src="../../assets/characters/augmented_veteran_female.png" alt="Augmented Veteran portrait — augmented veteran female" width="160" height="240" /> <img src="../../assets/characters/augmented_veteran_male.png" alt="Augmented Veteran portrait — augmented veteran male" width="160" height="240" />
+<img height="469" width="313" alt="Augmented Veteran portrait — augmented veteran female" src="../../assets/characters/augmented_veteran_female.png" />
+
+<img height="469" width="313" alt="Augmented Veteran portrait — augmented veteran male" src="../../assets/characters/augmented_veteran_male.png" />
 
 ## Concept
 
@@ -14,15 +16,15 @@ The Augmented Veteran likely survived something the Empire wanted buried. Their 
 
 ## Core Abilities
 
-- Skilled with most common weapons and military equipment.
-- Has an augmented body that provides super-human strength and speed.
-- Uses a pain inhibitor that maintains consciousness under extreme strain.
+* Skilled with most common weapons and military equipment.
+* Has an augmented body that provides super-human strength and speed.
+* Uses a pain inhibitor that maintains consciousness under extreme strain.
 
 ## Stunt Cards
 
-- **Power Weapons and Exo-shell Proficiency:** You can wield power weapons and wear Exo-shell armor parts.
-- **Augmented Body:** Your augmented body provides super-human strength and speed. Gain `+1 Effect` on strength and speed actions.
-- **Pain Inhibitor:** Your pain inhibitor maintains your consciousness under extreme strain. You can sustain `+1 Injury` before falling unconscious.
+* **Power Weapons and Exo-shell Proficiency:** You can wield power weapons and wear Exo-shell armor parts.
+* **Augmented Body:** Your augmented body provides super-human strength and speed. Gain `+1 Effect` on strength and speed actions.
+* **Pain Inhibitor:** Your pain inhibitor maintains your consciousness under extreme strain. You can sustain `+1 Injury` before falling unconscious.
 
 ## Weakness
 
@@ -38,7 +40,7 @@ The Augmented Veteran is the crew's frontline combatant, tactical enforcer, and 
 
 ## Notes
 
-- Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
-- Reference character images:
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/augmented_veteran_female.png`
-  - `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/augmented_veteran_male.png`
+* Source: `reference/scripts/c0-intro.mdx` and `reference/scripts/exiles-components.ts`.
+* Reference character images:
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/augmented_veteran_female.png`
+  * `/mighty-decks/encounters/exiles_of_the_hungry_void/characters/augmented_veteran_male.png`

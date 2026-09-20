@@ -3,6 +3,7 @@ import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
+import { cardCatalogSchema } from "@exiles/spec";
 import { loadCardCatalog } from "../src/cards/loadCatalog.js";
 
 test("includes validated adventure Stunts when present", async () => {
@@ -24,8 +25,10 @@ const createFixture = async (): Promise<string> => {
 test("uses the versioned package catalog instead of adventure-local CSVs", async () => {
   const catalog = await loadCardCatalog(await createFixture());
 
-  assert.equal(catalog.contentVersion, "2026-09-16");
-  assert.equal(catalog.cards.length, 265);
+  assert.equal(catalog.contentVersion, "2026-09-18");
+  assert.equal(catalog.cards.length, 353);
+  assert.doesNotThrow(() => cardCatalogSchema.parse(catalog));
+  assert.equal(catalog.cards.find((card) => card.id === "location:medieval_dungeon")?.type, "LocationCard");
   assert.equal(catalog.cards.some((card) => card.slug === "poisoned"), false);
   assert.deepEqual(catalog.cards.find((card) => card.id === "actor-role:pawn"), {
     id: "actor-role:pawn",
