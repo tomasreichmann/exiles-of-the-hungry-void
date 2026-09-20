@@ -33,7 +33,7 @@ import { createGameCardEditor } from "./cards.js";
 import { CardRowEditor } from "./cardRows.js";
 import { RunImageControls } from "./RunImageControls.js";
 import { imageSizesPlugin } from "./imageSizes.js";
-import { MissingImagePlaceholders } from "./MissingImagePlaceholders.js";
+import { MissingImagePlaceholders, imagePathsPlugin } from "./MissingImagePlaceholders.js";
 
 interface EncounterEditorProps {
   markdown: string;
@@ -51,7 +51,7 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange, onHeading
       const localAsset = /^(?:\.\.\/)+assets\/(.+)$/.exec(source);
       return localAsset ? `/api/assets?path=${encodeURIComponent(`assets/${localAsset[1]}`)}` : source;
     } }),
-    imageSizesPlugin(), tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
+    imageSizesPlugin(), imagePathsPlugin(), tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
     jsxPlugin({ jsxComponentDescriptors: [{
       name: "GameCard", kind: "text", hasChildren: false,
       props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "size", type: "string" }, { name: "modifierSlug", type: "string" }, { name: "roleSlug", type: "string" }, { name: "specialSlug", type: "string" }],

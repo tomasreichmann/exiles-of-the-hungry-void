@@ -110,9 +110,12 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 [data-editor-block-type="image"]:has(.missing-image-placeholder) :is(.image-size-controls, .run-image-controls) { display: none; }
 .missing-image-placeholder { padding: .85rem; color: #5d3428; background: #f4e5d3; border: 1px dashed #8d6c50; font: .85rem/1.5 ui-sans-serif, sans-serif; }
 .editor-edit-mode .missing-image-placeholder { padding-top: 2.5rem; }
-.missing-image-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
-.missing-image-heading button { padding: .35rem .6rem; color: #fff9ed; background: #473c35; border: 1px solid #715d4f; border-radius: .25rem; }
-.missing-image-heading button:hover { background: #58483a; }
-.missing-image-heading button:disabled { opacity: .5; cursor: default; }
-.missing-image-prompt { white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
-.missing-image-copy-status { display: block; min-height: 1.5em; font-size: .75rem; }
+.missing-image-prompt, .missing-image-path { white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.missing-image-placeholder .missing-image-prompt { margin: .4rem 0; }
+.missing-image-placeholder .missing-image-path { margin: .35rem 0 0; font-size: .75rem; }
+.copy-button { display: inline-flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.75rem; padding: .3rem; vertical-align: middle; color: inherit; background: transparent; border: 0; border-radius: .25rem; }
+.copy-button:hover:not(:disabled) { background: #5d342818; }
+.copy-button:active:not(:disabled) { background: #5d34282b; }
+.copy-button:disabled { opacity: .5; cursor: default; }
+.copy-button-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.copy-button-error { font-size: .75rem; }
