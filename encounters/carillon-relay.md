@@ -25,6 +25,8 @@ stages: ["3 — The Deeper Frontier"]
 - **Political answer:** fresh authenticated contact identifies **Elian Sere**, the missing designated successor. He survives in a displaced refuge ordinary Spin cannot enter. Damar Rusk wants his return and the authority only his voluntary living command can provide.
 - **Read the ledger:** use actual filter/suppression, Iona/Halden status, rival freedom, passengers, installed rooms, Fuel, and claims. No optional archive, rescued Mara, named rival, or earlier purchase is required.
 
+- **Faction ties:** Galen is a **Refugee Fleet** courier, identified by civilian delivery receipts and family messages. The transfer personnel serve **Project Threshold**, not the Fleet; Halden's salvage cover does not change his allegiance.
+
 ## Stunt Suggestions
 
 <CardRow>
@@ -192,6 +194,10 @@ Record the result, not a predetermined betrayal or death:
 - **Resources:** Fuel gained/spent, exact passenger seats, recovery debts, hull/room state, and any captive deadline still running. Secure evidence and make the next decision from a quiet berth.
 
 🎭 **You know what successful arrival means now. Do you go inward to stop it, seek the means to free yourselves, or leave someone else to decide?**
+
+### Faction Consequences
+
+If Galen is the actual captive and is rescued, his delivered account earns **+1 Refugee Fleet Relations**; another captive uses their established affiliation instead. Record recipients of any intercepted or surviving Project Threshold report separately. A future unfamiliar convoy crew can recognize the rescue reference without learning undisclosed project secrets; a project agent can react only to the report they actually received. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

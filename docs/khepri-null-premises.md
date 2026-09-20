@@ -1,0 +1,37 @@
+# Khepri-Null — Updated Encounter Premises
+
+These are reusable premises, not events that have happened in a campaign. Follow the actual cast ledger and earlier disclosures. Khepri-Null now mixes rescue, hub decisions, spatial horror, a fast battle, counter-surveillance, comedy, and optional short jobs. The [adventure flow](../encounters/exiles-adventure-flow.md) includes a compressed four-hour route and its Fuel budget.
+
+| Encounter | Size / table time | Updated premise |
+| --- | --- | --- |
+| [The Last Controller](../encounters/kh-17-abandoned-habitat.md) | M / 30–40 min | Rescue Mara by coordinating limited power across her pod, cargo machinery, and archives. She conceals diverting power from two trapped former Far Horizon crewmates to save herself, then falsifying the report. Bren's retained note explains why Joren refused her evacuation. Rescue, forgiveness, and a later reunion are separate choices. |
+| [Patchwork Yard](../encounters/patchwork-yard.md) | M / 15–25 min per visit | Return to a working yard whose finite jobs and visiting contacts change after real trips and overnight shifts. Choose the crew's next room, negotiate a berth with Second Chance, and earn a guaranteed installation package. Tamsin accepts wreck-loss risk instead of charging it retroactively. |
+| [Peregrine Service 4](../encounters/peregrine-service-4.md) | L / 40–55 min | Recover the Synchronizer from a cutter whose opportunistic engineer activated an unfamiliar apparatus against quarantine advice. Five connected Zones, alternate hatches, and cargo clearances govern escape. Frost on remote wreckage and darkness swallowing stars foreshadow a hunter distinct from the repeating machinery. |
+| [Eleven Minutes](../encounters/eleven-minutes-khepri-null.md) | M / 30–40 min | Attend an announced bridge-isolation appointment, compare public navigation with and without bearer surveillance, and choose what to expose as the crew makes its first independent departure. Missing or declining the window loses the free comparison, not the public route. |
+| [Spin Cycle](../encounters/spin-cycle-laundry-day.md) | S / 10–15 min, extend if desired | Return an embarrassed spacer's absurd thermal underwear, choose one galley/privacy/paint kit, and enjoy one personal downtime action each during four fictional hours. Second Chance can show how they are making their own ship livable. Serious Mara/Far Horizon business can wait for a private meeting. |
+| [Carl's Very Convenient Emergency](../encounters/carls-very-convenient-emergency.md) | M / 30–40 min | Khepri-Null's principal battle: defend civilians, the crew's ship, and a navigation core from a finite tracker team. Hounds take one good hit; the Stalker takes two Effect. Their actions can injure, damage equipment, or transmit data, but kills do not trigger arbitrary retaliation. Earn a chosen upgrade and the local contract's Fuel reimbursement. |
+| [Fuel for the Freezing](../encounters/fuel-for-the-freezing.md) | S / 3–5 min | Buy motion from reachable named suppliers: Willa, Xara, Rolan, Carl, or Joren. The rescue can introduce the contact or return them with actual debts and references remembered. |
+| [Lost Shuttle Rescue](../encounters/lost-shuttle-rescue.md) | S / 5–10 min | Recover the existing home through a named responder's explicit bargain. Quen combines rescue with a declared mortuary delivery; Tamsin offers dangerous technical labor instead of graft harvesting. Rescue and patch precede the owed work. |
+| [Cold Chain](../encounters/cold-chain.md) | S / 5–10 min | Save Willa's warming blood stock through repair or transfer; earn 1 Fuel and 1 Materials, or one for a partial delivery. Close, 0 Fuel, supplied parts, no compulsory donation. |
+| [Clean Handover](../encounters/clean-handover.md) | S / 5–10 min | Help Asha return a Legion receiver without delivering its civilian messages. Choose a safe private wipe, public accountability, or refusal. One-hour local job pays 1 Fuel or 1 Materials; relay appointment information remains public. |
+| [Last Effects](../encounters/last-effects.md) | S / 5–10 min within Peregrine | Recover dead salvagers' effects and, if capacity and risk permit, a body for Quen. Uses the existing route and anomaly counter; pays 1 Materials for effects plus 1 Fuel for remains. Living passengers keep their seats. |
+| [A Part in Motion](../encounters/a-part-in-motion.md) | S / 10–15 min after failed recovery | Catch Xara's damaged salvage cradle before it enters reclamation machinery. Tamsin trades a thruster for the replacement Synchronizer; the crew provides risky retrieval. If crushed, a surviving regulator enables a dangerous local rebuild rather than a parts-delivery wait. Close, 0 Fuel; original drive/room reward paid once. |
+
+## New Recurring Faces
+
+- **Asha Dorn — Solar Legion:** logistics sergeant with a silver crop, bent ear, and one polished buckle. A compromised evacuation manifest taught her to check whom correct paperwork actually serves; she reads every receipt aloud.
+- **Quen Mott — Doomsayers:** cheerful, narrow mortuary technician with ceramic finger splints and a yellow teacup. Survived through a pump built from reclaimed tissue; wants useful remains and exact permissions.
+- **Willa Sorn — Hemomancers:** sturdy blood-preservation practitioner with a burgundy scarf, ritual forearm scars, and a thermometer. Learned sustainable donation in an evacuation ward; measures her tea and values repeat living customers.
+- **Xara Flint — Pirates:** rangy cargo captain with a broken nose, mismatched orange pressure jacket, and cargo hook. An old unpaid-wages grievance became a profitable raiding career; honors exact bargains and tests handshakes like tow cables.
+
+Their affiliations are visible, motives independent, and reports limited to actual contacts. First meeting and return both work. Mara stays a Refugee Fleet civilian; former Far Horizon employment does not reassign her current faction. Tamsin, Carl, and Second Chance retain their established affiliations or independence.
+
+## Why Eleven Minutes Needed Clarification
+
+Before this revision the adventure called Eleven Minutes the required departure crisis, while its detailed rules deliberately allowed passive copying, uninterrupted public navigation, and a safe jump without an Outcome Card. Those rules are good, but they mean the encounter cannot guarantee a dangerous climax: players can obtain both snapshots without antagonizing anyone, or leave without them and research later at Sable.
+
+The revision makes its role explicit: a publicly scheduled observation opportunity and farewell, with risky intrusion only if chosen. Carl provides the region's battle, Peregrine its physical horror, and first independent travel its payoff. An established Iona's report request can make departure personal, but no new compulsory rescue, surveillance attack, or travel gate has been added. A larger dramatic dilemma would be an additional design choice, not an implied rule already present.
+
+## Artwork
+
+Preserved the existing scene art and recurring portraits; short jobs reuse the relevant yard/cutter image. Corrected Rolan's portrait link to the existing `rolland_beck.png` asset without renaming or regenerating it. [Image TODOs](image-todos.md) contains complete prompts for four new recurring portraits and the Peregrine deck map, alongside the workspace’s other pending encounter maps. The text schematic works before the map is generated. No images were generated.

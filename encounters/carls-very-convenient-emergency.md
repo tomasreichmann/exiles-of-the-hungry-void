@@ -7,7 +7,7 @@ objective: "Keep the station from being overrun, protect what matters most, and 
 pressure: "The station is already breached, civilians are trapped, the crew’s ship is docked in the attack path, and a tougher tracker is moving toward the navigation core."
 structure: "Fast three-front station defense with easy-to-defeat enemies, one escalating overrun Counter, open tactical solutions, and a post-fight reveal about why Carl’s station jumped here."
 imageUri: "../assets/scenes/carls_very_convenient_emergency.png"
-faction: Independent Traders
+faction: Smugglers
 stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
 
@@ -17,12 +17,13 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 ## 💡 Storyteller Overview
 
-- **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Floating encounter after the first system, usually in Stage 3; preferably after acquiring a Spin Drive.
+- **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Default Stage 2 battle, offered on Patchwork’s return/overnight board before Eleven Minutes. Carl has moved locally, so normal engines suffice. If not used here, it can occur once later in Stage 3; never repeat an already defeated deployment.
 
 - **Recurring NPC:** Carl Day deliberately moved his trading station to follow profitable traffic. Use him only if alive and operating the station; if he was never met, his beacon introduces a trader offering payment for a defense. If he died or lost the station earlier, omit this optional encounter rather than restoring him.
 - **Attackers:** small black-ceramic **Execution Hounds** and one larger **Execution Stalker**. They are autonomous Imperial-derived constructs: non-sentient, purpose-built, and safe to treat as disposable enemies.
 - **Real purpose:** the Hounds are trackers first. They search for bearer signatures, navigation data, and personal-continuity confirmation, including synthetic bearers. They attack anyone who obstructs them. Their target tags are tracking Complications, not newly inflicted Void Marks.
 - **Easy combat:** Hounds have Toughness 1; the Stalker has Toughness 2. The challenge comes from simultaneous objectives, movement, and pressure rather than durable enemies.
+- **Local job economics:** from Patchwork, Far 1 Fuel includes the return and Carl reimburses that 1 Fuel after substantial defense. The chosen upgrade covers the combat risk and four-hour installation; only actual paid costs are reimbursed. A Stage 3 diversion uses its disclosed real route instead.
 - **Three fronts:** civilians trapped around Carl’s market, the docked crew ship, and the navigation core.
 - **Escalation:** **Station Overrun** advances each round while the attack remains active and on major failures.
 - **Mystery:** the constructs are built from the same family of smooth black ceramic seen around Threshold-related technology.
@@ -30,6 +31,8 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 - **Continuity:** if Halden has already been defeated, this is a previously signed deployment with no live operator or replacement agent. If the crew destroyed this specific team or canceled its order earlier, omit the attack. Iona's presence or survival is not required.
 - **Reward:** Carl owes the crew one major ship upgrade. Offer combat, trade, or exploration directions so the crew decides what kind of ship they are building.
 - **Open solutions:** direct combat, doors, traps, decompression, maintenance routes, hacked station systems, baiting the trackers with false signatures, splitting the crew, or any plausible plan can work.
+
+- **Faction ties:** Carl is a **Smugglers** network member and independent station owner. Cargo references identify his trading network; Carrion Compact referral commissions do not make him a Compact member.
 
 ## Stunt Suggestions
 
@@ -75,6 +78,10 @@ For a Stage 2 placement, Carl moved within the starting system; for Stage 3 he f
 
 ## Station Layout
 
+![Cinematic painterly tactical station map, 3:2 landscape, orthographic top-down cutaway of the occupied defense area of Carl Day's independent trading station. Four broad spaces in a clear left-to-right chain: Docking Deck, Market Ring, Control Spine, Navigation Core. Connect only consecutive spaces with broad controllable doors, plus one separate narrow maintenance passage curving below the Market Ring directly from Docking Deck to Control Spine. Docking Deck contains the crew ship connection at the outer edge, cargo lifts, and exposed fuel lines. Market Ring contains Carl's shuttered shop counter, stalls, overturned cases and improvised barricades providing readable cover with open lanes between them, beverage tanks and fire-suppression fittings. Control Spine contains door-control and life-support machinery. Navigation Core contains the route archive and Spin controller. Show shutter tracks and door positions clearly without depicting the later security closures as already completed. Maintain distinct wall boundaries so the maintenance bypass cannot be mistaken for a firing lane through the market. Leave generous clear floor for movable character tokens; do not draw people, Hounds, the Stalker, corpses, enemy spawn markers, or hidden routing-device evidence. Grounded repaired far-future industrial steel, clearly hand-painted broad matte shapes, charcoal and blue-gray palette, restrained amber emergency lamps and pale route edges. No grid, perspective, text, labels, logos, glossy CGI, photographic microdetail, or smoke obscuring sight lines.](../assets/maps/carls_station_defense.png)
+
+Track the three threatened fronts and each surviving construct on this map. Place civilians and enemies from the actual starting deployment; the map adds no reinforcements or predetermined losses.
+
 Use four broad Zones:
 
 **Docking Deck ↔ Market Ring ↔ Control Spine ↔ Navigation Core**
@@ -90,13 +97,13 @@ A maintenance passage connects **Docking Deck ↔ Control Spine**.
 
 <GameCard type="CounterCard" slug="danger" title="Station Overrun" />
 
-🃏 Place **Station Overrun** face up at `0/4` when the crew boards.
+🃏 Place **Station Overrun** face up at `0/4` when the crew engages with the live emergency, including remote aid. A consequential delay after receiving the call advances the observed attack; waiting outside does not freeze it. If the crew declines and leaves, resolve the announced fronts offscreen without inventing instant deaths.
 
 Advance it:
 
 - at the end of each full combat round while hostile constructs remain active,
 - on a consequential delay,
-- on a Fumble when escalation is an appropriate cost.
+- on a Fumble only **instead of** that round’s normal advance, when escalation is the chosen cost. Never silently advance twice for the same exchange.
 
 Do not advance it for quick tactical movement or routine actions.
 
@@ -123,7 +130,7 @@ Do not advance it for quick tactical movement or routine actions.
 - **Role:** disposable tracker and interference unit.
 - **Movement:** describe `Fast` as low, rapid four-legged movement through clutter and service gaps.
 
-- **Bite / impact:** 1 **Injury** in melee.
+- **Bite / impact:** 1 **Injury** in melee, with a visible injector jaw. On its normal hostile action it can instead puncture an exposed coolant/air hose, making an explicit leaking-equipment **Complication**. It does not automatically deal both. A tagged victim sees the attached beacon and can remove it.
 
 - **Target tag:** instead of attacking, place a **Tracked** **Complication** on a visible character, ship system, or fleeing civilian. Nearby constructs share that observed route over their local mesh. Breaking line of sight and jamming the mesh, removing an attached beacon, or destroying its observing units ends the corresponding live track; it does not create omniscient knowledge of later travel.
 - **Behavior:** avoid fair fights, scan first, move toward route data or bearer signatures, attack only when blocked.
@@ -199,7 +206,7 @@ The Stalker is the most important enemy in the encounter.
 - **Role:** route extraction, bearer confirmation, target coordination.
 - **Movement:** uses maintenance passages and alternate routes rather than charging directly into gunfire.
 
-- **Close strike:** 1 **Injury**.
+- **Close strike:** 1 **Injury**. Its forelimb pins a cable or loose garment before striking; show the threat so an ally can intervene. A separate normal action can jam an exposed weapon mount or hatch, creating a removable **Complication**, not permanent shutdown.
 
 - **Sensor lance:** at range, inflicts a **Tracked** or **Exposed** **Complication** instead of Injury.
 - **Behavior:** retreats from unnecessary combat, prioritizes the navigation core, and transmits only when it has useful data.
@@ -236,7 +243,11 @@ On construct turns, prefer movement and objective pressure over repetitive attac
 - Hound drags a data terminal toward an uplink.
 - Stalker sacrifices a Hound to cover its retreat.
 
-The exiles should get to feel powerful when attacking them.
+The exiles should get to feel powerful when attacking them. **Hounds fall to one good hit; the Stalker to two points of Effect, usually one strong or two ordinary hits.** Accumulate damage; no extra armor, second phase, or replacement wave.
+
+**The sting is an action they get to take:** a Hound can bite, puncture a hose, or tag a retreating civilian; the Stalker can pin access while a survivor carries data away. Describe the wind-up and target before resolution. Do not add a free retaliation or death explosion to a successful kill. Protecting an ally, shutting a door, or cutting the mesh can prevent that consequence.
+
+Split the declared enemy total across fronts; the read-aloud's pairs never add extra models. In solo play Carl controls one shutter when directed, buying a route rather than making attacks for the protagonist. A crew can end the fight early through decisive tactics; the counter cannot resurrect a sender.
 
 ### Attack Expectations
 
@@ -360,7 +371,7 @@ When immediate danger ends, Carl finally has to address the fact that the crew j
 >
 > _“I had prepared a generous verbal expression of gratitude. You appear to be expecting property.”_
 
-He can offer **one major ship upgrade** from station stock and salvage.
+He honors the promised **one major ship upgrade** from station stock and salvage. For the Stage 2 Patchwork contract, he also transfers the promised **1 Fuel reimbursement**, up to capacity; any overflow is a recorded Fuel credit at his station, not extra tank capacity. This covers the job route, not every later detour.
 
 The crew chooses the direction.
 
@@ -540,7 +551,7 @@ Once the attack is over and Carl has honored the ship-upgrade reward, he opens h
 - **Transmission completed:** establish that the hidden network now has a fresh trace; use this in a later encounter rather than immediately spawning more enemies.
 - **Carl survives:** he becomes an explicitly recurring mobile trader contact.
 - **Station survives:** Carl can choose a later profitable rendezvous using his own drive. Record whether he removed the beacon and kept his promise; future movement is commercial agency, not an involuntary project summons.
-- **Upgrade reward:** choose exactly one major ship-development path unless the crew negotiates or pays for additional work.
+- **Upgrade reward:** choose exactly one major ship-development path unless the crew negotiates or pays for additional work. Record the Stage 2 route reimbursement once and whether the fitting was completed; ordinary shopping cannot become another condition.
 - **Crew leaves or refuses:** they keep their own route and any intervention already accomplished, but earn no defense upgrade for ignoring the call. Telegraph the station's worsening situation over comms; do not kill Carl or civilians automatically to punish refusal. Partial aid can earn a separately stated lesser bargain.
 - **Pursuit weakened:** record surviving machines, removed tags, disconnected beacon, and the exact data transmitted. Do not restore a defeated team at the next stop.
 
@@ -555,6 +566,10 @@ It points farther inward, near the crew’s existing vector, and includes a shor
 Carl is willing to sell the route fragment.
 
 After everything that just happened, he may even be willing to call it a discount.
+
+### Faction Consequences
+
+If the crew saves the station and its shared trading access, Carl or surviving traders can report **+1 Smugglers Relations**, once for the rescue. Record the reference: a later unfamiliar smuggler can offer an introduction or honor a cargo guarantee. Carl's personal upgrade debt remains separate. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

@@ -5,7 +5,7 @@ size: L
 duration: "40–55 minutes"
 objective: "Recover the intact Spin Phase Synchronizer and escape with as much additional salvage as the crew is willing to risk."
 pressure: "A strange temporal device is active in the aft section, the cutter’s internal systems are unstable, and an unseen contact outside appears to mirror the crew’s movement more closely the longer they remain."
-structure: "Multi-stage salvage-and-escape mini-arc with open navigation through the cutter, a primary retrieval objective, optional fuel and research rewards, a recurring temporal threat, and one high-tension destruction/escape sequence."
+structure: "Multi-stage salvage-and-escape mini-arc with open navigation through the cutter, a primary retrieval objective, optional fuel and research rewards, a recurring temporal threat, and escape governed by the crew’s actual position and prepared exits."
 imageUri: "../assets/scenes/peregrine_service.png"
 stages: ["2 — Khepri-Null"]
 ---
@@ -25,8 +25,9 @@ stages: ["2 — Khepri-Null"]
 - **Secondary prizes:** one emergency fuel reserve, several pieces of technical salvage, and research-quality data from the strange device in the aft section.
 - **Missing crew:** no survivors remain aboard. Their final logs indicate they noticed an object or contact “matching our movement” despite nothing visible outside.
 - **Recurring threat:** the same broad temporal/spatial phenomenon previously hinted by impossible sensor echoes.
+- **Activation truth:** the salvage crew’s curious engineer, a former Machinist Church apprentice whose service work Tamsin recognizes, wired a recovered black-ceramic frame into the cutter hoping to sell a phase-stabilization breakthrough. This was opportunistic experimentation, not a Threshold assignment. A voice log admits bypassing the interlock after a promising first test. The overlap killed the three salvagers; nobody remains secretly alive inside the machine.
 - **Aft anomaly:** the cutter contains a black-ceramic temporal field device that does not belong to the original ship.
-- **Hidden connection:** its eleven-second overlap samples the displaced refuge at the Threshold. **Mirror Contact** measures the local machinery aligning incompatible positions, not the Void Horror approaching. One brief glimpse below can reveal that something else hunts beyond the overlap; no automatic attack or cold follows it.
+- **Hidden connection:** its eleven-second overlap samples the displaced refuge at the Threshold. **Mirror Contact** measures the local machinery aligning incompatible positions, not the Void Horror approaching. Remote frost and a moving absence of stars below foreshadow a separate hunter without showing its body. No automatic attack or Mark cold follows.
 - **Pressure:** the longer the crew remains, the more strongly **Mirror Contact** tracks their motion and the more unstable the aft field becomes.
 - **Open solutions:** the crew can grab the synchronizer and leave, investigate the missing crew, salvage fuel, study the anomaly, destroy or isolate the strange device, or use the cutter’s systems against it.
 - **Do not force the anomaly:** the primary objective can be completed without understanding or destroying the device.
@@ -89,7 +90,7 @@ Advance it:
 - on a risky failure involving sensors, power, or the anomaly,
 - when the crew repeatedly changes position while the external contact is observing.
 
-The Counter represents how precisely the unknown phenomenon has learned the crew’s motion.
+The Counter represents how precisely the unknown phenomenon has learned the crew’s motion. Advance once per coordinated objective/interval, not per helper; a failure increase replaces the ordinary objective increase. A stated Partial Success extra increase is explicitly additional. Routine movement between clear adjacent Zones does not advance it.
 
 | Tracking | What happens |
 | --- | --- |
@@ -101,15 +102,33 @@ The Counter represents how precisely the unknown phenomenon has learned the crew
 
 💡 The threat should feel like it is learning, not merely counting down.
 
-## Cutter Layout
+## Cutter Layout — Actual Routes
 
-Use five broad Zones:
+One deck, bow to the left. Use this schematic even while the map image is pending:
 
-**Service Lock ↔ Navigation Service ↔ Central Spine ↔ Engineering / Fuel ↔ Aft Field Chamber**
+```text
+                      [1 SERVICE LOCK]--crew ship (port berth)
+                              |
+BOW   [2 NAVIGATION]---[3 CENTRAL SPINE]---[4 ENGINEERING]---[5 AFT FIELD]   STERN
+             |                                  |
+             +------narrow maintenance crawl-----+
+                                                |
+                                      cargo hatch / EVA tether
+```
 
-A maintenance crawlway connects **Navigation Service ↔ Engineering**.
+![Cinematic painterly tactical deck plan, 3:2 landscape, orthographic top-down cutaway of a compact battered navigation-service cutter with bow on the left and stern on the right. Five clearly separated readable spaces: navigation room at left with a large removable equipment rack; central corridor connecting navigation to engineering on the right; small service airlock above the central corridor connecting to a docked shuttle at the port side; engineering with a fuel tank and broad exterior cargo hatch below it; aft chamber at far right containing a foreign black ceramic ring. A narrow crawlway runs below navigation and the central corridor directly into engineering, bypassing the central corridor. Show pressure doors, clear walking routes, removable rack clearance, a severable neck between engineering and the aft chamber, and exterior tether points beside the engineering cargo hatch. Weathered charcoal steel, restrained amber emergency light, broad painted shapes, minimal clutter, no perspective distortion, no people, no text, no labels, no logos; exact room connections more important than decoration.](../assets/maps/peregrine_service_4_deck.png)
 
-The crew may move through the ship in any order.
+| Zone | Useful feature and route limit |
+| --- | --- |
+| 1. Service Lock | Port docking collar opens into 3. Fits the Synchronizer rack. An attached crew ship can leave after the umbilical and clamps are released. |
+| 2. Navigation | Synchronizer and service trolley; wide hatch to 3. Narrow crawl to 4 fits one person or handheld case, **not** the rack, fuel tank, or recovery sleeve. |
+| 3. Central Spine | Wide working route between 1, 2, and 4. At `3/4`, announce a buckling section before it obstructs travel; bracing or cutting can preserve this route. |
+| 4. Engineering | 2-Fuel reserve, Quen's optional remains/effects beside the escape locker, external cargo hatch, power isolators. Wide doors to 3 and 5. |
+| 5. Aft Field | Apparatus beyond a pressure door. The narrow hull neck can be severed from 4 once that door is sealed; confirm nobody/cargo remains aft. |
+
+**Alternative exit:** rig the engineering cargo hatch and a tether before relying on it. The crew ship can move from the port berth to receive cargo there; that exposes it to aft distortion unless held outside the marked field. A suit or sealed recovery sleeve is needed for vacuum transfer; no unprotected organic EVA. Preparations count when escaping.
+
+**Starting gear:** the service lock has two inspected maintenance suits, a rescue sleeve, and a powered trolley usable on site. Warn if these are damaged in play. A solo character can winch the rack, operate a local control, and move sequentially; no simultaneous-player requirement.
 
 ## Service Lock — The Missing Crew
 
@@ -132,6 +151,8 @@ Then the camera lurches sideways.
 The corridor wall visible behind the speaker develops a deep crease **while the recording is running**, as if compressed from two directions at once.
 
 The footage ends.
+
+A preceding workshop entry shows the engineer celebrating a stable first pulse: “Church said quarantine it. Church isn't paying our berth. Eleven seconds repeatable—imagine the buyers.” The service stamp identifies a former apprentice Tamsin has hired for ordinary jobs, not her agent. She did not know about this apparatus; sharing the recording can change her future quarantine practice. Quen Mott has the next-of-kin recovery contract, independently of Tamsin's salvage claim. See [Last Effects](./last-effects.md) only if accepted or the crew chooses to contact a mortuary afterward.
 
 💡 This is the foreshadowing payoff: the crew witnesses the damage occurring instead of only finding its aftermath.
 
@@ -256,13 +277,16 @@ The external “contact” may therefore be another state of the same local spac
 
 The crew can establish that the machine is aligning places, not identify the refuge or its occupant from this scene alone. This eleven-second signature is separate from Khepri-Null's eleven-minute outage.
 
-### One Glimpse Beyond the Field
+### Something Outside the Light
 
-When the crew inspects the apparatus or the central spine first overlaps, show this once, with a retreat still open:
+Show once when the field reaches `2/4` or someone studies it. Keep the crew's retreat open:
 
-> _Your work light catches a second corridor where the bulkhead should be. Then its beam vanishes into a moving patch of blackness. The stars visible beyond bend around it. Eleven seconds later, the steel is solid again._
+> _White crystals spread along a discarded bracket outside the aft hull. Its temperature falls while the nearby engine casing is still hot. Beyond the bracket, three stars disappear in sequence. The blank patch moves against the cutter's rotation. Your searchlight ends before it reaches anything._
 
-🔎 A recorded comparison separates the repeating machine cycle from the moving light-swallowing shape. **Storyteller truth:** the opening briefly exposed a hunting opportunity to the Void Horror; the machinery and the hunter are different threats. The glimpse does not add Freezing or start Horror Approach. Shutting the apparatus ends this local exposure; ordinary eleven-second echoes elsewhere do not all mean another attack.
+- The freezing bracket is **outside** the habitable route. Bring it aboard uninsulated and the extreme cold can injure a hand or seize a tool; disclose that contact risk first. Watching it applies no Freezing.
+- A second sensor angle confirms the missing stars are an occlusion, not their extinction. The dark region stays beyond the work area; no silhouette, eye, voice, or attack identifies a creature.
+- Compare recordings: the machinery repeats every eleven seconds, while the moving absence does not. **Storyteller truth:** the active overlap is attracting the Void Horror's distant attention. Mirror Contact still measures the machine, not the hunter.
+- Shutdown ends this exposed opening; ordinary phase echoes do not automatically summon another sighting. Leaving promptly loses this local danger. Staying after full overlap requires fresh announced signs before any Horror Approach begins; never add an invisible pursuit track.
 
 ## Approaches to the Device
 
@@ -359,20 +383,18 @@ The crew must now:
 
 Use turn-based play if several characters or objectives remain aboard.
 
-## High-Tension Escape
+## Escape Follows the Map
 
-Once `4/4` is reached or the device catastrophically fails, place:
+At `4/4` or a catastrophic field collapse, announce which physical connection is failing and where everyone, the rack, and the ship actually are. Use turns if choices compete, **not a fixed four-success Escape counter**.
 
-<GameCard type="CounterCard" slug="escape" title="Escape" />
+- From **2**, the ordinary bulky-cargo route is **2 → 3 → 1 → ship**. A person may crawl **2 → 4**, but the rack needs a widened passage, exterior cut, or another route.
+- From **5**, go **5 → 4 → 3 → 1**, or use the prepared engineering hatch. Sealing/severing the aft neck protects the forward route once people are clear.
+- Crossing an intact adjacent connection is routine movement. Request a card only for a stated obstruction, dangerous load, or exposure; do not roll again for a route already secured.
+- At the start of each escape round with the apparatus active, warn of the **next** connection it will crush: first 5–4, then 4–3, then 3–1. At that round's end the announced connection becomes obstructed. Bracing, isolation, shutdown, or moving the cutter can interrupt this sequence. Obstructed is not erased: describe a manual cut or alternate exit.
+- A person already at the lock can board immediately. A prepared tether/cargo hatch can save several crossings. Do not lengthen escape because the crew planned well.
+- Carrying the rack uses its trolley on clear deck; one strong character or two helpers can move it. A lone exile can use the powered winch sequentially. Secured Fuel pumped into the crew ship does not become a hand-carried obstacle later.
 
-Set **Escape** to `0/4`.
-
-- Moving through a safe clear Zone may add 1 automatically.
-- Risky movement through damaged or overlapping sections requires an Outcome Card.
-- Carrying the Synchronizer or Fuel should matter if it slows or complicates the chosen route.
-- Allies can carry different objectives.
-
-At **Escape 4/4**, the crew reaches their ship or another safe extraction point.
+Escape ends when people and chosen cargo reach their ship and it separates beyond the displayed field boundary. A successful shutdown can permit an orderly withdrawal instead.
 
 ### Incoming Consequences
 
@@ -462,7 +484,7 @@ This encounter should hurt more than an ordinary salvage job if the crew pushes 
 - **Device left active:** the phenomenon may continue to track the cutter or local space after departure.
 - **Transmission / sensor trace survives:** a future anomaly encounter may begin with the crew being recognized more quickly.
 - **Primary job completed:** Tamsin fits/tests the Spin Drive in the existing hull, then reclaims the chosen room using the earned 2-Materials allowance. A science or weapons room requires 1 additional Materials and six hours; other initial rooms take four hours. Existing specializations remain, with at most four rooms and 2 PU operating initially.
-- **Synchronizer lost or irretrievably damaged:** record where and why; optional data and personal Assets already secured are not erased. Return to Tamsin for another attempt or her post-failure procurement contract: 4 Materials debt and two four-hour yard shifts before the replacement arrives. The drive and first-room allowance are earned once when that contract completes. No local rescue supplies the missing drive in advance.
+- **Synchronizer lost or irretrievably damaged:** record where and why; optional data and personal Assets already secured are not erased. Return to Tamsin for another attempt or [A Part in Motion](./a-part-in-motion.md), a dangerous local recovery with Xara Flint. The drive and first-room allowance are earned once when an intact replacement is delivered. No local rescue supplies the missing drive in advance.
 - **Ship disabled, recovered, or lost:** record Integrity, surviving compartments, secured cargo, handheld belongings saved, and the explicitly lost section. Tow and paid patch restore only 1 Integrity/1 Fuel; surviving rooms need 1 Materials and one safe hour to recommission.
 
 ### Low-Tension Fallout
@@ -479,6 +501,10 @@ A companion can ask one concrete question:
 🎭 **What does the crew think, and do they want to investigate the anomaly further or treat the Synchronizer as enough of a win?**
 
 💡 End once the primary reward is secure and the crew chooses whether this phenomenon becomes an active research priority.
+
+### Faction Consequences
+
+Returning the engineer's actual failure record to Tamsin lets her circulate a signed quarantine warning through **Machinist Church** workshops. A useful verified warning that prevents another activation can earn +1 Relations once; mere ownership of the plate earns nothing. A later workshop offers a screened test cradle instead of demanding blind confiscation. Quen's remains/effects contract has its own Doomsayers consequences; do not duplicate the same deed.
 
 ### Where the Crew Can Go Next
 

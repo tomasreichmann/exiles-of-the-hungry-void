@@ -2,10 +2,10 @@
 title: "Patchwork Yard"
 prompt: "Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming."
 size: M
-duration: "30–45 minutes"
+duration: "15–25 minutes per visit, plus chosen jobs"
 objective: "Repair, resupply, negotiate useful upgrades, and leave Patchwork with at least one new capability or concrete lead."
 pressure: "Patchwork is safe enough to breathe, but every major improvement competes for limited Materials, favors, and attention while better opportunities disappear if the crew waits too long."
-structure: "Low-tension recurring hub with modular social, trade, repair, customization, and job-offer scenes; designed to be revisited between high-tension encounters."
+structure: "A recurring repair hub with arrival, return, and overnight shifts; finite changing jobs fund the same home ship and develop recurring relationships."
 imageUri: "../assets/scenes/patchwork_yard.png"
 stages: ["2 — Khepri-Null"]
 ---
@@ -30,7 +30,10 @@ stages: ["2 — Khepri-Null"]
 - **Downtime:** after a dangerous scene, explicitly offer the crew a chance to slow down, recover, repair, customize, eat, argue, celebrate, or talk.
 - **Pressure:** necessary repairs, the recovery job, and a legitimate arrival hold count as progress. Do not add Mark cold for installation time. Warn before avoidable delays of roughly four hours; a further chosen delay causes the established 1 Freezing.
 - **Conditional cast:** introduce Nera and Fenn through the berth problem below, even if every previous optional scene was skipped. Introduce Iona here only if her earlier service offer never occurred; do not restore her after death or treat refusal as friendship.
+- **Visit rhythm:** play one service decision and one personal beat per visit. Returning from a long job or sleeping through an eight-hour yard shift changes the board; it does not reset completed jobs. Installation, necessary recovery, and one ordinary sleep period count as useful progress. Announce any subsequent avoidable delay before Mark pressure.
 - **Exit condition:** once the crew has made one or two meaningful choices and has a clear next destination, end the hub scene. Do not exhaustively roleplay every purchase.
+
+- **Faction ties:** Tamsin is a **Machinist Church** lay member; a workshop certificate and signed repair references show the tie. Patchwork remains her independent business, open to heretics. Nera and Fenn remain unaffiliated exiles; Iona's actual allegiance is **Project Threshold**.
 
 ## Stunt Suggestions
 
@@ -314,50 +317,25 @@ Materials are the main hub currency for:
 
 Wave away trivial costs.
 
-## Jobs Board
+## Jobs Board — Different People on the Next Shift
 
-Patchwork jobs should create **choices**, not compulsory errands.
+Show **two relevant offers**, plus the recovery contract if still open. Initial arrival, return from a Far job, and one eight-hour sleep/yard shift are opportunities for a new board. Track taken, completed, declined, and departed jobs. Walking out and back does not refresh stock or rewards; a completed job stays completed. Name an offer's departure time before it expires. If the crew is away longer, show the actual outcome rather than a frozen emergency.
 
-Offer 2–3 when the crew asks for work.
+| Available visit | Job and people | Travel, time, and disclosed risk | Payment and actual margin |
+| --- | --- | --- | --- |
+| First arrival, until dispatched | [Cold Chain](./cold-chain.md): Willa Sorn's warming blood stock | Close, 0 Fuel; one fictional hour; coolant spill or lost stock, no required blood donation | 1 Fuel **and** 1 Materials on saved stock; Willa supplies fittings. A partial delivery pays either one. Better than a safe four-hour shift because cargo and equipment are at risk. |
+| First or return visit, while courier docked | [Clean Handover](./clean-handover.md): Asha Dorn needs a receiver stripped of civilian records | At the yard, 0 Fuel; one hour; privacy, damaged records, and military scrutiny | 1 Materials or 1 Fuel; routine parts provided. Safe private wiping earns pay; public disclosure may forfeit it but can protect civilians. |
+| Before a Peregrine departure | [Last Effects](./last-effects.md): Quen Mott's mortuary recovery add-on | No extra Fuel on the existing Far 1 route; one optional retrieval interval in the cutter | 1 Materials for the identified effects, **plus 1 Fuel** for the sealed remains. Quen supplies a recovery sleeve and collects at Patchwork; never charge a second route cost. |
+| Return/overnight board, if not already resolved | [Carl's Very Convenient Emergency](./carls-very-convenient-emergency.md): active defense contract | Far, 1 Fuel including local return; 30–40 table minutes plus four hours fitting; combat, exposed hull, and possible transmission | One chosen major upgrade plus **1 Fuel reimbursement** from Carl's tank after substantial defense, so the route's Fuel cost is repaid. No payment for ignoring the call. |
+| Only after an attempted recovery loses or strands the Synchronizer | [A Part in Motion](./a-part-in-motion.md): Xara Flint's stolen salvage breaks loose | Close, 0 Fuel; roughly one hour; hot machinery, collision, contested ownership | Compatible replacement Synchronizer for a risky recovery and Tamsin's stated barter. Earn the original drive/room package once; no additional upgrade award. |
 
-Each job should state:
+**Safe work remains:** the existing two four-hour shifts each earn 1 Fuel or 1 Materials. They are a finite initial offer, not replenished by board changes. Keep one unexpired paid job or a fresh specific maintenance task available when these are exhausted; at 0 Fuel the normal fallback remains. Do not confiscate emergency reserves to settle optional debts.
 
-- **distance:** close or far,
-- **known objective,**
-- **likely reward,**
-- **one uncertainty or hazard.**
+**Arrival visit:** meet Tamsin and Second Chance, choose the room and recovery terms, then take a job or depart. **Return visit:** inspect delivered salvage, honor payment, begin installation, and offer a changed contact. **Overnight visit:** recover, show departing contractors/newly arrived stock, and choose another job. Do not double-book a character on paid labor and a personal project.
 
-### Example Jobs
+Mara's note can bring **Far Horizon** into a later-shift cargo appointment if the crew wants that meeting. First contact introduces Joren/Bren without importing the solo campaign's ambush. If already known, their recorded history remains. They are not secretly connected to the bearer network.
 
-#### Ghost Salvage
-
-- **Distance:** Far, 1 Fuel for the Peregrine job route; return included.
-- **Objective:** recover a specialized Spin component from a silent service cutter.
-- **Likely reward:** fit and test the crew's Spin Drive and reclaim one compartment under the deal below.
-- **Hazard:** previous salvage crew vanished; strange sensor contacts reported.
-
-#### Tug Escort
-
-- **Distance:** far.
-- **Objective:** escort a crippled freighter through a debris corridor.
-- **Likely reward:** 2 Materials or equivalent.
-- **Hazard:** route is used by raiders.
-
-#### Cold Storage Recovery
-
-- **Distance:** close.
-- **Objective:** recover sealed medical cargo from a powerless logistics pod.
-- **Likely reward:** medical upgrade stock or trade value.
-- **Hazard:** pod is tumbling near a radiation belt.
-
-#### Old Friend, Bad Timing
-
-- **Distance:** variable.
-- **Objective:** an established NPC has arrived with a problem.
-- **Likely reward:** relationship, favor, unique equipment, or story progress.
-- **Hazard:** depends on the recurring character.
-
-💡 Reuse known people only after introduction: Carl, Joren/Bren, Quill, or another established contact. Their jobs pursue their own interests.
+Remove generic tug escort and tumbling medical-pod errands from the active board: the former's old reward barely covered a separate return leg, and the latter duplicated KH-17. Quen's recovery and Willa's live cargo problem now supply distinct, priced alternatives.
 
 ## The Spin Drive Deal
 
@@ -379,7 +357,7 @@ Tamsin has the ring, controller, and installation capability, but no working com
 
 ### Recovery and Installation Deal
 
-Agree Tamsin's salvage share before departure: deliver the intact **Spin Phase Synchronizer** and assign her the remaining ordinary cutter machinery that can safely be recovered later. The crew keeps its explicitly optional Fuel, data, and black-ceramic salvage. Her appraisal funds compatible drive hardware, installation, calibration, the diagnostic test, and **one 2-Materials compartment installation** in the present hull. She is paying for a dangerous recovery, not giving away unlimited parts.
+Agree Tamsin's salvage share before departure: deliver the intact **Spin Phase Synchronizer** and assign her rights to ordinary cutter machinery that remains safely recoverable. The crew keeps the optional Fuel, data, black-ceramic salvage, and Quen's contracted recovery. **Payment is guaranteed on delivery of the intact unit even if the cutter is lost.** Tamsin has a prepaid Church workshop commissioning grant for restoring one independent utility hull; the rare missing unit and dangerous retrieval are the crew's contribution. Her existing drive stock, labor, and grant fund installation, calibration, and **one 2-Materials compartment installation**. Remaining wreckage is her speculative upside, not a hidden condition or retroactive debt. The grant's technical inspection carries no doctrine, membership, or travel obligation.
 
 Drive fitting and testing take one eight-hour yard shift after delivery; the selected room then needs its full four or six hours. Necessary work creates no delay-triggered cold. Existing hull repairs are separate and use the ordinary Materials rule. No additional power component is mandatory; the Industrial Power Cell from Wayfarer Nine remains useful barter. The crew can repair, explore KH-17, or take local work before accepting.
 
@@ -388,9 +366,9 @@ Drive fitting and testing take one eight-hour yard shift after delivery; the sel
 **If the recovery fails:** offer these only after the attempted Peregrine recovery, at this later milestone:
 
 - **Another attempt:** a surviving unit remains where play left it, with the known blocked route or active overlap. Tamsin lends a service clamp; repeat the Far job route for 1 Fuel, with the return included. State the actual changed hazard before departure. Successful delivery earns the original package once, not twice.
-- **Procurement instead:** if the unit is destroyed, unreachable, or the crew rejects another attempt, Tamsin schedules a compatible part on the next local salvage tender. The crew owes **4 Materials** and completes **two four-hour yard shifts** stripping Tamsin's purchased stock. Delivery follows those shifts; only then can fitting/testing and the same first-room allowance proceed. The debt is due before a later optional paid refit, never seized from the emergency Fuel or repair needed to continue. Accepting it does not secretly transfer ownership of the ship. This is an expensive replacement contract, unavailable before the failed recovery.
+- **A different recovery:** if the unit is destroyed, unreachable, or another attempt is rejected, show Xara Flint’s local salvage bulletin and offer [A Part in Motion](./a-part-in-motion.md). Her compatible unit has just arrived in a damaged tow; it was not available at the first offer. Tamsin contributes an overhauled thruster in exchange, and the crew supplies the dangerous retrieval. Delivery earns the same drive/first-room package once. If the loose pallet is lost, its recoverable regulator and Xara’s damaged installed unit support the explicitly hazardous hot refit in that encounter; no waiting for an offscreen shipment.
 
-If the crew rejects both, leave the local routes, Fuel work, and berth services open while they propose another concrete recovery bargain. There is no automatic drive or compulsory new ship.
+If the crew rejects both recovery offers, leave the local routes, Fuel work, and berth services open while they propose another concrete recovery bargain. There is no automatic drive or compulsory new ship.
 
 💡 Telegraph the commitment. The crew chooses when to undertake it; interstellar destinations remain future options until the drive is earned.
 
@@ -562,11 +540,15 @@ Once the major business is complete:
 
 💡 End the scene here unless the crew deliberately wants more Patchwork roleplay.
 
+### Faction Consequences
+
+Routine repairs and the paid drive deal earn no automatic Relations. If the crew protects shared workshop supplies or betrays a collective delivery obligation, Tamsin can issue a signed account for **+1 or -1 Machinist Church Relations** as appropriate. A later Church workshop can accept her guarantee or require collateral without sharing her personal opinion of heretics. Second Chance's berth dispute remains a personal favor or grievance. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
+
 ### Where the Crew Can Go Next
 
 - [Peregrine Service 4](./peregrine-service-4.md) — Far, 1 Fuel. Accept the Synchronizer recovery job for the negotiated Spin Drive deal; emergency Fuel and research salvage are optional risks.
 - [KH-17: Abandoned Habitat](./kh-17-abandoned-habitat.md) — Close, 0 Fuel within the region if unresolved. Seek survivors, Fuel, and bearer records before the habitat’s emergency systems fail.
-- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Close, 0 Fuel within the Khepri-Null region. Proceed to Stage 2’s relay crisis and departure test once the drive is installed/calibrated and the chosen room reclaimed. If recovery failed, complete the costly continuation agreed above first.
+- [Eleven Minutes](./eleven-minutes-khepri-null.md) — Close, 0 Fuel within the Khepri-Null region. Proceed to Stage 2’s relay crisis and departure test once the drive is installed/calibrated and the chosen room reclaimed. If recovery failed, complete the alternative recovery agreed above first.
 
 💡 Use the crew’s actual position when quoting travel: Close costs 0 Fuel; Far costs 1 Fuel and allows one downtime action per player. Disclose the cost before departure and do not charge twice for a leg already paid. Only offer locations still reachable in the fiction.
 

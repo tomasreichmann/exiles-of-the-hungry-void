@@ -25,6 +25,8 @@ stages: ["3 — The Deeper Frontier"]
 - **Resource promise:** announce the recovery payment and the separate public Fuel job before commitment. Refusing the agent or leaving the rescue does not remove depot trade or the Carillon route.
 - **Horror pacing:** no new Horror manifestation here. Hull damage, rescue work, and unequal priorities supply the pressure. Necessary recovery is progress under the Mark rules; a working filter blocks remote bearer handshakes, not a boarding inspection.
 
+- **Faction ties:** Halden serves **Project Threshold** under a salvage-escort cover. Orris, if already introduced and present, is a **Carrion Compact** contractor; his member registration does not authorize passenger detention. Nera and Fenn remain unaffiliated, and Ashfall is an independent settlement.
+
 ## Stunt Suggestions
 
 <CardRow>
@@ -152,6 +154,10 @@ End when the recovery and passenger's immediate destination are settled. Allow a
 - Record the rival favor, parts dispute, Orris's changed terms, or depot equipment promise actually created.
 
 🎭 **When the berth goes quiet, who do you think that rescue was for—and what do you do for the person still beside you?**
+
+### Faction Consequences
+
+If Orris or his workers witness the crew protecting their team from a concealed detention job, they can report **+1 Carrion Compact Relations**; knowingly concealing that risk and sacrificing their safety can cause **-1**. A later unfamiliar Compact contractor can offer a work reference or insist on a disclosed manifest. Keep this distinct from Second Chance's personal coupling favor and Halden's limited project report. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

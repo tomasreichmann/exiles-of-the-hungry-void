@@ -18,7 +18,8 @@ Use these principles for both characters and environments:
   - brown-gray
   - deep blue-black
   - muted brass
-  - pale desaturated skin
+
+- Preserve each character's specified skin tone under the lighting; pale skin is not the default. The limited palette applies to scenery, clothing, and equipment, not to narrowing the cast's complexion range.
 
 - Controlled accent lighting:
   - **warm amber / orange practical light**
@@ -72,17 +73,39 @@ Faces should have believable age, fatigue and imperfections without pores, indiv
 
 Clothing should communicate occupation through **large shapes** rather than dozens of accessories.
 
+## Character Identity Guardrails
+
+Before drafting a prompt, compare the character with the portraits and descriptions of the surrounding cast, especially characters appearing in the same encounter. Preserve established identity and recurring visual anchors unless a redesign is requested.
+
+- **Make ethnic diversity explicit.** For new human designs, specify a considered ethnic or regional visual influence alongside concrete skin tone, hair texture, and individual facial features. Examples of art direction include West African, South Asian, East Asian, Mediterranean, or mixed-heritage influences; choose more specific references when useful. These are visual references, not new Earth-nationality lore. Do not infer ancestry from a name or treat an ethnicity as a single face.
+- **Distribute variety across the cast.** Vary complexion, facial structure, hair texture and styling, age, height, and build. Avoid repeatedly generating the same young, slim, pale face with a different outfit. Keep cultural influences independent of profession, faction, morality, and competence.
+- **Use cultural accents deliberately.** A textile edging, hair arrangement, jewelry shape, or fastening can add a personal influence when adapted to practical far-future materials. Choose one coherent accent when it helps; avoid generic exotic decoration, costume collages, or shorthand caricatures. Do not add a new named culture or faction merely to explain an accessory.
+- **Choose two or three memorable anchors.** Include at least one face or hair feature and one feature readable in the full-body silhouette: a broad silver crop, a long narrow face with a broken nose, an asymmetric work apron, a distinctive prosthetic hand, or a particular way of carrying a tool. Select a few strong features rather than piling on scars, tattoos, ornaments, and equipment.
+- **Separate nearby characters on at least three visible axes.** Use face/hair, age/build, clothing silhouette, posture, and restrained accent color. A different handheld prop alone is insufficient. Describe the desired appearance positively; add short exclusions only for specific recurring mistakes, such as duplicating another character's hair bun or flight jacket.
+- **Let behavior distinguish the portrait.** Give the hands a purposeful task and the body a characteristic posture tied to the character's work or temperament. Keep the face readable and preserve the full silhouette and both feet.
+
+## Quiet Character Backgrounds
+
+Character backgrounds are painted suggestions of place, not location illustrations. Apply these limits to every character prompt, including prompts using the quick style suffix:
+
+- Reduce the setting to **two or three broad, low-contrast masses** and a simple ground shadow. Use at most one indistinct environmental cue, such as a bulkhead opening or workbench shape.
+- Paint backgrounds with **wide, visibly simplified brush strokes**, soft or lost edges, and almost no internal detail. Avoid individually rendered pipes, cables, stacked crates, wall panels, grilles, floor debris, or repeated lamps. Blurring a detailed room is not a substitute for simplifying it.
+- Limit the background to **two closely related neutral hues**. Across clothing and equipment, use **two neutral color families and one muted accent**, allowing natural skin and hair colors. Keep any warm/cool lighting variation subtle and within that restrained scheme.
+- Put the strongest contrast and most defined edges on the face, hands, and identity anchors. Keep the background darker or lighter as needed to separate the silhouette, without bright scenery, competing highlights, or a glowing outline.
+
+Before accepting a prompt, check that the character is distinguishable at thumbnail size, the ethnic influence is expressed through an individual design, and the background cannot compete with the figure.
+
 ---
 
 ## Character Template
 
-Replace the bracketed sections.
+Replace the bracketed sections. Apply the identity and background guardrails above; describe two or three identity anchors explicitly.
 
-> **Cinematic painterly character portrait, 2:3 vertical — [CHARACTER], an [AGE / SPECIES / ROLE / SHORT DESCRIPTION], shown full-body and centered with a clear readable silhouette. [CLOTHING, EQUIPMENT AND IMPORTANT PHYSICAL FEATURES]. [POSE, EXPRESSION AND PERSONALITY]. The character should read clearly as [PROFESSION / SOCIAL ROLE / NARRATIVE IMPRESSION], with [IMPORTANT DESIGN RESTRICTIONS]. Render as a clearly hand-painted digital illustration with visible brush strokes, broad value shapes, matte surfaces, simplified material transitions, and restrained detail rather than photorealism. Use a dark, desaturated palette of charcoal, brown-gray, dirty steel and muted [ACCENT COLOR], with [WARM LIGHT SOURCE] and a subtle cool blue edge light. Keep the background minimal and painterly: [SIMPLE ENVIRONMENT] suggested through only a few large shapes and soft atmospheric haze, significantly quieter and lower-detail than the figure. Grounded worn far-future technology, realistic but restrained anatomy, practical materials and subtle signs of age, damage and repair. No glossy 3D rendering, no photographic skin, no microdetail, no excessive sharpness, no colorful busy background, no text, no logos.**
+> **Cinematic painterly character portrait, 2:3 vertical — [CHARACTER], an [AGE / SPECIES / ROLE], with [ETHNIC OR REGIONAL VISUAL INFLUENCE, INDIVIDUAL FACIAL FEATURES, SKIN TONE AND HAIR TEXTURE / STYLE], and [HEIGHT / BUILD]. Shown full-body and centered, both feet visible with generous space around a clear readable silhouette. [PRACTICAL CLOTHING AND EQUIPMENT, WITH ONE COHERENT CULTURAL ACCENT IF APPROPRIATE]. Emphasize [TWO OR THREE DISTINCTIVE FACE / HAIR / SILHOUETTE ANCHORS]. [PURPOSEFUL HAND ACTION, POSTURE AND EXPRESSION]. The character should read clearly as [PROFESSION / NARRATIVE IMPRESSION], with [IMPORTANT DESIGN RESTRICTIONS]. Clearly hand-painted digital illustration with broad visible brush strokes, matte surfaces, simplified material transitions, and restrained detail. Limit clothing and equipment to [TWO NEUTRAL COLOR FAMILIES] and muted [ONE ACCENT COLOR], preserving the specified natural skin and hair colors under [RESTRAINED LIGHTING]. Suggest [SIMPLE ENVIRONMENT] through only two or three low-contrast masses, at most one indistinct environmental cue, and a simple ground shadow. Paint the background in two closely related neutral hues with wide brush strokes, soft or lost edges, and almost no internal detail. Reserve the strongest contrast and most defined edges for the face, hands, and identity anchors. Grounded worn far-future technology, practical materials, and a few large signs of age, damage, and repair. No photorealism, glossy CGI, microdetail, excessive sharpness, canvas-grunge texture, detailed background machinery, clutter, competing background highlights, text, or logos.**
 
 ### Example — Bren
 
-> **Cinematic painterly character portrait, 2:3 vertical — Bren, an adult human ship engineer recovering from a leg injury, shown full-body and centered with a clear silhouette. He wears patched engineering coveralls, worn work boots, and a modest thigh support wrap, holding a small hand tool and showing a tired, faintly wry expression; he should read as a capable civilian crewmate, with no military insignia or exile branding. Render as a clearly hand-painted digital illustration with visible brush strokes, broad value shapes, matte surfaces, and restrained detail rather than photorealism. Use a dark, desaturated palette of charcoal, brown-gray, dirty steel, pale skin, and muted amber, with warm side light and a subtle cool edge light. Keep the background minimal and painterly: a dark industrial ship interior suggested by a few large shapes and soft haze, quieter than the figure. No glossy 3D look, no microdetail, no colorful busy background, no text, and no logos.**
+> **Cinematic painterly character portrait, 2:3 vertical — Bren, an adult human ship engineer recovering from a leg injury, shown full-body and centered with a clear silhouette. He wears patched engineering coveralls, worn work boots, and a modest thigh support wrap, holding a small hand tool and showing a tired, faintly wry expression; he should read as a capable civilian crewmate, with no military insignia or exile branding. Render as a clearly hand-painted digital illustration with visible brush strokes, broad value shapes, matte surfaces, and restrained detail rather than photorealism. Emphasize his thigh support wrap, guarded stance, and wry expression. Limit clothing and equipment to charcoal and gray steel with muted amber as the single accent, preserving his natural pale skin under restrained warm side light. Suggest the ship interior through two broad charcoal-gray masses and one indistinct doorway, painted in two related neutral hues with wide brush strokes and soft edges. Add only a simple ground shadow; omit pipes, crates, panels, and floor debris. Keep the strongest contrast on his face and hands. No glossy 3D look, no microdetail, no colorful busy background, no text, and no logos.**
 
 ---
 
@@ -206,6 +229,26 @@ Screens may glow, but should not turn the room into neon cyberpunk.
 
 ---
 
+# Map Rendering
+
+Tactical maps use **3:2 landscape, orthographic top-down cutaway** by default. Use the cinematic painterly materials and broad shapes above, but prioritize spatial readability: deep shadows and haze must never hide doors, routes, boundaries, or important fixtures. A flat side elevation can replace the top-down view when vertical relationships drive the encounter.
+
+## Map Template
+
+Based on the [Peregrine Service 4 deck-plan prompt](image-todos.md#peregrine_service_4_deckpng). Replace the bracketed sections using the encounter's established layout; omit optional features that do not exist. Specify the actual number of spaces rather than retaining the example's five-room layout. Keep this template synchronized with the [backlog copy](image-todos.md#map-template).
+
+> **Cinematic painterly tactical [DECK PLAN / ENCOUNTER MAP], 3:2 landscape, orthographic top-down cutaway of [LOCATION / VESSEL, FUNCTION AND CONDITION], with [EXPLICIT SCREEN ORIENTATION, SUCH AS BOW LEFT AND STERN RIGHT]. [NUMBER] clearly separated readable spaces: [EACH SPACE, ITS SCREEN POSITION AND ITS MAIN GAMEPLAY FIXTURE]. Connect [EXACT MAIN ROUTE, NAMING EACH ROOM AND DOORWAY IN ORDER]. [OPTIONAL AIRLOCK / EXTERIOR ACCESS, ITS POSITION AND WHAT IT CONNECTS TO]. [OPTIONAL BYPASS: ENTRY, PATH, EXIT AND WHICH SPACE IT AVOIDS]. Show [PRESSURE DOORS / OTHER BOUNDARIES], clear walking routes, [REMOVABLE EQUIPMENT AND ITS REQUIRED CLEARANCE], and [RELEVANT HAZARDS, SEVERABLE CONNECTIONS OR EXTERIOR TETHER POINTS WITH EXACT POSITIONS]. Preserve these connections without adding rooms or shortcuts. Weathered charcoal steel, restrained [LIGHT COLOR AND SOURCE], broad visibly painted matte shapes, minimal clutter, clear wall boundaries and readable door gaps. Keep routes and important fixtures visible through the lighting. No perspective distortion, grid, people, text, labels, logos, glossy CGI or photographic microdetail; exact room connections and usable clearance are more important than decoration.**
+
+## Map Readability Checks
+
+- State screen positions as well as nautical directions where relevant; do not leave port/starboard orientation implicit.
+- Trace each route against the encounter: main path, bypass entry and exit, airlocks, exterior access, and any severable connection. Walls must not imply extra doors or shortcuts.
+- Check that removable equipment fits through every door and turn on its intended transfer route. Show exterior tether points and working clearance where play requires them.
+- Distinguish pressure-safe interiors from vacuum and other hazards with clear boundaries. Keep doors, walking lanes, and major fixtures readable at normal viewing size.
+- Depict the intended starting state without implying that players have already completed a solution. Include only discoveries appropriate for the map's audience.
+
+---
+
 # Quick Style Suffix
 
 For prompts where the subject description is already complex, this shorter block can be appended instead:
@@ -214,8 +257,10 @@ For prompts where the subject description is already complex, this shorter block
 
 For **characters**, additionally append:
 
-> **Full-body 2:3 portrait, clear silhouette, detailed figure against a significantly simpler low-detail background.**
+> **Full-body 2:3 portrait, both feet visible, clear silhouette with two or three distinct identity anchors. Two neutral clothing/equipment color families and one muted accent; preserve natural skin and hair colors. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes, soft or lost edges, at most one indistinct environmental cue, and a simple ground shadow. No detailed scenery or competing highlights. Strongest contrast and most defined edges on the face, hands, and identity anchors.**
 
 For **locations**, append:
 
 > **3:2 landscape, one dominant functional architectural feature, large readable industrial shapes, sparse supporting machinery and quiet peripheral areas.**
+
+For **maps**, use the [Map Template](#map-template) with its explicit connections and readability rules. If using the quick suffix, replace its deep-shadow and haze direction with clear walls, door gaps, and unobscured routes.

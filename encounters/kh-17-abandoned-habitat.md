@@ -5,7 +5,7 @@ size: M
 duration: "30–40 minutes"
 objective: "Reach the weak life sign in Module C and decide what else is worth saving from KH-17."
 pressure: "Only three parts of the abandoned habitat still have power, and the emergency grid is failing fast enough that rescue, salvage, and investigation compete for time."
-structure: "Nonlinear rescue-and-salvage encounter with three competing objectives, a declining power Counter, an open-ended medical extraction, and an optional Imperial mystery reveal."
+structure: "Medical extraction built around shared power allocation, optional salvage and evidence, and a concealed betrayal that can follow Mara into a later reunion."
 imageUri: "../assets/scenes/kh_17_abandoned_habitat.png"
 stages: ["2 — Khepri-Null"]
 ---
@@ -19,7 +19,7 @@ stages: ["2 — Khepri-Null"]
 - **Adventure stage:** 2 — Khepri-Null. Optional habitat rescue and bearer-network evidence in Stage 2.
 
 - **Habitat:** KH-17, a small civilian orbital settlement whose population dwindled from 312 before a final evacuation roughly eighteen days ago.
-- **Last resident:** **Mara Venn**, a traffic-control specialist left behind in Module C because her bulky recovery pod could not fit the last evacuation shuttle.
+- **Last resident:** **Mara Venn**, a traffic-control specialist left behind in Module C after her former Far Horizon crewmates deliberately refused to transport her; the pod-size explanation is her concealment of that decision.
 - **Condition:** Mara is alive, lucid in short bursts, severely weakened, and dependent on a jury-rigged recovery pod.
 - **Three powered islands:** Module C life support, a docked maintenance skiff, and the old traffic-control archive.
 - **Pressure:** the habitat’s emergency grid is failing. The crew can rescue Mara, salvage useful equipment, investigate the evacuation, or spend resources restoring power—but they should not be able to do everything for free.
@@ -30,7 +30,10 @@ stages: ["2 — Khepri-Null"]
 - **Deeper prize:** a damaged encrypted packet can be physically removed from the archive. It contains fragments concerning `KEY VIABILITY / THRESHOLD CONDITION`.
 - **Authorization:** `EXECUTIONER PRIME` is an archival execution-authority credential, not a named individual or proof that the branding executioner directs the network. The records authorize keeping bearers alive until arrival; they make no promise about life afterward.
 - **Future NPC:** if rescued, Mara can become a recurring navigation, communications, and transponder specialist. Do not decide that she joins permanently; give the crew and Mara room to establish that relationship later.
+- **Concealed history:** Mara diverted emergency power away from two trapped Far Horizon crewmates to her own failing medical support, then falsified the load report. Both died. Joren refused her evacuation when the manual override was discovered; Bren left a written accusation. The note and log permit discovery before rescue, without making investigation mandatory.
 - **No fixed solution:** the pod can be moved with station machinery, the maintenance skiff, exterior EVA transfer, partial disassembly, improvised rigging, or another plausible method.
+
+- **Faction ties:** Mara is a civilian **Refugee Fleet** member separated from her evacuation community. Her evacuation contact list and account of the departing households make this discoverable; it grants no knowledge of the project or authority over the crew.
 
 ## Stunt Suggestions
 
@@ -78,26 +81,31 @@ stages: ["2 — Khepri-Null"]
 
 🃏 Place **Emergency Power** face up at `3/4`.
 
-Reduce it by 1:
+### Allocate Power Before Work
 
-- after each substantial powered objective,
-- after a consequential delay,
-- on a risky failure when strain on the grid is an appropriate consequence.
+The failing grid has **two working supply channels** at `3/4` or `2/4`, one at `1/4`, and none at `0/4`. Three loads compete: **Module C pod**, **cargo rail/skiff pump**, and **archive**. Say which are connected before an operation; switching a sound breaker is routine. Basic lighting and manual access do not consume a channel.
 
-Do not reduce it for routine movement, short conversation, or simple observation.
-
-The crew can raise it by restoring or sacrificing another power source when the fiction supports it.
+- The pod needs one channel while connected. With it off, its reserve covers **one substantial work interval**; warn when that reserve is spent. Reconnect it before another interval or provide independent support. Reconnecting preserves the remaining reserve; it does not recharge it instantly.
+- One coordinated interval can finish work on **both powered loads**. Helpers do not drain the grid separately. Rescue using the pod and cargo rail can therefore finish together; someone hand-copying an already visible log can work alongside them.
+- Reduce **Emergency Power** by **1 per substantial work interval**, not per person or completed objective. A failure that drains power replaces that ordinary loss; never silently stack both. Conversation, orientation, and choosing breakers are free.
+- An archive copy, pumping the Fuel reserve, or moving the stabilized pod along the rail each needs one interval with its relevant load powered. Protected packet reconstruction or stripping extra lockers is another interval. Explain that cost before committing.
+- **Teamwork:** one exile stabilizes Mara independently while another powers the archive and pump; a strong crewmate can hand-haul the pod while an engineer protects its feed. Combine specialties to keep a third objective possible rather than charging extra turns for helpers.
+- **Solo methods:** use the pod battery for one archive/pump interval, then reconnect it; hand-haul with the station winch; or power the pod from the crew ship's service lead. The lead needs an interval to rig, occupies a clear route, and must be disconnected before departure. No particular class is required.
 
 | Power | Habitat state |
 | --- | --- |
-| `3/4` | Module C, skiff berth, and traffic archive remain powered. |
-| `2/4` | Lights dim; doors and cargo rails respond slowly; nonessential heat shuts down. |
-| `1/4` | Module C pod switches partly to internal reserve; the archive warns of imminent shutdown. |
-| `0/4` | Habitat blackout. Attitude control fails, the station begins a slow tumble, and powered objectives become manual or EVA problems. The crew has time for one final risky objective before safe undocking becomes difficult. |
+| `3/4`–`4/4` | Two selected loads work; the third needs reserve or manual methods. |
+| `2/4` | Two loads still work; heat fails outside the occupied areas. |
+| `1/4` | Only one grid channel remains; make the allocation visible. |
+| `0/4` | Blackout and worsening docking drift. Independent supplies still work; one final immediate operation is possible before undocking becomes dangerous. |
 
-💡 This Counter is a choice generator, not a punishment timer. If the crew invests effort or sacrifices useful salvage to restore power, reward it.
+Burning the skiff's reserve restores 2 power, up to `4/4`, and restores two channels; it costs the 1 Fuel reward. A safe independent supply or clever combination can save all three objectives. That is earned teamwork, not a reason to invent another failure.
 
 ## Three Immediate Objectives
+
+![Use the attached SVG schematic assets/maps/kh_17_rescue_routes_layout.svg as the layout reference. Preserve its room connections, door clearance, fixture positions, and interior-versus-vacuum boundaries. Labels, legend, colored blocks, and explanatory marks are reference annotations only; omit them from the final painting. Cinematic painterly rescue-route schematic, 3:2 landscape, orthographic top-down diagram of the useful surviving portion of KH-17, an abandoned modular orbital habitat. Show Module C on the left with a bulky recovery pod and empty bunks; a broad pressurized service-corridor route with multiple powered doorways and one cargo rail leads to a compatible cargo berth on the right. Branch the traffic-control archive off this service route above it, and place the docked maintenance skiff below the station at its underside berth with its reserve pump and generator visibly distinct. All corridors and cargo doors on the pod route must fit the pod; depict an ordinary narrow passenger hatch separately from the wide cargo opening. Preserve external clearance between Module C cargo access, the skiff, and the compatible berth for an improvised exterior transfer, without drawing an already rigged tether or implying breathable space. Suggest dead residential modules only as closed peripheral silhouettes; add no explorable rooms or secret routes. Make the pod, cargo rail and skiff pump, and archive three clear functional groups, without portraying all three as powered simultaneously. Show no resident, bodies, hidden notes, archive contents, or fixed power-state overlay. Grounded aging industrial construction, broad visibly painted matte charcoal and blue-gray masses, pale readable walls and door gaps, sparse amber emergency lamps. Schematic connections take priority over exact scale or decoration. No grid, perspective, text, labels, logos, glossy CGI, photographic texture, or dark shadows over routes.](../assets/maps/kh_17_rescue_routes.png)
+
+Schematic orientation for the three objectives: the service corridors and cargo rail carry the pod toward a compatible berth; the skiff offers an exterior alternative. Show current power allocation with movable markers. This is not a scale plan of the abandoned residential modules.
 
 The crew can approach these in any order.
 
@@ -126,10 +134,27 @@ Completing one may make another easier or harder.
 - **Useful knowledge:** station layout, traffic systems, transponders, docking protocol, and the evacuation.
 - **What she does not know:** she has no special knowledge of an exile’s powers, hidden abilities, Outcome Cards, or private history unless told.
 
+### The Note She Kept — Storyteller Truth
+
+Mara used to navigate for **Far Horizon**, before settling at KH-17 and joining its Refugee Fleet households. Joren and Bren returned on an evacuation contract. During preparations, two of their crewmates entered a damaged pump compartment to restore the station's medical supply. A failed bus left enough power for either their emergency pressure pumps or Mara's already-connected recovery pod until help could reach them.
+
+Mara had the controller. She locked priority to herself despite hearing the two workers report collapsing pressure, and overwrote the automatic allocation that would have kept them alive. She might have died if she waited; there was no safe third solution available to her in those seconds. **Her further betrayal was reporting an unavoidable bus failure while the others searched for a fault she had created.** The manual override log exposed her before evacuation.
+
+Joren refused to load her, fearing someone who would secretly sacrifice crewmates again. Bren objected to killing her but still helped leave her behind. They left eighteen days of medical supplies, a maintenance skiff without an enclosed medical bay, and this note beneath the pod's restraint strap:
+
+> _Mara—You gave their pumps to your pod. We heard them asking you to stop. Then you let us believe it was the bus. There was room through our cargo hatch. Joren barred it. I left the supplies; I still walked away. We are not taking you. —Bren, Far Horizon_
+
+- **Why no later rescue:** Joren closed the evacuation manifest at zero and withheld her location from the transport office. A burned transmitter cannot send a distress call. The skiff can tug a pod once someone rigs and stabilizes it, but Mara cannot climb out and perform that work herself. Nobody at nearby Patchwork has received a living-patient request. Distance alone was never the obstacle.
+- **Discoverable:** the note is folded under the exterior strap, visible during careful pod preparation; Mara asks that it stay with her. The independent override log is on the pod's power controller, readable without the Imperial archive. The manifest and cargo-hatch dimensions refute her initial claim that she simply would not fit.
+- **What she says first:** “They couldn't take the pod.” If confronted with the note, she admits the diversion but initially calls the cover-up panic. She wants rescue before judgment; she does not demand forgiveness or claim the others consented.
+- **Player choice:** stabilize first, investigate, take her to independent care, confront her, or refuse. Knowing her history does not prescribe an answer. The earlier fatal power choice has no hidden perfect solution; the present rescue deliberately has better options through teamwork.
+- **Later meeting:** her retained note provides the first introduction to Joren and Bren in a fresh campaign. A cargo appointment can bring Far Horizon to Patchwork on a later shift or to Sable. Mara chooses whether to meet them; use a message if they are distant, and preserve death or captivity. Their abandonment is not a Smugglers policy, and her act does not indict the Refugee Fleet.
+- **Existing campaigns:** this is preparation for undisclosed history, not a rewrite of witnessed events. If an established account contradicts it, retain that account; never retroactively announce that players already knew or forgave this.
+
 ### The Recovery Pod
 
 - Keeps Mara stable but is bulky and awkward.
-- Too large for the small passenger shuttle used in the evacuation.
+- Too large for an ordinary passenger hatch, but Far Horizon had a compatible cargo hatch. Her former crew refused it; lack of transport was a consequence of that refusal, not an unavoidable engineering fact.
 - Fits KH-17’s service corridors and cargo access, but several powered doors and one cargo rail lie between Module C and a compatible ship berth.
 - Disconnecting it carelessly threatens Mara’s condition.
 - Its internal reserve is limited.
@@ -167,7 +192,7 @@ A useful default:
 
 ### At `0/4` with Mara Still Aboard
 
-The pod survives on its own battery long enough for **one immediate rescue attempt**.
+If its one-interval reserve remains, the pod supports **one immediate rescue attempt**. If already spent, state that it needs the rigged independent supply or immediate manual stabilization; do not silently refill it at blackout.
 
 - Do not kill Mara automatically.
 - State the danger clearly.
@@ -235,7 +260,7 @@ If the skiff is used outside while KH-17 begins tumbling, state clear collision 
 - Imperial logistics and support traffic stopped.
 - The habitat evacuated roughly eighteen days ago.
 - The official register was closed at `0 residents` even though Mara remained behind.
-- Mara’s recovery pod was logged as **non-transferable medical equipment**, not as a missing passenger.
+- Joren’s evacuation submission logged Mara’s pod as **non-transferable medical equipment**, concealing a living passenger deliberately refused carriage. His transport signature is separate from the older Imperial archive.
 
 🔎 None of this proves a single dramatic attack. The station died by abandonment.
 
@@ -375,7 +400,7 @@ She can provide:
 - help reading transponder and route records,
 - a grounded NPC perspective on what the crew has discovered.
 
-She remembers the evacuation and wants to locate the other evacuees once stable. If shown the earlier convoy log, she can connect its dates to later traffic restrictions; she did not witness the final destination, know Iona's allegiance, or learn what the living keys do. Tell the crew which assertions are a log entry, her memory, or her inference. Rescue buys a relationship to develop, not compulsory loyalty or a complete conspiracy briefing.
+She remembers the evacuation, conceals her power diversion until challenged or she chooses to disclose it, and wants to locate the other evacuees once stable. Seeing Far Horizon again may mean accusation, an apology without reconciliation, or a refusal to speak. If shown the earlier convoy log, she can connect its dates to later traffic restrictions; she did not witness the final destination, know Iona's allegiance, or learn what the living keys do. Tell the crew which assertions are a log entry, her memory, or her inference. Rescue buys a relationship to develop, not compulsory loyalty or a complete conspiracy briefing.
 
 Do not immediately turn her into a fully capable adventuring companion. She needs recovery.
 
@@ -391,7 +416,7 @@ A useful first conversation prompt:
 
 ## ⚖️ Resolution
 
-- **Mara rescued:** Mara Venn survives and becomes a recurring contact or potential crew member; her future relationship is established through play.
+- **Mara rescued:** Mara Venn survives and becomes a recurring contact or potential crew member; her future relationship is established through play. Record whether the note and override were found, what she admitted, and whether a Far Horizon meeting was requested. Rescue is not forgiveness.
 - **Recovery pod retained:** the crew may keep the bulky medical pod as useful ship medical equipment if they successfully transfer it.
 
 <GameCard type="AssetCard" slug="base_healing" modifierSlug="base_permanent" />
@@ -416,6 +441,10 @@ A useful first conversation prompt:
 - If the crew left valuable salvage behind, KH-17 remains a possible return location—but future salvagers may reach it first.
 
 💡 End once Mara’s fate is settled and the crew decides whether to leave, spend resources stabilizing KH-17, or make one final salvage attempt.
+
+### Faction Consequences
+
+If rescued, Mara can provide an evacuation reference for **+1 Refugee Fleet Relations** when it reaches a Fleet contact. A later unfamiliar convoy supplier can recognize the rescue and accept a supply guarantee. Her decision to stay with the crew remains personal; do not award the same rescue again when the reference is reused. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

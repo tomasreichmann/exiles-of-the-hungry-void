@@ -11,6 +11,37 @@
 - Discovered agents can be confronted early. Do not falsify good investigation or force trust so a later betrayal can happen.
 - These are narrative profiles, not new Mighty Decks records. Encounter authors choose an existing base Actor and at most one supported overlay from the installed catalog when a scene needs cards; do not invent named slugs or assign the Horror a routine early combat stat block.
 
+## Faction Affiliations
+
+Use these defaults with the [glossary roster](glossary.md#factions-and-groups) and [Relations guidance](game-design.md#faction-relations-and-continuity). An independent livelihood is compatible with membership. In a continuing campaign, introduce previously unstated ties through new conversations or documents; preserve contrary established facts and never backdate Relations awards or disclosures.
+
+| Actor | Actual affiliation | Connection and consequence beyond this NPC |
+| --- | --- | --- |
+| Iona Rell, Halden Pike, Damar Rusk | Project Threshold, within the Solarian Empire | Actual field reports and orders reach other project personnel; their covers do not confer Refugee Fleet or Smugglers membership. |
+| Elian Sere | Solarian Empire | Authenticated testimony or public return can affect Imperial Relations; opposition to Rusk does not imply disloyalty to Elian. |
+| Leda Noll | Still Lanterns | Introductions to other custodians carry earned trust; unrelated Void cultists do not inherit it. |
+| Carl Day | Smugglers | Trade references travel with his network; he retains station ownership and self-serving bargains. Compact referrals remain a commercial tie. |
+| Tamsin Korr | Machinist Church, lay member | Signed repair references reach other Church workshops. She rejects doctrinal policing in her independent yard. |
+| Veyra Quill | Void Seers | Shares only agreed, sanitized findings with research contacts; her network is not a psychic hive mind. |
+| Orris Dane, Petra Voss | Carrion Compact | Work references and witnessed claim settlements reach other member contractors. Neither loses control of their business or individual judgment. |
+| Mara Venn, Una Pell, Rolan Beck, Galen Marr | Refugee Fleet | Evacuation contacts, passenger messages, and mutual-aid references carry rescues and worker settlements to unfamiliar convoy crews. |
+| Joren Vale, Bren | Smugglers | Far Horizon can provide transport references after actual contact; preserve the ambush and rescue history without inventing a faction order behind it. |
+| Nera Holt, Fenn Aster | Unaffiliated | Second Chance's isolation and reliance on deceptive aid matter to the fiction. Track personal obligations; no new exile faction or automatic Imperial membership. |
+| Grey Wake captain | Unaffiliated | Neutral paid towing is the captain's defining role; a personal contract is not faction service. |
+| Frozen exile / historical Kellan Ryse | No current affiliation established | Exile and former Imperial employment do not establish present loyalty. Preserve the recorded death. |
+| Unnamed local civilians and service staff | Only as established in their scene | Do not assign an entire hub to its best-known resident's faction. |
+
+Faction balance is a soft design preference, not a demand for every faction in every scene. Khepri-Null's short jobs introduce four openly affiliated contacts without rewriting the established cast's loyalties:
+
+| Actor | Affiliation | How deeds reach others |
+| --- | --- | --- |
+| Asha Dorn | Solar Legion | Signed hardware receipts and witnessed service corrections reach logistics colleagues; no automatic Empire or Threshold Relations. |
+| Quen Mott | Doomsayers | Mortuary dockets and fulfilled permissions reach partner recovery crews. |
+| Willa Sorn | Hemomancers | Donor/supply accounts reach Coven practitioners on the same Relations track. |
+| Xara Flint | Pirates | Cargo guarantees or specific grievances reach her named-in-play partners, not every pirate. |
+
+Any of these can first meet the crew through a job or later service. No prior friendship, delivered report, or survival is assumed.
+
 ## Cast at a Glance
 
 | Actor | Public role | Hidden role / private agenda | Default relationship |
@@ -22,13 +53,13 @@
 | Leda Noll | Custodian at traveling gatherings | Still Lanterns keeper guarding a Hush Reliquary | Conditional protector |
 | Nera Holt | Captain of Second Chance | Believes service will buy her marked crew freedom | Competitor who can become an ally |
 | Fenn Aster | Second Chance's engineer | Quietly collecting contradictions in promised treatment | Cautious source and loyal crewmate |
-| Mara Venn | Rescued traffic specialist | Wants to find KH-17 evacuees and choose her own future | Independent companion or contact if rescued |
+| Mara Venn | Rescued traffic specialist | Conceals a fatal power diversion and false report; wants safety and a future beyond it | Rescue does not imply forgiveness or crew membership |
 | Carl Day | Mobile trader | Profit and independence | Exact bargains, no secret Imperial allegiance |
 | Tamsin Korr | Shipwright and broker | Keep ships useful and her yard solvent | Practical ongoing project partner |
 | Veyra Quill | Information broker | Build influence and resist Imperial encroachment | Professional, contractual discretion |
 | Orris Dane | Recovery contractor | Earn a living without being ruined by hidden risks | Peer, employer, or rival contractor |
 
-New NPC initials D, E, I, H, L, N, and F are distinct from established C, M, T, V, O and playtest B, J, K. Reserve the latter for Bren, Joren Vale, and Kellan Ryse. Do not introduce a new first name without checking the glossary.
+Check the glossary before naming another NPC. The Khepri-Null additions reserve **A** for Asha, **Q** for Quen, **W** for Willa, and **X** for Xara; all four differ from the existing named NPC initials. Player characters remain separate from this cast.
 
 ## Iona Rell — Help With a Destination
 
@@ -114,13 +145,28 @@ New NPC initials D, E, I, H, L, N, and F are distinct from established C, M, T, 
 
 | Actor | Independent want | Introduction / next return / later consequence | Knowledge boundary |
 | --- | --- | --- | --- |
-| Mara Venn | Locate KH-17 evacuees, regain independence, and decide whether shipboard life suits her. | Rescue if chosen; a traffic message identifies evacuees; she asks the crew to take a meaningful detour. | Traffic expertise, not automatic knowledge of the whole conspiracy. Preserve the saved game's Hemomancy disclosure timing. |
+| Mara Venn | Regain independence without admitting that saving herself killed two former Far Horizon crewmates; later decide what accountability she can face. | Rescue if chosen; retained note and independent override log expose her choice; a later cargo appointment can bring Joren/Bren into reach. | Traffic expertise, not automatic knowledge of the whole conspiracy. Preserve the saved game's Hemomancy disclosure timing. |
 | Carl Day | Profit while keeping his mobile station outside anyone else's control. | Existing chart bargain; a move or emergency; a profitable demand conflicts with a precise promise he already made. | Recognizes Exile Brands, not initially Void Marks. May sell observations or take a contract without being rewritten as a longstanding agent. |
 | Tamsin Korr | Keep the yard solvent and independent ships repairable. | Existing repair job; sends progress and parts choices; asks for a shipment that unlocks the crew's next compartment. | Engineering clues she has actually inspected; no innate occult explanation. |
 | Veyra Quill | Trade valuable information and gain influence against Imperial encroachment. | Existing broker contact; a buyer reacts to sanitized findings; she offers a consequential publication or sale on explicit terms. | Respects negotiated source anonymity. Sanitized resale creates consequences without inventing a broken promise. |
 | Orris Dane | Earn predictable pay and protect his recovery workers. | Existing job; competes or teams up on a contract; refuses a hidden-risk job unless the crew shares evidence. | Knows employers and recovery routes, not their entire secret program. |
 
-Joren Vale and Bren are conditional playtest contacts aboard Far Horizon, separate from Second Chance. Joren balances survival against a debt; Bren personally remembers being saved. Use a recovery contract or parts delivery to bring them back, without retroactively branding them or rewriting their old ambush as an Imperial operation. Kellan Ryse is dead in the saved campaign; his engineering history or notes may recur, not his living presence. The maintenance drone remains a companion Asset with its established limits.
+Joren Vale and Bren command and maintain Far Horizon, separate from Second Chance. In fresh preparation, Mara was their navigator before settling at KH-17: Joren refused her evacuation after she diverted power from two trapped crewmates and concealed it; Bren left the note and supplies but still abandoned her. A later Patchwork cargo appointment or Sable stop can introduce them without an assumed ambush. If the recorded ambush and Bren rescue happened, preserve those events and personal debts. Do not retroactively brand them, make their conduct faction orders, or override a contradictory witnessed account of Mara’s rescue. Kellan Ryse is dead in the saved campaign; his engineering history or notes may recur, not his living presence. The maintenance drone remains a companion Asset with its established limits.
+
+## Khepri-Null's New Working Contacts
+
+Portraits, full introduction cues, and short jobs are linked below; reuse their exact portrait paths on return. They can refuse a bargain and remain people with further work, rather than becoming disposable service menus.
+
+| Actor / first scene | Memorable history and behavior | Wants / changed return |
+| --- | --- | --- |
+| **Asha Dorn**, [Clean Handover](../encounters/clean-handover.md) | Legion sergeant who signed an evacuation manifest later used to favor officers' families. Cropped silver hair, bent ear, grease pencil, one polished buckle; reads receipts aloud while touching each item. | An accountable delivery. Returns with the consequence of her signed correction or a request to testify, not a secret command over the bearer network. |
+| **Quen Mott**, [Last Effects](../encounters/last-effects.md) or [Lost Shuttle Rescue](../encounters/lost-shuttle-rescue.md) | Survived using a pump driven by reclaimed tissue. Tall mortuary specialist with ceramic finger splints and a yellow teacup; cheerful about death, exact about permissions. | Useful remains and repeat clients. Returns with a family's response, a settled mortuary obligation, or a priced rescue; no supernatural protection. |
+| **Willa Sorn**, [Cold Chain](../encounters/cold-chain.md) or [Fuel for the Freezing](../encounters/fuel-for-the-freezing.md) | Kept an evacuation ward supplied through sustainable voluntary donations. Burgundy scarf, insulated apron, branching forearm scars; measures her tea before drinking. | Viable stock and donors who recover. Returns as supplier, a Coven introduction, or a Red Thread delivery contact; she cannot cure Marks by taking blood. |
+| **Xara Flint**, [A Part in Motion](../encounters/a-part-in-motion.md) or [Fuel for the Freezing](../encounters/fuel-for-the-freezing.md) | An unpaid cargo officer who discovered raiding was profitable long after her original grievance was settled. Mismatched orange pressure jacket, broken nose, heavy cargo hook; tests a handshake like a tow cable. | A working tug and profitable exit. Returns as creditor or passage negotiator, with the actual cargo claim and prior boundaries remembered. |
+
+## Mara's Reunion Is Not a Verdict
+
+The KH-17 note and pod controller supply independent evidence of Mara's act and her crew's retaliation. A meeting can produce admission without forgiveness, restitution without renewed membership, or refusal to meet. Mara chooses whether to attend. Joren admits barring the cargo hatch; Bren can authenticate the note and acknowledge that leaving supplies did not make abandonment safe. Nobody speaks for dead crewmates or the player crew. If Spin Cycle would lose its comic respite to this discussion, arrange a private Patchwork or Sable meeting instead.
 
 ## Relationship Links That Generate Scenes
 

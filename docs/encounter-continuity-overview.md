@@ -20,10 +20,10 @@ Use this with the [adventure flow](../encounters/exiles-adventure-flow.md) for t
 | [On Vector](../encounters/on-vector.md) | Free update; optional archive/stores/credential intrusion. | Report sent or blocked, finite stores, slots, certificate; Khepri Far leg 1 Fuel, normal engines. |
 | [Last Passenger](../encounters/the-last-passenger.md) | Take over a trapped passenger's control of a wreck; rescue her and preserve its emergency Fuel. | Una's condition/location and promises, reserve burned or recovered, Tools, wreck stability, and optional eleven-second observation; no indispensable witness. |
 | [Wayfarer Nine](../encounters/wayfarer-nine.md) | Broker a salvage settlement, support a claimant, or accept limited paid work. | Petra/Rolan trust and obligations, cargo and robot ownership, Fuel and optional Access Module; previously earned Power Cell benefits remain. |
-| [KH-17](../encounters/kh-17-abandoned-habitat.md) | Rescue Mara, take Fuel, or preserve records as power fails. | Mara's actual state, pod/cargo, convoy failure, credential, optional packet. |
-| [Patchwork](../encounters/patchwork-yard.md) | Project and berth relationship; return after recovery. | Rival favor/grievance, Iona only if unseen, precise deal, rooms/PU. |
-| [Peregrine](../encounters/peregrine-service-4.md) | Synchronizer first; optional salvage/apparatus. Far 1 includes return. | Unit intact/lost, procurement alternative, retained salvage and explicit losses. |
-| [Eleven Minutes](../encounters/eleven-minutes-khepri-null.md) | Two passive snapshots, optional interference, departure. | Filter/suppression leads, actual trace; first Spin leg 1 Fuel. |
+| [KH-17](../encounters/kh-17-abandoned-habitat.md) | Rescue Mara, take Fuel, or preserve records as power fails. | Mara's actual state, power allocation, pod/cargo, note/override discovery, Far Horizon meeting choice, convoy failure, credential, optional packet. |
+| [Patchwork](../encounters/patchwork-yard.md) | Project and berth relationship; return after recovery. | Rival favor/grievance, visit/shift and finite board, four new faction contacts, Iona only if unseen, guaranteed deal, rooms/PU. |
+| [Peregrine](../encounters/peregrine-service-4.md) | Synchronizer first; optional salvage/apparatus. Far 1 includes return. | Unit intact/lost, A Part in Motion alternative, accidental activation log, actual exit routes, retained salvage and explicit losses. |
+| [Eleven Minutes](../encounters/eleven-minutes-khepri-null.md) | Two passive snapshots, optional interference, departure. | Posted appointment met/missed/declined, filter/suppression leads, actual trace; first Spin leg 1 Fuel, no permission gate. |
 | [Spin Cycle](../encounters/spin-cycle-laundry-day.md) | Four-hour stop; one project or relationship beat. | Actual room/cabin furnished, promises, suppression expiry; no assumed Hush cover. |
 | [Damaged Relay](../encounters/the-damaged-relay.md) | Choose salvage before collapse. | Optional drone, Fuel, container; no container means no Cargo scene. |
 | [Dead Man's Cargo](../encounters/dead-mans-cargo.md) | Open now, later, or never; no travel charge. | Meridian Wake evidence/tools; pursuit only from an actual escaped signal. |
@@ -66,12 +66,23 @@ Use one changed return and a consequential choice when play permits. Omit unavai
 | Elian | Authenticated clue → Pale conversation → extraction terms. | Attendants, testimony, and political independence; intermittent refuge link. | Lost contact can be repaired; death/entrapment changes the prize, not crew freedom. |
 | Leda | Sable gathering → parts/transport request. | Protect fugitives or next community event; planned markets/carriers. | Trained helpers can teach existing procedures; no free relic or universal expert. |
 | Nera / Fenn | Berth conflict → receipt/repair dispute → queue choice. | Trust evidence or keep promised service; own repairs/slots explain overlap. | Rival captive only if actually captured; Galen can be the initial unrelated captive, never a replacement for a rescued person. |
-| Mara | Optional rescue → evacuee message → requested detour. | Support her independent future; traffic contacts carry news. | Records replace her help; no forced membership or premature Hemomancy disclosure. |
+| Mara | Optional rescue → concealed note/override → chosen Far Horizon reunion. | Support safety without compulsory forgiveness; a later cargo appointment or message carries the contact. | Records replace her help; no forced membership or premature Hemomancy disclosure. |
 | Carl | Chart bargain → moved station attack → exact upgrade promise. | Hold him to terms or isolate his beacon; commercial choice and drive explain movement. | Omit the emergency; his shop is not the only resource source. |
 | Tamsin | Yard contract → installation → next-room shipment. | Share berth, repay debt, choose room; couriers and returns carry quotes/fittings. | Other service workers follow procedures at stated cost; no repeated reward. |
 | Quill | Transaction → buyer's precise extract request → publication choice. | Approve distribution or keep privacy; message/buyer connects scenes. | Main-crisis authentication survives; no invented confidentiality breach. |
 | Orris | Recovery job → changed hazard estimate → worker-safety decision. | Share risk evidence or lose contract; ordinary recovery economics. | Other work/barter supplies resources; no mandatory conspiracy job. |
-| Joren / Bren | Recorded Far Horizon history only → laundry/recovery return. | Ask for aid without assuming loyalty; delivery/shared berth explains meeting. | No retrospective Marks or merger with Second Chance; Kellan stays dead in that save. |
+| Joren / Bren | Mara’s note, supply bargain, or recorded Far Horizon history → cargo appointment / chosen private reckoning. | Their abandonment and her fatal diversion remain separate wrongs; introduce first meetings without an invented ambush. | No retrospective Marks or merger with Second Chance; Kellan stays dead in that save. |
+
+## Short Khepri-Null Connections
+
+| Scene | Record after the single decision |
+| --- | --- |
+| [Cold Chain](../encounters/cold-chain.md) | Willa introduced/alive/reachable; stock saved, full/partial pay, donor permissions and actual reports. |
+| [Clean Handover](../encounters/clean-handover.md) | Asha's receipt, civilian cache disposition, pay, and public maintenance time; no project allegiance inferred. |
+| [Last Effects](../encounters/last-effects.md) | Quen's terms, actual cabin capacity, effects/body recovered, one existing Mirror Contact interval and payment. |
+| [A Part in Motion](../encounters/a-part-in-motion.md) | Xara's trade, cargo claim, recovery/rebuild, repair favor if incurred, original drive/room reward paid once. |
+
+These contacts may first appear in the resource fallbacks. A later job then changes an existing relationship rather than pretending they have never met. Keep faction, personal trust, debt, and delivered reports distinct.
 
 ## Optional Campaign Ledger
 

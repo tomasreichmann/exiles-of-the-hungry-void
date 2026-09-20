@@ -37,6 +37,8 @@ stages: ["0 — Session 0"]
 - Ten minutes of warming or suitable engineering stabilization in shelter removes 1 **Freezing** without Materials or a required class. Distress recovers separately. The frozen patron's existing fatal damage is particular to him, not proof that ordinary Mark cold cannot be treated.
 - Keep the executioner's role and the destination secret. This encounter reveals only the compulsion, the cold, and the failure of removal.
 
+- **Faction ties:** Carl belongs to **Smugglers**, while owning his station outright; his openly offered cargo references establish the connection. Iona is secretly **Project Threshold**, not Refugee Fleet. Her actual reports reach only the project contacts who receive them.
+
 ## Stunt Suggestions
 
 <CardRow>
@@ -429,6 +431,10 @@ Before the crew leaves, Carl adds Last Stop Exchange's retail beacon to the char
 - **Changed state:** The crew has met under pressure, secured or identified a route forward, and learned that exile was not the Empire's final sentence.
 
 - **Resource fallback:** at 0 Fuel, use [Fuel for the Freezing](./fuel-for-the-freezing.md); at 0 Shuttle Integrity without another route to safety, use [Lost Shuttle Rescue](./lost-shuttle-rescue.md). Resume this stage afterward.
+
+### Faction Consequences
+
+Routine chart purchases earn no Relations. A consequential smuggling favor or betrayal can travel through Carl's cargo references; record Smugglers Relations and the deed, not automatic trust from Carl. An unfamiliar smuggler can later accept that reference or demand collateral. Iona's reports carry only witnessed choices to Project Threshold. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

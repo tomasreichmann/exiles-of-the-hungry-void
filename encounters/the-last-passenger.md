@@ -23,6 +23,8 @@ stages: ["1 — The First System"]
 - **Objectives connect:** relieve the load, free Una, and move her through the lock. A good plan may solve several problems together. Engineering holds a finite reserve worth **2 Fuel**, also available to buy rescue time.
 - **Short version:** establish contact, let Una explain the local mechanical cutoff, resolve the crew's rescue plan, then cut to the reunited cabin.
 
+- **Faction ties:** Una is a civilian **Refugee Fleet** member; Hearthlight's evacuation manifest identifies the displaced passengers and their convoy rendezvous. Her membership gives her people to return to, not a duty to join the protagonists.
+
 ## Stunt Suggestions
 
 <CardRow>
@@ -65,6 +67,10 @@ stages: ["1 — The First System"]
 - **Limits:** she accepts losing the damaged prosthetic forearm if warned and offered that route. She refuses to donate blood for convenience. Threats make her guarded; she asks to be delivered to a public berth afterward.
 
 ## The Rescue Playground
+
+![Use the attached SVG schematic assets/maps/hearthlight_rescue_deck_layout.svg as the layout reference. Preserve its room connections, door clearance, fixture positions, and interior-versus-vacuum boundaries. Labels, legend, colored blocks, and explanatory marks are reference annotations only; omit them from the final painting. Cinematic painterly rescue deck map, 3:2 landscape, orthographic top-down cutaway of Hearthlight, a damaged civilian transport. Arrange the surviving spaces left to right: bent docking collar and lock, passenger gallery, emergency helm, and Engineering reached through a hatch beside the helm. Keep the gallery and helm wide enough to move the removable helm seat frame back through the lock. At the helm show the crushed arm socket and fallen brace beside the emergency control, without depicting the trapped patient. In the gallery show handrails and a cargo winch. In Engineering show a manual control pawl, distorted cutoff-cable housing, and one reserve cradle with a transfer hose. A narrow service trunk leads from Engineering to the exterior stuck-thruster isolation valve; show its outer section open to black vacuum and the exposed power lead at its mouth. Distinguish pressure-safe rooms from the exterior with clear hull boundaries. No alternate corridor or extra escape hatch. Grounded worn far-future steel, hand-painted broad matte shapes, charcoal and blue-gray palette, restrained amber load lamps, high-contrast door gaps and clear cargo clearance. Show the starting damage only, without a severed collar or later collapse. No people, grid, perspective, movement arrows, text, labels, logos, glossy CGI, photographic microdetail, or clutter that obscures the route.](../assets/maps/hearthlight_rescue_deck.png)
+
+Use this map to track the patient, rescuers, reserve, and extraction route. The service trunk ends in vacuum; the ordinary rescue route stays pressurized.
 
 The lock connects to a passenger gallery, then the emergency helm. A hatch beside the helm leads to Engineering; a narrow service trunk connects Engineering to the exterior thruster cutoff. These are adjacent Zones if position matters. Una, the socket, and the manual control are all in the helm Zone.
 
@@ -144,6 +150,10 @@ Resolve these quickly once pressure ends. Supplies are finite, including on retu
 - **Carry forward:** passenger and arm condition, promises, reserve spent/recovered, Tools, archive, hull damage, and whether the wreck is stable. Necessary rescue, useful resupply, and repairs do not trigger delay cold. Existing Freezing still needs normal treatment.
 
 💡 End when the crew secures Una and decides where to deliver her, establishes a stable recovery, or leaves with the consequences understood. Give the cabin reunion a brief moment: a rescued stranger asking for a drink while these exiles discover they can do something difficult together. Let the players decide how they respond.
+
+### Faction Consequences
+
+Rescuing Una earns **+1 Refugee Fleet Relations** when her account or the evacuation record reaches the convoy. An unfamiliar Fleet supplier can later honor that rescue reference with an introduction or supply guarantee. Failure despite an honest attempt earns no automatic penalty; keep her personal recovery and reunion distinct. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

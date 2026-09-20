@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1100" viewBox="0 0 1650 1100" role="img" aria-labelledby="title desc">
+<title id="title">Patchwork cradle: where everything is and what goes wrong</title>
+<desc id="desc">Upper panel: side view of a safe gantry above-left, a load resting on a conveyor, a tug holding the load back from the right, and a pit below the conveyor's left end. Lower panel: three separate moments showing held load, broken tow and arrival at edge, then fall into pit. Only the upper panel describes the starting placement.</desc>
+<defs>
+<marker id="red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#cf422c"/></marker>
+<marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#235db4"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#172637;font-size:25px} .title{font-size:36px;font-weight:bold}.label{font-size:29px;font-weight:bold}.small{font-size:22px}.tiny{font-size:19px}.white{fill:white}.border{stroke:#172637;stroke-width:4}</style>
+</defs>
+<rect width="1650" height="1100" fill="white"/>
+<text x="45" y="52" class="title">PATCHWORK CRADLE: THE LAYOUT</text>
+<text x="45" y="86">Side view. Left and right mean the sides of this page. Simplified shapes; no decorative machinery.</text>
+<rect x="30" y="115" width="1590" height="630" rx="12" fill="#f5f7fa" stroke="#c7ced7" stroke-width="2"/>
+<text x="55" y="155" class="label">STARTING POSITION</text>
+<!-- Safe working platform -->
+<rect x="90" y="270" width="440" height="75" rx="3" fill="#bce5cb" class="border"/>
+<text x="121" y="302" class="label">SAFE GANTRY</text>
+<text x="121" y="333" class="small">Crew stands here</text>
+<path d="M115 345V698M170 345V698" stroke="#768c7c" stroke-width="12"/>
+<text x="91" y="211" class="small">Winch + emergency stop</text>
+<path d="M380 267V220H504V264" fill="none" stroke="#172637" stroke-width="7"/>
+<rect x="414" y="206" width="50" height="28" fill="#bce5cb" class="border"/>
+<text x="220" y="400" class="small">Lift the rack back here.</text>
+<text x="220" y="432" class="small">This is a possible rescue,</text>
+<text x="220" y="464" class="small">not an attached cable.</text>
+<!-- Load supported by conveyor -->
+<text x="792" y="255" class="label">SALVAGE CRADLE</text>
+<text x="792" y="286" class="small">Sits ON the belt</text>
+<rect x="800" y="430" width="240" height="25" fill="#c1cbd6" class="border"/>
+<rect x="812" y="335" width="92" height="95" fill="#9cd8e7" class="border"/>
+<text x="820" y="377" class="small">RACK</text>
+<text x="820" y="409" class="tiny">Save this</text>
+<rect x="915" y="362" width="110" height="68" fill="#c1cbd6" class="border"/>
+<text x="928" y="403" class="small">Cargo</text>
+<!-- Solid belt ends exactly at pit edge -->
+<rect x="700" y="455" width="470" height="65" fill="#657386" class="border"/>
+<path d="M1115 488H754" stroke="white" stroke-width="7" fill="none"/>
+<path d="M754 474L730 488L754 502Z" fill="white"/>
+<text x="805" y="555" class="label">BELT MOVES LEFT</text>
+<text x="805" y="588" class="small">It pushes the cradle toward the drop.</text>
+<!-- Pit has no floor at belt level; open at top -->
+<rect x="420" y="522" width="280" height="180" fill="#ffe0d8"/>
+<path d="M420 522V702H700V522" fill="none" stroke="#982d22" stroke-width="9"/>
+<text x="458" y="622" class="label">CRUSHING</text>
+<text x="535" y="658" class="label">PIT</text>
+<path d="M430 674l27 -13v30Z M690 674l-27 -13v30Z" fill="#982d22"/>
+<text x="573" y="377" class="label">DROP</text>
+<text x="560" y="408" class="small">Belt ends here</text>
+<path d="M663 414L699 455" fill="none" stroke="#172637" stroke-width="3"/>
+<path d="M770 437H724Q649 438 617 540" stroke="#cf422c" stroke-width="7" fill="none" marker-end="url(#red)"/>
+<text x="804" y="661" class="small">Past the edge, local gravity</text>
+<text x="804" y="693" class="small">pulls the load DOWN into the pit.</text>
+<!-- One tow, pulls away from hazard -->
+<rect x="1270" y="303" width="285" height="115" rx="12" fill="#cbdff9" class="border"/>
+<text x="1302" y="343" class="label">XARA'S TUG</text>
+<text x="1302" y="378" class="small">Holds the load back</text>
+<path d="M1040 430L1270 380" stroke="#172637" stroke-width="7" fill="none"/>
+<path d="M1145 407l-11 -20m15 18l5 -23m-1 24l13 17" stroke="#172637" stroke-width="3"/>
+<text x="1090" y="325" class="small">Fraying tow cable</text>
+<path d="M1120 355H1243" stroke="#235db4" stroke-width="6" fill="none" marker-end="url(#blue)"/>
+<text x="1255" y="471" class="label" style="fill:#235db4">PULLS RIGHT</text>
+<text x="1255" y="505" class="small">Away from the pit</text>
+<text x="1255" y="556" class="tiny">Feed-brake release on</text>
+<text x="1255" y="583" class="tiny">the tug's service deck</text>
+<!-- Timeline is explanatory, never extra geometry -->
+<text x="45" y="796" class="title">IF NOBODY STOPS IT</text>
+<text x="45" y="830" class="small">Three moments in time, not three separate cradles. Use only the upper panel for image placement.</text>
+<rect x="45" y="860" width="475" height="195" rx="10" fill="#e9eff7"/><circle cx="81" cy="897" r="22" fill="#172637"/><text x="73" y="906" class="white label">1</text><text x="119" y="907" class="label">HELD BACK</text><text x="69" y="952" class="small">The cable is intact.</text><text x="69" y="985" class="small">The belt pushes left;</text><text x="69" y="1018" class="small">the tug resists from the right.</text><rect x="590" y="860" width="475" height="195" rx="10" fill="#fff0d6"/><circle cx="626" cy="897" r="22" fill="#172637"/><text x="618" y="906" class="white label">2</text><text x="664" y="907" class="label">TOW BREAKS</text><text x="614" y="952" class="small">The cable parts.</text><text x="614" y="985" class="small">The belt carries the cradle</text><text x="614" y="1018" class="small">to its left-hand edge.</text><rect x="1135" y="860" width="475" height="195" rx="10" fill="#ffe0d8"/><circle cx="1171" cy="897" r="22" fill="#172637"/><text x="1163" y="906" class="white label">3</text><text x="1209" y="907" class="label">LOAD FALLS</text><text x="1159" y="952" class="small">The cradle passes the edge.</text><text x="1159" y="985" class="small">It tips down into the pit.</text><text x="1159" y="1018" class="small">Crushing jaws damage the load.</text></svg>

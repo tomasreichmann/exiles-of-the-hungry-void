@@ -36,7 +36,7 @@ Do not import this material into the Mighty Decks CLI or mutate `D:\projects\mig
 The setting is a fictional grimdark far-future universe inspired by gothic military science fiction, but it must remain distinct from Warhammer 40K.
 
 - Avoid copyrighted or protected Warhammer 40K terms, faction names, proper nouns, iconic slogans, direct lore equivalents, and recognizable one-to-one substitutes.
-- Use and evolve original project terms such as `Solarian Empire`, `Hungry Void`, `Void Horror`, `Technocratic League`, and `Hemomancers`.
+- Use and evolve original project terms such as `Solarian Empire`, `Hungry Void`, `Void Horror`, `Machinist Church`, and `Hemomancers`.
 - The target audience is adults. Mature themes are allowed, but they should be purposeful, dramatic, and tied to character choices rather than gratuitous.
 - Maintain the project's tone: desperate, strange, dangerous, and darkly adventurous, with room for loyalty, competence, and hard-won trust.
 - Before adding a setting term that resembles a known Warhammer 40K term, create a distinct original name and define it in the glossary.
@@ -76,5 +76,10 @@ The adventure should be fast-paced, episodic, and organized around star-system p
 ## Relationships and Ecosystem
 
 Maintain a rich ecosystem of NPCs, factions, obligations, rivalries, debts, favors, and fragile alliances.
+
+- Factions carry player decisions into later encounters even when no familiar NPC returns. Use the stable roster and Relations groupings in [the glossary](docs/glossary.md#factions-and-groups), with consequence handling in [game design](docs/game-design.md#faction-relations-and-continuity).
+- Reuse an existing faction before inventing one. Add a faction only when the user requests it or a clearly missing collective interest cannot fit the roster; explain that gap and define its Relations scope in the glossary in the same change. A new ship, employer, station, local branch, or NPC is not automatically a new faction.
+- Soft guardrail: review the surrounding cast's affiliations before adding or revising an NPC. Prefer a plausible tie to an underrepresented existing faction when the cast is becoming mostly independent or dominated by one faction. This is not a quota: preserve motives, distinctive roles, and independence where it matters; do not force a faction into every scene or make affiliation imply obedience.
+- Give affiliated NPCs a visible or discoverable connection and a practical way for consequential deeds to reach other members. Keep personal trust, business ties, faction Relations, and secret allegiances distinct. Preserve witnessed campaign history; new authoring defaults do not retroactively establish disclosures or Relations changes.
 
 Use a ship-crew ensemble feel inspired by the relationship density of `Star Trek: The Next Generation` and `Voyager`: recurring personalities, social consequences, crew disagreements, changing trust, and difficult command decisions. Preserve the grimdark identity of this setting while allowing relationships to matter as much as threats and resources.

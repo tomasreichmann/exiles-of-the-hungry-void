@@ -34,6 +34,8 @@ stages: ["3 — The Deeper Frontier"]
 - **Crew-neutral writing:** do not assume Mara or any specific companion is present. Mention where a navigator, engineer, drone, or companion could help, but never rely on one named crew member.
 - **Exit:** end once the crew has handled the business they care about and chooses the next destination.
 
+- **Faction ties:** Quill belongs to **Void Seers**; her voluntarily disclosed research correspondence establishes that tie without revealing client names. Orris is a **Carrion Compact** member contractor, identified on his recovery paperwork. Leda secretly belongs to **Still Lanterns**. Sable itself remains an independent hub; its public bench is not faction-gated.
+
 ## Stunt Suggestions
 
 <CardRow>
@@ -929,6 +931,10 @@ A substantial Sable visit may grant:
 Leaving before the festival, refusing Leda, skipping every archive, or arriving without Mara does not close the onward routes. Rejected or dead Iona stays rejected or dead; use the public bench and local services. If rivals never arrived, omit their beat. Unaccepted contracts remain unaccepted; record only the promises and knowledge earned in this visit.
 
 💡 Sable should feel like a place worth returning to, not a checklist the crew must clear in one visit.
+
+### Faction Consequences
+
+Track these interests separately: protecting a gathering or knowingly compromising its agreed safety can earn **+1 or -1 Still Lanterns Relations** through surviving custodians; voluntarily sharing useful verified research on explicit publication terms can earn **+1 Void Seers Relations** through Quill's sanitized correspondence. A substantial rescue of Orris's workers or deliberate betrayal of a shared recovery obligation can earn **+1 or -1 Carrion Compact Relations** through his report. Ordinary black-box payment earns no automatic Relations. Later unfamiliar custodians, researchers, or contractors can offer introductions or require stronger guarantees; do not transmit private sources or cult secrets with the reference. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

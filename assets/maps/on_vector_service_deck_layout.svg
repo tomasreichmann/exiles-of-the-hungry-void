@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">ON VECTOR / SERVICE DECK</title><desc id="desc">Single interior path from docking collar through the service room and archive hatch to the shielded cabinet. The exterior maintenance panel has no interior door.</desc><style>text{font-family:Arial,sans-serif} path,rect,circle{stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1200" height="800" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="35" y="48" font-size="30" text-anchor="start" fill="#263747">ON VECTOR / SERVICE DECK</text>
+<text x="35" y="80" font-size="18" text-anchor="start" fill="#263747">TOP VIEW / placement reference / schematic scale</text>
+<rect x="30" y="105" width="1140" height="555" fill="#f7f9fb" stroke="#c9d3dc" stroke-width="2"/>
+<text x="50" y="135" font-size="16" text-anchor="start" fill="#657584">VACUUM OUTSIDE HULL</text>
+<rect x="95" y="305" width="190" height="195" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<rect x="285" y="245" width="490" height="315" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<rect x="775" y="245" width="325" height="315" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<path d="M95 350v100" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M88 350h14 M88 450h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M95 350v100" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M285 350v100" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M278 350h14 M278 450h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M285 350v100" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M775 345v110" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M768 345h14 M768 455h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M775 345v110" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="190" y="336" font-size="22" text-anchor="middle" fill="#263747">DOCKING</text>
+<text x="190" y="365" font-size="22" text-anchor="middle" fill="#263747">COLLAR</text>
+<text x="520" y="280" font-size="24" text-anchor="middle" fill="#263747">SERVICE ROOM</text>
+<text x="930" y="280" font-size="24" text-anchor="middle" fill="#263747">ARCHIVE</text>
+<rect x="325" y="310" width="160" height="60" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="405.0" y="346.0" font-size="16" text-anchor="middle" fill="#263747">Wired terminal</text>
+<rect x="560" y="310" width="175" height="60" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="647.5" y="335.5" font-size="16" text-anchor="middle" fill="#263747">Transmitter</text>
+<text x="647.5" y="356.5" font-size="16" text-anchor="middle" fill="#263747">breaker</text>
+<rect x="865" y="340" width="190" height="110" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="960.0" y="390.5" font-size="16" text-anchor="middle" fill="#263747">Shielded cabinet</text>
+<text x="960.0" y="411.5" font-size="16" text-anchor="middle" fill="#263747">+ local socket</text>
+<path d="M756 320v25 M756 455v25" fill="none" stroke="#9c6650" stroke-width="6"/>
+<text x="805" y="500" font-size="17" text-anchor="start" fill="#263747">Mechanical lock</text>
+<text x="805" y="527" font-size="17" text-anchor="start" fill="#263747">+ quarantine shutter</text>
+<path d="M795 485L781 458" fill="none" stroke="#263747" stroke-width="2"/>
+<text x="350" y="470" font-size="18" text-anchor="start" fill="#263747">Clear interior route</text>
+<rect x="455" y="197" width="205" height="32" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="557.5" y="219.0" font-size="16" text-anchor="middle" fill="#263747">Maintenance panel</text>
+<path d="M557 229v16" fill="none" stroke="#263747" stroke-width="2"/>
+<text x="445" y="175" font-size="18" text-anchor="start" fill="#263747">Exterior access only</text>
+<text x="320" y="605" font-size="18" text-anchor="start" fill="#263747">Continuous hull below panel: no extra doorway.</text>
+<rect x="35" y="691" width="25" height="18" fill="#e7eef3" stroke="#263747" stroke-width="2"/>
+<text x="70" y="706" font-size="16" text-anchor="start" fill="#263747">Interior floor</text>
+<rect x="255" y="691" width="25" height="18" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="290" y="706" font-size="16" text-anchor="start" fill="#263747">Equipment</text>
+<path d="M460 700h45" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="515" y="706" font-size="16" text-anchor="start" fill="#263747">Door / hatch clearance (not a power state)</text>
+<text x="35" y="743" font-size="17" text-anchor="start" fill="#263747">Preserve collar &gt; service room &gt; archive hatch &gt; cabinet. Crew ship stays off-map.</text>
+<text x="35" y="768" font-size="17" text-anchor="start" fill="#263747">Reference labels and colors explain placement; omit them from the final painting.</text>
+</svg>

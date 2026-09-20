@@ -25,6 +25,8 @@ stages: ["1 — The First System"]
 - **Stable location:** the derelict rolls gently within its snagged relay boom; temporary moorings keep the locks usable. Docking and internal travel are routine. Machinery works when operated; there is no hidden reclamation attack or compulsory hull-collapse finale.
 - **Short version:** hear both offers, inspect the cargo and wage claim, negotiate a division, then show who receives what. The tug can remain a radio voice.
 
+- **Faction ties:** Petra is a **Carrion Compact** member captain; her authenticated title carries its registration. Rolan is a **Refugee Fleet** member supporting displaced households; his wage ledger includes their remittance contacts. Neither tie invalidates the other side's claim or puts the workers under Compact command.
+
 ## Stunt Suggestions
 
 <CardRow>
@@ -67,7 +69,7 @@ stages: ["1 — The First System"]
 
 ### Rolan Beck — Work Already Done
 
-![Cinematic painterly character portrait, 2:3 vertical — Rolan Beck, a lean older relay-maintenance worker with a shaved head, gray stubble and a stubborn, exhausted expression, standing full-body with both boots visible and an unobstructed silhouette. He wears patched rust-red work overalls, an old safety harness and battered gloves; one hand holds a broad manual release handle resting safely beside his leg. A spool of repair wire hangs from his belt. Skilled civilian worker and elected spokesperson, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted rust accents, warm service-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/rolan_beck.png)
+![Cinematic painterly character portrait, 2:3 vertical — Rolan Beck, a lean older relay-maintenance worker with a shaved head, gray stubble and a stubborn, exhausted expression, standing full-body with both boots visible and an unobstructed silhouette. He wears patched rust-red work overalls, an old safety harness and battered gloves; one hand holds a broad manual release handle resting safely beside his leg. A spool of repair wire hangs from his belt. Skilled civilian worker and elected spokesperson, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted rust accents, warm service-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/rolland_beck.png)
 
 - **Voice:** names people before numbers. “Four of us kept her running. Four of us go home with something.”
 - **Wants:** a tangible wage share for all four workers and acknowledgment that they have a claim. He cannot sell out the others for a private reward.
@@ -90,6 +92,10 @@ stages: ["1 — The First System"]
 💡 A good settlement can end with the robot lifting while both crews guide its arm. If someone orders it through the occupied lane, it stops and requests clearance; any violent override is a deliberate, telegraphed action by a person.
 
 ## What Can Change the Deal
+
+![Use the attached SVG schematic assets/maps/wayfarer_nine_cargo_gallery_layout.svg as the layout reference. Preserve its room connections, door clearance, fixture positions, and interior-versus-vacuum boundaries. Labels, legend, colored blocks, and explanatory marks are reference annotations only; omit them from the final painting. Cinematic painterly cargo-handling encounter map, 3:2 landscape, orthographic top-down cutaway of Wayfarer Nine, a battered relay-service tender. Bow left, stern right. A forward pressure lock at left and an aft pressure lock at right open into one shared pressurized cargo gallery; show a small civilian launch connected outside each lock. Beside the aft lock place the service board and manual cargo-release control. Along the upper exterior hull show a tensioned cradle holding exactly four intact cable drums, with handling controls accessible from inside the gallery. Keep the external cradle visually separate from the pressurized floor. Show a broad clear loading lane, a portable winch at the forward side, a vacant forward mounting, an external power pack beside the winch, and space for the mobile loading robot without drawing the robot itself. Put loose service equipment at the gallery edge, clear of both paths back to the locks. Faint chalk claim lines may divide the open floor but are not walls. Leave the incoming tug off-map and do not imply combat, unstable moorings, or blocked exits. Clearly hand-painted broad matte shapes, worn charcoal steel and desaturated blue-gray, restrained amber utility light, high-contrast hull and door edges, minimal detail. No people, robots, grid, perspective, text, labels, logos, glossy CGI, or photographic textures.](../assets/maps/wayfarer_nine_cargo_gallery.png)
+
+Use this map when the loading lane, winch, or access to either launch matters. Keep both retreat routes clear until someone actually changes the situation.
 
 The forward lock and aft lock open onto the shared cargo gallery. The service board is beside the aft lock; the external drum cradle can be operated from inside. Both crews retain a clear route back to their launches. No spacesuit is required for the prepared approaches.
 
@@ -165,6 +171,10 @@ Keep a single ledger of the finite inventory and actual transfers. The cable dru
 - **Continuity:** retain previously acquired hardware and actual played events. This prepared version does not revoke an earlier run's Power Cell, module, or successful salvage. Necessary bargaining for resupply and paid work count as progress, not avoidable Mark delay.
 
 💡 End when the deal is delivered, one side gains effective control, or the exiles leave with the consequences understood. Give a successful settlement one quiet beat: the two crews guiding the robot's arm beneath the first drum together while someone finally puts the wage ledger away.
+
+### Faction Consequences
+
+A voluntary settlement that protects Petra's crew investment and delivers an agreed wage share earns **+1 Carrion Compact Relations** and **+1 Refugee Fleet Relations** when their respective settlement receipts reach those networks. A substantial unilateral aid or deliberate dispossession can instead change only the affected faction by **+1 or -1**, once per faction for this dispute; ordinary paid cargo release alone earns nothing. Tell the crew who will report the outcome. Later unfamiliar salvage contractors or convoy crews can accept the settlement as a reference, or demand collateral after reported coercion. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

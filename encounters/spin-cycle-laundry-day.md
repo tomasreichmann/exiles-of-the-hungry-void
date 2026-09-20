@@ -1,11 +1,11 @@
 ﻿---
 title: "Spin Cycle"
 prompt: "Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home."
-size: M
-duration: "25–40 minutes"
+size: S
+duration: "10–15 minutes; optional extended downtime 25–40"
 objective: "Refresh the crew, customize the ship, and use the laundry wait for one meaningful personal or technical project."
 pressure: "There is no immediate danger; the only pressure is that the mobile laundromat finishes its service cycle and departs with the next convoy."
-structure: "Comedic low-tension downtime encounter with ship customization, second-hand fashion, minor utility work, recurring NPC cameos, personal project time, and optional character conversations."
+structure: "A short comic laundry mishap, one of three domestic improvements, and one returning relationship beat during four fictional hours of downtime."
 imageUri: "../assets/scenes/laundry_day.png"
 stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 ---
@@ -20,18 +20,21 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 - **Location:** _Spin Cycle_, a traveling laundry-and-utility barge that follows independent shipping routes through the Hungry Void.
 - **Core service:** cheap bulk laundry, bedding sterilization, pressure-suit cleaning, stain removal, fabric repair, and general shipboard domestic cleanup.
-- **Extras:** second-hand clothes, repainting supplies, wall coverings, compact furniture, storage solutions, soft furnishings, barber service, nail-care robot, and minor utility fittings.
+- **Visible choices:** a galley kit, privacy curtains, or a paint/stencil kit. Clothing rails and grooming robots provide comic scenery; show at most one extra on request, not another shopping catalogue.
 - **Tone:** funny, warm, practical, and slightly absurd. This is a place where people who routinely survive decompression argue seriously about throw pillows.
 - **No hidden crisis:** the encounter works best if nothing attacks. Let safety itself feel unusual.
 - **Downtime timer:** the laundry takes long enough for each exile to complete **one meaningful downtime action** while waiting.
 - **Mark pressure:** the standard four-hour service stop counts as one useful downtime action, not a deliberate abandoned journey. Necessary repairs, treatment, or a documented legitimate arrival hold are also exempt. Warn before a further avoidable four-hour delay; do not punish someone for using the offered rest.
 - **No assumed protection:** the barge normally has no Hush Reliquary. One to four ordinary traveling bearers do not automatically attract the Horror. If Leda has explicitly arranged cover here, carry forward its actual prepared area, attendance allowance, charge, and closing time; never invent permanent cover aboard a leisure vessel.
 - **Customization:** offer several cheap ship-interior changes with small narrow benefits or purely narrative value.
-- **Recurring cast:** reuse only NPCs already established in this campaign. Grey Wake’s captain, Joren Vale, and Bren are useful options if the crew has met them; otherwise, use unnamed regulars rather than inventing a history.
+- **Recurring cast:** default to Nera or Fenn if introduced at Patchwork and their route overlaps. Grey Wake, Joren, Bren, Mara, or a newly established faction contact may substitute. Far Horizon can have a first meeting through Mara’s disclosed note, but never import an unplayed ambush or a friendship.
 - **Relationship play:** give each recurring NPC one thing that changed since the last meeting.
 - **Existing home:** customize the common cabin or an already reclaimed compartment. The four sealed rooms, installed systems, 2 PU room supply, and resource maximums remain as recorded; decorations do not reclaim space or install a workshop, infirmary, or passenger life support.
 - **Character prompts:** ask specific questions that let the exiles define backstory, taste, habits, or future plans. Never answer for them.
-- **Exit:** once the laundry is done, one customization is chosen, and the crew completes one downtime action or conversation, end the scene unless they want to linger.
+- **Fast run:** choose one domestic improvement, resolve the underwear return, and let each player summarize their one downtime action. Add one changed relationship if wanted; finish in 10–15 table minutes. The stop still lasts four fictional hours and does not multiply project allowances.
+- **Exit:** once the laundry is done, one customization is chosen or declined, and the crew completes one downtime action or conversation, end the scene unless they want to linger.
+
+- **Faction ties:** Joren and Bren belong to **Smugglers**; if present, their ordinary cargo references can reveal that network without rewriting their earlier ambush as a faction mission. Mara belongs to **Refugee Fleet**. Grey Wake's captain remains a neutral independent tow operator; the laundromat is not owned by any visitor's faction.
 
 ## Stunt Suggestions
 
@@ -116,82 +119,11 @@ Examples:
 
 💡 Do not choose clothes for an exile. Ask what catches their eye.
 
-### Ship Utility Corner
+### Three Domestic Kits and Two Overconfident Robots
 
-Cheap supplies for noncritical ship work:
+A galley kit, privacy-curtain bundle, and box of paint/stencils are displayed by the washers. Choose one below; other stock stays in the background.
 
-- primer,
-- paint,
-- removable wall panels,
-- magnetic hooks,
-- storage nets,
-- fold-down shelves,
-- cable sleeves,
-- labels,
-- privacy curtains,
-- adhesive floor covering,
-- acoustic padding,
-- replacement lights.
-
-### Furniture Cage
-
-Everything folds, bolts down, or magnetically locks.
-
-Possible finds:
-
-- battered armchair,
-- narrow bench,
-- collapsible table,
-- galley stools,
-- storage ottoman,
-- hammock,
-- compact bookshelf,
-- wall-mounted cup rack,
-- old cinema seat,
-- suspiciously luxurious recliner with one broken massage motor.
-
-### Grooming Corner
-
-Two machines sit beside a cracked mirror.
-
-#### Barber Unit
-
-An old robotic arm with too many attachments.
-
-It can:
-
-- cut hair,
-- shave,
-- trim beards,
-- style hair,
-- clean up burns and uneven self-cuts,
-- perform basic cosmetic grooming.
-
-Its voice interface is far too confident.
-
-> _“Please remain still. Previous customer movement reduced symmetry by twelve percent.”_
-
-#### Nail & Hand-Care Robot
-
-A small tabletop machine intended for refinery workers and EVA crews.
-
-It can:
-
-- trim and clean nails,
-- repair split nails,
-- treat cracked skin,
-- apply polish,
-- reinforce nails with clear industrial resin.
-
-It also offers several colors with names like:
-
-- Reactor Red,
-- Coolant Blue,
-- Void Black,
-- Safety Orange,
-- Unlicensed Gold.
-
-💡 This is flavor unless an exile deliberately turns it into something useful.
+The barber classifies a customer's hairstyle as “prolonged emergency” and recommends “executive survivor.” The hand-care robot offers **Safety Orange** and **Unlicensed Gold**, then insists a mechanic's oil stains are an intentional gradient. Accepting, changing, or refusing either service is safe. Use only one joke if the underwear scene is already landing.
 
 ## **Laundry Cycle**
 
@@ -217,6 +149,16 @@ Use whichever established NPCs fit campaign continuity. Two is usually enough; s
 
 Check the actor ledger first: introduced is not the same as alive, healed, friendly, or currently reachable. A dead, captive, estranged, or distant contact does not appear merely to fill the scene. If nobody fits, an unnamed laundry regular asks to borrow a clamp and offers to help mount the crew's chosen furnishing in return; accepting, declining, or talking is sufficient. No prior friendship or hidden allegiance is implied.
 
+### Second Chance — A Small Change They Chose
+
+![Painterly realistic full-body character portrait, 2:3 vertical — Nera Holt, an adult human exile captain in a worn civilian flight jacket, practical pressure trousers, and scuffed boots, decisive watchful expression, one hand holding a guarded route slate and the other resting on a belt of shared maintenance tools, a small Exile Brand visible at the wrist, resourceful independent crew leader rather than an Imperial officer, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/nera_holt.png)
+
+![Painterly realistic full-body character portrait, 2:3 vertical — Fenn Aster, an adult human exile engineer in patched charcoal work coveralls and magnetic work boots, alert thoughtful expression, holding a usable coolant coupling in one hand and a folded repair receipt covered with indistinct correction marks in the other, compact tool belt, a small Exile Brand visible at the wrist, loyal practical crewmate with a questioning gaze, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/fenn_aster.png)
+
+If their actual route reconnects, Nera arrives with washed emergency blankets and Fenn with a painfully bright pillow. One of them has used a little discretionary money to make their cramped ship livable. They ask to use the crew's folding table while they stitch a curtain, not to borrow another component.
+
+“Turns out you can spend a whole journey waiting to deserve a comfortable chair.” Nera can say this while still believing her handler's promises. Let the crew talk about what they want to keep, decline the conversation, or compare ridiculous domestic ambitions. Her guarded order slate stays pocketed unless she chooses otherwise. The change is a person building a home, not a repeated exposition scene.
+
 ### Grey Wake Captain — If Previously Met
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — the unnamed captain of the independent tug Grey Wake, an experienced human spacer in plain dark utility overalls and oil-scuffed magnetic boots, worn towing gloves tucked into a belt, relaxed dry expression, standing with a folded bundle of identical work overalls under one arm, practical civilian captain without military insignia, warm amber light and restrained cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/grey_wake_captain.png)
@@ -240,15 +182,15 @@ Possible conversation:
 - what kind of ship the crew is turning theirs into,
 - whether the crew plans to keep going deeper indefinitely.
 
-### Joren Vale and Bren — If Previously Met
+### Joren Vale and Bren — Established Contact or Mara’s Chosen Meeting
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Joren Vale, an adult human captain of a battered independent ship, wary embarrassed expression softened by dry humor, patched civilian flight jacket over faded work clothes, heavy worn boots, carrying a large closed laundry sack at his side without hiding his legs, practical survivor's posture, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/joren_vale.png)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Bren, an adult human ship engineer recovering from a leg injury, practical patched engineering coveralls and worn work boots, modest support wrap at one thigh, steady self-supported stance and tired wry expression, small hand tool held loosely at his side, approachable capable civilian crewmate, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/bren.png)
 
-Use this beat only if Joren and Bren were introduced, survived, and can plausibly meet here. They and _Far Horizon_ remain separate from Nera, Fenn, and _Second Chance_; do not add Marks or Imperial orders to their history.
+Use this beat if Joren and Bren survived and can plausibly meet here, and either were introduced or Mara has chosen a first meeting after her note was found. Introduce their names and connection normally in the latter case. They and _Far Horizon_ remain separate from Nera, Fenn, and _Second Chance_; do not add Marks or Imperial orders to their history.
 
-If Bren's recovery has reached this point, he is mobile again, though still recovering. Otherwise let him send a brief message from treatment or omit him; do not heal him offscreen to deliver the scene.
+If Bren was injured in actual play, use his real recovery state; a message from treatment can replace a visit. If this is a fresh introduction, the support wrap in his existing portrait is an old work injury, not evidence of an unplayed rescue. Do not heal or newly injure him merely to deliver the scene.
 
 Joren is carrying a laundry sack big enough to conceal a body and looks deeply offended by the existence of fabric softener.
 
@@ -262,11 +204,11 @@ Bren can offer practical advice on ship interior work.
 
 > _“If you bolt a shelf to that bulkhead, check what’s behind it first. I once mounted a kettle through a coolant return.”_
 
-Joren can acknowledge the previous betrayal without turning the whole scene into an apology.
+Only if their earlier ambush actually happened, Joren can acknowledge that betrayal without turning the whole scene into an apology. Otherwise use a dry complaint about laundry prices; do not tell a fresh crew they were robbed.
 
 > _“Good news. We’re not planning to steal anyone’s ship today.”_
 
-💡 The purpose is continuity, not another conflict.
+💡 If Mara’s abandonment is newly raised, let the participants decide whether to address it privately now or arrange a later conversation at Patchwork/Sable. Do not make a public comedy scene force confession or forgiveness. Joren admits refusing her berth; Bren can authenticate his note and admit that leaving supplies did not absolve him. Mara can insist their retaliation was wrong without denying what she did. Each can leave the conversation.
 
 ### One Pending Promise
 
@@ -279,108 +221,21 @@ Choose one, using only established relationships; a delayed message can replace 
 
 Record one answer or promise. Refusing it leaves the laundry, customization, and departure available.
 
-## Ship Customization
+## Ship Customization — Choose One
 
-The crew can make **one major cosmetic / utility change** cheaply during this stop.
+One modest kit is included in the service/barter price. Choose **one**, or keep the ship as it is. Install only in the common cabin or an already reclaimed room. No extra compartment, PU, capacity, workshop benefit, or automatic recovery is created.
 
-Additional minor decorations are free if they do not create mechanical benefits.
-
-Place each change in the habitable space the ship actually has. An unreclaimed compartment is unsafe; buying a couch or tool rack does not open it. Cosmetic fittings need no extra room power, but they cannot enlarge Fuel or Materials capacity. A workshop wall supports handheld equipment work, not the installed workshop's safe project bench or hull-repair benefit.
-
-### Option A — Proper Galley Corner
-
-- better racks,
-- fold-down prep surface,
-- magnetic spice rail,
-- actual seating for two or three people.
+| Kit | The useful change | One character prompt |
+| --- | --- | --- |
+| Galley corner | A fold-down preparation surface and magnetic cup/spice rail; room to make a shared drink safely. | What absolutely has to be on that shelf? |
+| Privacy curtains | Clean blankets, individual hooks, and a curtain around an actual bunk or sleeping space. | What small possession finally comes out of your bag? |
+| Paint and stencils | A modest interior stripe, crew emblem, or drone parking rectangle. | Who gets final say on the color? |
 
 <GameCard type="AssetCard" slug="base_comfort" modifierSlug="base_permanent" />
 
-🏺 **Permanent Comfort** — Once per Low Tension scene aboard the ship, a shared meal or drink can help justify recovery, reflection, or relationship-building without needing special facilities.
+🏺 **Permanent Comfort** — Represent the chosen domestic improvement if useful. It supports ordinary low-tension recovery and relationship scenes, not an additional recovery action. On later visits alter or repair the existing fitting, or pick one other modest kit; no stacking numerical bonus.
 
-🎭 **What does the crew insist the galley must have?**
-
-### Option B — Crew Lounge
-
-- one salvaged couch or pair of chairs,
-- small table,
-- better lighting,
-- wall covering,
-- music speaker,
-- storage for games or books.
-
-<GameCard type="AssetCard" slug="base_comfort" modifierSlug="base_permanent" />
-
-🏺 **Permanent Comfort** — Creates a dedicated social space aboard the ship and a natural location for crew downtime.
-
-🎭 **What makes the room feel like your crew rather than an old military compartment?**
-
-### Option C — Workshop Wall
-
-- pegboard,
-- magnetic tool mounts,
-- folding bench,
-- cable organization,
-- labeled salvage bins.
-
-<GameCard type="AssetCard" slug="base_tools" />
-
-🏺 **Permanent Tools** — Allows routine small repairs and personal equipment projects aboard ship without needing a dedicated workshop elsewhere.
-
-🎭 **Who gets to decide where everything goes?**
-
-### Option D — Bunk Personalization
-
-The crew personalizes the bunks or sleeping places they actually use, whether in the common cabin or installed passenger berths.
-
-Possible changes:
-
-- fabric wall panels,
-- better blankets,
-- private storage,
-- warm lights,
-- photos or keepsakes,
-- curtains,
-- shelves,
-- hooks,
-- improvised art.
-
-No mechanical bonus is required.
-
-💡 This is valuable because later threats to the ship now threaten something personal.
-
-🎭 **What does each exile add to their bunk that they would actually miss if the ship were lost?**
-
-### Option E — Paint and Insignia
-
-The service crew can supply paint, stencils, and hull-safe coatings for small interior or exterior sections.
-
-Possible targets:
-
-- ship name on an interior bulkhead,
-- simple hull stripe,
-- crew emblem,
-- colored doors for important rooms,
-- a companion drone’s casing,
-- warning marks that are mostly jokes.
-
-No mechanical benefit by default.
-
-🎭 **What symbol, color, or motif becomes associated with the ship?**
-
-### Option F — Companion Drone’s Corner
-
-If a companion drone is aboard:
-
-- magnetic charging plate,
-- tool rack,
-- maintenance shelf,
-- little painted parking rectangle,
-- storage bin for whatever the drone keeps collecting.
-
-No bonus is necessary, though it can justify easier routine maintenance.
-
-💡 Ask the crew whether the drone is allowed to personalize it somehow.
+🎭 **Which change would make this feel like somewhere you live?**
 
 ## Second-Hand Fashion
 
@@ -531,7 +386,11 @@ Possible questions:
 
 ### Joren — If Present
 
+Only if the ambush occurred:
+
 > _“We met while I was trying to rob you. That’s probably not even the strangest way you’ve met someone, is it?”_
+
+Otherwise: “How many things aboard your ship are being held together by something sold as a temporary repair?”
 
 💡 Let silence or refusal be a valid response.
 
@@ -553,30 +412,18 @@ No resource accounting is needed.
 
 🎭 **What does the crew get while waiting?**
 
-## Optional Comedic Event — Laundry Mix-Up
+## The Unclaimed Underwear — One Comic Decision
 
-📅 **Trigger:** around **Laundry Cycle 2/4**, if the scene could use a small beat.
+At **Laundry Cycle 2/4**, the sorter delivers enormous thermal underpants embroidered with tiny smiling suns. The speaker announces: “COMMAND GARMENT. OWNER CONFIRMATION REQUIRED.” Pick an adult contact actually present: normally Nera; Joren, Xara, or another known customer can substitute. Never invent someone else's visit to make the joke work.
 
-A laundry cart arrives with one item that definitely belongs to somebody else.
+The owner recognizes them and says, much too quickly, “Insulation. Very serious equipment.” If no contact is present, the unnamed laundry regular identifies them as theirs; no elaborate investigation is needed.
 
-Possible items:
+- Return them discreetly, make one friendly joke, or ask the machine to announce a correction.
+- The owner can own the embarrassment: “You've seen my ship. This is the only thing aboard without holes.”
+- A helper can stop the sorter broadcasting underwear inventories to every docked ship. It is a normal mute button, not a hacking challenge.
+- If the crew keeps them, the owner asks plainly for their clothes back. Respect a refusal to participate in teasing; do not turn the scene into sexual humiliation or an automatic feud.
 
-- ceremonial naval trousers,
-- tiny alien thermal socks,
-- extremely expensive formal shirt,
-- patch-covered tug captain jacket,
-- sequined vacuum cape,
-- underwear with a terrifying corporate logo.
-
-The crew can:
-
-- return it,
-- identify the owner,
-- tease a recurring NPC,
-- discover something embarrassing but harmless,
-- trade it if the actual owner agrees.
-
-Do not turn this into theft unless the crew chooses to.
+No roll or Relations award for a normal return. A private courtesy can soften a later conversation; a cruel joke can earn a personal rebuke. End on the crew choosing what their own laundry says about them. This five-minute beat fits inside the stop, not an extra four-hour activity.
 
 ## Optional Comedic Event — The Barber’s Recommendation
 
@@ -651,6 +498,10 @@ The Spin Cycle barge begins preparing for its convoy.
 🎭 **What is the one change aboard the ship that everyone notices first when they get back?**
 
 💡 End there. The next high-tension encounter should feel sharper because the exiles were allowed to live normally for a few hours.
+
+### Faction Consequences
+
+Laundry and friendly conversation do not award Relations. Let a present contact pass on an agreed reference from an earlier deed, with no duplicate award; an unfamiliar trader or convoy regular can recognize it here and offer one useful introduction. Preserve anonymity and existing personal grievances. If no recurring NPC is present, a reference the crew already carries can still connect them to an unfamiliar faction member. See [shared Relations guidance](../docs/game-design.md#faction-relations-and-continuity) for reporting and later use.
 
 ### Where the Crew Can Go Next
 

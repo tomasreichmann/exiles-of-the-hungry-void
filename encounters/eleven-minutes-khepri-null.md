@@ -1,6 +1,6 @@
 ---
 title: "Eleven Minutes"
-prompt: "Use Khepri-Null Relay during a rare bearer-network desynchronization, compare what changes when the hidden system comes back online, and jump before the relay locks onto you."
+prompt: "Attend Khepri-Null’s announced maintenance window, compare the relay with its surveillance layer offline and restored, and choose how openly to make your first independent departure."
 size: M
 duration: "30–40 minutes"
 objective: "Recover two comparable navigation snapshots, isolate what belongs to the bearer network, and leave with enough data to begin building a protective filter."
@@ -12,22 +12,22 @@ stages: ["2 — Khepri-Null"]
 
 # Eleven Minutes
 
-**💡 Use Khepri-Null Relay during a rare bearer-network desynchronization, compare what changes when the hidden system comes back online, and jump before the relay locks onto you.**
+**💡 Attend Khepri-Null’s announced maintenance window, compare the relay with its surveillance layer offline and restored, and choose how openly to make your first independent departure.**
 
 ## 💡 Storyteller Overview
 
-- **Adventure stage:** 2 — Khepri-Null. Required Stage 2 exit and independent Spin departure into the frontier.
+- **Adventure stage:** 2 — Khepri-Null. Prepared regional finale and first independent Spin departure. Public navigation never requires interference or attendance; an informed decision to skip the window preserves travel and loses this free comparison opportunity.
 - **Travel context:** Khepri-Null is still in the starting star system. The crew reached this region with normal engines after On Vector; this encounter tests the Spin Drive earned through the later Patchwork–Peregrine arc and opens the first interstellar departure.
 
 - **Relay:** Khepri-Null, a degraded deep navigation relay already known to interact with the bearer network.
-- **Opportunity:** recent physical interference has forced the hidden bearer system out of sync for roughly **eleven minutes**.
-- **Keep two timings separate:** eleven minutes is the practical recovery time of a sabotaged synchronization bridge. The approximately eleven-second phase offset in Peregrine or Meridian Wake evidence is a separate repeatable spatial anomaly. Neither implies every distortion is a Horror attack.
+- **Opportunity:** an announced replacement of a damaged synchronization bridge will isolate the hidden bearer layer for roughly **eleven minutes**. Public navigation uses its independent backup. The crew can plan for this window instead of arriving at a coincidental outage.
+- **Keep two timings separate:** eleven minutes is the posted isolation and recovery time during replacement of a previously sabotaged synchronization bridge. The approximately eleven-second phase offset in Peregrine or Meridian Wake evidence is a separate repeatable spatial anomaly. Neither implies every distortion is a Horror attack.
 - **Primary goal:** obtain a clean navigation snapshot while the bearer layer is offline, then obtain a second snapshot after synchronization returns.
 - **Why compare them:** differences between the two datasets can reveal exactly what the bearer layer adds or alters.
 - **Potential reward:** enough technical evidence to begin the **Bearer Filter Project**, plus a separate lead toward temporary Mark suppression. The filter disrupts network tracking; it neither cures cold nor hides a ship from the Horror.
 - **Pressure:** the desynchronization window is closing. Deep access or failed actions may accelerate recovery.
 - **Second phase:** once the bearer network comes back online, the relay immediately becomes more intrusive and may recognize a branded character.
-- **Final beat:** the crew must choose how long to remain after synchronization and then make a Spin departure before security and vector conditioning fully engage.
+- **Final beat:** the crew chooses how long to remain and what evidence or report to take outward. A passive comparison and ordinary safe Spin departure can resolve the scene without danger; a restricted intervention creates the optional escape stakes.
 - **Open solutions:** passive monitoring, deep packet capture, physical isolation, temporary jamming, spoofing a bearer signature, deliberately provoking a network update, or cutting power to a subsystem.
 - **Do not force sabotage:** the crew can succeed by observation alone.
 - **Recurring thread:** this encounter should transform the bearer network from mystery into something technically distinguishable, while still leaving its true source unresolved.
@@ -71,6 +71,21 @@ stages: ["2 — Khepri-Null"]
 - The desynchronization is temporary.
 
 🎭 **Do you immediately capture the clean data, investigate what caused the outage, physically isolate the bearer subsystem, or prepare for the moment it comes back?**
+
+## The Appointment — Available Before the Journey
+
+Patchwork's public board and relay beacon both carry the same notice: **bridge isolation, eleven-minute window; ordinary hazard navigation remains live**. Asha Dorn's courier also posts it during [Clean Handover](./clean-handover.md). Neither her payment nor her presence is required to read it.
+
+- When the crew accepts the drive job, give the **actual next service time**, scheduled no earlier than their estimated recovery, eight-hour drive fitting, and chosen four/six-hour room work. Record that time. Necessary preparations and waiting for a confirmed service slot count as progress; optional errands can still miss it.
+- The relay team announces a one-hour warning and then the switch to its backup. The crew may approach early, record remotely, or ignore it. The eleven-minute field operation is abstracted by the counter below, not eleven minutes of player discussion.
+- If they miss it, the relay is already at `3/4`. It does not magically repeat on arrival. They can take the current feed and leave, attempt a disclosed local isolation, or obtain missing data later at Sable's research bench.
+- The old intruder damaged the bridge on a previous visit. Maintenance is fixing that fault; it is not proof that Asha or Tamsin is the intruder. Public staff do not necessarily understand the hidden bearer functions.
+
+### What Makes This a Finale
+
+The crew already has a tested drive; the public route is available. The scene resolves **what they learn and expose as they leave**, not whether a relay grants permission to travel. If they only observe, celebrate the earned home and independence. Do not invent a clamp, compulsory hack, or combat merely to guarantee a crisis.
+
+Iona's conditional report request below can make the choice personal when she is established. Refusing it sends no headcount; answering or falsifying it changes only the information actually received. Keep a stronger intervention optional. The prepared one-shot may end on a quiet deliberate departure after Carl's battle or Peregrine's danger.
 
 ## **Bearer Synchronization**
 
@@ -149,7 +164,7 @@ A physical or forensic search can reveal traces of the previous intruder.
 - relay memory forced into local-only mode,
 - no explosive damage,
 - timing hardware deliberately isolated,
-- a temporary synchronization bridge was removed before departure.
+- the previous intruder removed a temporary synchronization bridge; fresh service labels identify the ordinary replacement now being fitted.
 
 🔎 The previous intruder understood the network well enough to create a controlled outage.
 

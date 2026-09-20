@@ -73,6 +73,22 @@ If evacuation was necessary, frame the same call inside the launched pod: should
 
 🎭 **What do you say over the open distress channel, and what do you hide before someone finds you?**
 
+## Who Answers
+
+Use a named contact if their vessel or contracted tug can actually reach the hull. If unknown, this rescue is their introduction; if known, remember the actual agreement without inventing loyalty. Tamsin may arrange a local yard tug, Carl a station tender, or Quen a mortuary recovery launch. Otherwise introduce an independent recovery crew honestly. No contact crosses systems for free or returns from death.
+
+![Cinematic painterly character portrait, 2:3 vertical — Quen Mott, a tall narrow older man and Doomsayer mortuary salvage specialist, with East African visual influence, deep brown skin, a long angular face and closely spaced thoughtful eyes, full body with both boots visible, shaved scalp, smiling creased face, long patched charcoal mortuary apron over formal brown-gray workwear, ivory-colored ceramic finger splints, a small bright yellow enamel teacup hooked at his belt, holding a closed compact recovery case at his side without obscuring his silhouette. Cheerful painstaking professional who treats death as usable material, restrained utilitarian medical fittings, no exposed gore. Visible painted brush strokes, matte broad value shapes, muted bone and dirty steel colors, warm amber lamp and subtle cool blue rim light, minimal quiet industrial background, no text, no logos, no glossy 3D or photographic microdetail. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes and lost edges, one indistinct environmental cue and a simple ground shadow, no individually rendered pipes or crates. Clothing uses charcoal and brown-gray with one muted accent; preserve natural skin and hair colors. Strongest contrast on face, hands, and silhouette anchors.](../assets/characters/quen_mott.png)
+
+**Quen Mott — Doomsayers:** the cheerful mortuary specialist from [Last Effects](./last-effects.md). His yellow teacup hangs beside a sealed reclamation docket. He survived on a pump built from reclaimed tissue and wants every recovery to leave something useful. He asks the living before pricing the dead. His coffin has a declared deceased occupant, destination, and reuse permission; no hidden horror or passenger. He can become a recurring contractor whether this rescue precedes or follows the Peregrine commission.
+
+![Painterly realistic full-body character portrait, 2:3 vertical — Tamsin Korr, a broad middle-aged human woman with practical short hair and scarred hands, grease-stained work clothes, sturdy tool belt, and heavy utility boots, standing confidently with a shipwright's diagnostic tool held at her side, practical value-focused expression, worn industrial fabrics and metal fittings, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no foreground machinery, no text, no logos.](../assets/characters/tamsin_korr.png)
+
+**Tamsin Korr — Machinist Church:** sends a qualified tow crew, gives the real repair hazard over comms, and records the debt herself. Her workshop certificate and signed reference establish the tie; the Church does not gain ownership of the rescued hull. If unreachable, do not impersonate her through a replacement with all her knowledge.
+
+![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper, deeply lined face, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes and heavy boots, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand holding an old data slate, warm amber light with cool blue edge lighting, worn leather and weathered fabric, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear readable silhouette, minimal neutral background, no counter or foreground objects obscuring the figure, no text, no logos.](../assets/characters/carl_day.png)
+
+**Carl Day — Smugglers:** his reachable tender offers the existing delivery-and-advertising bargain. If first met here, his chart business remains a later opportunity; do not assume the crew already owes him.
+
 ## The Price of Rescue
 
 💡 Select one nearby responder. All full-rescue prices below cover people, a tow to the named local berth, and the basic 1 Integrity/1 Fuel patch; substitute a stripped utility hull only after a separately established irretrievable loss. State that replacement's availability before accepting the contract. If none is available here, offer paid substitute transport below.
@@ -81,20 +97,24 @@ If evacuation was necessary, frame the same call inside the launched pod: should
 | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
 | **Independent recovery crew**                          | 4 Materials debt, or two named useful removable Assets plus 2 Materials debt.                                                                                             | 3 Materials debt.                                                 |
 | **Carl Day**, only if a tender can actually reach here | Two local deliveries for his nearest trading stop; display his advertising until both are done. Quote each destination and ordinary Fuel leg before acceptance.           | One named local delivery and the advertising until completion.    |
-| **Decaying Machinists**                                | One willing volunteer takes 2 Injury from organic or synthetic graft harvesting, plus 2 Materials debt. Declare the procedure first.                                      | No harvesting; 3 Materials debt for useful technical cooperation. |
-| **Doomsayers**                                         | Transport one sealed coffin to the next named reachable mortuary berth and owe 2 Materials. It occupies the common cabin's two emergency passenger places until unloaded. | Transport the same coffin and owe 1 Materials.                    |
+| **Tamsin Korr — Machinist Church**, if reachable | One hazardous four-hour recovery-rig repair plus 2 Materials debt; declare the task and injury/equipment stakes before acceptance. | A safe four-hour technical repair plus 2 Materials debt, with useful leverage. |
+| **Quen Mott — Doomsayers** | Transport one sealed coffin to the next named reachable mortuary berth and owe 2 Materials. It occupies the common cabin's two emergency passenger places until unloaded. | Transport the same coffin and owe 1 Materials.                    |
 
 💡 Present only the selected responder and their terms. Use their portrait for the negotiation; no combat Actor card is needed for this service scene.
 
 🎭 **What cost do you accept, and what do you try to change before the rescuer controls your survival?**
+
+### Existing Faction Reputation
+
+Before bargaining, check whether this responder has received a relevant faction report or can verify a reference the crew carries. A favorable rescue or fulfilled obligation can justify accepting the table's reduced price without a roll; a documented betrayal can require an explicit repayment guarantee at the full price. State the deed they recognize. Preserve an affordable debt or labor alternative and onward travel; a stranger does not inherit another NPC's private knowledge. The rescue purchase itself earns no automatic Relations.
 
 ### Paying the Price
 
 * **Debt:** record creditor, amount, and the next agreed sale or paid job. Reserve emergency repairs and one onward Fuel purchase; no creditor silently seizes the only means to continue. If the crew cannot pay now, it must still explicitly accept the debt.
 * **Independent crew:** surrender only the named Assets. Rooms and their contents remain the crew's unless deliberately offered as collateral with their lost function explained.
 * **Carl:** put the decals on the recovered hull; do not replace the crew's home for branding convenience. He supplies delivery cargo and reimburses each delivery's stated Fuel cost on arrival, so the patched ship's first unit can begin work. A failed delivery leaves the delivery debt open; it does not cancel rescue. Carl's exact bargain and independent commercial motive remain real.
-* **Decaying Machinists:** explain Injury and the remaining debt before voluntary harvesting. Normal healing remains possible; do not take grafts from a helpless person as a consequence of declined terms.
-* **Doomsayers:** if those passenger places are occupied, use a fitted cargo room after paying its recommissioning cost, or substitute an additional 2 Materials debt. No surprise infection, hidden passengers, or new mandatory body collections follow. Their funeral customs are separate from the Still Lanterns and grant no concealment.
+* **Tamsin / Machinist Church:** rescue and patch happen first. At the named safe berth, repair the recovery rig’s scorched live-load regulator for one four-hour shift; Tamsin supplies parts and a temporary bypass. A solo worker can lock the bypass before testing. State stakes: clean repair clears the labor obligation; partial clears it with 1 Injury or a damaged tool; failure trips the regulator, requiring another safe four-hour shift with supplied parts, not repeated Injury. Physical danger is telegraphed and can be engineered out. Reduced terms supply a full shutdown from the outset. If the crew refuses hazardous labor, offer the independent responder’s fixed debt price instead. No harvesting or involuntary bodily collateral.
+* **Quen / Doomsayers:** if those passenger places are occupied, use a fitted cargo room after paying its recommissioning cost, or substitute an additional 2 Materials debt. No surprise infection, hidden passengers, or new mandatory body collections follow. Their funeral customs are separate from the Still Lanterns and grant no concealment.
 
 ### Halden's Later Recovery Contract
 
@@ -128,6 +148,10 @@ Accepting the full price needs no Outcome Card. If the crew haggles, deceives, t
 * **Refusal or self-rescue:** record what actually happened, including location and resources. No accepted contract means no fictional debt imposed by the resolution.
 * **Changed state:** the crew can move again, but survival has marked their bodies, reputation, cargo space, or future obligations.
 * Existing **Freezing**, **Injury**, **Distress**, and **Complications** remain until removed normally. Resuming travel prevents further delay-triggered **Freezing**.
+
+### A Relationship After Rescue
+
+Record the selected rescuer, witnessed conduct, location, debt, and delivery/labor condition. A paid rescue changes no Relations automatically. Honoring a difficult collective delivery or protecting the responder's crew can earn +1 with **Doomsayers**, **Machinist Church**, or **Smugglers**, as appropriate, when the named responder sends a signed report. A later unfamiliar member can accept the recovery reference or demand collateral after a documented betrayal. Quen's coffin is not Still Lanterns protection.
 
 ### Where the Crew Can Go Next
 

@@ -14,7 +14,7 @@ Give each destination a distance, likely threat, opportunity, and visible reason
 | --- | --- | --- |
 | **0 — Session 0** | Last Stop Exchange opening and first navigation hub. | Obtain the system chart and establish the crew's situation before Stage 1 exploration. |
 | **1 — The First System** | Outer relay cluster with optional Hearthlight and Wayfarer salvage. | Obtain public crossing data at On Vector; its private archive is optional. |
-| **2 — Khepri-Null** | Another region of the initial system: optional KH-17, Patchwork, Peregrine recovery, Eleven Minutes. | Resolve Eleven Minutes and secure independent Spin travel through the recovery contract or its paid failure alternative. |
+| **2 — Khepri-Null** | Another region of the initial system: optional KH-17, changing Patchwork jobs, Peregrine recovery, Carl’s battle, Eleven Minutes. | Earn independent Spin travel through recovery or its hazardous replacement, then attend or knowingly decline Eleven Minutes’s observation appointment. |
 | **3 — The Deeper Frontier: frontier system** | Damaged Relay at the arrival edge; Sable hub; optional Ashfall; Carillon transfer dock. | Resolve Carillon's transfer by intervention, agreement, or informed refusal with its named captive deadline. |
 | **3 — The Deeper Frontier: inward system** | Pale service platform, then the actual Threshold. | Resolve or refuse Pale's contact crisis; choose a Threshold response or leave after severance. |
 | **Floating / conditional** | Spin Cycle, Carl's emergency, Dead Man's Cargo. | Use only when present, signaled, or recovered; no required detour. |
@@ -66,30 +66,30 @@ On Vector's hidden reserve contains **2 Fuel and 1 Materials** if recovered. Clu
 
 ### Habitat or Yard
 
-[KH-17](./kh-17-abandoned-habitat.md) is optional rescue, Fuel, and evidence under failing power. Mara's life and future follow the actual rescue; her knowledge is helpful without making her mandatory. The convoy record and optional packet improve understanding. A crew that goes directly to [Patchwork Yard](./patchwork-yard.md) can still learn every indispensable answer later.
+[KH-17](./kh-17-abandoned-habitat.md) is optional rescue through shared power allocation, with Fuel and evidence competing for channels. Mara conceals sacrificing two former Far Horizon crewmates to save herself; Bren’s retained note explains why Joren refused her evacuation. Discovering that truth does not prescribe whether the crew rescues her. Mara's life and future follow the actual rescue; her knowledge is helpful without making her mandatory. The convoy record and optional packet improve understanding. A crew that goes directly to [Patchwork Yard](./patchwork-yard.md) can still learn every indispensable answer later.
 
-At Patchwork, introduce Tamsin and the surviving Second Chance crew through a berth/parts conflict. They have their own repairs and promises. Iona's fallback introduction happens only if she has never appeared. Choose a room and a real contract before departing for recovery.
+At Patchwork, introduce Tamsin and the surviving Second Chance crew through a berth conflict. Split arrival, recovery return, and an overnight shift into short visits; refresh only actual expired/new jobs. Willa’s Cold Chain and Asha’s Clean Handover are S choices, Quen’s Last Effects adds one optional Peregrine objective, and the next board can offer Carl’s defense. They have their own repairs and promises. Iona's fallback introduction happens only if she has never appeared. Choose a room and a real contract before departing for recovery.
 
 ### Recovery and Reclamation
 
-[Peregrine Service 4](./peregrine-service-4.md) offers the intact Phase-Locked Synchronizer, optional equipment, and a dangerous apparatus. The retrieval route costs 1 Fuel including return.
+[Peregrine Service 4](./peregrine-service-4.md) offers the intact Spin Phase Synchronizer, optional equipment, and a dangerous apparatus. The retrieval route costs 1 Fuel including return.
 
 - Successful contracted recovery earns installation/calibration of the Spin Drive plus a **2-Materials allowance** toward the first reclaimed room.
 - Drive installation takes **eight fictional hours**. A workshop, infirmary, cargo hold, or passenger room takes **2 Materials and four hours**; science or weapons support takes **3 Materials and six hours**, requiring one extra Material beyond the allowance.
 - Each room occupies one of four compartments and 1 PU. Two operate initially; other rooms can be fitted but need allocation or earned power upgrades. None silently raises tank, cargo-resource, or Integrity maxima.
 - Preserve each room's defined benefit. Passenger berths matter to later evacuation; science helps travel research; workshop, infirmary, cargo, and weapons offer different practical advantages.
-- If the Synchronizer is lost, use Patchwork's stated **4-Materials replacement procurement debt and two four-hour shifts**, followed by actual delivery and installation. This is a later costly alternative, not an early free drive.
+- If the Synchronizer is lost, use [A Part in Motion](./a-part-in-motion.md): Xara’s newly arrived tow, Tamsin’s thruster barter, and a risky catch or live rebuild. This S recovery substitutes for another Peregrine attempt at the later milestone; it does not supply an early free drive. The original drive/room payment is earned once.
 - At 0 Integrity the hull survives disabled unless a separate irreversible loss was explicitly warned. Record recovered possessions, paid tow/patch, and offline rooms.
 
 The [synergies reference](../docs/player-characters/synergies.md) helps combine specialties while keeping solo methods available.
 
 ### Eleven Minutes and Departure
 
-[Eleven Minutes: Khepri-Null](./eleven-minutes-khepri-null.md) is the first system's climax. Passive clean/synchronized snapshots make later research possible; interference is an optional choice with real gains and costs. The network handles schedules and surveillance, not the Mark's source of cold.
+[Eleven Minutes: Khepri-Null](./eleven-minutes-khepri-null.md) is the prepared first-system farewell and observation opportunity. Patchwork and the relay announce its actual service time before departure planning; missing it does not reset the outage. Passive clean/synchronized snapshots make later research possible; interference is an optional choice with real gains and costs. The network handles schedules and surveillance, not the Mark's source of cold.
 
-Resolve the outage, name what the crew has learned or disabled, then spend **1 Fuel** for the first Spin departure. End a short game on the newly functioning home and the crew's decision to stay together. Permanent severance belongs to later play; do not falsely claim the Mark is cured here.
+Resolve the crew’s participation or informed refusal, name what they learned or changed, then spend **1 Fuel** for the first Spin departure. A passive observation and safe jump can be a quiet finale; never invent a travel lock because the crew avoided intrusion. End a short game on the newly functioning home and the crew's decision to stay together. Permanent severance belongs to later play; do not falsely claim the Mark is cured here.
 
-[Spin Cycle](./spin-cycle-laundry-day.md) can provide a Close four-hour stop for one personal project and a changed relationship. Its leisure setting does not automatically supply suppression or Hush protection.
+[Spin Cycle](./spin-cycle-laundry-day.md) can provide a Close four-hour stop played as an S scene: one underwear return, one of three domestic kits, and one personal project each. A Second Chance reunion emphasizes their own home-making; a Mara/Far Horizon reckoning can be scheduled privately elsewhere. Its leisure setting does not automatically supply suppression or Hush protection.
 
 ## A Roughly Four-Hour One-Shot
 
@@ -97,21 +97,25 @@ This is a table-time budget, not a promise that every scene's full version fits.
 
 | Minutes | Beat | Compressed scope |
 | --- | --- | --- |
-| 15 | Introductions aboard the hull | Each exile names a specialty and one need; show the shared resources and sealed rooms. |
-| 30 | Last Stop | Chart choice, Iona's offer, and brief cold/Horror distinction. Do not run a shopping catalogue. |
-| 5 | Cluster travel | One Fuel; one short downtime choice each. |
-| 15 | On Vector | Public route plus at most one optional intrusion objective. Do not run the full archive/stores tour. |
-| 30 | Khepri crossing and Patchwork | One Fuel; meet Tamsin and the rivals, settle one berth issue, select a room and contract, and summarize one four-hour Fuel shift before recovery. |
-| 50 | Peregrine | One Fuel including return; emphasize the Synchronizer and one consequential recovery obstacle. Extra salvage is a choice within this time. |
-| 20 | Return and installation montage | Honor eight hours for the drive plus four/six for the room, parts allowance, Fuel work, and actual debt. Name what changed aboard. |
-| 40 | Eleven Minutes | Passive samples, one interference plan, and a consequential departure decision. |
-| 20 | First Spin departure and closure | One Fuel; each player contributes to the reclaimed room and names a promise or next destination. |
-| 15 | Contingency | Resource rescue, failed objective, or a longer player decision. |
-| **240** | **Total** | **Immediate independence, one functional room, and an open campaign hook.** |
+| 15 | Introductions aboard the hull | Specialties, needs, resources, sealed rooms. |
+| 20 | Last Stop | Chart, Iona's offer, cold/Horror distinction; skip catalogue shopping. |
+| 5 | Cluster travel | One Fuel; summarize downtime. |
+| 15 | On Vector | Public route and at most one optional intrusion objective. |
+| 20 | Khepri crossing and Patchwork arrival | One Fuel; berth, room, recovery contract; summarize one safe Fuel shift. |
+| 40 | Peregrine | One Fuel including return; Synchronizer and one optional objective, actual exit geography. |
+| 15 | Return and installation | Honor eight-hour drive plus four/six-hour room, allowance, second Fuel shift, and changed job board. |
+| 35 | Carl's emergency | One Fuel including return, reimbursed after defense; fast finite battle and summarize four-hour fitting. |
+| 25 | Eleven Minutes | Posted appointment, passive samples, one optional intervention, departure decision. |
+| 20 | First Spin departure and closure | One Fuel; reclaimed room and a shared future. |
+| 15 | One S choice | Cold Chain, Clean Handover, or Spin Cycle; replace with A Part in Motion if recovery failed. |
+| 15 | Contingency | Resource rescue, extended choice, or unexpected complication. |
+| **240** | **Total** | **Battle, horror, independent travel, and one functioning home room.** |
 
-**Fuel check without optional salvage:** start at 3; cluster and Khepri cost one each, leaving 1. Earn 1 Fuel through a four-hour shift at the first Patchwork visit, then spend 1 on Peregrine, retaining 1 for its included return. Earn a second Fuel through another four-hour shift during the installation visit: depart with 2, spend 1 on the first Spin jump, and retain 1 for the later Sable leg. This route never reaches 0 Fuel. Summarize work with no double-booking of a character's tasks; useful work is progress under the Mark rules. The first-room allowance is earmarked; a costlier science/weapons choice needs its additional Material and time.
+KH-17's full rescue and its later reckoning need an extended session or replace another optional beat. Do not force every branch into this budget. If Carl was lost or the call declined, use that time for another chosen encounter or finish early.
 
-If recovery fails, narrate the explicitly accepted replacement procurement, debt, and shifts within the return montage rather than awarding hardware for nothing. If players choose prolonged optional exploration or a broader dispute, use the contingency, finish a longer session, or split the game; do not claim the whole campaign fits four hours.
+**Fuel check without optional salvage:** start at 3; cluster and Khepri cost one each, leaving 1. Earn 1 Fuel through a four-hour shift at the first Patchwork visit, then spend 1 on Peregrine, retaining 1 for its included return. Earn a second Fuel through another four-hour shift during the installation visit: leave the yard with 2. Carl’s local job spends 1 then reimburses 1, restoring 2 after defense; spend 1 on the first Spin jump and retain 1 for the later Sable leg. If the crew only partly helps Carl, state a lesser Fuel bargain before committing; if unpaid, earn another unit at an available local job before the Spin leg. This route never reaches 0 Fuel. Summarize work with no double-booking of a character's tasks; useful work is progress under the Mark rules. The first-room allowance is earmarked; a costlier science/weapons choice needs its additional Material and time.
+
+If recovery fails, use the S-choice budget for A Part in Motion and honor its risky recovery or live rebuild; do not award hardware merely for waiting. Fit the earned unit and room at their actual time cost. If players choose prolonged optional exploration or a broader dispute, use the contingency, finish a longer session, or split the game; do not claim the whole campaign fits four hours.
 
 ## Stage 3 — Frontier Communities and the Queue
 
@@ -121,7 +125,7 @@ If recovery fails, narrate the explicitly accepted replacement procurement, debt
 
 [Dead Man's Cargo](./dead-mans-cargo.md) occurs only if that container was actually recovered and opened. It costs no travel Fuel. Meridian Wake's reference unit and records improve later preparation; missing them never blocks Carillon or Pale. A trace must actually escape before recovery craft pursue it.
 
-[Carl's Very Convenient Emergency](./carls-very-convenient-emergency.md) is a floating optional three-front fight for an explicitly chosen specialization reward. Carl moved for commercial reasons. The finite tracker force has a real project recovery order and communications that can be stopped; defeating it removes capabilities. Ignoring an active distress call changes his fate through its established pressure, not through a compulsory reroute.
+[Carl's Very Convenient Emergency](./carls-very-convenient-emergency.md), if not already resolved at Khepri-Null, is a floating optional three-front fight for an explicitly chosen specialization reward. Carl moved for commercial reasons. The finite tracker force has a real project recovery order and communications that can be stopped; defeating it removes capabilities. Ignoring an active distress call changes his fate through its established pressure, not through a compulsory reroute.
 
 ### Sable Junction
 

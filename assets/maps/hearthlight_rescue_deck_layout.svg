@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc"><title id="title">HEARTHLIGHT / RESCUE DECK</title><desc id="desc">Left-to-right rescue route through bent collar, passenger gallery, emergency helm and Engineering. A narrow service trunk from Engineering ends at the exterior thruster valve in vacuum.</desc><style>text{font-family:Arial,sans-serif} path,rect,circle{stroke-linejoin:round}</style>
+<rect x="0" y="0" width="1200" height="800" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="35" y="48" font-size="30" text-anchor="start" fill="#263747">HEARTHLIGHT / RESCUE DECK</text>
+<text x="35" y="80" font-size="18" text-anchor="start" fill="#263747">TOP VIEW / placement reference / schematic scale</text>
+<rect x="30" y="105" width="1140" height="555" fill="#f7f9fb" stroke="#c9d3dc" stroke-width="2"/>
+<text x="50" y="135" font-size="16" text-anchor="start" fill="#657584">VACUUM OUTSIDE HULL</text>
+<rect x="60" y="325" width="180" height="170" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<rect x="240" y="250" width="320" height="300" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<rect x="560" y="250" width="290" height="300" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<rect x="850" y="250" width="300" height="300" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<path d="M60 365v95" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M53 365h14 M53 460h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M60 365v95" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M240 365v95" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M233 365h14 M233 460h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M240 365v95" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M560 365v95" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M553 365h14 M553 460h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M560 365v95" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M850 365v95" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M843 365h14 M843 460h14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M850 365v95" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="150" y="352" font-size="19" text-anchor="middle" fill="#263747">BENT COLLAR</text>
+<text x="150" y="378" font-size="19" text-anchor="middle" fill="#263747">+ LOCK</text>
+<path d="M66 329l16 15 -12 12 12 10" fill="none" stroke="#a04c39" stroke-width="3"/>
+<text x="400" y="281" font-size="19" text-anchor="middle" fill="#263747">PASSENGER GALLERY</text>
+<text x="705" y="281" font-size="19" text-anchor="middle" fill="#263747">EMERGENCY HELM</text>
+<text x="1000" y="281" font-size="19" text-anchor="middle" fill="#263747">ENGINEERING</text>
+<rect x="265" y="300" width="120" height="45" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="325.0" y="328.5" font-size="16" text-anchor="middle" fill="#263747">Cargo winch</text>
+<path d="M410 323h115 M410 330h115" fill="none" stroke="#263747" stroke-width="3"/>
+<text x="465" y="310" font-size="16" text-anchor="middle" fill="#263747">Handrails</text>
+<rect x="605" y="300" width="110" height="46" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="660.0" y="329.0" font-size="16" text-anchor="middle" fill="#263747">Seat frame</text>
+<rect x="737" y="300" width="90" height="46" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="782.0" y="329.0" font-size="16" text-anchor="middle" fill="#263747">Control</text>
+<rect x="606" y="478" width="116" height="48" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="664.0" y="497.5" font-size="16" text-anchor="middle" fill="#263747">Crushed</text>
+<text x="664.0" y="518.5" font-size="16" text-anchor="middle" fill="#263747">arm socket</text>
+<path d="M743 482l66 31" fill="none" stroke="#a04c39" stroke-width="8"/>
+<text x="742" y="466" font-size="14" text-anchor="start" fill="#263747">Fallen brace</text>
+<rect x="883" y="301" width="98" height="45" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="932.0" y="329.5" font-size="16" text-anchor="middle" fill="#263747">Pawl</text>
+<rect x="996" y="296" width="132" height="55" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="1062.0" y="319.0" font-size="16" text-anchor="middle" fill="#263747">Cutoff-cable</text>
+<text x="1062.0" y="340.0" font-size="16" text-anchor="middle" fill="#263747">housing</text>
+<rect x="982" y="474" width="146" height="54" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="1055.0" y="507.0" font-size="16" text-anchor="middle" fill="#263747">Reserve cradle</text>
+<path d="M982 500h-38v-30" fill="none" stroke="#9c6650" stroke-width="4"/>
+<text x="880" y="457" font-size="15" text-anchor="start" fill="#263747">Transfer hose</text>
+<text x="285" y="422" font-size="17" text-anchor="start" fill="#263747">Clear seat-frame extraction route</text>
+<rect x="1020" y="183" width="55" height="67" fill="#e7eef3" stroke="#263747" stroke-width="4"/>
+<path d="M1020 250h55" fill="none" stroke="#e7eef3" stroke-width="9"/>
+<path d="M1020 243v14 M1075 243v14" fill="none" stroke="#277780" stroke-width="3"/>
+<path d="M1020 250h55" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<path d="M1020 183h55" fill="none" stroke="#f7f9fb" stroke-width="9"/>
+<path d="M1020 183v-25 M1075 183v-25" fill="none" stroke="#657584" stroke-width="3"/>
+<rect x="986" y="140" width="145" height="30" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="1058.5" y="161.0" font-size="16" text-anchor="middle" fill="#263747">Isolation valve</text>
+<path d="M1019 186l19 12 15 -19 23 13" fill="none" stroke="#b25439" stroke-width="4"/>
+<text x="835" y="184" font-size="16" text-anchor="start" fill="#263747">Open to vacuum</text>
+<text x="835" y="211" font-size="16" text-anchor="start" fill="#263747">Exposed lead</text>
+<text x="1100" y="213" font-size="14" text-anchor="start" fill="#263747">Trunk</text>
+<text x="290" y="591" font-size="18" text-anchor="start" fill="#263747">Starting damage only. Collar remains connected; no alternate escape hatch.</text>
+<rect x="35" y="691" width="25" height="18" fill="#e7eef3" stroke="#263747" stroke-width="2"/>
+<text x="70" y="706" font-size="16" text-anchor="start" fill="#263747">Interior floor</text>
+<rect x="255" y="691" width="25" height="18" fill="#f5ddb0" stroke="#263747" stroke-width="2"/>
+<text x="290" y="706" font-size="16" text-anchor="start" fill="#263747">Equipment</text>
+<path d="M460 700h45" fill="none" stroke="#277780" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="515" y="706" font-size="16" text-anchor="start" fill="#263747">Door / hatch clearance (not a power state)</text>
+<text x="35" y="743" font-size="17" text-anchor="start" fill="#263747">Gallery, helm and lock openings are wider than the removable seat frame.</text>
+<text x="35" y="768" font-size="17" text-anchor="start" fill="#263747">Only the outer trunk is exposed to vacuum. Omit reference annotations from the final painting.</text>
+</svg>
