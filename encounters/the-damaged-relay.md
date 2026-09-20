@@ -17,7 +17,6 @@ stages: ["3 — The Deeper Frontier"]
 ## 💡 Storyteller Overview
 
 - **Adventure stage:** 3 — The Deeper Frontier. Optional frontier salvage; can unlock Dead Man’s Cargo.
-
 - **Location:** a degraded navigation relay drifting in a loose debris field.
 - **Primary opportunity:** the relay is still carrying emergency fuel, technical salvage, and maintenance equipment.
 - **Persistent reward:** a damaged utility drone can be repaired, stripped for parts, or rebuilt into a custom companion Asset.
@@ -34,26 +33,21 @@ stages: ["3 — The Deeper Frontier"]
 
 <CardRow>
   <GameCard type="StuntCard" slug="tinkerer" />
+
   <GameCard type="StuntCard" slug="safecracker" />
+
   <GameCard type="StuntCard" slug="survivor" />
+
   <GameCard type="StuntCard" slug="inventor" />
 </CardRow>
 
 - **Tinkerer** — Repair or repurpose the maintenance drone for a new role.
-
-
-
 - **Safecracker** — Defeat the sealed emergency locker or fuel-control housing without destroying the contents.
-
-
-
 - **Survivor** — Cross the unstable exterior or debris field without consequences.
-
-
-
 - **Inventor** — Build a new attachment or workaround that gives the drone a capability it was never designed for.
 
 💡 In solo play, offer at least two of these opportunities. An exile may gain at most one offered Stunt during this scene.
+
 ## Introduction
 
 ![Realistic digital painting, 3:2 wide exterior — a battered spindle-shaped navigation relay drifting amid broken antenna spars and metallic debris, several modules dark, one lower service deck faintly illuminated, a small maintenance drone silhouette visible behind a cracked service window, loose panels and cables floating around the station, cold blue-black space with sparse amber emergency lights, lower detail density, no readable text, no logos.](../assets/scenes/damaged_relay.png)
@@ -88,13 +82,13 @@ Reduce it by 1:
 - after a consequential delay,
 - on a Fumble when structural strain or debris impact fits the fiction.
 
-| Stability | Relay state |
-| --- | --- |
-| `4/4` | Stable enough for routine internal movement. |
-| `3/4` | Intermittent power loss and small debris impacts. |
-| `2/4` | Attitude control fails; loose objects and exterior debris begin drifting across access routes. |
-| `1/4` | One major module partially depressurizes or shifts out of alignment. |
-| `0/4` | The relay begins breaking apart. The crew has time for one final objective or immediate escape. |
+| Stability | Relay state                                                                                     |
+| --------- | ----------------------------------------------------------------------------------------------- |
+| `4/4`     | Stable enough for routine internal movement.                                                    |
+| `3/4`     | Intermittent power loss and small debris impacts.                                               |
+| `2/4`     | Attitude control fails; loose objects and exterior debris begin drifting across access routes.  |
+| `1/4`     | One major module partially depressurizes or shifts out of alignment.                            |
+| `0/4`     | The relay begins breaking apart. The crew has time for one final objective or immediate escape. |
 
 💡 This Counter should make greed interesting. Do not reduce it for every room crossed.
 
