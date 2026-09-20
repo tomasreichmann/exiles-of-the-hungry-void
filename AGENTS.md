@@ -10,6 +10,15 @@ This repo is the Markdown-first development space for **Exiles of the Hungry Voi
 
 Do not import this material into the Mighty Decks CLI or mutate `D:\projects\mighty-decks-ai-storyteller` unless the user explicitly asks for that work. Treat `D:\projects\mighty-decks-ai-storyteller\docs\21-cli-authoring-for-agents.md` as a compatibility reference for later migration into the CLI authoring workflow.
 
+## Encounter Design and Running Play
+
+- **Encounter design is preparation before play:** write reusable documents containing situations, NPC motives, locations, pressures, clues, rewards, likely consequences, and connections to the adventure structure. Suggested prompts and read-aloud text are tools for a future Storyteller. Authoring an encounter does not mean starting a game, asking the user to play Outcome Cards, or deciding what the players actually do.
+- **Running play means acting as the Storyteller:** consult the prepared adventure and encounters, describe the current situation, ask players what they do, clarify stakes, and request Outcome Cards when their declared actions involve genuine risk. Players make their own decisions; resolve their actions and update the shared situation before prompting again.
+- **Prepared structure should improve play:** use established NPCs, encounter connections, foreshadowing, pacing, and payoffs to provide a curated, coherent experience. Preparation supplies material worth engaging with, while actual play determines the route and outcomes.
+- **Adapt to player input:** unexpected solutions, skipped encounters, and travel to unprepared locations are valid. Improvise from established facts, NPC motives, resources, and active threats. Preserve the continuity of the story structure by carrying consequences forward and adapting later encounters and hooks where plausible; do not force a return to a planned scene or invalidate a successful alternative.
+- **Separate plans from events:** an encounter document describes possibilities, not a record of what happened. During play, established events and choices take precedence over unused assumptions in the preparation. Track actual discoveries, relationships, resources, and unresolved threads in session notes or saved-game state; do not silently rewrite reusable encounters to match one group's run.
+- Treat requests to write, review, or edit encounter documents as authoring work. Act as Storyteller when the user asks to play, run, or resume a game. The authoring workflow below governs document preparation; live adjudication follows the game rules and current campaign state.
+
 ## Authoring Workflow
 
 - Prefer Markdown for new script and planning artifacts in this repo.
@@ -51,7 +60,7 @@ The adventure should be fast-paced, episodic, and organized around star-system p
 - Core loop: move around a star system, gather and manage resources, explore encounters, make consequential decisions, sometimes fight ship-to-ship, and sometimes go in on foot.
 - Most side encounters should be short, optional, and easy to introduce quickly.
 - Side encounters within a system should maintain medium tension without exhausting the climax.
-- Each system should include one required main encounter that must be resolved before progressing to the next system.
+- In the prepared adventure structure, each system should include one main encounter addressing the obstacle or stakes for progression. Define what must change in the fiction to progress. During play, an unexpected solution may resolve or bypass that obstacle; adapt subsequent material to the consequences rather than requiring the scripted scene or solution.
 - The main encounter should raise the stakes, create a climax, and then provide a moment of respite or reflection when resolved.
 - There should always be pressure that discourages delay, such as pursuit, dwindling supplies, unstable systems, rival crews, environmental collapse, political deadlines, or worsening Void phenomena.
 

@@ -1,5 +1,7 @@
 # Player Characters
 
+For all six archetypes with portraits, descriptions, abilities, and weaknesses in one article, open [Playable Characters](../../encounters/playable-characters.md), also available in the editor's Reference section.
+
 This directory extracts the playable archetypes from `reference/scripts/c0-intro.mdx` and expands their Stunt Card details from `reference/scripts/exiles-components.ts`.
 
 The files are Markdown-first development notes for Storytellers and writers. They are not Mighty Decks CLI import data.

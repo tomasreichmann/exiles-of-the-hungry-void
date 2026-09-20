@@ -7,7 +7,7 @@ objective: "Obtain an up-to-date star chart and learn why the crew's brands are 
 pressure: "The shuttle can explore this system but cannot make inter-system jumps, its supplies will last only a couple of days, and its sensors show only one nearby trade station."
 structure: "Cold open, open-ended trade scene, then a timed revelation."
 imageUri: "../assets/scenes/last_stop_exchange_interior.png"
-stages: ["1 — The First System"]
+stages: ["0 — Session 0"]
 ---
 
 # Last Stop Exchange
@@ -16,7 +16,7 @@ stages: ["1 — The First System"]
 
 ## 💡 Storyteller Overview
 
-- **Adventure stage:** 1 — The First System. Required opening and first navigation hub.
+- **Adventure stage:** 0 — Session 0. Required opening and first navigation hub, before Stage 1 exploration.
 
 - The Solarian Empire has discarded the exiles in a stripped utility hull and erased its useful navigation data. Its current shuttle configuration hides four sealed compartments the crew can later reclaim.
 - The nearby **Last Stop Exchange** is their only known source of an up-to-date system chart.

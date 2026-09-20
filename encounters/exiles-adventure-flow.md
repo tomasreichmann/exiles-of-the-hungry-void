@@ -12,7 +12,8 @@ Give each destination a distance, likely threat, opportunity, and visible reason
 
 | Stage | Places and role | Required crisis / departure |
 | --- | --- | --- |
-| **1 — The First System** | Last Stop opening; outer relay cluster with optional Hearthlight and Wayfarer salvage. | Obtain public crossing data at On Vector; its private archive is optional. |
+| **0 — Session 0** | Last Stop Exchange opening and first navigation hub. | Obtain the system chart and establish the crew's situation before Stage 1 exploration. |
+| **1 — The First System** | Outer relay cluster with optional Hearthlight and Wayfarer salvage. | Obtain public crossing data at On Vector; its private archive is optional. |
 | **2 — Khepri-Null** | Another region of the initial system: optional KH-17, Patchwork, Peregrine recovery, Eleven Minutes. | Resolve Eleven Minutes and secure independent Spin travel through the recovery contract or its paid failure alternative. |
 | **3 — The Deeper Frontier: frontier system** | Damaged Relay at the arrival edge; Sable hub; optional Ashfall; Carillon transfer dock. | Resolve Carillon's transfer by intervention, agreement, or informed refusal with its named captive deadline. |
 | **3 — The Deeper Frontier: inward system** | Pale service platform, then the actual Threshold. | Resolve or refuse Pale's contact crisis; choose a Threshold response or leave after severance. |
@@ -38,7 +39,7 @@ An informed refusal resolves a crisis by consequence. It never deletes public na
 
 For floating encounters quote their actual position. Spin Cycle is a Close passing contact. Carl's active beacon normally requires a Far, 1-Fuel diversion. Do not charge Fuel to open an already recovered container.
 
-## Stage 1 — Survival and Public Navigation
+## Session 0 — Last Stop Exchange
 
 ### Last Stop Exchange
 
@@ -48,6 +49,8 @@ For floating encounters quote their actual position. Spin Cycle is a Close passi
 - Iona is a person with an actual introduction and offer. Track acceptance, refusal, exposure, or death; do not introduce her again at Patchwork if already met.
 - Start at **Fuel 3/6, Integrity 5/6, Materials 1/6**, four reclaimable compartments and 2 room PU. The habitable cabin holds the crew plus two emergency extra passengers for one Far leg.
 - Keep help and charts available through concrete bargain/work choices; no special class, blood sample, or required NPC unlocks play.
+
+## Stage 1 — Survival and Public Navigation
 
 ### Optional Cluster Encounters
 
