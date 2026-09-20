@@ -1,0 +1,200 @@
+[
+    {
+        "id":  "exiles-stunt:machine_speaker",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "machine_speaker",
+        "title":  "Machine Speaker",
+        "description":  "You can understand, communicate and interface with machines of any kind.",
+        "imageUri":  "/assets/stunts/machine_speaker.png",
+        "instructions":  "Machinist-Priest Heretic"
+    },
+    {
+        "id":  "exiles-stunt:servo_arms",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "servo_arms",
+        "title":  "Servo-Arms",
+        "description":  "You always have the right tool at hand. +1 Effect on repairs.",
+        "imageUri":  "/assets/stunts/servo_arms.png",
+        "instructions":  "Machinist-Priest Heretic"
+    },
+    {
+        "id":  "exiles-stunt:specialized_augments",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "specialized_augments",
+        "title":  "Specialized Augments",
+        "description":  "Once per encounter, you can enable a new sense, like Xray vision and get +1 Effect on using it.",
+        "imageUri":  "/assets/stunts/specialized_augments.png",
+        "instructions":  "Machinist-Priest Heretic"
+    },
+    {
+        "id":  "exiles-stunt:blood_sense",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "blood_sense",
+        "title":  "Blood Sense",
+        "description":  "You can detect living organic creatures. When at least a dog-sized one dies in the same zone, you can collect one unit of blood.",
+        "imageUri":  "/assets/stunts/blood_sense.png",
+        "instructions":  "Crimson Witch/Warlock"
+    },
+    {
+        "id":  "exiles-stunt:hemomancy",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "hemomancy",
+        "title":  "Hemomancy",
+        "description":  "You can conjure and move solid objects made of crystallized blood from your (+1 Injury) or collected blood.",
+        "imageUri":  "/assets/stunts/hemomancy.png",
+        "instructions":  "Crimson Witch/Warlock"
+    },
+    {
+        "id":  "exiles-stunt:ritualist",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "ritualist",
+        "title":  "Ritualist",
+        "description":  "You can perform rituals to influence creatures at a distance with +1 Effect.",
+        "imageUri":  "/assets/stunts/ritualist.png",
+        "instructions":  "Crimson Witch/Warlock"
+    },
+    {
+        "id":  "exiles-stunt:weapon_proficiency",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "weapon_proficiency",
+        "title":  "Power Weapons and Exo-shell Proficiency",
+        "description":  "You can wield power weapons and wear Exo-shell armor parts.",
+        "imageUri":  "/assets/stunts/weapon_proficiency.png",
+        "instructions":  "Augmented Veteran"
+    },
+    {
+        "id":  "exiles-stunt:augmented_body",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "augmented_body",
+        "title":  "Augmented Body",
+        "description":  "Your augmented body provides super-human strength and speed. +1 Effect on strength and speed actions.",
+        "imageUri":  "/assets/stunts/augmented_body.png",
+        "instructions":  "Augmented Veteran"
+    },
+    {
+        "id":  "exiles-stunt:pain_inhibitor",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "pain_inhibitor",
+        "title":  "Pain Inhibitor",
+        "description":  "Your pain inhibitor maintains your consciousness under extreme strain. You can sustain +1 Injury before falling unconscious.",
+        "imageUri":  "/assets/stunts/pain_inhibitor.png",
+        "instructions":  "Augmented Veteran"
+    },
+    {
+        "id":  "exiles-stunt:surface_thoughts",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "surface_thoughts",
+        "title":  "Surface Thoughts",
+        "description":  "You can read people\u0027s surface thoughts and project emotions onto them. You can also attack this way to cause Distress.",
+        "imageUri":  "/assets/stunts/surface_thoughts.png",
+        "instructions":  "Noble Empath"
+    },
+    {
+        "id":  "exiles-stunt:empathic_touch",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "empathic_touch",
+        "title":  "Empathic Touch",
+        "description":  "You can detect past emotions associated with items on touch.",
+        "imageUri":  "/assets/stunts/empathic_touch.png",
+        "instructions":  "Noble Empath"
+    },
+    {
+        "id":  "exiles-stunt:noble_lineage",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "noble_lineage",
+        "title":  "Noble Lineage",
+        "description":  "Many people still remember your name and station, for better or worse.",
+        "imageUri":  "/assets/stunts/noble_lineage.png",
+        "instructions":  "Noble Empath"
+    },
+    {
+        "id":  "exiles-stunt:certified_navigator",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "certified_navigator",
+        "title":  "Certified Navigator",
+        "description":  "You can safely chart routes through space for Spin drive travel.",
+        "imageUri":  "/assets/stunts/certified_navigator.png",
+        "instructions":  "Void Seer"
+    },
+    {
+        "id":  "exiles-stunt:space_folding",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "space_folding",
+        "title":  "Space Folding",
+        "description":  "You can fold space locally with sheer will on short distances, moving through space or matter.",
+        "imageUri":  "/assets/stunts/space_folding.png",
+        "instructions":  "Void Seer"
+    },
+    {
+        "id":  "exiles-stunt:gravity_manipulation",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "gravity_manipulation",
+        "title":  "Gravity Manipulation",
+        "description":  "You can influence gravity between two objects. Pulling them together, pushing away, or disable it entirely.",
+        "imageUri":  "/assets/stunts/gravity_manipulation.png",
+        "instructions":  "Void Seer"
+    },
+    {
+        "id":  "exiles-stunt:expert_doctor",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "expert_doctor",
+        "title":  "Expert Doctor",
+        "description":  "You can perform surgeries and treat most diseases with +1 Effect.",
+        "imageUri":  "/assets/stunts/expert_doctor.png",
+        "instructions":  "Synthetic Medic"
+    },
+    {
+        "id":  "exiles-stunt:knowledge_base",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "knowledge_base",
+        "title":  "Knowledge Base",
+        "description":  "You contain huge records of history and knowledge across scientific fields.",
+        "imageUri":  "/assets/stunts/knowledge_base.png",
+        "instructions":  "Synthetic Medic"
+    },
+    {
+        "id":  "exiles-stunt:vacuum_tolerance",
+        "family":  "exiles-stunt",
+        "locale":  "en",
+        "type":  "StuntCard",
+        "slug":  "vacuum_tolerance",
+        "title":  "Vacuum Tolerance",
+        "description":  "You don\u0027t breathe and can tolerate the vacuum of space without a space-suit.",
+        "imageUri":  "/assets/stunts/vacuum_tolerance.png",
+        "instructions":  "Synthetic Medic"
+    }
+]

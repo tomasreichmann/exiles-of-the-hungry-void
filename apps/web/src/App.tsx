@@ -39,7 +39,6 @@ export const App = (): JSX.Element => {
   const loadRequest = useRef(0);
   const latestSource = useRef(source);
   const [stageFilter, setStageFilter] = useState("");
-  const [sortBy, setSortBy] = useState<"stage" | "title">("stage");
   const [activeHeadingId, setActiveHeadingId] = useState("");
   const [outlineExpanded, setOutlineExpanded] = useState(true);
   const [navigationPanel, setNavigationPanel] = useState<NavigationPanel>("encounters");
@@ -218,7 +217,7 @@ export const App = (): JSX.Element => {
                 : document.stages?.includes(stageFilter))),
         )
         .sort((a, b) => {
-          if (sortBy === "stage") {
+          if (!stageFilter) {
             const firstStage = (
               document: DocumentSummary,
             ): string | undefined =>
@@ -239,7 +238,7 @@ export const App = (): JSX.Element => {
           }
           return a.title.localeCompare(b.title);
         }),
-    [documents, query, stageFilter, sortBy],
+    [documents, query, stageFilter],
   );
   const body = splitDocument(source).body;
   const headings = useMemo(() => headingsFromMarkdown(source), [source]);
@@ -368,7 +367,7 @@ export const App = (): JSX.Element => {
           <p className="eyebrow">Local storyteller desk</p>
           <h1>Exiles of the Hungry Void</h1>
           <label className="search">
-            <span>Find an encounter</span>
+            <span className="visually-hidden">Find an encounter</span>
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
@@ -377,7 +376,7 @@ export const App = (): JSX.Element => {
           </label>
           <div className="stage-controls">
             <label>
-              Filter by stage
+              <span className="visually-hidden">Filter by stage</span>
               <select
                 value={stageFilter}
                 onChange={(event) => setStageFilter(event.target.value)}
@@ -396,18 +395,6 @@ export const App = (): JSX.Element => {
                 ) : null}
               </select>
             </label>
-            <label>
-              Sort encounters
-              <select
-                value={sortBy}
-                onChange={(event) =>
-                  setSortBy(event.target.value as "stage" | "title")
-                }
-              >
-                <option value="stage">Stage, then title</option>
-                <option value="title">Title</option>
-              </select>
-            </label>
           </div>
           {!visibleDocuments.some(
             (document) => document.kind === "encounter",
@@ -424,32 +411,28 @@ export const App = (): JSX.Element => {
               return group.length ? (
                 <section key={kind}>
                   <h2>{kind === "encounter" ? "Encounters" : "Reference"}</h2>
-                  {group.map((document) => (
-                    <button
-                      key={document.id}
-                      className={
-                        document.id === selectedId
-                          ? "document-link selected"
-                          : "document-link"
-                      }
-                      aria-current={document.id === selectedId ? "page" : undefined}
-                      onClick={() => void selectDocumentFromNavigation(document.id)}
-                    >
-                      <strong>{document.title}</strong>
-                      <small>
-                        {document.kind === "encounter" ? (
-                          <>
-                            <span className="document-stages">
-                              {document.stages?.length
-                                ? document.stages.join(" · ")
-                                : "Unassigned"}
-                            </span>
-                          </>
-                        ) : null}
-                        {document.size ? `${document.size} / ` : ""}
-                        {document.duration}
-                      </small>
-                    </button>
+                  {[...group.reduce((groups, document) => {
+                    const stage = kind === "reference" ? "" : stageFilter && stageFilter !== "__unassigned"
+                      ? stageFilter
+                      : [...(document.stages ?? [])].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))[0] ?? "Unassigned";
+                    groups.set(stage, [...(groups.get(stage) ?? []), document]);
+                    return groups;
+                  }, new Map<string, DocumentSummary[]>())].map(([stage, entries]) => (
+                    <div className="document-stage-group" key={stage}>
+                      {stage ? <h3 className="stage-heading">{stage}</h3> : null}
+                      {entries.map((document) => (
+                        <button
+                          key={document.id}
+                          className={document.id === selectedId ? "document-link selected" : "document-link"}
+                          aria-current={document.id === selectedId ? "page" : undefined}
+                          title={document.duration ? `${document.title} (${document.duration})` : document.title}
+                          onClick={() => void selectDocumentFromNavigation(document.id)}
+                        >
+                          <strong>{document.title}</strong>
+                          {document.size ? <span className="document-size">{document.size}</span> : null}
+                        </button>
+                      ))}
+                    </div>
                   ))}
                 </section>
               ) : null;
@@ -514,7 +497,7 @@ export const App = (): JSX.Element => {
               </button>
             </div>
           </header>
-          {status || dirty || hasDiskConflict ? <p className={status === "Saved" ? "status saved" : "status"}>
+          <p className={status === "Saved" ? "status saved" : "status"}>
             {status || (dirty ? "Unsaved changes" : "")}
             {hasDiskConflict && selectedId ? (
               <>
@@ -529,9 +512,9 @@ export const App = (): JSX.Element => {
                 </button>
               </>
             ) : null}
-          </p> : null}
+          </p>
           {selected ? (
-            <div className="document-frame">
+            <div className="document-frame" data-document={selectedId}>
               {mode === "source" ? (
                 <textarea
                   aria-label="Markdown source"

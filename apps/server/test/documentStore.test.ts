@@ -9,6 +9,17 @@ import { DocumentStore } from "../src/files/documentStore.js";
 const version = (source: string): string =>
   createHash("sha256").update(source).digest("hex");
 
+test("lists, opens, and saves a character profile at its original path", async () => {
+  const { root, store } = await createFixture();
+  await mkdir(join(root, "docs/player-characters"), { recursive: true });
+  const path = join(root, "docs/player-characters/synthetic-medic.md");
+  await writeFile(path, "# Synthetic Medic\n");
+  assert.equal((await store.list()).find((doc) => doc.id === "synthetic-medic")?.kind, "reference");
+  const loaded = await store.load("synthetic-medic");
+  await store.save("synthetic-medic", { expectedVersion: loaded.version, source: "# Synthetic Medic\nUpdated\n" });
+  assert.match(await readFile(path, "utf8"), /Updated/);
+});
+
 const createFixture = async (): Promise<{ root: string; store: DocumentStore }> => {
   const root = await mkdtemp(join(tmpdir(), "exiles-editor-"));
   await mkdir(join(root, "encounters"));

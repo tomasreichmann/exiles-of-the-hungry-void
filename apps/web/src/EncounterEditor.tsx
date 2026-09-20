@@ -31,6 +31,9 @@ import {
 import type { CardRecord } from "./api.js";
 import { createGameCardEditor } from "./cards.js";
 import { CardRowEditor } from "./cardRows.js";
+import { RunImageControls } from "./RunImageControls.js";
+import { imageSizesPlugin } from "./imageSizes.js";
+import { MissingImagePlaceholders } from "./MissingImagePlaceholders.js";
 
 interface EncounterEditorProps {
   markdown: string;
@@ -44,17 +47,27 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange, onHeading
   const editor = useRef<MDXEditorMethods>(null);
   const container = useRef<HTMLDivElement>(null);
   const plugins = useMemo(() => [
-    headingsPlugin(), listsPlugin(), quotePlugin(), thematicBreakPlugin(), linkPlugin(), linkDialogPlugin(), imagePlugin({ imagePreviewHandler: async (source) => source.startsWith("../assets/") ? `/api/assets?path=${encodeURIComponent(`assets/${source.slice("../assets/".length)}`)}` : source }),
-    tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
+    headingsPlugin(), listsPlugin(), quotePlugin(), thematicBreakPlugin(), linkPlugin(), linkDialogPlugin(), imagePlugin({ disableImageResize: !editable, imagePreviewHandler: async (source) => {
+      const localAsset = /^(?:\.\.\/)+assets\/(.+)$/.exec(source);
+      return localAsset ? `/api/assets?path=${encodeURIComponent(`assets/${localAsset[1]}`)}` : source;
+    } }),
+    imageSizesPlugin(), tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
     jsxPlugin({ jsxComponentDescriptors: [{
       name: "GameCard", kind: "text", hasChildren: false,
-      props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "modifierSlug", type: "string" }, { name: "roleSlug", type: "string" }, { name: "specialSlug", type: "string" }],
+      props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "size", type: "string" }, { name: "modifierSlug", type: "string" }, { name: "roleSlug", type: "string" }, { name: "specialSlug", type: "string" }],
       Editor: createGameCardEditor(cards, editable),
     }, { name: "CardRow", kind: "flow", hasChildren: true, props: [], Editor: CardRowEditor }] }),
     markdownShortcutPlugin(), diffSourcePlugin({ viewMode: "rich-text" }),
     ...(editable ? [toolbarPlugin({ toolbarContents: () => <DiffSourceToggleWrapper options={["rich-text", "source"]}><UndoRedo /><Separator /><BoldItalicUnderlineToggles /><CodeToggle /><Separator /><BlockTypeSelect /><ListsToggle /><CreateLink /><InsertImage /><InsertTable /><InsertCodeBlock /></DiffSourceToggleWrapper> })] : []),
   ], [cards, editable]);
-  useEffect(() => { editor.current?.setMarkdown(markdown); }, [markdown]);
+  useEffect(() => {
+    // The draft preserves CRLF from disk; MDXEditor serializes with LF.
+    // Re-importing an equivalent local edit replaces nodes and loses focus/scroll.
+    const normalized = markdown.replace(/\r\n/g, "\n").trim();
+    if (editor.current?.getMarkdown().replace(/\r\n/g, "\n").trim() !== normalized) {
+      editor.current?.setMarkdown(markdown);
+    }
+  }, [markdown]);
   useEffect(() => {
     const publish = (): void => onHeadingsRendered?.(Array.from(container.current?.querySelectorAll<HTMLElement>(".encounter-content h1, .encounter-content h2, .encounter-content h3") ?? []));
     const observer = new MutationObserver(publish);
@@ -62,22 +75,7 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange, onHeading
     const timer = window.setTimeout(publish, 0);
     return () => { observer.disconnect(); window.clearTimeout(timer); };
   }, [markdown, editable, onHeadingsRendered]);
-  useEffect(() => {
-    const markMissingImage = (event: Event | HTMLImageElement): void => {
-      const image = event instanceof HTMLImageElement ? event : event.target instanceof HTMLImageElement ? event.target : null;
-      if (!image?.closest(".encounter-content")) return;
-      const originalAlt = image.alt;
-      image.classList.add("image-missing");
-      image.alt = `Missing local image: ${image.getAttribute("src") ?? "unknown target"}. ${originalAlt}`;
-      image.title = originalAlt;
-    };
-    document.addEventListener("error", markMissingImage, true);
-    const scan = window.setTimeout(() => document.querySelectorAll<HTMLImageElement>(".encounter-content img").forEach((image) => {
-      if (image.complete && image.naturalWidth === 0) markMissingImage(image);
-    }), 0);
-    return () => { document.removeEventListener("error", markMissingImage, true); window.clearTimeout(scan); };
-  }, []);
-  return <div ref={container}><MDXEditor ref={editor} markdown={markdown} plugins={plugins} readOnly={!editable} onChange={(nextMarkdown, initialNormalize) => {
+  return <div ref={container} className={editable ? "editor-edit-mode" : "editor-run-mode"}><MDXEditor ref={editor} markdown={markdown} plugins={plugins} readOnly={!editable} onChange={(nextMarkdown, initialNormalize) => {
     if (editable && !initialNormalize) onChange(nextMarkdown);
-  }} contentEditableClassName="encounter-content" /></div>;
+  }} contentEditableClassName="encounter-content" /><MissingImagePlaceholders container={container} />{!editable ? <RunImageControls container={container} /> : null}</div>;
 };

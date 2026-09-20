@@ -18,15 +18,18 @@ test("filters stages, keeps shared encounters available, and follows onward link
   await expect(page.getByText("No encounters match these filters.")).toBeVisible();
 });
 
-test("sorts the sidebar by stage or title", async ({ page }) => {
+test("groups the sidebar by stage with titles sorted within each group", async ({ page }) => {
   await page.goto("/");
-  await page.getByLabel("Sort encounters").selectOption("stage");
-  const labels = await page.locator(".sidebar section").first().locator(".document-link small").allTextContents();
-  const firstStage2 = labels.findIndex((label) => label.startsWith("2 —"));
-  const firstStage3 = labels.findIndex((label) => label.startsWith("3 —"));
-  expect(firstStage2).toBeGreaterThan(0);
-  expect(firstStage3).toBeGreaterThan(firstStage2);
-  await page.getByLabel("Sort encounters").selectOption("title");
-  const titles = await page.locator(".sidebar section").first().locator(".document-link strong").allTextContents();
-  expect(titles).toEqual([...titles].sort((a, b) => a.localeCompare(b)));
+  await expect(page.locator(".stage-heading").first()).toBeVisible();
+  await expect(page.getByLabel("Sort encounters")).toHaveCount(0);
+  const stages = await page.locator(".stage-heading").allTextContents();
+  expect(stages).toEqual([...stages].sort((a, b) => a.localeCompare(b, undefined, { numeric: true })));
+  for (const group of await page.locator(".document-stage-group").all()) {
+    const titles = await group.locator(".document-link strong").allTextContents();
+    expect(titles).toEqual([...titles].sort((a, b) => a.localeCompare(b)));
+  }
+  const encounter = page.locator(".document-link").filter({ hasText: "Last Stop Exchange" });
+  await expect(encounter.locator(".document-size")).toHaveText("M");
+  await expect(encounter).toHaveAttribute("title", /25.*35 minutes/);
+  await expect(encounter).not.toContainText("minutes");
 });

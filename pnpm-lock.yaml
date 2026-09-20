@@ -43,12 +43,18 @@ importers:
 
   apps/web:
     dependencies:
+      '@lexical/react':
+        specifier: 0.35.0
+        version: 0.35.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(yjs@13.6.32)
       '@mdxeditor/editor':
         specifier: ^3.52.4
         version: 3.55.0(@codemirror/language@6.12.4)(@lezer/highlight@1.2.3)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(yjs@13.6.32)
       '@mighty-decks/components':
         specifier: git+https://github.com/tomasreichmann/mighty-decks-components.git#0b20fe99913c99c95ec8cb51872582dc2547775a
         version: https://codeload.github.com/tomasreichmann/mighty-decks-components/tar.gz/0b20fe99913c99c95ec8cb51872582dc2547775a(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      lexical:
+        specifier: 0.35.0
+        version: 0.35.0
       react:
         specifier: ^18.3.1
         version: 18.3.1

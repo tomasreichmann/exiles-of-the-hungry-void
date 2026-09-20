@@ -5,6 +5,15 @@ import { join } from "node:path";
 import test from "node:test";
 import { loadCardCatalog } from "../src/cards/loadCatalog.js";
 
+test("includes validated adventure Stunts when present", async () => {
+  const root = await createFixture();
+  await writeFile(join(root, "reference/mighty-decks/character-stunts.json"), JSON.stringify([
+    { id: "exiles-stunt:machine_speaker", family: "exiles-stunt", locale: "en", type: "StuntCard", slug: "machine_speaker", title: "Machine Speaker", description: "Talk to machines.", imageUri: "/assets/stunts/machine_speaker.png" },
+  ]));
+  const catalog = await loadCardCatalog(root);
+  assert.equal(catalog.cards.find((card) => card.slug === "machine_speaker")?.description, "Talk to machines.");
+});
+
 const createFixture = async (): Promise<string> => {
   const root = await mkdtemp(join(tmpdir(), "exiles-cards-"));
   await mkdir(join(root, "reference", "mighty-decks"), { recursive: true });

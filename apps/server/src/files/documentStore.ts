@@ -1,6 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { readdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
-import { basename, extname, join } from "node:path";
+import { basename, dirname, extname, join } from "node:path";
 import {
   getDocumentMetadata,
   type DocumentSummary,
@@ -24,6 +24,7 @@ export class DocumentNotFoundError extends Error {
 }
 
 const documentIdPattern = /^[a-z0-9][a-z0-9-]*$/;
+const profileIds = ["machinist-priest-heretic", "crimson-witch-warlock", "augmented-veteran", "noble-empath", "void-seer", "synthetic-medic", "synergies"];
 
 const createVersion = (source: string): string =>
   createHash("sha256").update(source).digest("hex");
@@ -61,6 +62,15 @@ export class DocumentStore {
           return summarize(id, source);
         }),
     );
+    for (const id of profileIds) {
+      const path = await resolveContainedExistingPath(this.root, `docs/player-characters/${id}.md`);
+      if (path && !documents.some((document) => document.id === id)) {
+        const source = await readFile(path, "utf8");
+        const summary = summarize(id, source);
+        summary.title = /^# (.+)$/m.exec(source)?.[1]?.trim() ?? summary.title;
+        documents.push(summary);
+      }
+    }
     return documents.sort(
       (left, right) =>
         (left.kind === right.kind ? 0 : left.kind === "encounter" ? -1 : 1) ||
@@ -83,7 +93,7 @@ export class DocumentStore {
       }
 
       const temporaryPath = join(
-        join(this.root, "encounters"),
+        dirname(path),
         `.${id}.${randomUUID()}.tmp`,
       );
       try {
@@ -105,7 +115,8 @@ export class DocumentStore {
     if (!documentIdPattern.test(id)) {
       throw new Error("Invalid document id.");
     }
-    const path = await resolveContainedExistingPath(this.root, `encounters/${id}.md`);
+    const path = await resolveContainedExistingPath(this.root, `encounters/${id}.md`)
+      ?? (profileIds.includes(id) ? await resolveContainedExistingPath(this.root, `docs/player-characters/${id}.md`) : null);
     if (!path) {
       throw new DocumentNotFoundError(id);
     }

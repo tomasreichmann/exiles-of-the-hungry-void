@@ -18,6 +18,13 @@ const PackageCard = ({ cards, card, type, slug, title, modifierSlug, roleSlug, s
   const [failed, setFailed] = useState<string[]>([]);
   useEffect(() => setFailed([]), [type, slug, modifierSlug, roleSlug, specialSlug]);
   const visibleLayers = resolved.layers.filter((candidate) => !failed.includes(candidate.src));
+  if (card?.family === "exiles-stunt") return <span className="character-stunt" contentEditable={false} aria-label={card.title}>
+    <span className="game-card__kind">Character Stunt</span>
+    {card.imageUri ? <img src={card.imageUri} alt="" /> : null}
+    <strong>{card.title}</strong>
+    <span className="game-card__copy">{card.description}</span>
+    {card.instructions ? <small>{card.instructions}</small> : null}
+  </span>;
   const compositionName = resolved.layers.map((candidate) => candidate.title).join(" with ") || card?.title || slug || "Mighty Decks card";
   if (!visibleLayers.length) return <CardDisplay card={card} type={type} slug={slug} title={resolved.diagnostics[0] ?? "Package card artwork could not load."} />;
   return <span className="package-card" contentEditable={false} aria-label={compositionName}><span className="package-card-images">{visibleLayers.map((candidate) => <img key={candidate.src} src={candidate.src} alt="" onError={() => setFailed((current) => current.includes(candidate.src) ? current : [...current, candidate.src])} />)}</span>{resolved.diagnostics.map((diagnostic) => <span className="package-card__diagnostic" key={diagnostic}>{diagnostic}</span>)}</span>;
@@ -33,6 +40,7 @@ const CardProperties = ({ mdastNode, cards }: JsxEditorProps & { cards: CardReco
   const type = textAttribute(mdastNode, "type") ?? "StuntCard";
   const slug = textAttribute(mdastNode, "slug") ?? "";
   const title = textAttribute(mdastNode, "title") ?? "";
+  const size = textAttribute(mdastNode, "size") ?? "";
   const modifierSlug = textAttribute(mdastNode, "modifierSlug") ?? "";
   const roleSlug = textAttribute(mdastNode, "roleSlug") ?? "";
   const specialSlug = textAttribute(mdastNode, "specialSlug") ?? "";
@@ -56,16 +64,17 @@ const CardProperties = ({ mdastNode, cards }: JsxEditorProps & { cards: CardReco
   const roleChoices = cards.filter((card) => card.family === "actor-role");
   const specialChoices = cards.filter((card) => card.family === "actor-special");
   const selector = (label: string, value: string, name: string, choices: CardRecord[]) => <label>{label}<select aria-label={`Card ${label.toLowerCase()}`} value={value} onChange={(event) => setAttribute(name, event.target.value)}><option value="">No {label.toLowerCase()}</option>{value && !choices.some((card) => card.slug === value) ? <option value={value}>{value} (unresolved)</option> : null}{choices.map((card) => <option key={card.id} value={card.slug}>{card.title}</option>)}</select></label>;
-  return <details className="card-properties" open={open} onToggle={(event) => setOpen((event.target as HTMLDetailsElement).open)} contentEditable={false}><summary>Edit card</summary><label>Type<select aria-label="Card type" value={type} onChange={(event) => setType(event.target.value)}>{["OutcomeCard", "EffectCard", "StuntCard", "ActorCard", "CounterCard", "AssetCard"].map((candidate) => <option key={candidate} value={candidate}>{candidate.replace("Card", "")}</option>)}</select></label><label>Slug<select aria-label="Card slug" value={slug} onChange={(event) => setAttribute("slug", event.target.value)}><option value="">Choose a catalog card...</option>{slug && !slugChoices.some((card) => card.slug === slug) ? <option value={slug}>{slug} (unresolved)</option> : null}{slugChoices.map((card) => <option key={card.id} value={card.slug}>{card.title} · {card.family}</option>)}</select></label><label>Title<input aria-label="Card title" value={title} onChange={(event) => setAttribute("title", event.target.value)} /></label>{type === "AssetCard" ? selector("Modifier", modifierSlug, "modifierSlug", modifierChoices) : null}{type === "ActorCard" ? <>{selector("Role", roleSlug, "roleSlug", roleChoices)}{selector("Special", specialSlug, "specialSlug", specialChoices)}</> : null}</details>;
+  return <details className="card-properties" open={open} onToggle={(event) => setOpen((event.target as HTMLDetailsElement).open)} contentEditable={false}><summary>Edit card</summary><label>Size<select aria-label="Card size" value={size} onChange={(event) => setAttribute("size", event.target.value)}><option value="">Default</option>{size && !["small", "medium", "large"].includes(size) ? <option value={size}>{size} (unrecognized)</option> : null}<option value="small">Small</option><option value="medium">Medium</option><option value="large">Large</option></select></label><label>Type<select aria-label="Card type" value={type} onChange={(event) => setType(event.target.value)}>{["OutcomeCard", "EffectCard", "StuntCard", "ActorCard", "CounterCard", "AssetCard"].map((candidate) => <option key={candidate} value={candidate}>{candidate.replace("Card", "")}</option>)}</select></label><label>Slug<select aria-label="Card slug" value={slug} onChange={(event) => setAttribute("slug", event.target.value)}><option value="">Choose a catalog card...</option>{slug && !slugChoices.some((card) => card.slug === slug) ? <option value={slug}>{slug} (unresolved)</option> : null}{slugChoices.map((card) => <option key={card.id} value={card.slug}>{card.title} · {card.family}</option>)}</select></label><label>Title<input aria-label="Card title" value={title} onChange={(event) => setAttribute("title", event.target.value)} /></label>{type === "AssetCard" ? selector("Modifier", modifierSlug, "modifierSlug", modifierChoices) : null}{type === "ActorCard" ? <>{selector("Role", roleSlug, "roleSlug", roleChoices)}{selector("Special", specialSlug, "specialSlug", specialChoices)}</> : null}</details>;
 };
 
 export const createGameCardEditor = (cards: CardRecord[], editable = false) => ({ mdastNode, descriptor }: JsxEditorProps): JSX.Element => {
   const type = textAttribute(mdastNode, "type");
   const slug = textAttribute(mdastNode, "slug");
   const title = textAttribute(mdastNode, "title");
+  const size = textAttribute(mdastNode, "size");
   const modifierSlug = textAttribute(mdastNode, "modifierSlug");
   const roleSlug = textAttribute(mdastNode, "roleSlug");
   const specialSlug = textAttribute(mdastNode, "specialSlug");
   const card = useMemo(() => cards.find((candidate) => candidate.type === type && candidate.slug === slug), [cards, slug, type]);
-  return <span className={`game-card-item${type === "CounterCard" ? " game-card-item--counter" : ""}`}><span className="game-card" contentEditable={false}><PackageCard cards={cards} card={card} type={type} slug={slug} title={title} modifierSlug={modifierSlug} roleSlug={roleSlug} specialSlug={specialSlug} /></span>{editable ? <CardProperties mdastNode={mdastNode} descriptor={descriptor} cards={cards} /> : null}</span>;
+  return <span data-card-size={size} className={`game-card-item${type === "CounterCard" ? " game-card-item--counter" : ""}`}><span className="game-card" contentEditable={false}><PackageCard cards={cards} card={card} type={type} slug={slug} title={title} modifierSlug={modifierSlug} roleSlug={roleSlug} specialSlug={specialSlug} /></span>{editable ? <CardProperties mdastNode={mdastNode} descriptor={descriptor} cards={cards} /> : null}</span>;
 };

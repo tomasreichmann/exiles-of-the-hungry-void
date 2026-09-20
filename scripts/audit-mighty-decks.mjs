@@ -17,7 +17,7 @@ const legacyFiles = [
 const familyByType = {
   OutcomeCard: ["outcome"],
   EffectCard: ["effect"],
-  StuntCard: ["stunt"],
+  StuntCard: ["stunt", "exiles-stunt"],
   ActorCard: ["actor-base", "actor-role", "actor-special"],
   AssetCard: ["asset-base", "asset-modifier"],
   CounterCard: ["counter"],
@@ -64,6 +64,8 @@ const filesRecursively = async (directory) => {
 const catalogByFamilyAndSlug = new Map(
   cardCatalog.map((card) => [`${card.family}:${card.slug}`, card]),
 );
+const characterStunts = JSON.parse(await readFile(join(repositoryRoot, "reference/mighty-decks/character-stunts.json"), "utf8"));
+for (const card of characterStunts) catalogByFamilyAndSlug.set(`${card.family}:${card.slug}`, card);
 
 const catalogMatches = (type, slug) =>
   (familyByType[type] ?? []).filter((family) => catalogByFamilyAndSlug.has(`${family}:${slug}`));
