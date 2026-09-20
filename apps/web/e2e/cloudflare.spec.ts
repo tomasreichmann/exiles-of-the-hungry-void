@@ -1,0 +1,23 @@
+import { expect, test } from "@playwright/test";
+
+for (const path of ["/", "/ui/"]) {
+  test(`read-only deployment loads at ${path}`, async ({ page, request }) => {
+    const errors: string[] = [];
+    page.on("pageerror", (error) => errors.push(error.message));
+    await page.goto(`${path}?document=the-damaged-relay`);
+    await expect(page.locator(".encounter-content h1")).toHaveText("The Damaged Relay");
+    await expect(page.getByText("Read-only adventure viewer", { exact: true })).toBeVisible();
+    for (const name of ["Edit", "Source", "Save"]) {
+      await expect(page.getByRole("button", { name, exact: true })).toHaveCount(0);
+    }
+    const card = page.locator(".package-card-images img").first();
+    await expect(card).toBeVisible();
+    await expect.poll(() => card.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+    const image = page.locator('.encounter-content img[src^="/assets/"]').first();
+    await expect(image).toBeVisible();
+    await expect.poll(() => image.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+    expect((await request.get("/data/documents/missing.json")).status()).toBe(404);
+    expect((await request.put("/api/documents/the-damaged-relay", { data: {} })).ok()).toBe(false);
+    expect(errors).toEqual([]);
+  });
+}

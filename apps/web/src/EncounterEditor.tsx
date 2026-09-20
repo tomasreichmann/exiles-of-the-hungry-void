@@ -49,6 +49,7 @@ export const EncounterEditor = ({ markdown, cards, editable, onChange, onHeading
   const plugins = useMemo(() => [
     headingsPlugin(), listsPlugin(), quotePlugin(), thematicBreakPlugin(), linkPlugin(), linkDialogPlugin(), imagePlugin({ disableImageResize: !editable, imagePreviewHandler: async (source) => {
       const localAsset = /^(?:\.\.\/)+assets\/(.+)$/.exec(source);
+      if (__READ_ONLY__ && localAsset) return `/assets/${localAsset[1].split("/").map(encodeURIComponent).join("/")}`;
       return localAsset ? `/api/assets?path=${encodeURIComponent(`assets/${localAsset[1]}`)}` : source;
     } }),
     imageSizesPlugin(), imagePathsPlugin(), tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),

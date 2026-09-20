@@ -22,6 +22,31 @@ pnpm start
 
 Open `http://127.0.0.1:3001`. Set `ADVENTURE_ROOT` to point the server at a different compatible adventure checkout. Set `PORT` to change the API/server port.
 
+## Cloudflare read-only viewer
+
+The Cloudflare deployment is a read-only snapshot of the adventure. Edit Markdown locally and redeploy to publish updates. Edit, Source, and Save controls are omitted from this build; there is no hosted write API or persistent cloud document store.
+
+In Cloudflare Workers Builds, use:
+
+- Root directory: the repository root (`/`).
+- Build command: `pnpm build:cloudflare`.
+- Deploy command: `pnpm exec wrangler deploy`.
+- Worker name: `exiles-of-the-hungry-void` (must match `wrangler.jsonc`).
+
+The checked-in Wrangler configuration bypasses workspace application auto-detection. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. Missing files return 404 instead of the app shell.
+
+To build and check without publishing:
+
+```powershell
+pnpm build:cloudflare
+pnpm test:cloudflare
+pnpm test:e2e:cloudflare
+pnpm exec wrangler deploy --dry-run
+pnpm exec wrangler dev
+```
+
+To build and publish from an authenticated local shell, run `pnpm deploy`. Ordinary `pnpm build` and `pnpm start` continue to run the writable local editor. Cloudflare build output stays in ignored `dist/cloudflare/` and `apps/web/dist-cloudflare/` directories.
+
 ## Mighty Decks card assets
 
 The editor renders `<GameCard />` Markdown from the installed, pinned Mighty Decks package. Fastify serves its resources under `/mighty-decks/`; neither development nor production copies card art into this repository.

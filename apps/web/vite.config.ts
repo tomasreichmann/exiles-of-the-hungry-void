@@ -3,8 +3,9 @@ import react from "@vitejs/plugin-react";
 
 const apiUrl = process.env.EXILES_API_URL ?? "http://127.0.0.1:3017";
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   base: "/ui/",
+  define: { __READ_ONLY__: mode === "cloudflare" },
   plugins: [react()],
   server: {
     host: "127.0.0.1",
@@ -15,4 +16,4 @@ export default defineConfig({
       "/mighty-decks": apiUrl,
     },
   },
-});
+}));

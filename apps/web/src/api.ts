@@ -32,18 +32,19 @@ const readJson = async <T>(path: string): Promise<T> => {
   return response.json() as Promise<T>;
 };
 
-export const listDocuments = (): Promise<DocumentSummary[]> => readJson("/api/documents");
+export const listDocuments = (): Promise<DocumentSummary[]> => readJson(__READ_ONLY__ ? "/data/documents.json" : "/api/documents");
 export const loadDocument = (id: string): Promise<LoadedDocument> =>
-  readJson(`/api/documents/${encodeURIComponent(id)}`);
+  readJson(__READ_ONLY__ ? `/data/documents/${encodeURIComponent(id)}.json` : `/api/documents/${encodeURIComponent(id)}`);
 export interface CardCatalog {
   contentVersion: string;
   cards: CardRecord[];
   diagnostics: string[];
 }
 
-export const loadCards = (): Promise<CardCatalog> => readJson("/api/cards");
+export const loadCards = (): Promise<CardCatalog> => readJson(__READ_ONLY__ ? "/data/cards.json" : "/api/cards");
 
 export const saveDocument = async (id: string, source: string, expectedVersion: string): Promise<LoadedDocument> => {
+  if (__READ_ONLY__) throw new Error("This adventure viewer is read-only.");
   const response = await fetch(`/api/documents/${encodeURIComponent(id)}`, {
     method: "PUT",
     headers: { "content-type": "application/json" },

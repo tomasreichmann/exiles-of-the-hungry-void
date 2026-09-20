@@ -101,7 +101,7 @@ export const App = (): JSX.Element => {
         if (initial) void selectDocument(initial.id);
         else setStatus("No Markdown documents found in encounters.");
       })
-      .catch(() => setStatus("The local editor API is unavailable."));
+      .catch(() => setStatus(__READ_ONLY__ ? "The adventure could not be loaded." : "The local editor API is unavailable."));
   }, []);
   useEffect(() => {
     const updateNavigationLayout = (): void => {
@@ -115,7 +115,7 @@ export const App = (): JSX.Element => {
     return () => window.removeEventListener("resize", updateNavigationLayout);
   }, []);
   const save = async (): Promise<boolean> => {
-    if (!selectedId || !dirty) return false;
+    if (__READ_ONLY__ || !selectedId || !dirty) return false;
     const draft = source;
     const draftVersion = version;
     setStatus("Saving...");
@@ -477,24 +477,28 @@ export const App = (): JSX.Element => {
                   </button>
                 </>
               ) : null}
-              <div role="group" aria-label="Document mode">
-                {(["run", "edit", "source"] as const).map((candidate) => (
+              {__READ_ONLY__ ? <span>Read-only adventure viewer</span> : (
+                <>
+                  <div role="group" aria-label="Document mode">
+                    {(["run", "edit", "source"] as const).map((candidate) => (
+                      <button
+                        key={candidate}
+                        className={mode === candidate ? "active" : ""}
+                        onClick={() => setMode(candidate)}
+                      >
+                        {candidate[0].toUpperCase() + candidate.slice(1)}
+                      </button>
+                    ))}
+                  </div>
                   <button
-                    key={candidate}
-                    className={mode === candidate ? "active" : ""}
-                    onClick={() => setMode(candidate)}
+                    className="save"
+                    disabled={!dirty || !selectedId}
+                    onClick={() => void save()}
                   >
-                    {candidate[0].toUpperCase() + candidate.slice(1)}
+                    Save
                   </button>
-                ))}
-              </div>
-              <button
-                className="save"
-                disabled={!dirty || !selectedId}
-                onClick={() => void save()}
-              >
-                Save
-              </button>
+                </>
+              )}
             </div>
           </header>
           <p className={status === "Saved" ? "status saved" : "status"}>
