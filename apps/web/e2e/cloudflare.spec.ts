@@ -1,5 +1,13 @@
 import { expect, test } from "@playwright/test";
 
+test("deployed encounter resolves its premise and colocated design notes", async ({ page }) => {
+  await page.goto("/?document=eleven-minutes-khepri-null");
+  await expect(page.locator(".encounter-prompt")).toContainText("navigation relay");
+  await expect(page.locator(".encounter-panel--warning")).toContainText("tracking has not yet caused an established problem");
+  await expect(page.locator(".encounter-panel--info")).toContainText("optional observation opportunity");
+  await page.screenshot({ path: "../../.cache/eleven-minutes-authoring.png" });
+});
+
 for (const path of ["/", "/ui/"]) {
   test(`read-only deployment loads at ${path}`, async ({ page, request }) => {
     const errors: string[] = [];

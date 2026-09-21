@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # The Damaged Relay
 
-**💡 Board a half-dead navigation relay, recover what you can before its orbit deteriorates, and decide whether a broken maintenance drone is scrap, a tool, or the newest member of the crew.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

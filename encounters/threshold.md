@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Threshold
 
-**💡 Choose who leaves the displaced refuge, stop or confront the people consuming exiles, and get clear before the opening draws the Void Horror.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

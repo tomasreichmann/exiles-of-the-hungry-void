@@ -1,6 +1,6 @@
 ﻿---
 title: "Lost Shuttle Rescue"
-prompt: "With their home disabled, the crew must buy rescue, decide what can be recovered, and keep the cost from taking everything."
+prompt: "Stranded aboard a disabled shuttle or its cramped escape pod, the crew must bargain with a recovery captain for evacuation, a tow, and emergency repairs in exchange for salvage, dangerous work, or a future obligation."
 size: S
 duration: "5-10 minutes"
 objective: "Secure safety and a paid recovery of the existing hull, or substitute transport after a declared loss."
@@ -12,9 +12,11 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 # Lost Shuttle Rescue
 
-**💡 With their home disabled, the crew must buy rescue, decide what can be recovered, and keep the cost from taking everything.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Align offers with the disabled-shuttle or escape-pod starting state. Give Quen a concrete dangerous technical task, visible risk, and finite debt discharge. Distinguish evacuation, towing, emergency repairs, and the loss-fallback vessel.
 
 * **Adventure stage:** 1 — The First System; 2 — Khepri-Null; 3 — The Deeper Frontier. Triggered fallback when the ship reaches 0 Integrity and the crew cannot secure safety themselves; resume its actual stage after rescue.
 

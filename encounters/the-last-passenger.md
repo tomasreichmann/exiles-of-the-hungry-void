@@ -12,7 +12,7 @@ stages: ["1 — The First System"]
 
 # The Last Passenger
 
-**💡 A trapped passenger is hand-flying a wreck to keep its docking lock steady; take over her impossible job, cut her free, and get everyone home before the ship tears loose.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

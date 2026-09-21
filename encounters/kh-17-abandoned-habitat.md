@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # The Last Controller
 
-**💡 Explore the abandoned KH-17 habitat, rescue its final living resident, and choose what to recover before the station’s failing emergency grid goes dark.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Align rescue and power-allocation outcomes with Mara sacrificing two crewmates and hiding her choice. Make the retained note discoverable without forcing a confession, and support meeting her former Far Horizon crew later in either encounter order.
 
 - **Adventure stage:** 2 — Khepri-Null. Optional habitat rescue and bearer-network evidence in Stage 2.
 

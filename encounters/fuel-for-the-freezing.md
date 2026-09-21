@@ -12,9 +12,11 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 # Fuel for the Freezing
 
-**💡 Stranded without Fuel, the crew must buy survival from rescuers who know they have no leverage.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Use the established named suppliers without assuming prior meetings or favors. State immediate Fuel supplied, the full price or obligation, and a route onward; keep personal trust separate from faction Relations.
 
 * **Adventure stage:** 1 — The First System; 2 — Khepri-Null; 3 — The Deeper Frontier. Triggered fallback in any stage when Fuel reaches 0; resume the interrupted route after the bargain.
 

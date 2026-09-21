@@ -12,18 +12,22 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@exiles/spec": "workspace:*",
     "@lexical/react": "0.35.0",
     "@mdxeditor/editor": "^3.52.4",
     "@mighty-decks/components": "git+https://github.com/tomasreichmann/mighty-decks-components.git#82fec13afbea3062e672debdf8f1f42a1827217b",
     "lexical": "0.35.0",
+    "mdast-util-to-markdown": "2.1.2",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.54.1",
+    "@types/mdast": "^4.0.4",
     "@types/react": "^18.3.14",
     "@types/react-dom": "^18.3.3",
     "@vitejs/plugin-react": "^4.3.4",
+    "mdast-util-mdx-expression": "2.0.1",
     "tsx": "4.21.0",
     "typescript": "^5.7.2",
     "vite": "^6.0.5"

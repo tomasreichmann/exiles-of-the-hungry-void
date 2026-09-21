@@ -83,3 +83,8 @@ Maintain a rich ecosystem of NPCs, factions, obligations, rivalries, debts, favo
 - Give affiliated NPCs a visible or discoverable connection and a practical way for consequential deeds to reach other members. Keep personal trust, business ties, faction Relations, and secret allegiances distinct. Preserve witnessed campaign history; new authoring defaults do not retroactively establish disclosures or Relations changes.
 
 Use a ship-crew ensemble feel inspired by the relationship density of `Star Trek: The Next Generation` and `Voyager`: recurring personalities, social consequences, crew disagreements, changing trust, and difficult command decisions. Preserve the grimdark identity of this setting while allowing relationships to matter as much as threats and resources.
+
+## Colocated Encounter Review
+
+- Keep scene-specific TODOs, review findings, and design rationale in the affected encounter using the `> [info]:`, `> [warning]:`, `> [error]:`, or `> [success]:` panels defined in [the encounter guide](encounters/AGENTS.md#colocated-authoring-notes). State concrete completion criteria and retire resolved notes. Do not create parallel premise summaries or review ledgers.
+- The frontmatter `prompt` is the canonical premise; the opening body uses `{prompt}` instead of copying its wording.

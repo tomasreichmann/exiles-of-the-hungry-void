@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Dead Man’s Cargo
 
-**💡 Crack open a sealed security container recovered from the relay debris field, survive the security beacon hidden inside it, and extract the Survey Data Core before an automated recovery swarm arrives.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

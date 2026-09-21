@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Sable Junction
 
-**💡 Get legitimate papers, decent food, useful work, and better information at one of the Hungry Void’s busiest independent stations—then decide how much trouble you are willing to invite back aboard.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

@@ -119,3 +119,14 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .copy-button:disabled { opacity: .5; cursor: default; }
 .copy-button-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .copy-button-error { font-size: .75rem; }
+/* Colocated authoring notes share the editor's warm paper palette. */
+.encounter-panel { --note-accent: #376578; --note-bg: #edf3f4; margin: 1rem 0; padding: .85rem 1rem; border: 1px solid var(--note-accent); border-left-width: 4px; border-radius: 6px; background: var(--note-bg); color: #30261e; overflow-wrap: anywhere; }
+.encounter-panel--warning { --note-accent: #886014; --note-bg: #fff3d7; }
+.encounter-panel--error { --note-accent: #a04135; --note-bg: #fbece7; }
+.encounter-panel--success { --note-accent: #416c45; --note-bg: #eef4e8; }
+.encounter-panel__label { display: flex; align-items: center; gap: .5rem; color: var(--note-accent); font-size: .8rem; font-weight: 750; text-transform: uppercase; letter-spacing: .06em; }
+.encounter-panel__label span { display: inline-grid; place-items: center; width: 1.2rem; height: 1.2rem; border: 1px solid currentColor; border-radius: 50%; }
+.encounter-panel__body p:first-child { margin-top: .5rem; }
+.encounter-panel__body p:last-child { margin-bottom: 0; }
+.encounter-panel__editable:focus-visible { outline: 2px solid var(--note-accent); outline-offset: 4px; }
+.encounter-prompt--missing { color: #a04135; text-decoration: underline dotted; }

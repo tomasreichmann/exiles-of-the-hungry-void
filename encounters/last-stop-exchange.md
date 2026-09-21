@@ -12,7 +12,7 @@ stages: ["0 — Session 0"]
 
 # Last Stop Exchange
 
-**💡 Secure an up-to-date system chart from a predatory station keeper and discover what is hidden beneath the crew's Exile Brands.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

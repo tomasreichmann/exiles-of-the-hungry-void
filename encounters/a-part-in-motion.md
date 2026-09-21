@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # A Part in Motion
 
-**💡 Catch a Pirate’s failing salvage cradle to earn the replacement Synchronizer before it disappears into Patchwork’s reclamation machinery.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Make the failing salvage cradle a playable, urgent replacement-part recovery with Xara. State the agreed reward and failure route so losing Peregrine does not produce administrative waiting or an impossible travel gate.
 
 - **Adventure stage:** 2 — Khepri-Null. Short replacement recovery after a failed Peregrine attempt; Close to Patchwork.
 - **Placement:** after an attempted Peregrine recovery loses/strands the unit, at Patchwork's outer reclamation berth, Close 0 Fuel. Xara's newly arrived tow explains why this part was unavailable earlier. Introduce her normally, or use the actual previous bargain.

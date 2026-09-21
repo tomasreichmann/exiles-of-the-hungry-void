@@ -95,3 +95,21 @@ pnpm --filter @exiles/web test:e2e
 ```
 
 Browser write tests must use temporary fixture workspaces. Do not use tests or the editor itself to rewrite an encounter merely to validate the application.
+
+## Premise References and Authoring Panels
+
+Use `**💡 {prompt}**` beneath the encounter title to display the YAML frontmatter `prompt`. Run and Edit show its literal text; Source keeps the reference. Change the premise in frontmatter in Source. Missing or empty prompts show an explicit placeholder. This supports only the `prompt` reference, not JavaScript evaluation; inline and fenced code remain literal.
+
+Colocate author-only notes in the Storyteller Overview or beside the material under review:
+
+```markdown
+> [info]: A design constraint to preserve.
+
+> [warning]: **TODO - motivation.** Explain why the crew cares before revising rewards.
+
+> [error]: Conflicting facts that block running this scene.
+
+> [success]: A verified design decision.
+```
+
+Panels support Markdown paragraphs, emphasis, links, and lists. Continue multiline notes with `>` and separate distinct panels with a blank, unquoted line. Edit their contents in Edit or change their variant in Source. Saving retains the blockquote syntax and `{prompt}` reference. Ordinary blockquotes remain ordinary quotations.

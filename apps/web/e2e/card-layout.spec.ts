@@ -3,6 +3,53 @@ import { readFileSync } from "node:fs";
 
 const fixture = readFileSync(new URL("./fixtures/card-layout.md", import.meta.url), "utf8");
 
+test("premise references and authoring panels render and survive rich editing", async ({ page }) => {
+  await page.goto("/?document=card-layout");
+  await page.getByRole("button", { name: "Source", exact: true }).click();
+  const source = page.getByRole("textbox", { name: "Markdown source" });
+  await source.fill('---\ntitle: Authoring notes\nprompt: "Rescue the stranded crew <safely>."\n---\n\n# Authoring notes\n\n**💡 {prompt}**\n\n> [info]: Keep the **crew** together.\n\n> [warning]: TODO — establish a reason to care.\n>\n> - A visible consequence\n> - A meaningful reward\n\n> [error]: Conflicting geography.\n\n> [success]: Verified\n\n> An ordinary quotation.\n\nLiteral `{prompt}`.\n\nEditable ending.\n');
+  for (const mode of ["Run", "Edit"]) {
+    await page.getByRole("button", { name: mode, exact: true }).click();
+    await expect(page.locator(".encounter-prompt")).toHaveText("Rescue the stranded crew <safely>.");
+    await expect(page.locator(".encounter-panel")).toHaveCount(4);
+    await expect(page.locator(".encounter-panel--warning li")).toHaveCount(2);
+    await expect(page.locator(".encounter-panel--success")).toContainText("Verified");
+    await expect(page.locator("blockquote")).toContainText("An ordinary quotation.");
+    await expect(page.locator("code").filter({ hasText: "{prompt}" })).toBeVisible();
+    await page.screenshot({ path: `../../.cache/authoring-${mode.toLowerCase()}.png`, fullPage: true });
+  }
+  const note = page.locator(".encounter-panel--info [contenteditable=true]");
+  await note.click();
+  await page.keyboard.press("End");
+  await page.keyboard.type(" Updated in place.");
+  await page.getByRole("button", { name: "Source", exact: true }).click();
+  const saved = await source.inputValue();
+  expect(saved).toContain("{prompt}");
+  expect(saved).toMatch(/^> \[warning\]:/m);
+  expect(saved).toContain("Updated in place.");
+  expect(saved).not.toContain("EncounterNote");
+  expect(saved).not.toContain("EncounterPrompt");
+  expect(saved.match(/Rescue the stranded crew/g)).toHaveLength(1);
+  await source.fill(saved.replace("Rescue the stranded crew <safely>.", "An updated premise."));
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.locator(".status")).toHaveText("Saved");
+  await page.reload();
+  await page.getByRole("button", { name: "Run", exact: true }).click();
+  await expect(page.locator(".encounter-prompt")).toHaveText("An updated premise.");
+  await expect(page.locator(".encounter-panel--info")).toContainText("Updated in place.");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: "../../.cache/authoring-mobile.png", fullPage: true });
+  const panel = await page.locator(".encounter-panel--warning").boundingBox();
+  expect(panel!.x + panel!.width).toBeLessThanOrEqual(390);
+  await page.getByRole("button", { name: "Source", exact: true }).click();
+  await source.fill('# Missing premise\n\n{prompt}\n\n> [warning]: **Review** this.\n\n> [custom]: An ordinary custom quotation.\n\n```text\n{prompt}\n```\n');
+  await page.getByRole("button", { name: "Run", exact: true }).click();
+  await expect(page.locator(".encounter-prompt--missing")).toContainText("missing frontmatter prompt");
+  await expect(page.locator(".encounter-panel")).toHaveCount(1);
+  await expect(page.locator("blockquote")).toContainText("[custom]:");
+  await expect(page.locator(".encounter-panel [contenteditable=true]")).toHaveCount(0);
+});
+
 test.beforeEach(async ({ request }) => {
   const document = await request.get("/api/documents/card-layout");
   expect(document.ok()).toBe(true);

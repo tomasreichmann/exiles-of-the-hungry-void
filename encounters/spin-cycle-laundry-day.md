@@ -1,6 +1,6 @@
 ﻿---
 title: "Spin Cycle"
-prompt: "Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home."
+prompt: "A traveling laundry barge offers four hours to wash filthy gear, catch up with other crews, and pick out a small improvement for the ship, until its sorting machine publicly demands the owner of an embarrassing pair of thermal underpants."
 size: S
 duration: "10–15 minutes; optional extended downtime 25–40"
 objective: "Refresh the crew, customize the ship, and use the laundry wait for one meaningful personal or technical project."
@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 # Spin Cycle
 
-**💡 Dock with a traveling laundromat, finally clean the ship and yourselves, and spend a few ridiculous hours turning survival gear and military bulkheads into something that feels like home.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Align the scene around a quick comic laundry stop and the public underpants mix-up. Limit ship improvements to the existing finite domestic choices. Returning the underwear should build a relationship in either encounter order.
 
 - **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Optional downtime after Eleven Minutes or a later high-tension scene; resume the current route afterward.
 

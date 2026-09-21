@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Pale Crossing
 
-**💡 Hold a failing contact line to the displaced refuge, hear the successor's own wishes, and learn how to leave the Mark behind.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

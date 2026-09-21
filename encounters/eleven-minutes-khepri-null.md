@@ -1,6 +1,6 @@
 ---
 title: "Eleven Minutes"
-prompt: "Attend Khepri-Null’s announced maintenance window, compare the relay with its surveillance layer offline and restored, and choose how openly to make your first independent departure."
+prompt: "Khepri-Null’s navigation relay will shut down its hidden tracking system for eleven minutes, allowing the crew to record ordinary navigation traffic and compare it with the returning surveillance signals to discover how to hide their movements as marked exiles."
 size: M
 duration: "30–40 minutes"
 objective: "Recover two comparable navigation snapshots, isolate what belongs to the bearer network, and leave with enough data to begin building a protective filter."
@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # Eleven Minutes
 
-**💡 Attend Khepri-Null’s announced maintenance window, compare the relay with its surveillance layer offline and restored, and choose how openly to make your first independent departure.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Resolve the missing motivation: tracking has not yet caused an established problem for these exiles. A protective filter currently solves a hypothetical inconvenience. Either establish a concrete, discoverable consequence that matters to this crew, or replace the objective with a worthwhile local need. Do not retroactively invent a tracking incident or gate ordinary departure. Then align the prompt, objective, pressure, stages, and rewards with that decision.
 
 - **Adventure stage:** 2 — Khepri-Null. Prepared regional finale and first independent Spin departure. Public navigation never requires interference or attendance; an informed decision to skip the window preserves travel and loses this free comparison opportunity.
 - **Travel context:** Khepri-Null is still in the starting star system. The crew reached this region with normal engines after On Vector; this encounter tests the Spin Drive earned through the later Patchwork–Peregrine arc and opens the first interstellar departure.
@@ -31,6 +33,8 @@ stages: ["2 — Khepri-Null"]
 - **Open solutions:** passive monitoring, deep packet capture, physical isolation, temporary jamming, spoofing a bearer signature, deliberately provoking a network update, or cutting power to a subsystem.
 - **Do not force sabotage:** the crew can succeed by observation alone.
 - **Recurring thread:** this encounter should transform the bearer network from mystery into something technically distinguishable, while still leaving its true source unresolved.
+
+> [info]: **Current design constraint.** Public navigation stays available, passive comparison can succeed without danger, and the crew may leave without the snapshots and research later at Sable. This makes the scheduled window an optional observation opportunity, not a guaranteed climax. Carl supplies the regional battle; Peregrine supplies physical horror. An established Iona report request can personalize departure but does not, by itself, make surveillance a problem.
 
 ## Stunt Suggestions
 

@@ -1,6 +1,6 @@
 ﻿---
 title: "Patchwork Yard"
-prompt: "Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming."
+prompt: "At an orbital shipyard assembled from wrecks, shipwright Tamsin Korr offers salvage jobs to fund repairs, restore the crew’s Spin Drive, and reclaim living space aboard their ship while rival captains compete for scarce working berths."
 size: M
 duration: "15–25 minutes per visit, plus chosen jobs"
 objective: "Repair, resupply, negotiate useful upgrades, and leave Patchwork with at least one new capability or concrete lead."
@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # Patchwork Yard
 
-**💡 Dock at a rough independent repair yard, turn salvage into options, and decide what kind of ship your crew is becoming.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Align arrival, return, and overnight job menus with the shipyard premise. Verify Fuel, supplied equipment, danger, time, and net rewards for each finite job. Preserve the guaranteed installation reward if Peregrine is lost, and make the replacement part an active salvage problem.
 
 - **Adventure stage:** 2 — Khepri-Null. Stage 2 repair and upgrade hub; revisitable if later routes reconnect.
 - **Arrival:** this is an outer region of the starting star system, reachable with the shuttle's normal propulsion after On Vector's hazard update. No tow or Spin Drive is needed to reach the yard or Peregrine Service 4.

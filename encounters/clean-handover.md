@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # Clean Handover
 
-**💡 Return a Solar Legion receiver without handing over the civilian messages still stored inside it.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Make the civilian-message dilemma observable before handing Asha the receiver. State what can be copied or erased and how witnessed decisions affect personal trust or Solar Legion Relations.
 
 - **Adventure stage:** 2 — Khepri-Null. Optional local privacy negotiation before a courier departure.
 - **Placement:** Asha's courier stop at Patchwork; 0 Fuel, one fictional hour. Introduce her plainly if unknown; if previously met, apply the actual trust or debt.

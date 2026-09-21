@@ -12,7 +12,7 @@ stages: ["1 — The First System"]
 
 # On Vector
 
-**💡 Refresh the chart for a safe crossing to Khepri-Null, then decide how much to steal from a navigation relay that already has a file on you.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

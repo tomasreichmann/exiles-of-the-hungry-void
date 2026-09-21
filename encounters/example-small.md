@@ -12,7 +12,7 @@ stages: ["Examples"]
 
 # Relief for Sale
 
-**💡 A trader offers the crew a cheap pallet of emergency food stolen from a refugee ship.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

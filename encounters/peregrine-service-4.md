@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # Peregrine Service 4
 
-**💡 Board a silent navigation-service cutter, recover the missing Spin Phase Synchronizer, and survive the impossible machine in its aft section before something outside learns your movement.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Align clues with accidental activation by a curious opportunistic engineer. Check all routes against the five-area geography and map prompt; use freezing machinery and missing stars as indirect Horror pressure while preserving retreat.
 
 - **Adventure stage:** 2 — Khepri-Null. Spin Drive salvage job in Stage 2; return to Patchwork to claim the upgrade.
 - **Travel and reward:** the Far job route costs 1 Fuel, charged on departure from Patchwork; return costs no additional Fuel. Normal propulsion suffices. Delivery restores the present utility hull's Spin Drive and earns the first 2-Materials room allowance; it does not purchase a replacement ship.

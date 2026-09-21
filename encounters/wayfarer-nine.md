@@ -12,7 +12,7 @@ stages: ["1 — The First System"]
 
 # Wayfarer Nine
 
-**💡 Two salvage crews claim the same tender: one paid for the wreck, the other never got paid for keeping it alive. Settle their dispute before the hired tug arrives to collect.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

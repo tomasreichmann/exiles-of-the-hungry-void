@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # Last Effects
 
-**💡 Recover a dead salvager and the crew’s final effects for a cheerful Doomsayer while Peregrine’s escape route is still open.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Keep this optional Quen job inside the established Peregrine geography and escape clock. Make the remains and effects reachable without assuming a prior meeting or requiring a second expedition.
 
 - **Adventure stage:** 2 — Khepri-Null. Optional short recovery within the existing Peregrine route and pressure.
 - **Placement:** agree terms at Patchwork before Peregrine, or contact Quen afterward about remains already recovered. No retroactive debt. One retrieval interval in Engineering uses the existing Mirror Contact counter; no second entry charge or extra Fuel leg.

@@ -6,6 +6,12 @@ import {
   splitDocument,
 } from "../src/documentCodec.js";
 
+test("reads literal and folded premise metadata without coercing other values", () => {
+  assert.equal(getDocumentMetadata('---\nprompt: "Crew <safe> {literal}"\n---\n', "x").prompt, "Crew <safe> {literal}");
+  assert.equal(getDocumentMetadata('---\nprompt: >-\n  Rescue the crew\n  before dawn.\n---\n', "x").prompt, "Rescue the crew before dawn.");
+  assert.equal(getDocumentMetadata('---\nprompt: [wrong]\n---\n', "x").prompt, undefined);
+});
+
 test("splits frontmatter without changing it when the body is unchanged", () => {
   const source =
     "\uFEFF---\r\n# author note\r\ntitle: \"Relay\"\r\nsize: M\r\n---\r\n\r\n# Relay\r\n";

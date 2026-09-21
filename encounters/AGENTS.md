@@ -69,7 +69,7 @@ This file governs **writing encounter documents before play**. For the distincti
 ```markdown
 # Encounter Name
 
-**💡 One-sentence prompt.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 
@@ -133,3 +133,10 @@ No need to include references to these files in scripts.
 - 🏺 Loot, treasure, or reward.
 - 🃏 Suggested Mighty Decks component or rules prompt.
 - ⚖️ Consequence or state change.
+
+## Colocated Authoring Notes
+
+- Keep the premise in frontmatter `prompt` only; use `**💡 {prompt}**` beneath the title. The editor resolves this reference without expanding it in saved Markdown.
+- Put outstanding design work and review comments directly beside the affected encounter content, using `> [warning]: **TODO - topic.** Concrete issue and completion criteria.` Keep opening author-only notes in the Storyteller Overview, before Introduction.
+- Use `> [info]: ...` for design context, `> [error]: ...` for blocking contradictions, and `> [success]: ...` for a verified decision or check. These are preparation notes, never read-aloud text or evidence of played events.
+- Update or remove a TODO when its work is done. Do not maintain separate premise mirrors or encounter-review documents that can drift from the script. Cross-cutting rules belong in the canonical guide; scene-specific rationale belongs in the scene.

@@ -12,9 +12,11 @@ stages: ["2 — Khepri-Null"]
 
 # Cold Chain
 
-**💡 Save a Hemomancer’s warming blood shipment with machinery, careful handling, or a fast transfer before its donors’ work spoils.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Check the shipment clock, supplied equipment, and payment support a five-to-ten-minute job. Willa must work as either a memorable first meeting or a return without requiring a previous encounter.
 
 - **Adventure stage:** 2 — Khepri-Null. Optional blood-stock repair or transfer at Patchwork; one hour in the fiction.
 - **Placement:** Willa's first Patchwork visit; Close, 0 Fuel, one fictional hour. First meeting or return both work. If her cargo has already departed or she is dead, omit this particular job.

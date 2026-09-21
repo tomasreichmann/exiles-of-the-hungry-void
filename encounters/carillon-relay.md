@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Carillon Relay
 
-**💡 Interrupt a scheduled bearer transfer, uncover what successful arrival really costs, and decide whether to answer the official who signed the order.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 

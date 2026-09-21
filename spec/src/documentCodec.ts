@@ -7,6 +7,7 @@ export interface SplitDocument {
 
 export interface DocumentMetadata {
   title: string;
+  prompt?: string;
   size?: "S" | "M" | "L";
   duration?: string;
   stages?: string[];
@@ -82,6 +83,7 @@ export const getDocumentMetadata = (
 
   return {
     title,
+    ...(typeof data?.prompt === "string" ? { prompt: data.prompt } : {}),
     ...(size === "S" || size === "M" || size === "L" ? { size } : {}),
     ...(typeof data?.duration === "string" ? { duration: data.duration } : {}),
     ...(stages ? { stages } : {}),

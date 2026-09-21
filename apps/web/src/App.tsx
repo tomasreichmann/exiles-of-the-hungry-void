@@ -12,6 +12,7 @@ import {
   saveDocument,
 } from "./api.js";
 import { replaceBody, splitDocument } from "./document.js";
+import { getDocumentMetadata } from "@exiles/spec";
 
 type Mode = "run" | "edit" | "source";
 type NavigationPanel = "encounters" | "outline";
@@ -241,6 +242,7 @@ export const App = (): JSX.Element => {
     [documents, query, stageFilter],
   );
   const body = splitDocument(source).body;
+  const prompt = useMemo(() => getDocumentMetadata(source, "").prompt, [source]);
   const headings = useMemo(() => headingsFromMarkdown(source), [source]);
   headingRecords.current = headings;
   const updateActiveHeading = useCallback((): void => {
@@ -531,6 +533,7 @@ export const App = (): JSX.Element => {
                     <EncounterEditor
                     key={`${selectedId}:${mode}`}
                     markdown={body}
+                    prompt={prompt}
                     cards={cards}
                     editable={mode === "edit"}
                     onChange={(nextBody) =>

@@ -1,6 +1,6 @@
 ﻿---
 title: "Carl’s Very Convenient Emergency"
-prompt: "Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval."
+prompt: "A salvaged navigation device has drawn Imperial tracking robots to Carl Day’s mobile trading station, where the crew must protect trapped customers and stop the machines from transmitting the crew’s identities and travel routes."
 size: M
 duration: "30–40 minutes"
 objective: "Keep the station from being overrun, protect what matters most, and stop the constructs from transmitting their quarry data."
@@ -13,9 +13,11 @@ stages: ["2 — Khepri-Null", "3 — The Deeper Frontier"]
 
 # Carl’s Very Convenient Emergency
 
-**💡 Defend Carl Day’s mysteriously relocated trading station from black-ceramic tracking constructs before they seize the navigation core and mark everyone aboard for retrieval.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
+
+> [warning]: **TODO - premise alignment.** Align the opening, robot priorities, and resolution with the device drawing trackers to trapped customers. Make this the regional battle: one or two solid hits defeat enemies, but their sting is telegraphed. Keep escape, civilian protection, and stopping transmission distinct options.
 
 - **Adventure stage:** 2 — Khepri-Null; 3 — The Deeper Frontier. Default Stage 2 battle, offered on Patchwork’s return/overnight board before Eleven Minutes. Carl has moved locally, so normal engines suffice. If not used here, it can occur once later in Stage 3; never repeat an already defeated deployment.
 

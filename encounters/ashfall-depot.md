@@ -12,7 +12,7 @@ stages: ["3 — The Deeper Frontier"]
 
 # Ashfall Depot
 
-**💡 Recover a leaking supply lighter with a helpful escort whose rescue order values marked passengers above everyone else.**
+**💡 {prompt}**
 
 ## 💡 Storyteller Overview
 
