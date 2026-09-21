@@ -2,6 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "exiles-of-the-hungry-void",
   "compatibility_date": "2026-09-20",
+  "build": {
+    "command": "pnpm build:cloudflare"
+  },
   "assets": {
     "directory": "./dist/cloudflare",
     "not_found_handling": "404-page"

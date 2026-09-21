@@ -5,7 +5,7 @@
   "packageManager": "pnpm@10.29.3",
   "scripts": {
     "build:cloudflare": "pnpm components:verify && pnpm --filter @exiles/spec build && pnpm --filter @exiles/server build && pnpm --filter @exiles/web build:cloudflare && node scripts/export-cloudflare.mjs",
-    "deploy": "pnpm build:cloudflare && wrangler deploy",
+    "deploy": "wrangler deploy",
     "test:cloudflare": "node --test scripts/cloudflare.test.mjs",
     "test:e2e:cloudflare": "pnpm --filter @exiles/web exec playwright test --config playwright.cloudflare.config.ts",
     "cards:audit": "node scripts/audit-mighty-decks.mjs",

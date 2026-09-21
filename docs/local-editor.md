@@ -29,11 +29,11 @@ The Cloudflare deployment is a read-only snapshot of the adventure. Edit Markdow
 In Cloudflare Workers Builds, use:
 
 - Root directory: the repository root (`/`).
-- Build command: `pnpm build:cloudflare`.
+- Build command: leave empty; Wrangler runs `pnpm build:cloudflare` during deployment. An existing `pnpm build` command can remain, but builds the local editor redundantly.
 - Deploy command: `pnpm exec wrangler deploy`.
 - Worker name: `exiles-of-the-hungry-void` (must match `wrangler.jsonc`).
 
-The checked-in Wrangler configuration bypasses workspace application auto-detection. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. Missing files return 404 instead of the app shell.
+The checked-in Wrangler configuration bypasses workspace application auto-detection and runs the Cloudflare export before checking or uploading assets. Both `npx wrangler deploy` and `pnpm deploy` work from a clean checkout after installing dependencies, without a separate build step. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. Missing files return 404 instead of the app shell.
 
 To build and check without publishing:
 
