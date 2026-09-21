@@ -1,4 +1,6 @@
 * { box-sizing: border-box; }
+.card-picker { display: flex; flex-wrap: wrap; align-items: end; gap: .45rem; min-width: 0; }
+.card-picker select { min-width: 0; max-width: 100%; }
 :root { --card-width-small: 8rem; --card-width-medium: 12.75rem; --card-width-large: 18rem; }
 body { margin: 0; min-width: 320px; }
 button, input, textarea { font: inherit; }

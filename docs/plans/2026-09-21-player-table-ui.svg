@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1130" viewBox="0 0 1440 1130" role="img" aria-labelledby="title desc"><title id="title">Player table UI approval mockup</title><desc id="desc">Two player panels with decks, discard piles, selectable hands, owned cards, card size and local save status.</desc><defs><pattern id="back" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 8L8 0L16 8L8 16Z" fill="none" stroke="#675955" stroke-width=".6"/></pattern></defs>
+<rect x="0" y="0" width="1440" height="1130" rx="0" fill="#f2eadc" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1440" height="62" rx="0" fill="#282225" stroke="none" stroke-width="1"/>
+<text x="32" y="26" fill="#cbb799" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">EXILES OF THE HUNGRY VOID</text>
+<text x="32" y="47" fill="#f8efde" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">Mighty Decks / Player table</text>
+<text x="1170" y="38" fill="#e8d4b3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">Back to adventure</text>
+<text x="32" y="111" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">Player table</text>
+<text x="33" y="139" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="400">Your crew’s cards, ready to play.</text>
+<text x="1102" y="105" fill="#52684b" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">●  Saved on this device</text>
+<text x="1102" y="129" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">/player-table</text>
+<rect x="32" y="162" width="1376" height="62" rx="6" fill="#fff9ed" stroke="#cfbfa6" stroke-width="1"/>
+<text x="50" y="200" fill="#75634f" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">PLAYERS</text>
+<rect x="130" y="176" width="36" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="142" y="198" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">1</text>
+<rect x="173" y="176" width="36" height="34" rx="5" fill="#3b302e" stroke="#8e7862" stroke-width="1"/>
+<text x="185" y="198" fill="#fff8e9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">2</text>
+<rect x="216" y="176" width="36" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="228" y="198" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">3</text>
+<rect x="259" y="176" width="36" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="271" y="198" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">4</text>
+<text x="324" y="199" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">2 of 4 seats in use</text>
+<text x="1020" y="199" fill="#75634f" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">CARD SIZE</text>
+<rect x="1107" y="176" width="40" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="1119" y="198" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">S</text>
+<rect x="1154" y="176" width="40" height="34" rx="5" fill="#3b302e" stroke="#8e7862" stroke-width="1"/>
+<text x="1166" y="198" fill="#fff8e9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">M</text>
+<rect x="1201" y="176" width="40" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="1213" y="198" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">L</text>
+<text x="1258" y="199" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">All players</text>
+<rect x="32" y="244" width="1376" height="338" rx="7" fill="#fff9ed" stroke="#c6b399" stroke-width="1"/>
+<rect x="48" y="259" width="30" height="30" rx="15" fill="#3b302e" stroke="none" stroke-width="1"/>
+<text x="59" y="280" fill="#fff6e5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">1</text>
+<text x="92" y="266" fill="#806d55" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">PLAYER NAME</text>
+<rect x="91" y="272" width="220" height="31" rx="4" fill="#fffdf8" stroke="#c6b399" stroke-width="1"/>
+<text x="102" y="293" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Player 1</text>
+<text x="329" y="290" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">Standard outcome deck / 12 cards</text>
+<text x="1260" y="285" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Collapse</text>
+<path d="M48 317L1392 317" stroke="#d9cab4"/>
+<path d="M356 335L356 562" stroke="#d9cab4"/>
+<path d="M861 335L861 562" stroke="#d9cab4"/>
+<text x="52" y="348" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DRAW DECK / 7</text>
+<text x="196" y="348" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DISCARD / 2</text>
+<rect x="52" y="363" width="102" height="146" rx="7" fill="#30282a" stroke="#b8a388" stroke-width="1"/>
+<rect x="59" y="370" width="88" height="132" rx="3" fill="url(#back)" stroke="#796450" stroke-width="1"/>
+<text x="68" y="420" fill="#e5c38b" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">MIGHTY</text>
+<text x="71" y="441" fill="#e5c38b" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">DECKS</text>
+<text x="68" y="480" fill="#f8ead0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400">Click to draw</text>
+<rect x="197" y="363" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="205" y="372" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="211" y="389" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="207" y="427" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Fumble</text>
+<path d="M207 466L288 466" stroke="#d9cab4"/>
+<text x="207" y="486" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="52" y="527" width="247" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="64" y="549" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Shuffle discard + deck</text>
+<text x="377" y="348" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">OUTCOME HAND / 3</text>
+<text x="377" y="542" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">Click cards to select them.</text>
+<rect x="378" y="363" width="102" height="146" rx="7" fill="#fffdf5" stroke="#ac7628" stroke-width="3"/>
+<rect x="386" y="372" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="392" y="389" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="388" y="427" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Success</text>
+<path d="M388 466L469 466" stroke="#d9cab4"/>
+<text x="388" y="486" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="444" y="353" width="29" height="24" rx="12" fill="#a96d1e" stroke="none" stroke-width="1"/>
+<text x="451" y="370" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">✓</text>
+<rect x="494" y="363" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="502" y="372" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="508" y="389" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="504" y="427" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Partial</text>
+<text x="504" y="446" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Success</text>
+<path d="M504 466L585 466" stroke="#d9cab4"/>
+<text x="504" y="486" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="610" y="363" width="102" height="146" rx="7" fill="#fffdf5" stroke="#ac7628" stroke-width="3"/>
+<rect x="618" y="372" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="624" y="389" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="620" y="427" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Success</text>
+<path d="M620 466L701 466" stroke="#d9cab4"/>
+<text x="620" y="486" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="676" y="353" width="29" height="24" rx="12" fill="#a96d1e" stroke="none" stroke-width="1"/>
+<text x="683" y="370" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">✓</text>
+<rect x="716" y="526" width="122" height="34" rx="5" fill="#3b302e" stroke="#8e7862" stroke-width="1"/>
+<text x="728" y="548" fill="#fff8e9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Play 2 cards</text>
+<text x="883" y="348" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">OWNED CARDS / 2</text>
+<rect x="884" y="363" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="892" y="372" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="898" y="389" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">STUNT</text>
+<text x="894" y="427" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Stunt</text>
+<path d="M894 466L975 466" stroke="#d9cab4"/>
+<text x="894" y="486" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="962" y="354" width="28" height="28" rx="14" fill="#fff9ed" stroke="#927c66" stroke-width="1"/>
+<text x="969" y="374" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">×</text>
+<rect x="1003" y="363" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="1011" y="372" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="1017" y="389" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">ASSET</text>
+<text x="1013" y="427" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Asset</text>
+<path d="M1013 466L1094 466" stroke="#d9cab4"/>
+<text x="1013" y="486" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="1081" y="354" width="28" height="28" rx="14" fill="#fff9ed" stroke="#927c66" stroke-width="1"/>
+<text x="1088" y="374" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">×</text>
+<rect x="883" y="527" width="376" height="34" rx="4" fill="#fffdf8" stroke="#a28b70" stroke-width="1"/>
+<text x="895" y="549" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Choose a card...</text>
+<text x="1238" y="549" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">⌄</text>
+<rect x="1271" y="527" width="113" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="1283" y="549" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Add card</text>
+<rect x="32" y="602" width="1376" height="338" rx="7" fill="#fff9ed" stroke="#c6b399" stroke-width="1"/>
+<rect x="48" y="617" width="30" height="30" rx="15" fill="#3b302e" stroke="none" stroke-width="1"/>
+<text x="59" y="638" fill="#fff6e5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">2</text>
+<text x="92" y="624" fill="#806d55" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">PLAYER NAME</text>
+<rect x="91" y="630" width="220" height="31" rx="4" fill="#fffdf8" stroke="#c6b399" stroke-width="1"/>
+<text x="102" y="651" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Player 2</text>
+<text x="329" y="648" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">Standard outcome deck / 12 cards</text>
+<text x="1260" y="643" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Collapse</text>
+<path d="M48 675L1392 675" stroke="#d9cab4"/>
+<path d="M356 693L356 920" stroke="#d9cab4"/>
+<path d="M861 693L861 920" stroke="#d9cab4"/>
+<text x="52" y="706" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DRAW DECK / 8</text>
+<text x="196" y="706" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DISCARD / 1</text>
+<rect x="52" y="721" width="102" height="146" rx="7" fill="#30282a" stroke="#b8a388" stroke-width="1"/>
+<rect x="59" y="728" width="88" height="132" rx="3" fill="url(#back)" stroke="#796450" stroke-width="1"/>
+<text x="68" y="778" fill="#e5c38b" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">MIGHTY</text>
+<text x="71" y="799" fill="#e5c38b" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">DECKS</text>
+<text x="68" y="838" fill="#f8ead0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400">Click to draw</text>
+<rect x="197" y="721" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="205" y="730" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="211" y="747" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="207" y="785" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Fumble</text>
+<path d="M207 824L288 824" stroke="#d9cab4"/>
+<text x="207" y="844" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="52" y="885" width="247" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="64" y="907" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Shuffle discard + deck</text>
+<text x="377" y="706" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">OUTCOME HAND / 3</text>
+<text x="377" y="900" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">Click cards to select them.</text>
+<rect x="378" y="721" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="386" y="730" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="392" y="747" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="388" y="785" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Fumble</text>
+<path d="M388 824L469 824" stroke="#d9cab4"/>
+<text x="388" y="844" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="494" y="721" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="502" y="730" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="508" y="747" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="504" y="785" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Success</text>
+<path d="M504 824L585 824" stroke="#d9cab4"/>
+<text x="504" y="844" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="610" y="721" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="618" y="730" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="624" y="747" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">OUTCOME</text>
+<text x="620" y="785" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Chaos</text>
+<path d="M620 824L701 824" stroke="#d9cab4"/>
+<text x="620" y="844" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="716" y="884" width="122" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="728" y="906" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Play cards</text>
+<text x="883" y="706" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">OWNED CARDS / 1</text>
+<rect x="884" y="721" width="102" height="146" rx="7" fill="#fffdf5" stroke="#b8a388" stroke-width="1"/>
+<rect x="892" y="730" width="86" height="25" rx="3" fill="#ede3cf" stroke="none" stroke-width="1"/>
+<text x="898" y="747" fill="#79644b" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">STUNT</text>
+<text x="894" y="785" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Stunt</text>
+<path d="M894 824L975 824" stroke="#d9cab4"/>
+<text x="894" y="844" fill="#85745e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">Card artwork</text>
+<rect x="962" y="712" width="28" height="28" rx="14" fill="#fff9ed" stroke="#927c66" stroke-width="1"/>
+<text x="969" y="732" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">×</text>
+<rect x="883" y="885" width="376" height="34" rx="4" fill="#fffdf8" stroke="#a28b70" stroke-width="1"/>
+<text x="895" y="907" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Choose a card...</text>
+<text x="1238" y="907" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">⌄</text>
+<rect x="1271" y="885" width="113" height="34" rx="5" fill="#fffaf0" stroke="#8e7862" stroke-width="1"/>
+<text x="1283" y="907" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Add card</text>
+<text x="33" y="976" fill="#806d55" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700">DESIGN NOTES</text>
+<text x="33" y="1004" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Draw → select → play</text>
+<text x="33" y="1029" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">One click draws one card. Play moves selected</text>
+<text x="33" y="1049" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">cards to that player’s discard pile.</text>
+<text x="505" y="1004" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Shuffle keeps the hand</text>
+<text x="505" y="1029" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Discard + remaining deck become the new draw</text>
+<text x="505" y="1049" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">deck. The discard pile becomes empty.</text>
+<text x="979" y="1004" fill="#30282a" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600">Fits 1–4 players</text>
+<text x="979" y="1029" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Panels stack. On phones, each panel stacks</text>
+<text x="979" y="1049" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">deck / discard, hand, then owned cards.</text>
+<path d="M32 1075L1408 1075" stroke="#d9cab4"/>
+<text x="33" y="1101" fill="#776855" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">APPROVAL MOCKUP / Placeholder card faces; implementation reuses the existing Mighty Decks renderer and picker.</text>
+</svg>

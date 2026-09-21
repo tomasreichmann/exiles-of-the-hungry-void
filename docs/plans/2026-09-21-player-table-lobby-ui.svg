@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img" aria-labelledby="title desc">
+  <title id="title">Player table lobby and shared room header</title>
+  <desc id="desc">A lobby with create room controls, a room list with open, copy link and delete actions, and the updated room header showing a JSON link and database save status.</desc>
+  <style>
+    text { font-family: Segoe UI, Arial, sans-serif; fill: #30282a; font-size: 15px; }
+    .muted { fill: #776855; font-size: 13px; }
+    .label { fill: #806d55; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+    .heading { font-size: 30px; font-weight: 600; }
+    .button { fill: #fffaf0; stroke: #a28b70; }
+    .primary { fill: #3b302e; }
+    .light { fill: #fff8e9; }
+  </style>
+  <rect width="1440" height="880" fill="#f2eadc"/>
+  <rect width="1440" height="62" fill="#282225"/>
+  <text x="32" y="26" class="label" style="fill:#cbb799">EXILES OF THE HUNGRY VOID</text>
+  <text x="32" y="47" class="light">Mighty Decks / Player table</text>
+  <text x="1210" y="38" class="light">Back to adventure</text>
+  <text x="32" y="113" class="heading">Player table lobby</text>
+  <text x="32" y="144" class="muted">Create a room for your crew, or open an existing table.</text>
+  <text x="1280" y="113" class="muted">/player-table</text>
+  <rect x="32" y="169" width="1376" height="127" rx="6" fill="#fff9ed" stroke="#cfbfa6"/>
+  <text x="52" y="194" class="label">NEW ROOM</text>
+  <text x="52" y="224" class="muted">Room name</text>
+  <rect x="52" y="235" width="735" height="40" rx="4" fill="#fffdf8" stroke="#a28b70"/>
+  <text x="65" y="261" class="muted">e.g. Friday crew</text>
+  <text x="814" y="224" class="muted">Players</text>
+  <g transform="translate(814 235)">
+    <rect width="42" height="40" rx="4" class="button"/><text x="17" y="26">1</text>
+    <rect x="50" width="42" height="40" rx="4" class="primary"/><text x="67" y="26" class="light">2</text>
+    <rect x="100" width="42" height="40" rx="4" class="button"/><text x="117" y="26">3</text>
+    <rect x="150" width="42" height="40" rx="4" class="button"/><text x="167" y="26">4</text>
+  </g>
+  <rect x="1199" y="235" width="188" height="40" rx="4" class="primary"/><text x="1242" y="261" class="light">Create room</text>
+  <text x="32" y="330" class="muted">No sign-in yet. Anyone can view, edit, or delete rooms. Hands are visible to everyone.</text>
+  <text x="32" y="375" class="label">ROOMS</text>
+  <rect x="32" y="391" width="1376" height="194" rx="6" fill="#fff9ed" stroke="#cfbfa6"/>
+  <text x="53" y="429" style="font-weight:600;font-size:19px">Friday crew</text>
+  <text x="53" y="455" class="muted">2 players · Updated just now</text>
+  <rect x="982" y="416" width="116" height="38" rx="4" class="primary"/><text x="1005" y="441" class="light">Open room</text>
+  <rect x="1110" y="416" width="129" height="38" rx="4" class="button"/><text x="1135" y="441">Copy link</text>
+  <rect x="1251" y="416" width="135" height="38" rx="4" class="button"/><text x="1294" y="441" style="fill:#974731">Delete</text>
+  <path d="M52 487H1388" stroke="#d9cab4"/>
+  <text x="53" y="525" style="font-weight:600;font-size:19px">First voyage</text>
+  <text x="53" y="551" class="muted">4 players · Updated 12 minutes ago</text>
+  <rect x="982" y="512" width="116" height="38" rx="4" class="primary"/><text x="1005" y="537" class="light">Open room</text>
+  <rect x="1110" y="512" width="129" height="38" rx="4" class="button"/><text x="1135" y="537">Copy link</text>
+  <rect x="1251" y="512" width="135" height="38" rx="4" class="button"/><text x="1294" y="537" style="fill:#974731">Delete</text>
+  <text x="32" y="632" class="label">INSIDE A ROOM — UPDATED HEADER ABOVE THE APPROVED PLAYER PANELS</text>
+  <rect x="32" y="651" width="1376" height="137" rx="6" fill="#fff9ed" stroke="#cfbfa6"/>
+  <text x="52" y="679" class="muted">← Back to lobby</text>
+  <text x="52" y="720" class="heading">Friday crew</text>
+  <text x="52" y="753" class="muted">/player-table/rooms/8b28… · 2 players</text>
+  <text x="918" y="681" style="fill:#52684b;font-size:13px">● Saved · All changes synced</text>
+  <rect x="918" y="711" width="166" height="40" rx="4" class="button"/><text x="951" y="737">Copy room link</text>
+  <rect x="1098" y="711" width="289" height="40" rx="4" class="button"/><text x="1142" y="737">Copy JSON link for ChatGPT</text>
+  <text x="32" y="831" class="muted">Each room has its own saved decks, hands, discards, owned cards, player names, and card-size setting.</text>
+  <text x="32" y="854" class="muted">Delete asks for confirmation. JSON link returns /api/rooms/:id directly; no interface parsing is required.</text>
+</svg>

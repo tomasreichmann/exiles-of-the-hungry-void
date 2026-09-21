@@ -5,16 +5,20 @@
   "packageManager": "pnpm@10.29.3",
   "scripts": {
     "build:cloudflare": "pnpm components:verify && pnpm --filter @exiles/spec build && pnpm --filter @exiles/server build && pnpm --filter @exiles/web build:cloudflare && node scripts/export-cloudflare.mjs",
-    "deploy": "wrangler deploy",
+    "deploy": "node scripts/deploy-player-table.mjs",
+    "deploy:player-table": "node scripts/deploy-player-table.mjs",
+    "test:deploy-player-table": "node --test scripts/deploy-player-table.test.mjs",
     "test:cloudflare": "node --test scripts/cloudflare.test.mjs",
     "test:e2e:cloudflare": "pnpm --filter @exiles/web exec playwright test --config playwright.cloudflare.config.ts",
+    "test:e2e:player-table": "pnpm build:cloudflare && pnpm --filter @exiles/web exec playwright test --config playwright.player-table.config.ts",
+    "dev:player-table": "pnpm exec wrangler d1 migrations apply ROOMS_DB --config wrangler.player-table.jsonc --local && pnpm exec wrangler dev --config wrangler.player-table.jsonc --local",
     "cards:audit": "node scripts/audit-mighty-decks.mjs",
     "components:verify": "node scripts/verify-mighty-decks.mjs",
     "dev": "pnpm --filter @exiles/spec build && pnpm components:verify && pnpm -r --parallel --if-present dev",
     "build": "pnpm components:verify && pnpm --filter @exiles/spec build && pnpm -r --if-present build",
     "start": "pnpm --filter @exiles/server start",
     "typecheck": "pnpm --filter @exiles/spec build && pnpm -r --if-present typecheck",
-    "test": "node --test scripts/verify-mighty-decks.test.mjs && pnpm -r --if-present test",
+    "test": "node --test scripts/verify-mighty-decks.test.mjs scripts/deploy-player-table.test.mjs && pnpm -r --if-present test",
     "test:e2e": "pnpm --filter @exiles/web test:e2e"
   },
   "dependencies": {

@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "exiles-of-the-hungry-void",
+  "main": "apps/worker/src/index.ts",
+  "compatibility_date": "2026-09-20",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "build": { "command": "pnpm build:cloudflare" },
+  "assets": {
+    "directory": "./dist/cloudflare",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/rooms", "/api/rooms/*", "/player-table", "/player-table/*", "/ui/player-table", "/ui/player-table/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "ROOMS_DB",
+      "database_name": "exiles-player-table",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations/player-table"
+    }
+  ]
+}

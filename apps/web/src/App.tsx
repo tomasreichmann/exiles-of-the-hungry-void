@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { EncounterEditor } from "./EncounterEditor.js";
 import { EditorErrorFallback } from "./EditorErrorFallback.js";
 import { DocumentOutline } from "./DocumentOutline.js";
+import { CardPicker } from "./CardPicker.js";
 import { headingsFromMarkdown, type OutlineHeading } from "./outline.js";
 import {
   type CardRecord,
@@ -31,7 +32,6 @@ export const App = (): JSX.Element => {
   const [savedSource, setSavedSource] = useState("");
   const [mode, setMode] = useState<Mode>("run");
   const [query, setQuery] = useState("");
-  const [insertCardKey, setInsertCardKey] = useState("");
   const [status, setStatus] = useState("Loading documents...");
   const [hasDiskConflict, setHasDiskConflict] = useState(false);
   const [pendingDocumentId, setPendingDocumentId] = useState<string | null>(
@@ -306,9 +306,7 @@ export const App = (): JSX.Element => {
     window.history.replaceState(null, "", `${window.location.search}#${encodeURIComponent(heading.id)}`);
     setActiveHeadingId(heading.id);
   };
-  const insertCard = (): void => {
-    const card = cards.find((entry) => entry.id === insertCardKey);
-    if (!card) return;
+  const insertCard = (card: CardRecord): void => {
     setSource(
       (current) =>
         `${current.replace(/\s*$/, "")}\n\n<GameCard type="${card.type}" slug="${card.slug}" />\n`,
@@ -456,28 +454,10 @@ export const App = (): JSX.Element => {
               {cardDiagnostics.length ? <p className="warning">{cardDiagnostics.join(" ")}</p> : null}
             </div>
             <div className="controls">
+              <a href="/player-table">Player table</a>
               {cardContentVersion ? <span className="catalog-version">Mighty Decks {cardContentVersion}</span> : null}
               {mode === "edit" ? (
-                <>
-                  <select
-                    aria-label="Insert card"
-                    value={insertCardKey}
-                    onChange={(event) => setInsertCardKey(event.target.value)}
-                  >
-                    <option value="">Insert a card...</option>
-                    {cards.map((card) => (
-                      <option
-                        key={card.id}
-                        value={card.id}
-                      >
-                        {card.type.replace("Card", "")} / {card.title} · {card.family}
-                      </option>
-                    ))}
-                  </select>
-                  <button onClick={insertCard} disabled={!insertCardKey}>
-                    Add card
-                  </button>
-                </>
+                <CardPicker cards={cards} onAdd={insertCard} />
               ) : null}
               {__READ_ONLY__ ? <span>Read-only adventure viewer</span> : (
                 <>

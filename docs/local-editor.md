@@ -11,7 +11,7 @@ pnpm install
 pnpm dev
 ```
 
-Open `http://127.0.0.1:5173`. Vite proxies API calls to the loopback-only Fastify server on port 3001.
+Open `http://127.0.0.1:5417`. Vite proxies document requests to the loopback-only Fastify server on port 3017 and `/api/rooms` requests to the local D1 Worker on port 8787. `pnpm dev` starts all three. The Worker first builds its static catalog and applies local migrations, so allow its startup to finish before creating a room.
 
 For the production bundle:
 
@@ -20,20 +20,20 @@ pnpm build
 pnpm start
 ```
 
-Open `http://127.0.0.1:3001`. Set `ADVENTURE_ROOT` to point the server at a different compatible adventure checkout. Set `PORT` to change the API/server port.
+Open `http://127.0.0.1:3017`. Set `ADVENTURE_ROOT` to point the server at a different compatible adventure checkout. Set `PORT` to change the API/server port. This Fastify production server is the document editor; use the Worker workflow below for shared rooms.
 
 ## Cloudflare read-only viewer
 
-The Cloudflare deployment is a read-only snapshot of the adventure. Edit Markdown locally and redeploy to publish updates. Edit, Source, and Save controls are omitted from this build; there is no hosted write API or persistent cloud document store.
+The Cloudflare adventure is a read-only snapshot. Edit Markdown locally and redeploy to publish updates. Document Edit, Source, and Save controls are omitted from this build. Shared player-table rooms have their own writable D1 API; they do not change adventure Markdown.
 
 In Cloudflare Workers Builds, use:
 
 - Root directory: the repository root (`/`).
 - Build command: leave empty; Wrangler runs `pnpm build:cloudflare` during deployment. An existing `pnpm build` command can remain, but builds the local editor redundantly.
-- Deploy command: `pnpm exec wrangler deploy`.
-- Worker name: `exiles-of-the-hungry-void` (must match `wrangler.jsonc`).
+- Deploy command: `pnpm deploy:player-table`.
+- Worker name: `exiles-of-the-hungry-void` (must match `wrangler.player-table.jsonc`).
 
-The checked-in Wrangler configuration bypasses workspace application auto-detection and runs the Cloudflare export before checking or uploading assets. Both `npx wrangler deploy` and `pnpm deploy` work from a clean checkout after installing dependencies, without a separate build step. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. Missing files return 404 instead of the app shell.
+The deployment script runs the Cloudflare export and local checks before provisioning or publishing. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. Missing files return 404 instead of the app shell. The legacy `wrangler.jsonc` remains available for static-viewer regression tests; deploying it directly would remove the room API, so use `pnpm deploy` for the combined app.
 
 To build and check without publishing:
 
@@ -41,11 +41,53 @@ To build and check without publishing:
 pnpm build:cloudflare
 pnpm test:cloudflare
 pnpm test:e2e:cloudflare
-pnpm exec wrangler deploy --dry-run
-pnpm exec wrangler dev
+pnpm deploy:player-table --dry-run
+pnpm dev:player-table
 ```
 
 To build and publish from an authenticated local shell, run `pnpm deploy`. Ordinary `pnpm build` and `pnpm start` continue to run the writable local editor. Cloudflare build output stays in ignored `dist/cloudflare/` and `apps/web/dist-cloudflare/` directories.
+
+## Shared player tables
+
+The [player table](plans/2026-09-21-player-table.md) has a room lobby at `/player-table` and stable rooms at `/player-table/rooms/:id`. `/ui/player-table` and its room paths also work and normalize to the canonical route. Rooms are public: anyone who can reach the app can list, read, change, and delete them. There are no private hands or seats.
+
+For hot reload, use `pnpm dev` and open `http://127.0.0.1:5417/player-table`. If Vite and Fastify were already running before this feature was added, start the Worker in another terminal with `pnpm dev:player-table`. To use the built app on its own:
+
+```powershell
+pnpm dev:player-table
+# Open http://127.0.0.1:8787/player-table
+```
+
+This applies migrations locally, builds the read-only adventure and card catalog, and starts Wrangler with `wrangler.player-table.jsonc`. It requires no Cloudflare login. Local room data lives in ignored `.wrangler/state/`; restarting the Worker and clearing browser storage preserve it. Local and hosted databases are separate. `EXILES_ROOMS_URL` changes Vite's Worker proxy target; `EXILES_API_URL` changes the document API target. Vite checks same-origin browser writes before translating their Origin to the local Worker. Shared links returned through this development proxy use the Worker's address.
+
+Each player starts with an empty hand and an independent shuffled 12-card outcome deck. Drawing, recycling, shuffling, playing selected cards, and adding/removing owned cards are explicit actions. S/M/L size is shared and saved with the room. Name drafts, hand selections, and collapsed panels are temporary. Reducing player count and deleting a room ask for confirmation.
+
+Saved state comes only from D1. The room polls every three seconds while visible and refreshes on focus. A conflicted or uncertain write is never replayed automatically: the UI refreshes saved state and explains what happened. If a connection fails, it retains the last displayed room and disables further writes until a fresh read succeeds.
+
+“Copy JSON link for ChatGPT” copies `/api/rooms/:id`, a public, uncached JSON snapshot with card-instance IDs, public hands/discards/owned cards, remaining deck composition, canonical card rules text, and revision. Future draw order stays internal. No cookies, UI parsing, or JavaScript are required to read the API. This does not install a ChatGPT connector. For example:
+
+```powershell
+Invoke-RestMethod 'http://127.0.0.1:8787/api/rooms/<room-id>'
+```
+
+Verification and publishing:
+
+```powershell
+pnpm test:deploy-player-table
+pnpm test:e2e:player-table
+pnpm deploy:player-table --dry-run
+# For a live deployment, authenticate first:
+pnpm exec wrangler login
+pnpm deploy:player-table
+```
+
+The browser suite uses an isolated temporary D1 directory and a separate Vite proxy; it never writes live rooms or adventure Markdown. Its cleanup stops only the test Worker and validates the temporary directory before removal. Worker tests also restart an isolated persistent runtime to check saved data after a catalog upgrade.
+
+Dry run builds/checks locally without creating a remote database. A live run finds or creates `exiles-player-table`, applies migrations, then deploys the existing Worker name with the added API. It keeps database IDs in a temporary ignored configuration, removed afterward. The template's placeholder UUID is used only for local simulation and dry runs. CI can supply `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` with Worker deployment and D1 permissions; do not put tokens in source or command arguments.
+
+`pnpm deploy` uses the same room-aware script. Update the external Workers Builds deploy command to `pnpm deploy:player-table` when switching the live deployment; a later static-only deployment would remove the API. The implementation was verified locally; live provisioning/publishing requires Cloudflare authentication.
+
+Worker rollback does not undo D1 migrations. Keep migrations additive and backward compatible. A failed migration prevents publishing, but earlier successful migrations or a newly provisioned database may remain; rerunning reuses the database. After publishing, create a throwaway room, verify its deep UI and JSON links from another client and after redeploying, then delete only that smoke-test room.
 
 ## Mighty Decks card assets
 
