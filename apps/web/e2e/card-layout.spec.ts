@@ -12,6 +12,9 @@ test("premise references and authoring panels render and survive rich editing", 
     await page.getByRole("button", { name: mode, exact: true }).click();
     await expect(page.locator(".encounter-prompt")).toHaveText("Rescue the stranded crew <safely>.");
     await expect(page.locator(".encounter-panel")).toHaveCount(4);
+    for (const editable of await page.locator(".encounter-panel__editable").all()) {
+      await expect(editable).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+    }
     await expect(page.locator(".encounter-panel--warning li")).toHaveCount(2);
     await expect(page.locator(".encounter-panel--success")).toContainText("Verified");
     await expect(page.locator("blockquote")).toContainText("An ordinary quotation.");

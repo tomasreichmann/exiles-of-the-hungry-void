@@ -128,5 +128,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .encounter-panel__label span { display: inline-grid; place-items: center; width: 1.2rem; height: 1.2rem; border: 1px solid currentColor; border-radius: 50%; }
 .encounter-panel__body p:first-child { margin-top: .5rem; }
 .encounter-panel__body p:last-child { margin-bottom: 0; }
+/* NestedLexicalEditor paints its own white surface by default. The panel owns
+   the surface here; keep its nested content transparent in Run and Edit. */
+.encounter-panel .encounter-panel__editable { background: transparent; }
 .encounter-panel__editable:focus-visible { outline: 2px solid var(--note-accent); outline-offset: 4px; }
 .encounter-prompt--missing { color: #a04135; text-decoration: underline dotted; }
