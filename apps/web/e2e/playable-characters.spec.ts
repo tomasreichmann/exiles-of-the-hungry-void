@@ -5,7 +5,7 @@ test.use({ channel: "chrome" });
 test("portrait pairs share a row in Run and Edit on narrow screens", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   for (const id of ["playable-characters", "machinist-priest-heretic"]) {
-    await page.goto(`/?document=${id}`);
+    await page.goto(`/documents/${id}`);
     for (const mode of ["Run", "Edit"]) {
       await page.getByRole("button", { name: mode, exact: true }).click();
       const portraits = page.locator('.encounter-content img[alt*=" portrait"]');
@@ -20,7 +20,7 @@ test("portrait pairs share a row in Run and Edit on narrow screens", async ({ pa
 });
 
 test("Run images offer a modal and new tab instead of resize handles", async ({ page }) => {
-  await page.goto("/?document=playable-characters");
+  await page.goto("/documents/playable-characters");
   const portrait = page.locator('.encounter-content img[alt*=" portrait"]').first();
   await portrait.click();
   await expect(page.locator('[class*="imageResizer"]')).toHaveCount(0);
@@ -53,7 +53,7 @@ test("Run images offer a modal and new tab instead of resize handles", async ({ 
 
 test("each individual profile displays both portraits", async ({ page }) => {
   for (const id of ["machinist-priest-heretic", "crimson-witch-warlock", "augmented-veteran", "noble-empath", "void-seer", "synthetic-medic"]) {
-    await page.goto(`/?document=${id}`);
+    await page.goto(`/documents/${id}`);
     const portraits = page.locator('.encounter-content img[alt*=" portrait"]');
     await expect(portraits).toHaveCount(2);
     await expect.poll(() => portraits.evaluateAll((images) => images.every((image) => (image as HTMLImageElement).naturalWidth > 0))).toBe(true);
@@ -69,7 +69,7 @@ test("portrait drag dimensions survive saving and reloading", async ({ page, req
     }
     await route.fulfill({ json: document });
   });
-  await page.goto("/?document=playable-characters");
+  await page.goto("/documents/playable-characters");
   await page.getByRole("button", { name: "Edit", exact: true }).click();
   const portrait = page.locator('.encounter-content img[alt*=" portrait"]').first();
   await portrait.click();
@@ -91,7 +91,7 @@ test("portrait drag dimensions survive saving and reloading", async ({ page, req
 for (const width of [1280, 390]) {
   test(`character reference renders portraits, Stunts, and profile navigation at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto("/?document=playable-characters");
+    await page.goto("/documents/playable-characters");
     await expect(page.locator(".encounter-content h1")).toHaveText("Playable Characters");
     const portraits = page.locator('.encounter-content img[alt*=" portrait"]');
     await expect(portraits).toHaveCount(12);

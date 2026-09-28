@@ -57,6 +57,21 @@ test("serves the installed built editor for browser routes", async () => {
   await app.close();
 });
 
+test("built editor serves document deep links without swallowing missing resources", async () => {
+  const app = await createApp();
+  for (const path of ["/documents/relay", "/documents/relay/", "/ui/documents/relay", "/ui/documents/relay/"]) {
+    const response = await app.inject({ method: "GET", url: path });
+    assert.equal(response.statusCode, 200, path);
+    assert.match(response.headers["content-type"] ?? "", /text\/html/, path);
+    assert.match(response.body, /Exiles of the Hungry Void/, path);
+    const head = await app.inject({ method: "HEAD", url: path });
+    assert.equal(head.statusCode, 200, path);
+  }
+  assert.equal((await app.inject({ method: "GET", url: "/ui/assets/missing.js" })).statusCode, 404);
+  assert.equal((await app.inject({ method: "GET", url: "/api/documents/missing" })).statusCode, 404);
+  await app.close();
+});
+
 test("serves the package card catalog", async () => {
   const app = await createApp();
 

@@ -1,6 +1,6 @@
 # Local adventure editor
 
-The editor is a local browser application for the Markdown files in `encounters/`. Standard cards come from the pinned Mighty Decks package catalog; it does not create a database, campaign payload, account, or cloud record.
+The editor is a local browser application for the Markdown files in `encounters/`, the selected player-character references, and reusable `npcs/<name-slug>.md` pages. Standard cards come from the pinned Mighty Decks package catalog; it does not create a database, campaign payload, account, or cloud record.
 
 ## Run it
 
@@ -33,7 +33,7 @@ In Cloudflare Workers Builds, use:
 - Deploy command: `pnpm deploy:player-table`.
 - Worker name: `exiles-of-the-hungry-void` (must match `wrangler.player-table.jsonc`).
 
-The deployment script runs the Cloudflare export and local checks before provisioning or publishing. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. Missing files return 404 instead of the app shell. The legacy `wrangler.jsonc` remains available for static-viewer regression tests; deploying it directly would remove the room API, so use `pnpm deploy` for the combined app.
+The deployment script runs the Cloudflare export and local checks before provisioning or publishing. The export includes document JSON, adventure assets, and the pinned Mighty Decks resources and notices. Both `/` and `/ui/` open the viewer; bundled JS and CSS live under `/ui/assets/`, separately from adventure images under `/assets/`. The Workers serve the app shell only for document routes, including `/ui/documents/:id` aliases; missing files return 404. The legacy `wrangler.jsonc` remains available for static-viewer regression tests; deploying it directly would remove the room API, so use `pnpm deploy` for the combined app.
 
 To build and check without publishing:
 
@@ -104,6 +104,8 @@ The verifier checks every catalog card's full-size PNG plus required docs, CSVs,
 
 ## Working with documents
 
+Each document has a shareable URL at `/documents/:id`. A heading link adds `#heading-id`; direct visits and refreshes work in development, the built local editor, and the Cloudflare viewer. `/` and `/ui/` open the default document and replace the address with its canonical route. Old `?document=:id` links and `/ui/documents/:id` links still work and normalize without adding a Back stop. Document links create browser history entries, so Back and Forward restore the corresponding page. The sidebar and rendered local Markdown links use these URLs; saved Markdown keeps its authored relative links. A missing document shows a not-found state, and a failed document request offers Retry. The built Fastify server and both Cloudflare Worker configurations serve HTML for document paths only; API and asset misses remain 404.
+
 - **Run** renders an encounter for table use and removes editing controls.
 - **Edit** provides formatted Markdown editing with inline Mighty Decks cards.
 - **Source** exposes the complete file, including frontmatter, for direct repair.
@@ -113,6 +115,7 @@ The verifier checks every catalog card's full-size PNG plus required docs, CSVs,
 - Broken images show their complete alt text as an **Image placeholder** in Run and Edit. Compact copy icons after the prompt and image path copy each value unchanged, with a checkmark confirming success; the original image path and alt text remain in the Markdown.
 - Related cards wrap in rows. A same-line, card-only group remains supported; use `<CardRow>` around `GameCard` children when row membership must survive rich editing. Asset modifiers layer over an Asset base, while Actor `roleSlug` and `specialSlug` layer over an Actor base. Invalid layers remain visible as diagnostics so their source can be repaired.
 - **Filter by stage** narrows the left column using each encounter’s `stages` frontmatter list. Shared encounters appear in every assigned stage; examples have their own filter and older files without stages appear under **Unassigned**. Reference documents stay available alongside the filtered encounters.
+- NPC pages appear in the existing **References** group. Their `title` frontmatter supplies the sidebar and document title; encounter-only stage, size, duration, and `{prompt}` fields do not apply. Relative links between encounters and NPC pages open the destination by its globally unique filename stem. The editor warns about unsaved changes before navigation. The full NPC page is a Storyteller reference, including private knowledge; the viewer does not enforce secret access.
 - Encounters are grouped by stage and sorted by title within each stage. Shared encounters appear once under their earliest assigned stage, or under the selected stage when filtered. Size pills sit beside titles; hover a title for its duration. Search also matches stage names.
 - On wide screens, the **On this page** list shares the left sidebar with encounters. Its disclosure preserves the active heading and scroll position while hiding or restoring links. Between 720px and 1279px, use the **Encounters** and **On this page** tabs to switch panels; search and stage filtering retain their values. On phones, select **Show navigation** to open the same compact tabbed block, then **Hide navigation** when finished.
 - The sticky document header keeps the catalog label (**Mighty Decks** plus its content version) with the Run, Edit, Source, and Save controls. It wraps those controls on narrow screens while retaining the full document title.

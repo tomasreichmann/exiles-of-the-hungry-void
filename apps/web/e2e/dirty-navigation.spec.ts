@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("offers save, discard, and cancel before navigating from a draft", async ({ page }) => {
-  await page.goto("/?document=the-damaged-relay");
+  await page.goto("/documents/the-damaged-relay");
   await expect(page.locator(".document-link").first()).toBeVisible();
   await page.getByRole("button", { name: "Source" }).click();
   const source = page.getByRole("textbox", { name: "Markdown source" });

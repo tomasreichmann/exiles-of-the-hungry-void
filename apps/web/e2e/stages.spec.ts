@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("filters stages, keeps shared encounters available, and follows onward links", async ({ page }) => {
-  await page.goto("/?document=last-stop-exchange");
+  await page.goto("/documents/last-stop-exchange");
   await page.getByLabel("Filter by stage").selectOption("1 — The First System");
   await expect(page.locator(".document-link").filter({ hasText: "Last Stop Exchange" })).toBeVisible();
   await expect(page.locator(".document-link").filter({ hasText: "Fuel for the Freezing" })).toBeVisible();

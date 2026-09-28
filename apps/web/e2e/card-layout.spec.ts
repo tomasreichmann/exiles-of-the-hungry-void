@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 const fixture = readFileSync(new URL("./fixtures/card-layout.md", import.meta.url), "utf8");
 
 test("premise references and authoring panels render and survive rich editing", async ({ page }) => {
-  await page.goto("/?document=card-layout");
+  await page.goto("/documents/card-layout");
   await page.getByRole("button", { name: "Source", exact: true }).click();
   const source = page.getByRole("textbox", { name: "Markdown source" });
   await source.fill('---\ntitle: Authoring notes\nprompt: "Rescue the stranded crew <safely>."\n---\n\n# Authoring notes\n\n**💡 {prompt}**\n\n> [info]: Keep the **crew** together.\n\n> [warning]: TODO — establish a reason to care.\n>\n> - A visible consequence\n> - A meaningful reward\n\n> [error]: Conflicting geography.\n\n> [success]: Verified\n\n> An ordinary quotation.\n\nLiteral `{prompt}`.\n\nEditable ending.\n');
@@ -65,7 +65,7 @@ test.beforeEach(async ({ request }) => {
 
 test("broken images expose and copy the original prompt in Run and Edit", async ({ page, context }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
-  await page.goto("/?document=card-layout");
+  await page.goto("/documents/card-layout");
   await page.getByRole("button", { name: "Source", exact: true }).click();
   const source = page.getByRole("textbox", { name: "Markdown source" });
   const prompt = 'Full-body portrait of a weary navigator, boots visible, holding a brass compass. Muted amber light, dark background, no lettering.';
@@ -103,7 +103,7 @@ test("broken images expose and copy the original prompt in Run and Edit", async 
 
 test("image size buttons resize proportionally and persist with auto reset", async ({ page }) => {
   await page.route("**/size-test-wide.svg", (route) => route.fulfill({ contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400"><rect width="1200" height="400" fill="#806a54" /></svg>' }));
-  await page.goto("/?document=card-layout");
+  await page.goto("/documents/card-layout");
   await page.getByRole("button", { name: "Source", exact: true }).click();
   const source = page.getByRole("textbox", { name: "Markdown source" });
   await source.fill(`${await source.inputValue()}\n![Size test](/mighty-decks/generated/png/en/stunt/senseDanger/full/1024.png)\n\n![Wide size test](/size-test-wide.svg)\n`);
@@ -141,7 +141,7 @@ test("image size buttons resize proportionally and persist with auto reset", asy
 });
 
 test("card edits preserve focus and scroll, and sizes survive saving", async ({ page, request }) => {
-  await page.goto("/?document=card-layout");
+  await page.goto("/documents/card-layout");
   await page.getByRole("button", { name: "Source", exact: true }).click();
   const source = page.getByRole("textbox", { name: "Markdown source" });
   await source.fill(`${await source.inputValue()}\n${"Paragraph before the card.\n\n".repeat(40)}<CardRow>\n<GameCard type="StuntCard" slug="senseDanger" />\n</CardRow>\n${"Paragraph after the card.\n\n".repeat(40)}`);

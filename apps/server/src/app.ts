@@ -67,6 +67,12 @@ export const buildApp = async ({ adventureRoot }: AppOptions): Promise<FastifyIn
     const index = await readFile(resolve(editorRoot, "dist", "index.html"), "utf8");
     return reply.type("text/html; charset=utf-8").send(index);
   });
+  for (const path of ["/documents/:id", "/documents/:id/", "/ui/documents/:id", "/ui/documents/:id/"]) {
+    app.get(path, async (_request, reply) => {
+      const index = await readFile(resolve(editorRoot, "dist", "index.html"), "utf8");
+      return reply.type("text/html; charset=utf-8").send(index);
+    });
+  }
 
   app.get("/api/documents", async () => store.list());
 

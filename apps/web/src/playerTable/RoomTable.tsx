@@ -3,7 +3,7 @@ import { loadCards, type CardRecord } from "../api.js";
 import { useRoom } from "./useRoom.js";
 import { Confirmation, CopyLink, NameField } from "./RoomControls.js";
 import { PlayerPanel } from "./PlayerPanel.js";
-import { TableLink } from "./PlayerTableRoutes.js";
+import { Link } from "react-router-dom";
 
 export function RoomTable({ id }: { id: string }) {
   const { room, status, message, deleted, pending, disabled, send, refresh } = useRoom(id);
@@ -11,14 +11,14 @@ export function RoomTable({ id }: { id: string }) {
   const [catalogRetry, setCatalogRetry] = useState(0);
   const [reduction, setReduction] = useState<{ count: number; revision: number; names: string[] }>();
   useEffect(() => { let alive = true; void loadCards().then(result => { if (alive) { setCards(result.cards); setCatalogError(false); } }, () => { if (alive) setCatalogError(true); }); return () => { alive = false; }; }, [catalogRetry]);
-  if (deleted) return <><h1>Room deleted or not found</h1><p>This room is no longer available.</p><TableLink href="/player-table">Back to lobby</TableLink></>;
-  if (!room) return <><TableLink href="/player-table">Back to lobby</TableLink><h1>{status === "Loading" ? "Loading room…" : "Room unavailable"}</h1>{message ? <p role="alert">{message}</p> : null}<button onClick={() => void refresh()}>Retry</button></>;
+  if (deleted) return <><h1>Room deleted or not found</h1><p>This room is no longer available.</p><Link to="/player-table">Back to lobby</Link></>;
+  if (!room) return <><Link to="/player-table">Back to lobby</Link><h1>{status === "Loading" ? "Loading room…" : "Room unavailable"}</h1>{message ? <p role="alert">{message}</p> : null}<button onClick={() => void refresh()}>Retry</button></>;
   const changeCount = (count: number) => {
     if (count < room.players.length) setReduction({ count, revision: room.revision, names: room.players.slice(count).map(p => p.name) });
     else void send({ type: "setPlayerCount", playerCount: count });
   };
   return <div className="room-table" data-card-size={room.cardSize}>
-    <TableLink href="/player-table">← Back to lobby</TableLink>
+    <Link to="/player-table">← Back to lobby</Link>
     <div className="table-title room-title"><div><h1>{room.name}</h1><NameField label="Room name" value={room.name} maxLength={80} disabled={disabled} onSave={name => send({ type: "renameRoom", name })} /></div><div className="room-sharing"><p className={`sync-status sync-${status.toLowerCase()}`} role="status">{status}{status === "Saved" ? " · All changes synced" : ""}</p><div className="table-actions"><CopyLink url={room.urls.ui}>Copy room link</CopyLink><CopyLink url={room.urls.data}>Copy JSON link for ChatGPT</CopyLink></div></div></div>
     {message ? <p className="table-error" role="alert">{message} <button disabled={pending} onClick={() => void refresh()}>Refresh saved room</button></p> : null}
     {catalogError ? <p className="table-error" role="alert">The card picker could not load. Saved cards are still available. <button onClick={() => setCatalogRetry(n => n + 1)}>Retry catalog</button></p> : null}

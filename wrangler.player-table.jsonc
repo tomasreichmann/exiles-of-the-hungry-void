@@ -10,7 +10,7 @@
     "directory": "./dist/cloudflare",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "run_worker_first": ["/api/rooms", "/api/rooms/*", "/player-table", "/player-table/*", "/ui/player-table", "/ui/player-table/*"]
+    "run_worker_first": ["/api/rooms", "/api/rooms/*", "/player-table", "/player-table/*", "/ui/player-table", "/ui/player-table/*", "/documents/*", "/ui/documents/*"]
   },
   "d1_databases": [
     {

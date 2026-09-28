@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("deployed encounter resolves its premise and colocated design notes", async ({ page }) => {
-  await page.goto("/?document=eleven-minutes-khepri-null");
+  await page.goto("/documents/eleven-minutes-khepri-null");
   await expect(page.locator(".encounter-prompt")).toContainText("navigation relay");
   await expect(page.locator(".encounter-panel--warning")).toContainText("tracking has not yet caused an established problem");
   await expect(page.locator(".encounter-panel--info")).toContainText("optional observation opportunity");
@@ -13,6 +13,7 @@ for (const path of ["/", "/ui/"]) {
     const errors: string[] = [];
     page.on("pageerror", (error) => errors.push(error.message));
     await page.goto(`${path}?document=the-damaged-relay`);
+    await expect(page).toHaveURL(/\/documents\/the-damaged-relay$/);
     await expect(page.locator(".encounter-content h1")).toHaveText("The Damaged Relay");
     await expect(page.getByText("Read-only adventure viewer", { exact: true })).toBeVisible();
     for (const name of ["Edit", "Source", "Save"]) {
@@ -29,3 +30,27 @@ for (const path of ["/", "/ui/"]) {
     expect(errors).toEqual([]);
   });
 }
+
+test("published encounter opens its NPC page without editing controls", async ({ page, request }) => {
+  const npc = await request.get("/data/documents/carl-day.json");
+  expect(npc.ok()).toBe(true);
+  await page.goto("/documents/last-stop-exchange");
+  await page.locator('.encounter-content a[href="/documents/carl-day"]').first().click();
+  await expect(page.locator(".encounter-content h1")).toHaveText("Carl Day");
+  await expect(page.getByRole("button", { name: "Edit", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Save", exact: true })).toHaveCount(0);
+});
+
+test("clean document routes refresh and missing assets remain 404", async ({ page, request }) => {
+  for (const path of ["/documents/carl-day", "/ui/documents/carl-day"]) {
+    const response = await request.get(path);
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toContain("text/html");
+    await page.goto(path);
+    await expect(page).toHaveURL(/\/documents\/carl-day$/);
+    await page.reload();
+    await expect(page.locator(".encounter-content h1")).toHaveText("Carl Day");
+  }
+  expect((await request.get("/ui/assets/missing.js")).status()).toBe(404);
+  expect((await request.get("/assets/missing.png")).status()).toBe(404);
+});

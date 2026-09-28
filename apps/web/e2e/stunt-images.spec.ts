@@ -8,7 +8,7 @@ for (const mode of ["Run", "Edit"]) {
     page.on("response", (response) => {
       if (response.status() >= 400 && response.url().includes("/mighty-decks/generated/png/")) failedImages.push(response.url());
     });
-    await page.goto("/?document=lost-shuttle-rescue");
+    await page.goto("/documents/lost-shuttle-rescue");
     if (mode === "Edit") await page.getByRole("button", { name: "Edit" }).click();
 
     const row = page.locator(".card-row").first();

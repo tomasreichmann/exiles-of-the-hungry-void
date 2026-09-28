@@ -14,9 +14,12 @@ import {
 } from "./api.js";
 import { replaceBody, splitDocument } from "./document.js";
 import { getDocumentMetadata } from "@exiles/spec";
+import { Link, useBlocker, useLocation, useNavigate, useNavigationType, useParams } from "react-router-dom";
+import { documentPath } from "./routes.js";
 
 type Mode = "run" | "edit" | "source";
 type NavigationPanel = "encounters" | "outline";
+const scrollPositions = new Map<string, number>();
 const matches = (document: DocumentSummary, query: string): boolean =>
   `${document.title} ${document.size ?? ""} ${document.duration ?? ""} ${document.stages?.join(" ") ?? ""}`
     .toLocaleLowerCase()
@@ -26,19 +29,30 @@ export const App = (): JSX.Element => {
   const [cards, setCards] = useState<CardRecord[]>([]);
   const [cardContentVersion, setCardContentVersion] = useState("");
   const [cardDiagnostics, setCardDiagnostics] = useState<string[]>([]);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const { documentId } = useParams();
+  const selectedId = documentId ?? null;
+  const navigate = useNavigate();
+  const location = useLocation();
+  const navigationType = useNavigationType();
+  const [ownerId, setOwnerId] = useState<string | null>(null);
   const [source, setSource] = useState("");
   const [version, setVersion] = useState("");
   const [savedSource, setSavedSource] = useState("");
   const [mode, setMode] = useState<Mode>("run");
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("Loading documents...");
+  const [loadError, setLoadError] = useState(false);
   const [hasDiskConflict, setHasDiskConflict] = useState(false);
-  const [pendingDocumentId, setPendingDocumentId] = useState<string | null>(
-    null,
-  );
+  const [savingNavigation, setSavingNavigation] = useState(false);
   const loadRequest = useRef(0);
+  const activeRouteId = useRef(selectedId);
+  activeRouteId.current = selectedId;
   const latestSource = useRef(source);
+  const latestSavedSource = useRef(savedSource);
+  const latestVersion = useRef(version);
+  latestSource.current = source;
+  latestSavedSource.current = savedSource;
+  latestVersion.current = version;
   const [stageFilter, setStageFilter] = useState("");
   const [activeHeadingId, setActiveHeadingId] = useState("");
   const [outlineExpanded, setOutlineExpanded] = useState(true);
@@ -49,42 +63,35 @@ export const App = (): JSX.Element => {
   const headingObserver = useRef<IntersectionObserver>();
   const headingRecords = useRef<OutlineHeading[]>([]);
   const renderedHeadings = useRef<HTMLElement[]>([]);
+  const pendingScroll = useRef<{ key: string; id: string | null; hash: string; position?: number }>();
   const selected =
     documents.find((document) => document.id === selectedId) ?? null;
-  const dirty = source !== savedSource;
-  useEffect(() => {
-    latestSource.current = source;
-  }, [source]);
+  const dirty = ownerId === selectedId && source !== savedSource;
+  const blocker = useBlocker(({ currentLocation, nextLocation }) =>
+    ownerId !== null && source !== savedSource &&
+    currentLocation.pathname !== nextLocation.pathname,
+  );
   const loadDocumentById = async (id: string): Promise<boolean> => {
     const request = ++loadRequest.current;
     setStatus("Loading...");
+    setLoadError(false);
     try {
       const document = await loadDocument(id);
       if (request !== loadRequest.current) return false;
-      setSelectedId(id);
+      setOwnerId(id);
       setSource(document.source);
       setSavedSource(document.source);
       setVersion(document.version);
       setHasDiskConflict(false);
-      window.history.replaceState(
-        null,
-        "",
-        `?document=${encodeURIComponent(id)}`,
-      );
       setStatus("");
       return true;
     } catch {
-      if (request === loadRequest.current)
+      if (request === loadRequest.current) {
         setStatus("Could not load this document.");
+        setLoadError(true);
+      }
       return false;
     }
-  };
-  const selectDocument = async (id: string): Promise<boolean> => {
-    if (dirty && selectedId && id !== selectedId) {
-      setPendingDocumentId(id);
-      return false;
-    }
-    return loadDocumentById(id);
   };
   useEffect(() => {
     void Promise.all([listDocuments(), loadCards()])
@@ -93,17 +100,41 @@ export const App = (): JSX.Element => {
         setCards(catalog.cards);
         setCardContentVersion(catalog.contentVersion);
         setCardDiagnostics(catalog.diagnostics);
-        const requested = new URLSearchParams(window.location.search).get(
-          "document",
-        );
-        const initial =
-          nextDocuments.find((document) => document.id === requested) ??
-          nextDocuments[0];
-        if (initial) void selectDocument(initial.id);
-        else setStatus("No Markdown documents found in encounters.");
+        if (!nextDocuments.length) setStatus("No Markdown documents found in encounters.");
       })
       .catch(() => setStatus(__READ_ONLY__ ? "The adventure could not be loaded." : "The local editor API is unavailable."));
   }, []);
+  useEffect(() => {
+    const params = new URLSearchParams(location.search);
+    const legacyId = params.get("document");
+    if (!documents.length) return;
+    if (legacyId) params.delete("document");
+    if (!selectedId) {
+      const target = legacyId || documents[0]?.id;
+      if (target) navigate(`${documentPath(target)}${params.size ? `?${params}` : ""}${location.hash}`, { replace: true });
+    } else if (legacyId || location.pathname.endsWith("/")) {
+      navigate(`${documentPath(selectedId)}${params.size ? `?${params}` : ""}${location.hash}`, { replace: true });
+    }
+  }, [documents, selectedId, location.pathname, location.search, location.hash, navigate]);
+  useEffect(() => {
+    ++loadRequest.current;
+    pendingScroll.current = { key: location.key, id: selectedId, hash: location.hash, position: navigationType === "POP" ? scrollPositions.get(location.key) : undefined };
+    if (!location.hash && navigationType !== "POP") window.scrollTo(0, 0);
+    setOwnerId(null);
+    setSource("");
+    setSavedSource("");
+    setVersion("");
+    setLoadError(false);
+    if (selectedId && documents.length) {
+      if (documents.some(item => item.id === selectedId)) void loadDocumentById(selectedId);
+      else setStatus("Document not found.");
+    }
+    return () => { ++loadRequest.current; };
+  }, [selectedId, documents.length]);
+  useEffect(() => {
+    if (ownerId === selectedId) pendingScroll.current = { key: location.key, id: selectedId, hash: location.hash, position: navigationType === "POP" ? scrollPositions.get(location.key) : undefined };
+    return () => { scrollPositions.set(location.key, window.scrollY); };
+  }, [location.key, location.hash, navigationType, ownerId, selectedId]);
   useEffect(() => {
     const updateNavigationLayout = (): void => {
       const nextCompact = window.innerWidth < 1280;
@@ -117,11 +148,13 @@ export const App = (): JSX.Element => {
   }, []);
   const save = async (): Promise<boolean> => {
     if (__READ_ONLY__ || !selectedId || !dirty) return false;
+    const savingId = selectedId;
     const draft = source;
     const draftVersion = version;
     setStatus("Saving...");
     try {
-      const saved = await saveDocument(selectedId, draft, draftVersion);
+      const saved = await saveDocument(savingId, draft, draftVersion);
+      if (savingId !== activeRouteId.current) return false;
       setSavedSource(saved.source);
       setVersion(saved.version);
       setSource((current) => (current === draft ? saved.source : current));
@@ -139,6 +172,7 @@ export const App = (): JSX.Element => {
       );
       return !remainsDirty;
     } catch (error) {
+      if (savingId !== activeRouteId.current) return false;
       const message = error instanceof Error ? error.message : "Save failed.";
       setHasDiskConflict(message === "This document changed on disk.");
       setStatus(message);
@@ -166,38 +200,41 @@ export const App = (): JSX.Element => {
   }, [dirty]);
   useEffect(() => {
     const recheckDisk = (): void => {
-      if (!selectedId) return;
+      if (!selectedId || ownerId !== selectedId) return;
+      const request = loadRequest.current;
       void loadDocument(selectedId)
         .then((disk) => {
-          if (disk.version === version) return;
-          if (dirty) {
+          if (request !== loadRequest.current || selectedId !== activeRouteId.current) return;
+          if (disk.version === latestVersion.current) return;
+          if (latestSource.current !== latestSavedSource.current) {
             setStatus("This file changed on disk while your draft is open.");
             setHasDiskConflict(true);
-          } else void loadDocumentById(selectedId);
+          } else {
+            setSource(disk.source);
+            setSavedSource(disk.source);
+            setVersion(disk.version);
+            setStatus("");
+          }
         })
         .catch(() => undefined);
     };
     window.addEventListener("focus", recheckDisk);
     return () => window.removeEventListener("focus", recheckDisk);
-  }, [selectedId, version, dirty]);
+  }, [selectedId, ownerId, version, dirty]);
   useEffect(() => {
     const followLocalLink = (event: MouseEvent): void => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const anchor = (
         event.target as Element | null
       )?.closest<HTMLAnchorElement>(".encounter-content a");
       const href = anchor?.getAttribute("href");
-      if (!href || /^(?:[a-z]+:|#|\/)/i.test(href)) return;
-      const match = /(?:^|\/)([a-z0-9][a-z0-9-]*)\.md(?:#.*)?$/i.exec(href);
-      const destination =
-        match &&
-        documents.find((document) => document.id === match[1]?.toLowerCase());
-      if (!destination) return;
+      if (!href || !href.startsWith("/documents/") || anchor?.hasAttribute("download") || (anchor?.target && anchor.target !== "_self")) return;
       event.preventDefault();
-      void selectDocument(destination.id);
+      navigate(href);
     };
     document.addEventListener("click", followLocalLink);
     return () => document.removeEventListener("click", followLocalLink);
-  }, [documents, dirty, selectedId, source, version]);
+  }, [navigate]);
   const stageOptions = useMemo(
     () =>
       [...new Set(documents.flatMap((document) => document.stages ?? []))].sort(
@@ -272,15 +309,37 @@ export const App = (): JSX.Element => {
       if (heading && element.id !== heading.id) element.id = heading.id;
     });
     const observed = next.filter((_, index) => headingRecords.current[index]);
-    if (!observed.length) return;
     renderedHeadings.current = observed;
     headingObserver.current?.disconnect();
-    headingObserver.current = new IntersectionObserver(updateActiveHeading, {
-      rootMargin: "0px 0px -65% 0px",
-    });
-    observed.forEach((element) => headingObserver.current?.observe(element));
-    updateActiveHeading();
-  }, [updateActiveHeading]);
+    if (observed.length) {
+      headingObserver.current = new IntersectionObserver(updateActiveHeading, {
+        rootMargin: "0px 0px -65% 0px",
+      });
+      observed.forEach((element) => headingObserver.current?.observe(element));
+      updateActiveHeading();
+    }
+    if (mode === "run") {
+      for (const anchor of document.querySelectorAll<HTMLAnchorElement>(".encounter-content a")) {
+        const href = anchor.getAttribute("href");
+        if (!href || /^(?:[a-z]+:|#|\/)/i.test(href)) continue;
+        const match = /(?:^|\/)([a-z0-9][a-z0-9-]*)\.md(#[^?]*)?$/i.exec(href);
+        const destination = match && documents.find(item => item.id === match[1]?.toLowerCase());
+        if (destination) anchor.setAttribute("href", `${documentPath(destination.id)}${match?.[2] ?? ""}`);
+      }
+    }
+    const scroll = pendingScroll.current;
+    if (scroll && scroll.id === selectedId && ownerId === selectedId) {
+      if (scroll.hash) {
+        let id = scroll.hash.slice(1);
+        try { id = decodeURIComponent(id); } catch { /* Leave malformed fragments as literal text. */ }
+        const target = document.getElementById(id);
+        if (target) { target.scrollIntoView({ behavior: "instant", block: "start" }); pendingScroll.current = undefined; }
+      } else if (scroll.position !== undefined) {
+        window.scrollTo({ top: scroll.position, behavior: "instant" });
+        pendingScroll.current = undefined;
+      } else pendingScroll.current = undefined;
+    }
+  }, [updateActiveHeading, documents, mode, ownerId, selectedId]);
   useEffect(() => {
     const element = toolbar.current;
     if (!element) return;
@@ -303,7 +362,7 @@ export const App = (): JSX.Element => {
     }
     const target = document.getElementById(heading.id);
     target?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
-    window.history.replaceState(null, "", `${window.location.search}#${encodeURIComponent(heading.id)}`);
+    navigate(`${location.pathname}${location.search}#${encodeURIComponent(heading.id)}`, { replace: true });
     setActiveHeadingId(heading.id);
   };
   const insertCard = (card: CardRecord): void => {
@@ -313,16 +372,12 @@ export const App = (): JSX.Element => {
     );
     setStatus("Card added to the draft. Save when ready.");
   };
-  const discardNavigation = (): void => {
-    const destination = pendingDocumentId;
-    setPendingDocumentId(null);
-    if (destination) void loadDocumentById(destination);
-  };
+  const discardNavigation = (): void => blocker.proceed?.();
   const saveNavigation = async (): Promise<void> => {
-    const destination = pendingDocumentId;
-    if (!destination || !(await save())) return;
-    setPendingDocumentId(null);
-    await loadDocumentById(destination);
+    if (savingNavigation) return;
+    setSavingNavigation(true);
+    try { if (await save()) blocker.proceed?.(); }
+    finally { setSavingNavigation(false); }
   };
   const copyDraft = async (): Promise<void> => {
     try {
@@ -331,10 +386,6 @@ export const App = (): JSX.Element => {
     } catch {
       setStatus("Could not copy the draft. Select it in Source mode instead.");
     }
-  };
-  const selectDocumentFromNavigation = async (id: string): Promise<void> => {
-    const changed = await selectDocument(id);
-    if (changed && window.innerWidth < 720) setPhoneNavigationOpen(false);
   };
   const chooseNavigationPanel = (panel: NavigationPanel): void => {
     setNavigationPanel(panel);
@@ -421,16 +472,17 @@ export const App = (): JSX.Element => {
                     <div className="document-stage-group" key={stage}>
                       {stage ? <h3 className="stage-heading">{stage}</h3> : null}
                       {entries.map((document) => (
-                        <button
+                        <Link
                           key={document.id}
+                          to={documentPath(document.id)}
                           className={document.id === selectedId ? "document-link selected" : "document-link"}
                           aria-current={document.id === selectedId ? "page" : undefined}
                           title={document.duration ? `${document.title} (${document.duration})` : document.title}
-                          onClick={() => void selectDocumentFromNavigation(document.id)}
+                          onClick={(event) => { if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return; if (document.id === selectedId) event.preventDefault(); else if (window.innerWidth < 720) setPhoneNavigationOpen(false); }}
                         >
                           <strong>{document.title}</strong>
                           {document.size ? <span className="document-size">{document.size}</span> : null}
-                        </button>
+                        </Link>
                       ))}
                     </div>
                   ))}
@@ -454,7 +506,7 @@ export const App = (): JSX.Element => {
               {cardDiagnostics.length ? <p className="warning">{cardDiagnostics.join(" ")}</p> : null}
             </div>
             <div className="controls">
-              <a href="/player-table">Player table</a>
+              <Link to="/player-table">Player table</Link>
               {cardContentVersion ? <span className="catalog-version">Mighty Decks {cardContentVersion}</span> : null}
               {mode === "edit" ? (
                 <CardPicker cards={cards} onAdd={insertCard} />
@@ -474,7 +526,7 @@ export const App = (): JSX.Element => {
                   </div>
                   <button
                     className="save"
-                    disabled={!dirty || !selectedId}
+                    disabled={!dirty || ownerId !== selectedId}
                     onClick={() => void save()}
                   >
                     Save
@@ -485,7 +537,8 @@ export const App = (): JSX.Element => {
           </header>
           <p className={status === "Saved" ? "status saved" : "status"}>
             {status || (dirty ? "Unsaved changes" : "")}
-            {hasDiskConflict && selectedId ? (
+            {loadError && selectedId ? <button className="reload" onClick={() => void loadDocumentById(selectedId)}>Retry</button> : null}
+            {hasDiskConflict && selectedId && ownerId === selectedId ? (
               <>
                 <button className="reload" onClick={() => void copyDraft()}>
                   Copy draft
@@ -499,7 +552,7 @@ export const App = (): JSX.Element => {
               </>
             ) : null}
           </p>
-          {selected ? (
+          {selected && ownerId === selectedId ? (
             <div className="document-frame" data-document={selectedId}>
               {mode === "source" ? (
                 <textarea
@@ -529,7 +582,7 @@ export const App = (): JSX.Element => {
           )}
         </section>
       </main>
-      {pendingDocumentId ? (
+      {blocker.state === "blocked" ? (
         <div
           className="navigation-dialog"
           role="dialog"
@@ -539,9 +592,9 @@ export const App = (): JSX.Element => {
           <h3>Save changes before opening another document?</h3>
           <p>Your current draft has not been saved.</p>
           <div>
-            <button onClick={() => void saveNavigation()}>Save changes</button>
-            <button onClick={discardNavigation}>Discard changes</button>
-            <button onClick={() => setPendingDocumentId(null)}>Cancel</button>
+            <button disabled={savingNavigation} onClick={() => void saveNavigation()}>Save changes</button>
+            <button disabled={savingNavigation} onClick={discardNavigation}>Discard changes</button>
+            <button disabled={savingNavigation} onClick={() => blocker.reset?.()}>Cancel</button>
           </div>
         </div>
       ) : null}

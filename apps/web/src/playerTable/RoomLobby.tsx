@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { RoomSummary } from "@exiles/spec";
 import { createRoom, deleteRoom, listRooms, RoomApiError } from "./roomApi.js";
-import { navigate, TableLink } from "./PlayerTableRoutes.js";
+import { Link, useNavigate } from "react-router-dom";
 import { Confirmation, CopyLink } from "./RoomControls.js";
 
 export function RoomLobby() {
+  const navigate = useNavigate();
   const [rooms, setRooms] = useState<RoomSummary[]>([]); const [cursor, setCursor] = useState<string | null>(null);
   const [loading, setLoading] = useState(true); const [error, setError] = useState("");
   const [name, setName] = useState(""); const [count, setCount] = useState(2);
@@ -41,7 +42,7 @@ export function RoomLobby() {
     {error ? <p className="table-error" role="alert">{error} <button disabled={pending} onClick={() => { setError(""); void load(); }}>Retry</button></p> : null}
     {loading ? <p role="status">Loading rooms…</p> : null}
     {!loading && !rooms.length && !error ? <div className="room-empty"><h3>A place for your crew</h3><p>Create a room, then share its link to play together. Each player starts with a fresh outcome deck.</p></div> : null}
-    <ul className="room-list">{rooms.map(room => <li key={room.id}><div><h3><TableLink href={`/player-table/rooms/${room.id}`}>{room.name}</TableLink></h3><p>{room.playerCount} {room.playerCount === 1 ? "player" : "players"} · Updated <time dateTime={room.updatedAt}>{new Date(room.updatedAt).toLocaleString()}</time></p></div><div className="table-actions"><TableLink className="table-button primary" href={`/player-table/rooms/${room.id}`}>Open</TableLink><CopyLink url={room.urls.ui}>Copy link</CopyLink><button className="danger" aria-label={`Delete ${room.name}`} disabled={pending} onClick={() => setDeleting(room)}>Delete</button></div></li>)}</ul>
+    <ul className="room-list">{rooms.map(room => <li key={room.id}><div><h3><Link to={`/player-table/rooms/${room.id}`}>{room.name}</Link></h3><p>{room.playerCount} {room.playerCount === 1 ? "player" : "players"} · Updated <time dateTime={room.updatedAt}>{new Date(room.updatedAt).toLocaleString()}</time></p></div><div className="table-actions"><Link className="table-button primary" to={`/player-table/rooms/${room.id}`}>Open</Link><CopyLink url={room.urls.ui}>Copy link</CopyLink><button className="danger" aria-label={`Delete ${room.name}`} disabled={pending} onClick={() => setDeleting(room)}>Delete</button></div></li>)}</ul>
     {cursor ? <button disabled={loading || pending} onClick={() => void load(cursor)}>Load more rooms</button> : null}
     {deleting ? <Confirmation title={`Delete ${deleting.name}?`} confirm="Delete room" disabled={pending} onCancel={() => setDeleting(undefined)} onConfirm={() => void remove()}>Delete “{deleting.name}” and all its players and cards? This cannot be undone.</Confirmation> : null}
   </>;

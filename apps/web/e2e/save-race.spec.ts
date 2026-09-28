@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test("keeps edits made while an explicit save is in flight", async ({ page }) => {
-  await page.goto("/?document=the-damaged-relay");
+  await page.goto("/documents/the-damaged-relay");
   await expect(page.locator(".document-link").first()).toBeVisible();
   await page.getByRole("button", { name: "Source" }).click();
   const source = page.getByRole("textbox", { name: "Markdown source" });

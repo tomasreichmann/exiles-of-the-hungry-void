@@ -30,6 +30,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 @media print { .sidebar, .workspace-header, .status { display: none; }.app-shell { display: block; background: white; }.workspace, .document-frame { background: white; margin: 0; padding: 0; } }
 
 /* Icon-only counters need less space than cards with rules text. */
+.document-link { text-decoration: none; }
 .game-card-item--counter { width: min(6rem, 100%); }
 .card-row .game-card-item--counter,
 .card-row__content > p:has(.game-card-item--counter):not(:has(.game-card-item:not(.game-card-item--counter))) { flex-basis: 6rem; }

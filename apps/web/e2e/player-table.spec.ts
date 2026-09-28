@@ -1,5 +1,20 @@
 import { expect, test } from "@playwright/test";
 
+test("combined Worker serves clean document links and preserves JSON errors", async ({ page, request }) => {
+  for (const path of ["/documents/carl-day", "/ui/documents/carl-day/"]) {
+    const response = await request.get(path);
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toContain("text/html");
+    await page.goto(path);
+    await expect(page).toHaveURL(/\/documents\/carl-day$/);
+    await expect(page.locator(".encounter-content h1")).toHaveText("Carl Day");
+  }
+  const missingRoom = await request.get("/api/rooms/invalid");
+  expect(missingRoom.status()).toBe(400);
+  expect(missingRoom.headers()["content-type"]).toContain("application/json");
+  expect((await request.get("/ui/assets/missing.js")).status()).toBe(404);
+});
+
 test("lobby and room support two browsers, card actions, accessible controls and persistent state", async ({ page, browser, request }) => {
   await page.goto("/player-table");
   await expect(page.getByRole("heading", { name: "Player table", exact: true })).toBeVisible();
