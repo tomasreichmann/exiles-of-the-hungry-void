@@ -67,29 +67,60 @@ stages: ["1 — The First System", "2 — Khepri-Null", "3 — The Deeper Fronti
 
 Choose **one reachable responder**, not a parade of factions. First meeting and return use the same terms; known deeds, debts, and informed Relations can change them. A first meeting introduces the person and leaves contact details. Never invent a previous purchase, teleport a ship, or restore a dead actor. If no named responder is reachable, use an honestly introduced local supplier under the same transparent terms.
 
-### Willa Sorn — Hemomancers
+### [Willa Sorn](../npcs/willa-sorn.md) — Hemomancers
 
 ![Cinematic painterly character portrait, 2:3 vertical — Willa Sorn, a sturdy short adult Hemomancer blood-preservation practitioner, with South Asian visual influence, medium-deep brown skin, a broad nose and an asymmetrical dimple, full body with both practical boots visible, dark curly hair tied in a faded burgundy scarf, pale branching ritual scars on bare forearms, layered brown-gray insulated work apron, charcoal trousers, a transparent sealed blood transport vial held upright in one hand and a small analog thermometer in the other, calm measuring gaze and red-stained glove cuffs. A competent unsettling clinician and supplier rather than an armored warrior, grounded original far-future design. Clearly hand-painted with visible brush strokes, broad matte shapes, restrained crimson accents, warm amber practical light and soft blue edge light, minimal cold-storage background, no text, no logos, no photorealism or glossy 3D. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes and lost edges, one indistinct environmental cue and a simple ground shadow, no individually rendered pipes or crates. Clothing uses charcoal and brown-gray with one muted accent; preserve natural skin and hair colors. Strongest contrast on face, hands, and silhouette anchors.](../assets/characters/willa_sorn.png)
 
+- **Identity:** Hemomancer blood-preservation practitioner and local supplier.
+- **Visible manner:** Burgundy scarf, insulated apron, branching forearm scars; measures tea temperature before drinking.
+- **Motive:** Keep stock viable and voluntary donors able to recover.
+- **Immediate offer or threat:** Fuel from her supply craft for a viable exchange or handling labor.
+
 The blood-preservation practitioner from [Cold Chain](./cold-chain.md) has a supply craft carrying 1–3 Fuel for her route. She takes the temperature of her tea while negotiating. Her donor ledger and Coven supply seals show her affiliation. Wants a viable exchange and repeat customers; offers the stated handling labor instead of blood when needed. A past paid cargo job is a relationship, not a free rescue entitlement.
 
-### Xara Flint — Pirates
+### [Xara Flint](../npcs/xara-flint.md) — Pirates
 
 ![Cinematic painterly character portrait, 2:3 vertical — Xara Flint, a tall rangy adult woman Pirate cargo captain, with Mediterranean visual influence, light olive skin, a long face and heavy dark eyebrows, full-body with feet and silhouette unobstructed, close-shaved hair on one side and a short untidy black braid on the other, broken nose, mismatched burnt-orange and charcoal pressure jacket, armored salvage gloves, heavy magnetic boots, one plain captured officer cuff worn as a trophy, holding a large ratchet cargo hook pointed safely toward the floor, holstered compact sidearm. Predatory amused expression, practical working pirate rather than theatrical costume, no hat or eye patch. Clearly hand-painted digital illustration, visible brushwork and matte broad shapes, dirty steel and charcoal with restrained orange accents, amber dock lighting and subtle blue rim, minimal quiet cargo-bay background, no text, no logos, no glossy CGI or photographic texture. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes and lost edges, one indistinct environmental cue and a simple ground shadow, no individually rendered pipes or crates. Clothing uses charcoal and brown-gray with one muted accent; preserve natural skin and hair colors. Strongest contrast on face, hands, and silhouette anchors.](../assets/characters/xara_flint.png)
+
+- **Identity:** Pirate cargo captain with a salvage tow.
+- **Visible manner:** Broken nose, mismatched orange pressure jacket, heavy cargo hook; tests a handshake like a tow cable.
+- **Motive:** Keep her tug working and leave with a profitable bargain.
+- **Immediate offer or threat:** Reserve Fuel for a declared cargo claim or debt.
 
 The captain from [A Part in Motion](./a-part-in-motion.md) sells reserve Fuel from her tug or a reachable supply tender. She names the removable property or debt before connecting the hose. Her captured cargo seals and partner receipts identify her actual pirate contacts; only they receive her report. If her tug was crippled earlier, another means of delivery must actually be arranged.
 
 ### Rolan, Carl, or Joren — Familiar Faces or First Introductions
 
+### [Rolan Beck](../npcs/rolan-beck.md)
+
 ![Cinematic painterly character portrait, 2:3 vertical — Rolan Beck, a lean older relay-maintenance worker with a shaved head, gray stubble and a stubborn, exhausted expression, standing full-body with both boots visible and an unobstructed silhouette. He wears patched rust-red work overalls, an old safety harness and battered gloves; one hand holds a broad manual release handle resting safely beside his leg. A spool of repair wire hangs from his belt. Skilled civilian worker and elected spokesperson, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted rust accents, warm service-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/rolland_beck.png)
+
+- **Identity:** Former Wayfarer Nine maintenance worker speaking for four unpaid workers.
+- **Visible manner:** Exhausted but stubborn; practical safety harness and repair wire.
+- **Motive:** Recover earned wages in equipment, including the loading robot.
+- **Immediate offer or threat:** A reachable supply boat that keeps emergency parts outside his wage claim.
 
 Rolan can dispatch one **Refugee Fleet** supply boat if his paid maintenance work and current location permit it; he does not gain a private fleet because this fallback fires. He checks that emergency repair parts stay outside his debt claim. If first met here, introduce him as the workers' coordinator from Wayfarer Nine; that dispute is not retroactively resolved.
 
+### [Carl Day](../npcs/carl-day.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper, deeply lined face, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes and heavy boots, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand holding an old data slate, warm amber light with cool blue edge lighting, worn leather and weathered fabric, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear readable silhouette, minimal neutral background, no counter or foreground objects obscuring the figure, no text, no logos.](../assets/characters/carl_day.png)
+
+- **Identity:** Frontier shopkeeper, former blockade runner, and owner of Last Stop Exchange.
+- **Visible manner:** Grandfatherly until challenged; then cold and exact. His artificial eye stops refocusing when he knowingly lies.
+- **Motive:** Profit first, useful leverage second, and independence always.
+- **Immediate offer or threat:** Fuel delivered by his reachable station tender on literal terms.
 
 Carl uses his reachable station tender and literal bargains; no interstellar rescue without actual passage. His **Smugglers** cargo references identify the network.
 
+### [Joren Vale](../npcs/joren-vale.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Joren Vale, an adult human captain of a battered independent ship, wary embarrassed expression softened by dry humor, patched civilian flight jacket over faded work clothes, heavy worn boots, carrying a large closed laundry sack at his side without hiding his legs, practical survivor's posture, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/joren_vale.png)
+
+- **Identity:** Captain of Far Horizon.
+- **Visible manner:** Wary, practical, and quick with dry humor.
+- **Motive:** Keep his crew and ship working.
+- **Immediate offer or threat:** Fuel from Far Horizon?s actual reserves on stated terms.
 
 Joren can sell from Far Horizon's actual reserves instead. First contact carries no assumed ambush, gratitude, or Marks. If Mara is aboard and their history is established, announce the responder's identity before agreement; negotiate her safety or choose another supplier. Rescue terms do not authorize handing her over.
 
@@ -123,7 +154,14 @@ Record the selected name, actual location, bargain, and a practical next contact
 
 Only in Stage 3, if Halden is alive and his recovery route can actually reach the crew, he may be the selected supplier.
 
+### [Halden Pike](../npcs/halden-pike.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Halden Pike, an adult human frontier recovery specialist standing in weathered slate-gray pressure workwear and heavy magnetic boots, carefully maintained rescue harness with orange webbing and metal carabiners, short practical hair, tired watchful face, one gloved hand checking an air-line coupling and the other resting beside a compact rescue winch, a holstered sidearm secondary to his rescue equipment, cool docking-bay light with restrained amber accents, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/halden_pike.png)
+
+- **Identity:** Frontier recovery specialist and salvage escort.
+- **Visible manner:** Checks seals while talking, gives literal instructions, and keeps immediate rescue promises.
+- **Motive:** Complete the rescue under stated terms.
+- **Immediate offer or threat:** 1 Fuel for 2 Materials debt and a named local check-in.
 
 His price for **1 Fuel** is **2 Materials debt** plus a declared onward check-in at the named local recovery berth. He offers only local assistance; no free Spin passage or mandatory early sponsorship. Before agreeing, a manifest exposes his priority for living marked passengers over valuable cargo; medical restraints among his equipment provide a second investigable sign. He honors the Fuel delivery. He can report only what he observed or the crew disclosed. A working Bearer Filter blocks subsequent bearer handshakes; it does not erase that conventional report or let him recover missing telemetry. Refusal leaves the ordinary alternative below available. If previously defeated, absent, or dead, do not replace him with an identical omniscient agent.
 

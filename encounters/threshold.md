@@ -83,7 +83,14 @@ If the crew arrives after the warned deadline, a contribution happened only if t
 
 ## People and Reachable Levers
 
+### [Damar Rusk](../npcs/damar-rusk.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Damar Rusk, a middle-aged human Imperial project director standing in deliberately ordinary dark administrative clothing and polished practical shoes, a plain high-collared jacket without medals or ceremonial armor, controlled tired expression, close-cropped graying hair, holding a slim authorization slate at waist height, spare office doorway behind him, restrained warm task light and cool shadows, grounded anatomy, understated authority and bureaucratic severity, original grimdark far-future setting, complete figure from head to shoes, readable silhouette, no readable text, no logos.](../assets/characters/damar_rusk.png)
+
+- **Identity:** Unmarked director of Project Threshold.
+- **Visible manner:** Ordinary administrative dress; reads loss figures without flinching and remembers institutions more readily than names.
+- **Motive:** Recover Elian and unlock the reserve through his authority, making himself indispensable.
+- **Immediate offer or threat:** Conditional pardon or coercion backed by a small extraction force.
 
 <GameCard type="ActorCard" slug="commander" roleSlug="minion" />
 
@@ -109,7 +116,14 @@ Each of the two guards uses **Guard Yellow** with **Ranger**: one covers the dir
 - **The operator knows** how the alignment, release, and power interlocks work. An interrupted contribution is stopped by practical action, not an unknowable ritual.
 - **Elian is an interlocutor**, not a prize token. Let him answer terms through the live link; he is not a combat opponent merely because he disagrees.
 
+### [Elian Sere](../npcs/elian-sere.md)
+
 ![Portrait-format 2:3 full-body paper miniature of Elian Sere, an adult human Imperial successor in worn dark formal clothes carefully repaired with plain fabric patches, tired observant face and neatly kept hair, simple practical boots, unarmed with open relaxed hands, standing upright facing the viewer, entire body and both feet unobstructed with clear space around a readable silhouette, minimal pale neutral background, grounded original grimdark far-future character art, no text, no logos.](../assets/characters/elian_sere.png)
+
+- **Identity:** Missing designated Solarian successor, trapped beyond the Threshold.
+- **Visible manner:** Worn repaired formal clothes; asks about people and elapsed time before protocol.
+- **Motive:** Save surviving attendants and decide whether returning to Imperial politics helps more people than it harms.
+- **Immediate offer or threat:** A conversation and negotiated extraction before any irreversible decision.
 
 Use four connected work areas: **dock ↔ Deep Network Node ↔ rift platform**, with **power/anchors** reachable from both dock and platform through service passages. The operator can be reached physically; Rusk cannot act through a destroyed console or from every room at once. Opening locks, crossing ordinary clear spaces, and voluntary conversations need no Outcome Card unless opposition makes them risky.
 

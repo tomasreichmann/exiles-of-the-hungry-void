@@ -121,18 +121,14 @@ stages: ["0 — Session 0"]
 
 > _Inside, shelves sag beneath tools, ration packs, sealed boxes, and devices of uncertain purpose. Behind the counter stands an old man in a patched pressure coat. One lens of his spectacles continually refocuses with a soft click. A slow vibration rises through the deck, too deep and regular for life support. A patron is slumped in a chair near the wall, completely covered by a stained thermal blanket. At the dock, a woman in a practical flight coat checks a fuel canister against a folded supply list._
 
-### Carl Day
+### [Carl Day](../npcs/carl-day.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper, deeply lined face, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes and heavy boots, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand holding an old data slate, warm amber light with cool blue edge lighting, worn leather and weathered fabric, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear readable silhouette, minimal neutral background, no counter or foreground objects obscuring the figure, no text, no logos.](../assets/characters/carl_day.png)
 
-- **Appearance:** Lean and stooped; nicotine-yellow moustache; one artificial eye behind an auto-focusing lens; fingertips darkened by sealant and machine grease.
-- **Manner:** Grandfatherly until challenged, then cold and exact. Calls every piece of junk “the difference between a story and an obituary.”
-- **History:** Former blockade runner, cargo thief, and occasional people-smuggler. He rebuilt this abandoned checkpoint after age and accumulated enemies made flying cargo through gunfire less attractive. Now the shop does the traveling for him.
-- **Want:** Profit first; useful leverage second; never accept responsibility for another desperate person.
-- **Method:** Inflates prices, invents urgent dangers, offers predatory credit, and studies what customers touch before deciding what they can afford.
-- **Tell:** His artificial eye stops refocusing when he knowingly lies. He glances at the crew's branded hands whenever he thinks they are distracted.
-- **Boundary:** He will cheat vulnerable customers, but he avoids open violence on his station and honors the exact wording of a completed bargain.
-- **Future use:** Last Stop Exchange can reappear in later systems as a mobile shop. Carl can fence cargo, identify smugglers, trade rumors, arrange discreet repairs, or sell information about the crew to someone else.
+- **Identity:** Frontier shopkeeper, former blockade runner, and owner of Last Stop Exchange.
+- **Visible manner:** Grandfatherly until challenged; then cold and exact. His artificial eye stops refocusing when he knowingly lies.
+- **Motive:** Profit first, useful leverage second, and independence always.
+- **Immediate offer or threat:** Supplies and a current chart at a predatory price.
 
 💡 Carl recognizes the Exile Brands and assumes the crew has no money, allies, or legal recourse. He does not know about the Void Marks.
 
@@ -140,9 +136,14 @@ stages: ["0 — Session 0"]
 
 🎭 **What do you tell Carl you need, and how do you decide whether anything on his shelves is worth its price?**
 
-### Iona Rell — A Useful Delivery
+### [Iona Rell](../npcs/iona-rell.md) — A Useful Delivery
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Iona Rell, an adult human frontier relief coordinator standing in a practical charcoal flight coat over worn olive work clothes and sturdy boots, neatly tied dark hair, composed attentive expression, precisely folded supply lists held in one hand and a compact medical supply case in the other, understated utilitarian equipment, no visible military insignia, warm amber docking-bay light against cool blue starlight, sparse industrial background, weathered fabric and grounded anatomy, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/iona_rell.png)
+
+- **Identity:** Frontier relief coordinator.
+- **Visible manner:** Calm, attentive, and precise about who needs help; remembers small personal needs.
+- **Motive:** Help travelers reach the next safe service point.
+- **Immediate offer or threat:** Real Fuel and treatment in exchange for headcount and a check-in.
 
 > _The woman checks the shuttle's coupling before naming herself. “Iona Rell. Relief deliveries. I can get you through this stretch. Tell me exactly who is aboard.”_
 
@@ -152,7 +153,7 @@ stages: ["0 — Session 0"]
 - **First investigable slip:** before being told the crew's bearing, she checks a handwritten Khepri-Null arrival estimate. Asked how she knew, she says it is the usual relief route. Comparing her exact bearing with the shuttle's private one reveals more knowledge than that answer explains.
 - **Second investigable sign:** her relief form has `FRESH / EXPOSED / MATURE` columns next to each anonymous passenger entry. She calls them exposure assessments. Careful inspection preserves the form or its labels without a roll; the same categories appear in On Vector's optional archive and later arrival records.
 - **Refusal or a false report:** she accepts their departure and logs only what she knows. Carl's chart deal and free relay service remain available. Her supplies do not replenish; accepting under a false identity can spoil a later relationship if discovered, not secretly remove the Fuel.
-- **Exposure or confrontation:** let evidence work. Her slate links the forms to bearer-status reports and timed inward arrivals; it proves concealed reporting, not the entire final mechanism. She first offers to stop reporting in exchange for silence. If questioning, capture, or another credible approach obtains her private knowledge, use [her actual knowledge](../docs/recurring-actors.md#iona-rell--help-with-a-destination); do not protect a planned reveal. She can flee, defect, be detained, or die through play. No remote punishment or replacement agent inherits her private knowledge.
+- **Exposure or confrontation:** let evidence work. Her slate links the forms to bearer-status reports and timed inward arrivals; it proves concealed reporting, not the entire final mechanism. She first offers to stop reporting in exchange for silence. If questioning, capture, or another credible approach obtains her private knowledge, use [her actual knowledge](../npcs/iona-rell.md); do not protect a planned reveal. She can flee, defect, be detained, or die through play. No remote punishment or replacement agent inherits her private knowledge.
 
 💡 If the crew misses this conversation, record **Iona not introduced** and use the Patchwork fallback. If they met and refused or exposed her, a later appearance is a changed return. An absent or dead Iona never blocks travel; public charts and later project evidence remain independent.
 

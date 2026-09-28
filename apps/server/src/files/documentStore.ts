@@ -1,6 +1,7 @@
 import { createHash, randomUUID } from "node:crypto";
+import type { Dirent } from "node:fs";
 import { readdir, readFile, rename, unlink, writeFile } from "node:fs/promises";
-import { basename, dirname, extname, join } from "node:path";
+import { dirname, join } from "node:path";
 import {
   getDocumentMetadata,
   type DocumentSummary,
@@ -25,6 +26,7 @@ export class DocumentNotFoundError extends Error {
 
 const documentIdPattern = /^[a-z0-9][a-z0-9-]*$/;
 const profileIds = ["machinist-priest-heretic", "crimson-witch-warlock", "augmented-veteran", "noble-empath", "void-seer", "synthetic-medic", "synergies"];
+const npcFilePattern = /^([a-z0-9][a-z0-9-]*)\.md$/;
 
 const createVersion = (source: string): string =>
   createHash("sha256").update(source).digest("hex");
@@ -33,7 +35,9 @@ const summarize = (id: string, source: string): DocumentSummary => {
   const metadata = getDocumentMetadata(source, id);
   return {
     id,
-    title: metadata.title,
+    title: profileIds.includes(id) && metadata.title === id
+      ? /^# (.+)$/m.exec(source)?.[1]?.trim() ?? metadata.title
+      : metadata.title,
     kind: metadata.size ? "encounter" : "reference",
     ...(metadata.size ? { size: metadata.size } : {}),
     ...(metadata.duration ? { duration: metadata.duration } : {}),
@@ -48,29 +52,9 @@ export class DocumentStore {
   public constructor(private readonly root: string) {}
 
   public async list(): Promise<DocumentSummary[]> {
-    const encounterDirectory = join(this.root, "encounters");
-    const entries = await readdir(encounterDirectory, { withFileTypes: true });
-    const documents = await Promise.all(
-      entries
-        .filter(
-          (entry) =>
-            entry.isFile() && extname(entry.name).toLowerCase() === ".md" && entry.name !== "AGENTS.md",
-        )
-        .map(async (entry) => {
-          const id = basename(entry.name, ".md");
-          const source = await readFile(join(encounterDirectory, entry.name), "utf8");
-          return summarize(id, source);
-        }),
-    );
-    for (const id of profileIds) {
-      const path = await resolveContainedExistingPath(this.root, `docs/player-characters/${id}.md`);
-      if (path && !documents.some((document) => document.id === id)) {
-        const source = await readFile(path, "utf8");
-        const summary = summarize(id, source);
-        summary.title = /^# (.+)$/m.exec(source)?.[1]?.trim() ?? summary.title;
-        documents.push(summary);
-      }
-    }
+    const paths = await this.documentPaths();
+    const documents = await Promise.all([...paths].map(async ([id, path]) =>
+      summarize(id, await readFile(path, "utf8"))));
     return documents.sort(
       (left, right) =>
         (left.kind === right.kind ? 0 : left.kind === "encounter" ? -1 : 1) ||
@@ -115,12 +99,42 @@ export class DocumentStore {
     if (!documentIdPattern.test(id)) {
       throw new Error("Invalid document id.");
     }
-    const path = await resolveContainedExistingPath(this.root, `encounters/${id}.md`)
-      ?? (profileIds.includes(id) ? await resolveContainedExistingPath(this.root, `docs/player-characters/${id}.md`) : null);
+    const path = (await this.documentPaths()).get(id);
     if (!path) {
       throw new DocumentNotFoundError(id);
     }
     return path;
+  }
+
+  private async documentPaths(): Promise<Map<string, string>> {
+    const paths = new Map<string, string>();
+    const add = async (id: string, relativePath: string): Promise<void> => {
+      const path = await resolveContainedExistingPath(this.root, relativePath);
+      if (!path) return;
+      const existing = paths.get(id);
+      if (existing) {
+        throw new Error(`Duplicate document id '${id}': ${existing} conflicts with ${path}. Rename one file.`);
+      }
+      paths.set(id, path);
+    };
+    const encounterEntries = await readdir(join(this.root, "encounters"), { withFileTypes: true });
+    for (const entry of encounterEntries) {
+      const match = npcFilePattern.exec(entry.name);
+      if (entry.isFile() && match) await add(match[1], `encounters/${entry.name}`);
+    }
+    for (const id of profileIds) await add(id, `docs/player-characters/${id}.md`);
+    let npcEntries: Dirent[];
+    try {
+      npcEntries = await readdir(join(this.root, "npcs"), { withFileTypes: true });
+    } catch (error) {
+      if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+      npcEntries = [];
+    }
+    for (const entry of npcEntries) {
+      const match = npcFilePattern.exec(entry.name);
+      if (entry.isFile() && match) await add(match[1], `npcs/${entry.name}`);
+    }
+    return paths;
   }
 
   private async serialize<T>(id: string, action: () => Promise<T>): Promise<T> {

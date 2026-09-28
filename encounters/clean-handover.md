@@ -46,9 +46,14 @@ Asha's courier deadline, hardware-only certification option, and offered wage ar
 
 🎭 **Do you wipe the cache privately, challenge the order publicly, or propose different handover terms?**
 
-## Asha Dorn
+## [Asha Dorn](../npcs/asha-dorn.md)
 
 ![Cinematic painterly character portrait, 2:3 vertical — Asha Dorn, a compact broad-shouldered middle-aged woman and Solar Legion logistics sergeant, with East Asian visual influence, medium warm skin, a broad square jaw and deeply hooded eyes, full-body standing with both heavy boots visible, cropped silver hair, one bent ear, plain charcoal military work coat with a faded ochre shoulder tab and one immaculately polished boot buckle, carrying a battered signal receiver by its handle and a small grease pencil behind her ear. Level assessing expression, a conscientious functionary accustomed to refusing unreasonable officers, practical military equipment without ornate heraldry. Hand-painted digital illustration, visible brush strokes, broad value shapes, matte worn fabric and steel, dark desaturated palette, warm amber side light and cool blue edge light, minimal quiet dock background, clear silhouette, no text, no logos, no photorealism, no glossy 3D. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes and lost edges, one indistinct environmental cue and a simple ground shadow, no individually rendered pipes or crates. Clothing uses charcoal and brown-gray with one muted accent; preserve natural skin and hair colors. Strongest contrast on face, hands, and silhouette anchors.](../assets/characters/asha_dorn.png)
+
+- **Identity:** Solar Legion logistics sergeant on detached hardware-recovery duty.
+- **Visible manner:** Cropped silver hair, bent ear, grease pencil, one polished buckle; reads receipts aloud item by item.
+- **Motive:** Make an accountable delivery after a manifest she signed hid favoritism toward officers’ families.
+- **Immediate offer or threat:** A receiver handover requiring civilian records to be handled responsibly.
 
 - **History:** once signed a correct manifest for an evacuation transport that had already been diverted to officers' families. She now verifies what a delivery actually does, but still believes the Legion can impose useful order.
 - **Want:** finish a defensible recovery without another civilian list turning into someone else's weapon. Will not casually hand over military credentials.

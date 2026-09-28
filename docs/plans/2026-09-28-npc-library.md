@@ -1,6 +1,6 @@
 # NPC Library Implementation Plan
 
-**Status:** Planned; this document does not implement the library.
+**Status:** Implemented locally; verification recorded below.
 
 **Intent:** [NPC Library — Statement of Intent](../intent/npc-library.md).
 
@@ -122,4 +122,11 @@
 
 ## Delivery sequence
 
-Implement contracts first, then document support and composition validation, then the Carl/Iona pilot, remaining extraction, and final verification. Keep commits reviewable by separating infrastructure from content migration where practical, and include only relevant files. Continue on the current branch unless the user requests otherwise; no worktree is needed. This planning change commits the intent unchanged alongside this plan and stops before implementation.
+The implementation followed contracts, document support and composition validation, the Carl/Iona pilot, remaining extraction, and final verification. Work stayed on the current branch without a worktree; the intent remains unchanged.
+
+## Implementation record
+
+- Added 22 NPC pages, encounter introduction links and compact cards, glossary links, and the NPC authoring guide. All portraits reuse existing assets; no artwork was generated.
+- Added contained NPC discovery, collision errors, title consistency, Actor composition validation, and local/read-only export coverage.
+- Verified with `node --test scripts/audit-mighty-decks.test.mjs`, `pnpm cards:audit`, `pnpm typecheck`, `pnpm test`, `pnpm build`, isolated NPC Playwright tests, `pnpm build:cloudflare`, `pnpm test:cloudflare`, and `pnpm test:e2e:cloudflare`. The catalog audit found no missing, ambiguous, or invalid authored card references. One Windows symlink containment test skipped because creating a symlink was unavailable; the containment path is exercised by the store's existing resolver and other path tests.
+- No deployment, CLI import, saved-game rewrite, or generated asset was performed.

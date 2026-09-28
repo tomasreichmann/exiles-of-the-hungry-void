@@ -125,9 +125,14 @@ Completing one may make another easier or harder.
 >
 > _The woman inside opens her eyes. “If you’re salvage, take whatever you want after you get this thing off the station.”_
 
-### Mara Venn
+### [Mara Venn](../npcs/mara-venn.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Mara Venn, an adult human former orbital traffic controller with tired alert eyes, a weathered face and dark hair loosely pinned back, wearing a long worn black pressure coat over practical charcoal work clothes and heavy boots, holding a slim traffic-data slate and a metal drinking cup, standing in a dim industrial observation room with consoles and distant station lights beyond the window, warm amber instrument light against cold blue space, grounded anatomy and distressed fabric, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/mara_venn.png)
+
+- **Identity:** Former ship navigator and KH-17 traffic controller.
+- **Visible manner:** Tired, alert, and technically precise; guards what she says about the past.
+- **Motive:** Survive and regain independent work.
+- **Immediate offer or threat:** Traffic knowledge and a possible rescue; her past has independent evidence.
 
 - **Role:** former KH-17 traffic controller.
 - **Condition:** severely weakened; short conversations are possible, exertion is not.

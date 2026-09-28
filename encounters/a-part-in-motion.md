@@ -46,9 +46,14 @@ Tamsin confirms compatibility on an inspection camera and states the thruster tr
 
 🎭 **Do you secure the whole load, cut the rack free, shut down the intake, or propose a different bargain?**
 
-## Xara Flint
+## [Xara Flint](../npcs/xara-flint.md)
 
 ![Cinematic painterly character portrait, 2:3 vertical — Xara Flint, a tall rangy adult woman Pirate cargo captain, with Mediterranean visual influence, light olive skin, a long face and heavy dark eyebrows, full-body with feet and silhouette unobstructed, close-shaved hair on one side and a short untidy black braid on the other, broken nose, mismatched burnt-orange and charcoal pressure jacket, armored salvage gloves, heavy magnetic boots, one plain captured officer cuff worn as a trophy, holding a large ratchet cargo hook pointed safely toward the floor, holstered compact sidearm. Predatory amused expression, practical working pirate rather than theatrical costume, no hat or eye patch. Clearly hand-painted digital illustration, visible brushwork and matte broad shapes, dirty steel and charcoal with restrained orange accents, amber dock lighting and subtle blue rim, minimal quiet cargo-bay background, no text, no logos, no glossy CGI or photographic texture. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes and lost edges, one indistinct environmental cue and a simple ground shadow, no individually rendered pipes or crates. Clothing uses charcoal and brown-gray with one muted accent; preserve natural skin and hair colors. Strongest contrast on face, hands, and silhouette anchors.](../assets/characters/xara_flint.png)
+
+- **Identity:** Pirate cargo captain with a salvage tow.
+- **Visible manner:** Broken nose, mismatched orange pressure jacket, heavy cargo hook; tests a handshake like a tow cable.
+- **Motive:** Keep her tug working and leave with a profitable bargain.
+- **Immediate offer or threat:** A compatible Synchronizer in a dangerous, contested tow.
 
 - **History:** a convoy cargo officer who turned withheld wages into an armed seizure, then discovered taking other people's freight paid better than recovering her own. Her original grievance no longer excuses her present predation.
 - **Want:** a working tug and a profitable exit; keeps an exact deal because customers who fear her still need to trust its wording.

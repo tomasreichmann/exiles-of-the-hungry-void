@@ -62,7 +62,14 @@ If Halden is absent or defeated, replace the cutter and its order: _“A cable s
 
 ## A Rescue With a Destination
 
+### [Halden Pike](../npcs/halden-pike.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Halden Pike, an adult human frontier recovery specialist standing in weathered slate-gray pressure workwear and heavy magnetic boots, carefully maintained rescue harness with orange webbing and metal carabiners, short practical hair, tired watchful face, one gloved hand checking an air-line coupling and the other resting beside a compact rescue winch, a holstered sidearm secondary to his rescue equipment, cool docking-bay light with restrained amber accents, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/halden_pike.png)
+
+- **Identity:** Frontier recovery specialist and salvage escort.
+- **Visible manner:** Checks seals while talking, gives literal instructions, and keeps immediate rescue promises.
+- **Motive:** Complete the rescue under stated terms.
+- **Immediate offer or threat:** A genuine rescue with explicit terms for where passengers go afterward.
 
 **Halden Pike — recovery escort.** Maintained rescue harness, clipped instructions, a habit of checking seals while he speaks. If new: “Halden Pike. Recovery escort. Keep that tank from turning and I can get them clear.” If previously met, acknowledge the actual debt, refusal, or evidence the crew holds.
 
@@ -71,7 +78,7 @@ If Halden is absent or defeated, replace the cutter and its order: _“A cable s
 - **Visible evidence:** the restraint on his stretcher locks from the escort side; his order ranks `LIVE MARKED PASSENGER` above `CREW / CARGO`. A dated appendix cancelled a concentrated convoy after frost reports and multiple losses. Small separated deliveries replaced it.
 - **First actual choice:** the deckhand's air line is trapped behind the supply tank. Halden can hold the lighter steady or retrieve the marked passenger; he cannot do both at once. If pressed for time, he follows the passenger order unless the crew supplies another plan.
 - **Cooperation can work:** a secured boom lets Halden reach both people sequentially. Rescue is not a mandatory sacrifice problem. The passenger's next destination remains a separate choice once everyone is safe.
-- **Exposure:** confronted with an earlier tracker order or his manifest, he admits a recovery contract and offers exact terms. Successful questioning can establish that arrival slots matter and final commitment kills; his [knowledge has limits](../docs/recurring-actors.md#halden-pike--the-rescue-has-terms). He cannot explain Elian's entire reserve authority or operate a Hush Reliquary.
+- **Exposure:** confronted with an earlier tracker order or his manifest, he admits a recovery contract and offers exact terms. Successful questioning can establish that arrival slots matter and final commitment kills; his [knowledge has limits](../npcs/halden-pike.md). He cannot explain Elian's entire reserve authority or operate a Hush Reliquary.
 
 If the crew refuses him, the depot lends a fixed winch and a manual cradle. These allow either rescue route without his cooperation. They are local equipment, not a free ship or transport award.
 

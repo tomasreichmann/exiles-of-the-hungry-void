@@ -101,7 +101,14 @@ Do not silently destroy the only scanner, lose all evidence, consume a bearer, o
 
 ## A Person Answers
 
+### [Elian Sere](../npcs/elian-sere.md)
+
 ![Portrait-format 2:3 full-body paper miniature of Elian Sere, an adult human Imperial successor in worn dark formal clothes carefully repaired with plain fabric patches, tired observant face and neatly kept hair, simple practical boots, unarmed with open relaxed hands, standing upright facing the viewer, entire body and both feet unobstructed with clear space around a readable silhouette, minimal pale neutral background, grounded original grimdark far-future character art, no text, no logos.](../assets/characters/elian_sere.png)
+
+- **Identity:** Missing designated Solarian successor, trapped beyond the Threshold.
+- **Visible manner:** Worn repaired formal clothes; asks about people and elapsed time before protocol.
+- **Motive:** Save surviving attendants and decide whether returning to Imperial politics helps more people than it harms.
+- **Immediate offer or threat:** Authenticated live contact and terms for the refuge?s survival.
 
 **Elian Sere** speaks from the refuge as a noncombat interlocutor. Once the connection is stable, let the crew hold a real conversation before asking for any irreversible decision.
 

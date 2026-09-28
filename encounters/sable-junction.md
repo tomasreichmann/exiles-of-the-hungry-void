@@ -77,14 +77,16 @@ Obvious station opportunities:
 
 Use this as a short social situation, not a mandatory tour of Sable. On a first visit, the market has just opened for **six hours**; on a return, state the actual time remaining before docking. The ordinary station services remain available outside the annex without promising permanent concealment.
 
-### Leda Noll
+### [Leda Noll](../npcs/leda-noll.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Leda Noll, an adult human frontier market custodian in a well-repaired work coat and practical boots, maintenance satchel across her shoulder, one hand holding a small boundary-lamp fitting and the other an attendance slate, firm hospitable expression with an attentive sideways glance, discreet practical clothing without overt occult symbols, warm amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/leda_noll.png)
 
-- **Role:** market custodian and Still Lanterns keeper; the latter is initially private.
-- **Recognize:** maintenance satchel, frequent checks of boundary lamps, a warm welcome with exact limits.
-- **Want:** keep communities meeting without selling their protection to a government or merchant.
-- **Knowledge:** practical Horror signs and concealment, not the Threshold's prize or a cure for Marks.
+- **Identity:** Custodian of the temporary market gathering.
+- **Visible manner:** Hospitable but firm; checks boundary lamps and speaks plainly.
+- **Motive:** Keep the gathering safe and open to travelers.
+- **Immediate offer or threat:** A safe gathering with a clear departure window for marked visitors.
+
+💡 Leda's Still Lanterns affiliation is initially private. She knows practical Horror signs and concealment, not the Threshold's prize or a cure for Marks.
 
 > _A custodian checks four empty places on her slate and lifts the entry cord._
 >
@@ -276,15 +278,16 @@ This is the strongest optional local job and has its own section below.
 
 This optional job is designed to fit inside the Sable visit.
 
-## Orris Dane
+## [Orris Dane](../npcs/orris-dane.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Orris Dane, an adult human independent recovery contractor in scuffed utility workwear and reinforced boots, compact recovery harness and a belt-mounted tether reel, holding a rugged recorder case and a contract slate, precise hurried expression, competent civilian salvage worker with worn practical equipment, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/orris_dane.png)
 
-- **Role:** independent black-box recovery contractor.
-- **Voice:** precise, hurried, legally cautious.
-- **Want:** the recorder intact before the anomaly shifts again.
-- **What he offers:** Fuel, Materials, technical access, contract reputation.
-- **What he complicates:** he prices risk conservatively until challenged.
+- **Identity:** Independent recovery contractor at Sable Junction.
+- **Visible manner:** Precise and hurried, with practical salvage equipment.
+- **Motive:** Earn predictable pay and protect his recovery workers.
+- **Immediate offer or threat:** A priced retrieval job he can refuse if risks are concealed.
+
+Orris needs the recorder intact before the anomaly shifts again. His offer below includes Fuel, Materials, technical access, and a work reference; he prices the risk conservatively until challenged.
 - **Independent business:** Orris earns a recovery fee from the wreck's insurer after paying the crew; the recorder matters for an ordinary liability dispute. He is not secretly directing bearer recoveries.
 - **Return:** if earlier work succeeded, he offers the crew first refusal on a similar job. If they concealed an anomaly hazard from his workers, he requests the readings and clear safety terms before employing them again; sharing evidence repairs professional trust.
 
@@ -392,16 +395,16 @@ Quill’s office is deliberately quiet.
 
 ![Realistic digital painting, 3:2 interior — compact information brokerage office inside an industrial space station, privacy glass, old physical data cartridges, restrained terminal lighting, cluttered desk, a composed older information broker seated behind it, realistic grounded far-future style, lower detail density, no readable text.](../assets/scenes/quill_and_vector.png)
 
-## Veyra Quill
+## [Veyra Quill](../npcs/veyra-quill.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Veyra Quill, a composed older human information broker in a carefully maintained dark civilian coat, tailored practical trousers, and polished worn boots, measured appraising expression, holding a physical data cartridge between gloved fingers with a slim document case at her side, discreet professional elegance among frontier wear, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no desk or foreground objects obscuring the figure, no text, no logos.](../assets/characters/veyra_quill.png)
 
-- **Role:** information broker.
-- **Voice:** measured, understated, exact.
-- **Want:** valuable information she can verify and resell.
-- **What she offers:** route intelligence, data authentication, buyers, confidential brokerage.
-- **What she complicates:** information sold to her may propagate unless exclusivity is explicitly negotiated.
-- **Boundary:** she is not a general salvage merchant.
+- **Identity:** Sable Junction information broker.
+- **Visible manner:** Composed, appraising, and contractually discreet.
+- **Motive:** Trade valuable information and build influence against Imperial encroachment.
+- **Immediate offer or threat:** Costly, partial, actionable information on explicit terms.
+
+Quill offers route intelligence, data authentication, buyers, and confidential brokerage. Information sold to her may propagate unless exclusivity is explicitly negotiated; she is not a general salvage merchant.
 
 Quill values:
 

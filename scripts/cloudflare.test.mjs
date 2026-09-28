@@ -15,10 +15,21 @@ test("deployment includes every listed document with the original Markdown", asy
     const document = await json(`data/documents/${id}.json`);
     assert.equal(document.summary.id, id);
     const source = await readFile(resolve(root, `encounters/${id}.md`), "utf8")
-      .catch(() => readFile(resolve(root, `docs/player-characters/${id}.md`), "utf8"));
+      .catch(() => readFile(resolve(root, `docs/player-characters/${id}.md`), "utf8"))
+      .catch(() => readFile(resolve(root, `npcs/${id}.md`), "utf8"));
     assert.equal(document.source, source);
     assert.match(document.version, /^[a-f0-9]{64}$/);
   }
+});
+
+test("published data includes linked NPC references", async () => {
+  const documents = await json("data/documents.json");
+  assert.equal(documents.find((entry) => entry.id === "carl-day")?.title, "Carl Day");
+  assert.equal(documents.find((entry) => entry.id === "carl-day")?.kind, "reference");
+  const carl = await json("data/documents/carl-day.json");
+  assert.match(carl.source, /# Carl Day/);
+  const encounter = await json("data/documents/last-stop-exchange.json");
+  assert.match(encounter.source, /\.\.\/npcs\/carl-day\.md/);
 });
 
 test("root and /ui entry points resolve their deployed JS and CSS", async () => {

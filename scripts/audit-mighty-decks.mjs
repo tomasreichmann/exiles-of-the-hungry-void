@@ -71,6 +71,22 @@ for (const card of characterStunts) catalogByFamilyAndSlug.set(`${card.family}:$
 const catalogMatches = (type, slug) =>
   (familyByType[type] ?? []).filter((family) => catalogByFamilyAndSlug.has(`${family}:${slug}`));
 
+export const validateCardComposition = (reference) => {
+  const matches = catalogMatches(reference.type, reference.slug);
+  const primary = matches.length === 1 ? catalogByFamilyAndSlug.get(`${matches[0]}:${reference.slug}`) : undefined;
+  const invalid = [];
+  if (reference.modifierSlug && reference.type !== "AssetCard") invalid.push("modifierSlug is only valid for AssetCard");
+  if (reference.roleSlug && reference.type !== "ActorCard") invalid.push("roleSlug is only valid for ActorCard");
+  if (reference.specialSlug && reference.type !== "ActorCard") invalid.push("specialSlug is only valid for ActorCard");
+  if (reference.modifierSlug && !catalogByFamilyAndSlug.has(`asset-modifier:${reference.modifierSlug}`)) invalid.push(`Unknown asset modifier: ${reference.modifierSlug}`);
+  if (reference.roleSlug && !catalogByFamilyAndSlug.has(`actor-role:${reference.roleSlug}`)) invalid.push(`Unknown actor role: ${reference.roleSlug}`);
+  if (reference.specialSlug && !catalogByFamilyAndSlug.has(`actor-special:${reference.specialSlug}`)) invalid.push(`Unknown actor special: ${reference.specialSlug}`);
+  if (reference.type === "AssetCard" && reference.modifierSlug && primary?.family !== "asset-base") invalid.push("Asset compositions require an asset-base primary card");
+  if (reference.type === "ActorCard" && primary?.family !== "actor-base") invalid.push("Actor cards require an actor-base primary card");
+  if (reference.type === "ActorCard" && /^(encounters|npcs)\//.test(reference.path) && !reference.roleSlug) invalid.push("Authored Actor cards require roleSlug");
+  return invalid;
+};
+
 const readLegacyRows = async () => {
   const directory = join(repositoryRoot, "reference", "mighty-decks");
   const datasets = await Promise.all(
@@ -105,6 +121,7 @@ const audit = async () => {
     (file) =>
       /\.(md|mdx)$/i.test(file) &&
       (file.startsWith(join(repositoryRoot, "encounters")) ||
+        file.startsWith(join(repositoryRoot, "npcs")) ||
         file.startsWith(join(repositoryRoot, "reference", "scripts"))),
   );
   const references = (
@@ -129,18 +146,7 @@ const audit = async () => {
     ) {
       invalidModifiers.push(reference);
     }
-    const hasComposition = reference.modifierSlug || reference.roleSlug || reference.specialSlug;
-    const primary = matches.length === 1 ? catalogByFamilyAndSlug.get(`${matches[0]}:${reference.slug}`) : undefined;
-    const invalid = [];
-    if (reference.modifierSlug && reference.type !== "AssetCard") invalid.push("modifierSlug is only valid for AssetCard");
-    if (reference.roleSlug && reference.type !== "ActorCard") invalid.push("roleSlug is only valid for ActorCard");
-    if (reference.specialSlug && reference.type !== "ActorCard") invalid.push("specialSlug is only valid for ActorCard");
-    if (reference.modifierSlug && !catalogByFamilyAndSlug.has(`asset-modifier:${reference.modifierSlug}`)) invalid.push(`Unknown asset modifier: ${reference.modifierSlug}`);
-    if (reference.roleSlug && !catalogByFamilyAndSlug.has(`actor-role:${reference.roleSlug}`)) invalid.push(`Unknown actor role: ${reference.roleSlug}`);
-    if (reference.specialSlug && !catalogByFamilyAndSlug.has(`actor-special:${reference.specialSlug}`)) invalid.push(`Unknown actor special: ${reference.specialSlug}`);
-    if (reference.type === "AssetCard" && reference.modifierSlug && primary?.family !== "asset-base") invalid.push("Asset compositions require an asset-base primary card");
-    if (reference.type === "ActorCard" && hasComposition && primary?.family !== "actor-base") invalid.push("Actor compositions require an actor-base primary card");
-    if (reference.type === "ActorCard" && reference.roleSlug && reference.specialSlug && reference.path.startsWith("encounters/")) invalid.push("Encounter Actor cards allow one modifier (role or special), not both");
+    const invalid = validateCardComposition(reference);
     if (invalid.length) invalidCompositions.push({ ...reference, diagnostics: invalid });
   }
   const legacyCoverage = legacyDatasets.map(({ file, rows }) => {

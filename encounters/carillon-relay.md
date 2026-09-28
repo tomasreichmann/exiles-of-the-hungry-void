@@ -65,7 +65,14 @@ If an established captive replaces Galen, use that person's actual appearance an
 
 **Public collar ↔ dispatch desk ↔ cradle and transport hatch.** A maintenance passage links the public collar to the cradle's manual release. It is pressurized; reaching it does not require a suit or a synthetic body.
 
+### [Galen Marr](../npcs/galen-marr.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Galen Marr, an adult human frontier courier wearing a worn brick-red pressure coat over patched gray travel clothes and sturdy boots, a visible Exile Brand on the back of one hand, tired wary face with a determined expression, holding a battered delivery slate close to his chest and a small canvas courier bag at his hip, standing beside a transfer-dock doorway without restraints, cool relay light and a narrow amber lamp, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/galen_marr.png)
+
+- **Identity:** Marked Refugee Fleet courier.
+- **Visible manner:** Tired and wary, holding his delivery slate close; asks after fellow passengers.
+- **Motive:** Account for passengers and deliver family messages.
+- **Immediate offer or threat:** A human rescue stake and messages to carry if he is present.
 
 **Galen Marr — courier.** Checks that his passenger list and deliveries survive even when he doubts he will. He accepted fuel and medical assistance, was told arrival meant release, and now wants to leave and learn where his fellow travelers ended up. He can walk once released. His list does not declare those people captive or scheduled for contribution. If another captive occupies this scene, Galen is absent; do not add him as a second scheduled victim.
 
@@ -84,9 +91,14 @@ If an established captive replaces Galen, use that person's actual appearance an
 - **Free Nera/Fenn:** if already here by a plausible route, they can witness the procedure and decide whether to believe it. Fenn wants an independent instrument check; Nera values actual rescue over another untested accusation. If absent, neither is needed to understand the evidence.
 - **Ashfall's additional passenger:** if delivered alive, they wait in a separate ordinary holding berth with no signed commitment order. The crew can release them too; record actual seat limits. Their presence never silently replaces the selected captive or adds opening progress.
 
-### Conditional Escort — Halden Pike
+### Conditional Escort — [Halden Pike](../npcs/halden-pike.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Halden Pike, an adult human frontier recovery specialist standing in weathered slate-gray pressure workwear and heavy magnetic boots, carefully maintained rescue harness with orange webbing and metal carabiners, short practical hair, tired watchful face, one gloved hand checking an air-line coupling and the other resting beside a compact rescue winch, a holstered sidearm secondary to his rescue equipment, cool docking-bay light with restrained amber accents, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/halden_pike.png)
+
+- **Identity:** Frontier recovery specialist and salvage escort.
+- **Visible manner:** Checks seals while talking, gives literal instructions, and keeps immediate rescue promises.
+- **Motive:** Keep his team alive and fulfill the stated escort contract.
+- **Immediate offer or threat:** Armed escort enforcing the captive transfer if present.
 
 <GameCard type="ActorCard" slug="specialist" roleSlug="ranger" />
 
@@ -158,7 +170,14 @@ The packet and public departure bulletin place **Pale Crossing in the next inwar
 
 ### Rusk Answers, If He Can
 
+### [Damar Rusk](../npcs/damar-rusk.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Damar Rusk, a middle-aged human Imperial project director standing in deliberately ordinary dark administrative clothing and polished practical shoes, a plain high-collared jacket without medals or ceremonial armor, controlled tired expression, close-cropped graying hair, holding a slim authorization slate at waist height, spare office doorway behind him, restrained warm task light and cool shadows, grounded anatomy, understated authority and bureaucratic severity, original grimdark far-future setting, complete figure from head to shoes, readable silhouette, no readable text, no logos.](../assets/characters/damar_rusk.png)
+
+- **Identity:** Unmarked director of Project Threshold.
+- **Visible manner:** Ordinary administrative dress; reads loss figures without flinching and remembers institutions more readily than names.
+- **Motive:** Recover Elian and unlock the reserve through his authority, making himself indispensable.
+- **Immediate offer or threat:** A two-way call offering terms for the stopped transfer.
 
 If Rusk is alive and his command link remains reachable, the dispatch terminal offers an actual two-way call after the crew has seen his signed order. He appears in ordinary administrative dress and addresses the specific stopped transport. Refusing the call is valid.
 

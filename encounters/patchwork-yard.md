@@ -78,16 +78,16 @@ stages: ["2 — Khepri-Null"]
 
 🎭 **What matters most right now: repairs, fuel, weapons, upgrades, selling salvage, information, or simply getting off the ship for a while?**
 
-## Tamsin Korr
+## [Tamsin Korr](../npcs/tamsin-korr.md)
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Tamsin Korr, a broad middle-aged human woman with practical short hair and scarred hands, grease-stained work clothes, sturdy tool belt, and heavy utility boots, standing confidently with a shipwright's diagnostic tool held at her side, practical value-focused expression, worn industrial fabrics and metal fittings, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no foreground machinery, no text, no logos.](../assets/characters/tamsin_korr.png)
 
-- **Role:** yard broker, shipwright, salvage evaluator, job source.
-- **Voice:** blunt, dry, impatient with theatrics.
-- **Want:** profitable work, useful salvage, fewer idiots breaking good machinery.
-- **What she offers:** repairs, upgrades, barter, jobs, introductions.
-- **What she complicates:** she prices risk correctly and dislikes being talked into bad deals.
-- **Recurring relationship:** remember previous bargains, favors, failures, and what the crew brought her.
+- **Identity:** Independent Patchwork shipwright, salvage evaluator, and job broker.
+- **Visible manner:** Practical and value-focused; talks in parts, labor, and repair limits.
+- **Motive:** Keep her yard solvent and independent ships repairable.
+- **Immediate offer or threat:** A repair job and finite choices for restoring the crew’s ship.
+
+Remember previous bargains, favors, failures, and what the crew brought her. She offers repairs, upgrades, barter, jobs, and introductions on terms stated in the sections below.
 
 💡 **On Vector incident:** only if its report was transmitted, Tamsin finds the crew's registry on a service warning. She offers a discreet local transponder adjustment for **1 Materials** or one recorded maintenance favor. The crew may decline and keep the exposure. This conceals their berth activity here, not the wider report; it does not block ordinary repairs, Fuel, or the job offer. A report queued on an isolated relay has not reached her.
 
@@ -112,9 +112,23 @@ The crew can skip any beat.
 
 ## Second Chance Needs the Same Berth
 
+### [Nera Holt](../npcs/nera-holt.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Nera Holt, an adult human exile captain in a worn civilian flight jacket, practical pressure trousers, and scuffed boots, decisive watchful expression, one hand holding a guarded route slate and the other resting on a belt of shared maintenance tools, a small Exile Brand visible at the wrist, resourceful independent crew leader rather than an Imperial officer, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/nera_holt.png)
 
+- **Identity:** Marked captain of Second Chance.
+- **Visible manner:** Decisive and watchful; shares tools but guards route data.
+- **Motive:** Keep her crew alive and earn the promised release through service.
+- **Immediate offer or threat:** Cooperation or competition for repair capacity and a berth.
+
+### [Fenn Aster](../npcs/fenn-aster.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Fenn Aster, an adult human exile engineer in patched charcoal work coveralls and magnetic work boots, alert thoughtful expression, holding a usable coolant coupling in one hand and a folded repair receipt covered with indistinct correction marks in the other, compact tool belt, a small Exile Brand visible at the wrist, loyal practical crewmate with a questioning gaze, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/fenn_aster.png)
+
+- **Identity:** Marked engineer aboard Second Chance.
+- **Visible manner:** Thoughtful and practical; marks disputed figures on repair receipts.
+- **Motive:** Keep the ship intact without betraying Nera’s trust.
+- **Immediate offer or threat:** A spare coupling that can free the paid berth through shared work.
 
 Introduce **Nera Holt**, captain of *Second Chance*, and **Fenn Aster**, her engineer. Both bear Marks. They want their ship repaired before an assigned arrival slot; they believe completed service earns release because their handlers have already supplied real repairs. They do not know about fatal commitment.
 
@@ -131,7 +145,14 @@ Introduce **Nera Holt**, captain of *Second Chance*, and **Fenn Aster**, her eng
 
 Only if Iona has never appeared and is alive, introduce her as a relief coordinator checking the waiting crews.
 
+### [Iona Rell](../npcs/iona-rell.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Iona Rell, an adult human frontier relief coordinator standing in a practical charcoal flight coat over worn olive work clothes and sturdy boots, neatly tied dark hair, composed attentive expression, precisely folded supply lists held in one hand and a compact medical supply case in the other, understated utilitarian equipment, no visible military insignia, warm amber docking-bay light against cool blue starlight, sparse industrial background, weathered fabric and grounded anatomy, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/iona_rell.png)
+
+- **Identity:** Frontier relief coordinator.
+- **Visible manner:** Calm, attentive, and precise about who needs help; remembers small personal needs.
+- **Motive:** Help travelers reach the next safe service point.
+- **Immediate offer or threat:** A real 1 Fuel voucher or hull-patch Materials cost for declared crew details.
 
 She offers a real **1 Fuel** voucher or the **1 Materials** cost of a hull patch; the patch still uses the ordinary repair action and Outcome Effect. Her visible terms are names, crew count, and a preferred onward route written on a relief form. Acceptance authorizes that report; it grants no berth priority and is not required for Tamsin's deal or public travel. Refusal leaves her offer declined, not secretly accepted.
 

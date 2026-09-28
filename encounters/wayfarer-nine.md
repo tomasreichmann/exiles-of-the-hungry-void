@@ -56,9 +56,14 @@ stages: ["1 — The First System"]
 
 ## The Claimants
 
-### Petra Voss — Paid in Full
+### [Petra Voss](../npcs/petra-voss.md) — Paid in Full
 
 ![Cinematic painterly character portrait, 2:3 vertical — Petra Voss, a weathered middle-aged salvage captain with tightly braided dark hair and a guarded, attentive expression, standing full-body with both boots visible and an unobstructed silhouette. She wears a patched slate-blue pressure-suit underlayer beneath a heavy civilian work coat and carries a compact contract slate at her hip. One open hand indicates readiness to negotiate; practical independent worker, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted blue accents, warm cargo-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/petra_voss.png)
+
+- **Identity:** Independent salvage captain holding Wayfarer Nine’s purchased title.
+- **Visible manner:** Guarded and attentive, with a contract slate; willing to negotiate.
+- **Motive:** Recover the savings her crew invested without surrendering a genuine claim.
+- **Immediate offer or threat:** A contested salvage claim open to a negotiated share.
 
 - **Voice:** clipped prices and exact promises. “I paid someone. Apparently that is where my mistake began.”
 - **Wants:** enough intact cargo to repay her crew's investment and tug hire. Her two salvagers fear another empty-handed return.
@@ -67,9 +72,14 @@ stages: ["1 — The First System"]
 - **Acceptable settlement:** three of the four intact cable drums cover her costs. She will cede the fourth and the loose service equipment if shown that cooperation preserves their value. She can add her second Fuel for an additional real concession or useful service.
 - **Under threat:** blocks removal of the drums, calls witnesses, and warns before drawing a weapon. She will abandon cargo rather than die for it. She remembers coercion even if the bargain remains profitable.
 
-### Rolan Beck — Work Already Done
+### [Rolan Beck](../npcs/rolan-beck.md) — Work Already Done
 
 ![Cinematic painterly character portrait, 2:3 vertical — Rolan Beck, a lean older relay-maintenance worker with a shaved head, gray stubble and a stubborn, exhausted expression, standing full-body with both boots visible and an unobstructed silhouette. He wears patched rust-red work overalls, an old safety harness and battered gloves; one hand holds a broad manual release handle resting safely beside his leg. A spool of repair wire hangs from his belt. Skilled civilian worker and elected spokesperson, no military insignia. Hand-painted digital illustration with visible brush strokes, broad matte value shapes and restrained detail, charcoal and dirty steel palette with muted rust accents, warm service-bay lighting and a subtle cool edge light, minimal quiet industrial background suitable for a paper miniature, grounded original far-future technology, no readable text, no logos.](../assets/characters/rolland_beck.png)
+
+- **Identity:** Former Wayfarer Nine maintenance worker speaking for four unpaid workers.
+- **Visible manner:** Exhausted but stubborn; practical safety harness and repair wire.
+- **Motive:** Recover earned wages in equipment, including the loading robot.
+- **Immediate offer or threat:** A competing wage claim with control of the cargo release.
 
 - **Voice:** names people before numbers. “Four of us kept her running. Four of us go home with something.”
 - **Wants:** a tangible wage share for all four workers and acknowledgment that they have a claim. He cannot sell out the others for a private reward.

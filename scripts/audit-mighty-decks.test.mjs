@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { findGameCardReferences } from "./audit-mighty-decks.mjs";
+import { findGameCardReferences, validateCardComposition } from "./audit-mighty-decks.mjs";
 
 test("findGameCardReferences preserves case-sensitive composition attributes inside rows", () => {
   const references = findGameCardReferences(
@@ -36,4 +36,14 @@ test("findGameCardReferences preserves case-sensitive composition attributes ins
       specialSlug: "armoured",
     },
   ]);
+});
+
+test("authored Actor cards require a base and Role, with an optional Special", () => {
+  const reference = (path, slug, roleSlug, specialSlug) => ({ path, type: "ActorCard", slug, roleSlug, specialSlug });
+  assert.deepEqual(validateCardComposition(reference("npcs/test.md", "commander", "minion")), []);
+  assert.deepEqual(validateCardComposition(reference("encounters/test.md", "commander", "minion", "armoured")), []);
+  assert.match(validateCardComposition(reference("npcs/test.md", "commander", undefined, "armoured")).join(), /require roleSlug/);
+  assert.match(validateCardComposition(reference("encounters/test.md", "minion", "minion")).join(), /actor-base/);
+  assert.match(validateCardComposition(reference("npcs/test.md", "commander", "not-a-role")).join(), /Unknown actor role/);
+  assert.match(validateCardComposition(reference("npcs/test.md", "commander", "minion", "not-a-special")).join(), /Unknown actor special/);
 });

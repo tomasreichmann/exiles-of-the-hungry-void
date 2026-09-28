@@ -153,9 +153,23 @@ Check the actor ledger first: introduced is not the same as alive, healed, frien
 
 ### Second Chance — A Small Change They Chose
 
+### [Nera Holt](../npcs/nera-holt.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Nera Holt, an adult human exile captain in a worn civilian flight jacket, practical pressure trousers, and scuffed boots, decisive watchful expression, one hand holding a guarded route slate and the other resting on a belt of shared maintenance tools, a small Exile Brand visible at the wrist, resourceful independent crew leader rather than an Imperial officer, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/nera_holt.png)
 
+- **Identity:** Marked captain of Second Chance.
+- **Visible manner:** Decisive and watchful; shares tools but guards route data.
+- **Motive:** Keep her crew alive and earn the promised release through service.
+- **Immediate offer or threat:** A small chosen change to Second Chance and an honest conversation.
+
+### [Fenn Aster](../npcs/fenn-aster.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Fenn Aster, an adult human exile engineer in patched charcoal work coveralls and magnetic work boots, alert thoughtful expression, holding a usable coolant coupling in one hand and a folded repair receipt covered with indistinct correction marks in the other, compact tool belt, a small Exile Brand visible at the wrist, loyal practical crewmate with a questioning gaze, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no readable text, no logos.](../assets/characters/fenn_aster.png)
+
+- **Identity:** Marked engineer aboard Second Chance.
+- **Visible manner:** Thoughtful and practical; marks disputed figures on repair receipts.
+- **Motive:** Keep the ship intact without betraying Nera’s trust.
+- **Immediate offer or threat:** A chance to compare repairs and the crew?s actual route.
 
 If their actual route reconnects, Nera arrives with washed emergency blankets and Fenn with a painfully bright pillow. One of them has used a little discretionary money to make their cramped ship livable. They ask to use the crew's folding table while they stitch a curtain, not to borrow another component.
 
@@ -184,11 +198,23 @@ Possible conversation:
 - what kind of ship the crew is turning theirs into,
 - whether the crew plans to keep going deeper indefinitely.
 
-### Joren Vale and Bren — Established Contact or Mara’s Chosen Meeting
+### [Joren Vale](../npcs/joren-vale.md) and Bren — Established Contact or Mara’s Chosen Meeting
 
 ![Painterly realistic full-body character portrait, 2:3 vertical — Joren Vale, an adult human captain of a battered independent ship, wary embarrassed expression softened by dry humor, patched civilian flight jacket over faded work clothes, heavy worn boots, carrying a large closed laundry sack at his side without hiding his legs, practical survivor's posture, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/joren_vale.png)
 
+- **Identity:** Captain of Far Horizon.
+- **Visible manner:** Wary, practical, and quick with dry humor.
+- **Motive:** Keep his crew and ship working.
+- **Immediate offer or threat:** A social meeting or first contact through Mara?s note.
+
+### [Bren](../npcs/bren.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Bren, an adult human ship engineer recovering from a leg injury, practical patched engineering coveralls and worn work boots, modest support wrap at one thigh, steady self-supported stance and tired wry expression, small hand tool held loosely at his side, approachable capable civilian crewmate, no military insignia or visible exile branding, warm amber light and cool blue edge lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no text, no logos.](../assets/characters/bren.png)
+
+- **Identity:** Engineer aboard Far Horizon.
+- **Visible manner:** Capable and wry; a support wrap in the portrait can be an old work injury.
+- **Motive:** Keep working and make useful repairs.
+- **Immediate offer or threat:** Engineering advice and a possible private conversation about Mara.
 
 Use this beat if Joren and Bren survived and can plausibly meet here, and either were introduced or Mara has chosen a first meeting after her note was found. Introduce their names and connection normally in the latter case. They and _Far Horizon_ remain separate from Nera, Fenn, and _Second Chance_; do not add Marks or Imperial orders to their history.
 

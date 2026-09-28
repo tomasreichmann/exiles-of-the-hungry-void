@@ -79,15 +79,36 @@ If evacuation was necessary, frame the same call inside the launched pod: should
 
 Use a named contact if their vessel or contracted tug can actually reach the hull. If unknown, this rescue is their introduction; if known, remember the actual agreement without inventing loyalty. Tamsin may arrange a local yard tug, Carl a station tender, or Quen a mortuary recovery launch. Otherwise introduce an independent recovery crew honestly. No contact crosses systems for free or returns from death.
 
+### [Quen Mott](../npcs/quen-mott.md)
+
 ![Cinematic painterly character portrait, 2:3 vertical — Quen Mott, a tall narrow older man and Doomsayer mortuary salvage specialist, with East African visual influence, deep brown skin, a long angular face and closely spaced thoughtful eyes, full body with both boots visible, shaved scalp, smiling creased face, long patched charcoal mortuary apron over formal brown-gray workwear, ivory-colored ceramic finger splints, a small bright yellow enamel teacup hooked at his belt, holding a closed compact recovery case at his side without obscuring his silhouette. Cheerful painstaking professional who treats death as usable material, restrained utilitarian medical fittings, no exposed gore. Visible painted brush strokes, matte broad value shapes, muted bone and dirty steel colors, warm amber lamp and subtle cool blue rim light, minimal quiet industrial background, no text, no logos, no glossy 3D or photographic microdetail. Background limited to two or three low-contrast masses in two closely related neutral hues, wide brush strokes and lost edges, one indistinct environmental cue and a simple ground shadow, no individually rendered pipes or crates. Clothing uses charcoal and brown-gray with one muted accent; preserve natural skin and hair colors. Strongest contrast on face, hands, and silhouette anchors.](../assets/characters/quen_mott.png)
+
+- **Identity:** Doomsayer mortuary recovery specialist.
+- **Visible manner:** Tall, cheerful about death, exact about permissions; carries a yellow teacup and ceramic finger splints.
+- **Motive:** Recover useful remains, honor permissions, and keep repeat clients.
+- **Immediate offer or threat:** A priced mortuary launch and recovery tow.
 
 **Quen Mott — Doomsayers:** the cheerful mortuary specialist from [Last Effects](./last-effects.md). His yellow teacup hangs beside a sealed reclamation docket. He survived on a pump built from reclaimed tissue and wants every recovery to leave something useful. He asks the living before pricing the dead. His coffin has a declared deceased occupant, destination, and reuse permission; no hidden horror or passenger. He can become a recurring contractor whether this rescue precedes or follows the Peregrine commission.
 
+### [Tamsin Korr](../npcs/tamsin-korr.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Tamsin Korr, a broad middle-aged human woman with practical short hair and scarred hands, grease-stained work clothes, sturdy tool belt, and heavy utility boots, standing confidently with a shipwright's diagnostic tool held at her side, practical value-focused expression, worn industrial fabrics and metal fittings, restrained amber and cool blue lighting, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear silhouette suitable for a paper miniature, minimal neutral background, no foreground machinery, no text, no logos.](../assets/characters/tamsin_korr.png)
+
+- **Identity:** Independent Patchwork shipwright, salvage evaluator, and job broker.
+- **Visible manner:** Practical and value-focused; talks in parts, labor, and repair limits.
+- **Motive:** Keep her yard solvent and independent ships repairable.
+- **Immediate offer or threat:** A qualified yard tow crew and a recorded repair debt.
 
 **Tamsin Korr — Machinist Church:** sends a qualified tow crew, gives the real repair hazard over comms, and records the debt herself. Her workshop certificate and signed reference establish the tie; the Church does not gain ownership of the rescued hull. If unreachable, do not impersonate her through a replacement with all her knowledge.
 
+### [Carl Day](../npcs/carl-day.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Carl Day, a lean stooped elderly human smuggler and frontier shopkeeper, deeply lined face, wary calculating expression, nicotine-yellow moustache, one natural eye and one utilitarian cybernetic eye behind mismatched auto-focusing spectacles, fingertips stained with black sealant and machine grease, patched soot-black pressure coat over worn steel-gray work clothes and heavy boots, small brass fasteners and faded cobalt-blue lining, tool loops and concealed pockets, one hand holding an old data slate, warm amber light with cool blue edge lighting, worn leather and weathered fabric, original grimdark far-future design, single complete figure from head to feet with both boots visible, clear readable silhouette, minimal neutral background, no counter or foreground objects obscuring the figure, no text, no logos.](../assets/characters/carl_day.png)
+
+- **Identity:** Frontier shopkeeper, former blockade runner, and owner of Last Stop Exchange.
+- **Visible manner:** Grandfatherly until challenged; then cold and exact. His artificial eye stops refocusing when he knowingly lies.
+- **Motive:** Profit first, useful leverage second, and independence always.
+- **Immediate offer or threat:** A station tender and delivery-and-advertising bargain.
 
 **Carl Day — Smugglers:** his reachable tender offers the existing delivery-and-advertising bargain. If first met here, his chart business remains a later opportunity; do not assume the crew already owes him.
 
@@ -122,7 +143,14 @@ Before bargaining, check whether this responder has received a relevant faction 
 
 In Stage 3 only, Halden can offer the same tow/patch if alive and within range. Introduce or return him according to the actor ledger; he is an option, never an automatic sponsor.
 
+### [Halden Pike](../npcs/halden-pike.md)
+
 ![Painterly realistic full-body character portrait, 2:3 vertical — Halden Pike, an adult human frontier recovery specialist standing in weathered slate-gray pressure workwear and heavy magnetic boots, carefully maintained rescue harness with orange webbing and metal carabiners, short practical hair, tired watchful face, one gloved hand checking an air-line coupling and the other resting beside a compact rescue winch, a holstered sidearm secondary to his rescue equipment, cool docking-bay light with restrained amber accents, sparse industrial background, grounded anatomy and worn materials, original grimdark far-future setting, complete figure from head to boots, readable silhouette, no readable text, no logos.](../assets/characters/halden_pike.png)
+
+- **Identity:** Frontier recovery specialist and salvage escort.
+- **Visible manner:** Checks seals while talking, gives literal instructions, and keeps immediate rescue promises.
+- **Motive:** Complete the rescue under stated terms.
+- **Immediate offer or threat:** A tow and patch for 3 Materials debt, identities, and a local escort.
 
 He asks **3 Materials debt**, passenger identities, and permission to escort the hull to a named local recovery berth. He explicitly wants a later arrival check-in; this does not authorize an unseen forced onward journey. Boarding restraints and orders prioritizing marked survivors over cargo are discoverable before boarding. He fulfills the immediate rescue. His conventional report can expose what he observed or was told; a working Bearer Filter blocks subsequent bearer telemetry, not those observations. If confronted or refused, the independent recovery alternative remains. If defeated earlier, leave him absent; no replacement inherits his private knowledge.
 
