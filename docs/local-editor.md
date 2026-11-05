@@ -47,6 +47,14 @@ pnpm dev:player-table
 
 To build and publish from an authenticated local shell, run `pnpm deploy`. Ordinary `pnpm build` and `pnpm start` continue to run the writable local editor. Cloudflare build output stays in ignored `dist/cloudflare/` and `apps/web/dist-cloudflare/` directories.
 
+## Cue Forge at the GM’s desk
+
+On the Windows PC with the speakers and USB adapter, start [Cue Forge](https://github.com/tomasreichmann/cue-forge) with `npm start` in its checkout. Leave that process running; its rehearsal tab can be closed. Set the 36 RGB PAR to address 001. Cue Forge discovers the known ENTTEC by serial; if necessary, select the notebook’s COM port in its console.
+
+Open an encounter with a cue (try Last Stop Exchange) in **Run**, and tick **GM cues** above the document. This preference lasts for the browser tab. Read to the marked beat, then click the inline **Play** button or focus it and press Enter or Space. **Player online** means the browser reached the player; **DMX on COM…** means the adapter is connected. The included lighting cues require that adapter. A second cue cuts off the first cue and its light transitions.
+
+If the player was stopped, start it and use **Retry connection** beside the line. If a cue is missing, pull the matching Cue Forge presets and retry. Neither retry nor changing views plays anything. The player table has no cue controls. The hosted viewer contacts loopback on the computer reading it; allow local-network access for that site if prompted. The supported exact origins and audio credits are in the Cue Forge README.
+
 ## Shared player tables
 
 The [player table](plans/2026-09-21-player-table.md) has a room lobby at `/player-table` and stable rooms at `/player-table/rooms/:id`. `/ui/player-table` and its room paths also work and normalize to the canonical route. Rooms are public: anyone who can reach the app can list, read, change, and delete them. There are no private hands or seats.

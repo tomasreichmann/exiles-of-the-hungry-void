@@ -100,6 +100,8 @@ Later encounter sections may still contain clearly marked Storyteller notes and 
 
 ## Canonical Component Embeds
 
+For a rehearsed GM effect, put `<GmCue id="last-stop-hatch-release" label="Play hatch release" />` inline just after the exact words that trigger it, outside italics and inside any conditional row or branch. Reference a saved Cue Forge preset by stable ID. Use a short, specific label safe to glimpse at the table. This marker is inert in Edit and hidden unless the GM enables cues in Run. See [GM setup](../docs/local-editor.md#cue-forge-at-the-gms-desk).
+
 - Outcome cards: `<GameCard type="OutcomeCard" slug="<outcome-key>" />`.
 - Situational Effect cards: `<GameCard type="EffectCard" slug="burning" />`, `<GameCard type="EffectCard" slug="freezing" />`, or `<GameCard type="EffectCard" slug="stuck" />`.
 - Stunt cards: `<GameCard type="StuntCard" slug="<stunt-key>" />`.

@@ -72,7 +72,7 @@ stages: ["0 — Session 0"]
 
 > _The executioner presses a white-hot seal into the back of your right hand. The pain is brief, precise, and strangely cold at its center. When the iron lifts, the Exile Brand remains in skin or casing._
 >
-> _An officer shoves you through a narrow hatch with several other prisoners. “The Empire has finished with you.” The hatch slams, clamps release, and a battered shuttle drifts out of the Imperial vessel's bay. A moment later, the larger ship folds into light and is gone._
+> _An officer shoves you through a narrow hatch with several other prisoners. “The Empire has finished with you.”_ <GmCue id="last-stop-hatch-release" label="Play hatch release" /> _The hatch slams, clamps release, and a battered shuttle drifts out of the Imperial vessel's bay. A moment later, the larger ship folds into light and is gone._
 
 🎭 **This is the first time the exiles see one another. Ask each exile: What do the others see when they look at you? What detail suggests why the Empire wanted you gone?**
 

@@ -136,3 +136,11 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .encounter-panel .encounter-panel__editable { background: transparent; }
 .encounter-panel__editable:focus-visible { outline: 2px solid var(--note-accent); outline-offset: 4px; }
 .encounter-prompt--missing { color: #a04135; text-decoration: underline dotted; }
+.gm-cue-desk, .gm-cue, .gm-cue-note { font: .8rem/1.4 system-ui, sans-serif; }
+.gm-cue-desk { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin: .6rem 1rem; color: #58483a; }
+.gm-cue-desk label { display: inline-flex; align-items: center; gap: .3rem; }
+.gm-cue { display: inline-flex; flex-wrap: wrap; gap: .3rem; align-items: center; vertical-align: middle; }
+.gm-cue button, .gm-cue-desk button { min-height: 24px; border: 1px solid #9e866c; border-radius: .25rem; background: #fff9ed; color: #583a2c; padding: .1rem .45rem; }
+.gm-cue button:disabled { color: #725f55; cursor: default; }
+.gm-cue-note { color: #705e4e; }
+@media print { .gm-cue, .gm-cue-desk, .gm-cue-note { display: none; } }

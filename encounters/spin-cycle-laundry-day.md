@@ -517,7 +517,7 @@ Record the actual room or cabin space furnished, the project's remaining cost/ti
 
 ### The Departure
 
-> _The final dryer unlocks with a cheerful tone completely unsuited to the Hungry Void._
+> _The final dryer unlocks with a cheerful tone completely unsuited to the Hungry Void._ <GmCue id="spin-cycle-dryer-chime" label="Play dryer chime" />
 >
 > _For perhaps the first time since exile, the ship smells less like emergency sealant than detergent._
 

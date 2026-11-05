@@ -381,7 +381,7 @@ Record whether it was recovered, left at known coordinates, sold, opened, or los
 
 ### `3/4` — Power Flicker
 
-> _The lights drop out for three seconds. When they return, the floor is no longer quite level._
+> _The lights drop out for three seconds._ <GmCue id="damaged-relay-power-cut" label="Play power cut" /> _When they return, the floor is no longer quite level._
 
 - local gravity / orientation systems become unreliable,
 - powered doors respond slowly.

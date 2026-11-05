@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { EncounterEditor } from "./EncounterEditor.js";
+import { GmCueDesk } from "./GmCue.js";
 import { EditorErrorFallback } from "./EditorErrorFallback.js";
 import { DocumentOutline } from "./DocumentOutline.js";
 import { CardPicker } from "./CardPicker.js";
@@ -67,6 +68,7 @@ export const App = (): JSX.Element => {
   const selected =
     documents.find((document) => document.id === selectedId) ?? null;
   const dirty = ownerId === selectedId && source !== savedSource;
+  const CueScope = mode === "run" && selected?.kind === "encounter" && /<GmCue\s/.test(source) ? GmCueDesk : Fragment;
   const blocker = useBlocker(({ currentLocation, nextLocation }) =>
     ownerId !== null && source !== savedSource &&
     currentLocation.pathname !== nextLocation.pathname,
@@ -563,17 +565,19 @@ export const App = (): JSX.Element => {
                 />
               ) : (
                 <EditorErrorFallback source={source}>
+                  <CueScope>
                     <EncounterEditor
-                    key={`${selectedId}:${mode}`}
-                    markdown={body}
-                    prompt={prompt}
-                    cards={cards}
-                    editable={mode === "edit"}
-                    onChange={(nextBody) =>
-                      setSource(replaceBody(source, nextBody))
-                    }
-                    onHeadingsRendered={captureRenderedHeadings}
-                  />
+                      key={`${selectedId}:${mode}`}
+                      markdown={body}
+                      prompt={prompt}
+                      cards={cards}
+                      editable={mode === "edit"}
+                      onChange={(nextBody) =>
+                        setSource(replaceBody(source, nextBody))
+                      }
+                      onHeadingsRendered={captureRenderedHeadings}
+                    />
+                  </CueScope>
                 </EditorErrorFallback>
               )}
             </div>

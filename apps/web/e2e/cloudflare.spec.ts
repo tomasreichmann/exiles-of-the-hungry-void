@@ -1,5 +1,21 @@
 import { expect, test } from "@playwright/test";
 
+test("a read-only snapshot includes inline cues for an opted-in GM", async ({ page }) => {
+  const requests: string[] = [];
+  await page.route("http://127.0.0.1:47831/**", async route => {
+    requests.push(route.request().method() + " " + new URL(route.request().url()).pathname);
+    await route.fulfill({ json: { port: "COM4", cues: [{ id: "last-stop-hatch-release" }] } });
+  });
+  await page.goto("/documents/last-stop-exchange");
+  await expect(page.getByText("Read-only adventure viewer")).toBeVisible();
+  const play = page.getByRole("button", { name: "Play hatch release" });
+  await expect(play).toHaveCount(0);
+  await page.getByRole("checkbox", { name: "GM cues" }).check();
+  await expect(play).toBeEnabled();
+  expect(requests.length).toBeGreaterThan(0);
+  expect(requests.every(r => r === "GET /api/state")).toBe(true);
+});
+
 test("deployed encounter resolves its premise and colocated design notes", async ({ page }) => {
   await page.goto("/documents/eleven-minutes-khepri-null");
   await expect(page.locator(".encounter-prompt")).toContainText("navigation relay");

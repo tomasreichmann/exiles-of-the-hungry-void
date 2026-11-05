@@ -272,7 +272,7 @@ At **Bearer Synchronization 3/4**, the station may identify a branded character.
 >
 > _BEARER: PRESENT._
 >
-> _VECTOR: VALIDATING._
+> _VECTOR: VALIDATING._ <GmCue id="eleven-minutes-console-reply" label="Play console reply" />
 
 Changing or concealing a visible Brand does not remove its personal binding. If the campaign's crew is already severed, use a nearby bearer record; do not invent a new Mark to preserve this beat.
 

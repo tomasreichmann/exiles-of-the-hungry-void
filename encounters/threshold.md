@@ -180,7 +180,7 @@ Stabilize three practical links: **isolate the lethal feed → match the live ph
 
 <GameCard type="CounterCard" slug="time" title="Aperture" />
 
-When all three links hold, announce **Aperture: four rounds remaining**. At most **two people cross per round total in either direction**; someone entering uses one of those same places. Each open round adds **1 Horror Approach**. Decrease the remaining rounds after resolving that round's crossing. At zero, close the aperture without changing Opening Progress. Warn at one round remaining; nobody is secretly killed mid-crossing after a successful passage.
+When all three links hold, announce **Aperture: four rounds remaining**. <GmCue id="threshold-aperture" label="Play aperture opening" /> At most **two people cross per round total in either direction**; someone entering uses one of those same places. Each open round adds **1 Horror Approach**. Decrease the remaining rounds after resolving that round's crossing. At zero, close the aperture without changing Opening Progress. Warn at one round remaining; nobody is secretly killed mid-crossing after a successful passage.
 
 **Runnable solo rescue:** with the protagonist outside and the ordinary cabin's two emergency seats empty, Elian and one willing attendant cross outward in round one. The protagonist guides them to the ship and closes the unused aperture early; count only rounds actually open. If Elian refuses extraction, two attendants can take those places instead. The people left behind know the window and the plan; promising a second attempt is an obligation, not a guaranteed free reset.
 

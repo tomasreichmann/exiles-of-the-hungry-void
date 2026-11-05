@@ -204,7 +204,7 @@ At **Mirror Contact 2/4** or when the crew crosses the central spine after a maj
 >
 > _For half a second, there are two of it._
 >
-> _Then both occupy the same space. The washer snaps flat with a sound like a gunshot._
+> _Then both occupy the same space. The washer snaps flat with a sound like a gunshot._ <GmCue id="peregrine-washer-snap" label="Play washer snap" />
 
 - Minor objects begin duplicating for fractions of a second.
 - Reflections and sensor readings may show positions before they happen.

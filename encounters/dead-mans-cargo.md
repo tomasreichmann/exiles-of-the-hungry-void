@@ -70,7 +70,7 @@ stages: ["3 — The Deeper Frontier"]
 >
 > _Then a passive diagnostic probe powers up._
 >
-> _Something inside answers._
+> _Something inside answers._ <GmCue id="dead-mans-cargo-reply" label="Play container reply" />
 
 The container has:
 

@@ -120,7 +120,7 @@ The lock connects to a passenger gallery, then the emergency helm. A hatch besid
 | Threshold | Warning and consequence; each happens once |
 | --- | --- |
 | **1/4** | Una misses a correction; tools slide across the gallery. She asks someone to take the controls. |
-| **2/4** | The collar bends with an audible crack. Its load lamps turn red. Further work at the hard dock risks the shuttle; announce that at 3/4 it must release or lose 1 Shuttle Integrity. |
+| **2/4** | The collar bends with an audible crack. Its load lamps turn red. <GmCue id="last-passenger-collar-crack" label="Play collar crack" /> Further work at the hard dock risks the shuttle; announce that at 3/4 it must release or lose 1 Shuttle Integrity. |
 | **3/4** | Resolve that announced choice. If it releases, pressure doors seal before the collar parts; boarders retain air. Una's strength fails: she remains conscious but cannot countersteer. The crew can still use the pawl, restore manual control, or stop the stuck thruster. |
 | **4/4** | The wreck spins beyond safe docking alignment. Announce one final coordinated rescue/escape attempt before separation; everyone can contribute. Unsecured salvage slides out of reach. A ship bracing the wreck must release after this attempt. |
 

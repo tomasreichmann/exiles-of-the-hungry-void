@@ -30,6 +30,7 @@ import {
 } from "@mdxeditor/editor";
 import type { CardRecord } from "./api.js";
 import { createGameCardEditor } from "./cards.js";
+import { gmCueDescriptor } from "./GmCue.js";
 import { CardRowEditor } from "./cardRows.js";
 import { RunImageControls } from "./RunImageControls.js";
 import { imageSizesPlugin } from "./imageSizes.js";
@@ -55,7 +56,7 @@ export const EncounterEditor = ({ markdown, prompt, cards, editable, onChange, o
       return localAsset ? `/api/assets?path=${encodeURIComponent(`assets/${localAsset[1]}`)}` : source;
     } }),
     imageSizesPlugin(), imagePathsPlugin(), tablePlugin(), codeBlockPlugin({ defaultCodeBlockLanguage: "" }), codeMirrorPlugin({ codeBlockLanguages: { "": "Plain text", ts: "TypeScript" } }),
-    jsxPlugin({ jsxComponentDescriptors: [{
+    jsxPlugin({ jsxComponentDescriptors: [gmCueDescriptor(editable), {
       name: "GameCard", kind: "text", hasChildren: false,
       props: [{ name: "type", type: "string", required: true }, { name: "slug", type: "string", required: true }, { name: "title", type: "string" }, { name: "size", type: "string" }, { name: "modifierSlug", type: "string" }, { name: "roleSlug", type: "string" }, { name: "specialSlug", type: "string" }],
       Editor: createGameCardEditor(cards, editable),
